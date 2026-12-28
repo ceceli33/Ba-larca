@@ -1,0 +1,56 @@
+name: Bağlarca kaydını yayımla
+on:
+  push:
+    branches: [main]
+    paths: [YAYIN]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+concurrency:
+  group: baglarca-yayin
+  cancel-in-progress: false
+
+jobs:
+  yayin:
+    if: github.repository == 'ceceli33/Ba-larca' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Yalnız seçilen kaydı getir ve doğrula
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init -q
+          git remote add origin "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git"
+          git fetch --no-tags --depth=1 --filter=blob:none origin "$GITHUB_SHA"
+          git checkout "$GITHUB_SHA" -- YAYIN LICENSE.md araclar/arsiv.py .gitattributes
+          tag=$(cat YAYIN)
+          [[ "$tag" =~ ^bag-([0-9]{4})-r([0-9]{2})$ ]]
+          key="BAG-${BASH_REMATCH[1]}"
+          path=$(python3 -B araclar/arsiv.py yol "$key")
+          git checkout "$GITHUB_SHA" -- "$path"
+          python3 -B araclar/arsiv.py paket
+          (cd dist && sha256sum -c "Baglarca-$tag.zip.sha256")
+          cp "$path/SURUM.md" "$RUNNER_TEMP/notlar.md"
+          python3 -c 'import json,sys; r=json.load(open(sys.argv[1])); print(r["baslik"])' "$path/kayit.json" > "$RUNNER_TEMP/baslik"
+      - name: Yeni etiketi ve sürüm paketini yayımla
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag=$(cat YAYIN)
+          [[ "$tag" =~ ^bag-([0-9]{4})-r([0-9]{2})$ ]]
+          title="Bağlarca · BAG-${BASH_REMATCH[1]} · R${BASH_REMATCH[2]} · $(cat "$RUNNER_TEMP/baslik")"
+          if gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "Bu sürüm zaten var. Değişiklik yapılmadı."
+            exit 0
+          fi
+          if git ls-remote --exit-code origin "refs/tags/$tag" >/dev/null; then
+            echo "Etiket zaten kullanılıyor. Yeni bir revizyon seçin."
+            exit 1
+          fi
+          gh release create "$tag" "dist/Baglarca-$tag.zip" "dist/Baglarca-$tag.zip.sha256" \
+            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "$title" \
+            --notes-file "$RUNNER_TEMP/notlar.md"

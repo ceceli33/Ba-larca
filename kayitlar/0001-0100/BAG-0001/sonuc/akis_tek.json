@@ -1,0 +1,24 @@
+{
+  "raw_bytes": 50000000,
+  "bank_bytes": 4096,
+  "step_count": 125,
+  "stream_equals_batch": true,
+  "stored_ticks": [
+    0,
+    124
+  ],
+  "last_frame_time_s": 62.0,
+  "window_duration_s": 62.5,
+  "median_cpu_ms": 2.565709,
+  "p95_cpu_ms": 2.7814751999999996,
+  "total_cpu_ms": 322.971481,
+  "peak_traced_extra_bytes": 195112,
+  "process_peak_kib_linux": 29224,
+  "machine": "x86_64",
+  "rejects_missing_nan_inf": 3,
+  "tied_rejected": true,
+  "corrupt_rejected": 4096,
+  "flat_accepted": false,
+  "query0_image_hex": "8888887787778878ffffffff",
+  "query0_audio_hex": "595949e8f9797794ab7656575845575b"
+}

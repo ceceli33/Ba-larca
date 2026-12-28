@@ -1,0 +1,564 @@
+{
+  "counts": {
+    "learned": {
+      "to_visual": {
+        "forced_hits": 3568,
+        "hits": 1487,
+        "wrong": 95,
+        "reject": 2514,
+        "false_links": 197,
+        "n": 4096
+      },
+      "to_audio": {
+        "forced_hits": 3924,
+        "hits": 2469,
+        "wrong": 58,
+        "reject": 1569,
+        "false_links": 201,
+        "n": 4096
+      }
+    },
+    "fixed": {
+      "to_visual": {
+        "forced_hits": 3974,
+        "hits": 2984,
+        "wrong": 52,
+        "reject": 1060,
+        "false_links": 235,
+        "n": 4096
+      },
+      "to_audio": {
+        "forced_hits": 3944,
+        "hits": 3000,
+        "wrong": 43,
+        "reject": 1053,
+        "false_links": 230,
+        "n": 4096
+      }
+    },
+    "full": {
+      "to_visual": {
+        "forced_hits": 4074,
+        "hits": 3770,
+        "wrong": 7,
+        "reject": 319,
+        "false_links": 190,
+        "n": 4096
+      },
+      "to_audio": {
+        "forced_hits": 4096,
+        "hits": 4096,
+        "wrong": 0,
+        "reject": 0,
+        "false_links": 180,
+        "n": 4096
+      }
+    }
+  },
+  "seeds": [
+    {
+      "seed": 92001,
+      "learned": {
+        "to_visual": {
+          "threshold": 0.9988223480364599,
+          "forced_hits": 448,
+          "hits": 159,
+          "wrong": 12,
+          "reject": 341,
+          "false_links": 23,
+          "n": 512
+        },
+        "to_audio": {
+          "threshold": 0.9800532295439428,
+          "forced_hits": 474,
+          "hits": 284,
+          "wrong": 10,
+          "reject": 218,
+          "false_links": 32,
+          "n": 512
+        }
+      },
+      "fixed": {
+        "to_visual": {
+          "threshold": 0.9879864907106929,
+          "forced_hits": 499,
+          "hits": 382,
+          "wrong": 7,
+          "reject": 123,
+          "false_links": 43,
+          "n": 512
+        },
+        "to_audio": {
+          "threshold": 0.8754407658186227,
+          "forced_hits": 494,
+          "hits": 377,
+          "wrong": 5,
+          "reject": 130,
+          "false_links": 34,
+          "n": 512
+        }
+      },
+      "full": {
+        "to_visual": {
+          "threshold": 0.9787030734491825,
+          "forced_hits": 511,
+          "hits": 482,
+          "wrong": 0,
+          "reject": 30,
+          "false_links": 43,
+          "n": 512
+        },
+        "to_audio": {
+          "threshold": 0.721047287863088,
+          "forced_hits": 512,
+          "hits": 512,
+          "wrong": 0,
+          "reject": 0,
+          "false_links": 25,
+          "n": 512
+        }
+      }
+    },
+    {
+      "seed": 92002,
+      "learned": {
+        "to_visual": {
+          "threshold": 0.998356210197302,
+          "forced_hits": 437,
+          "hits": 180,
+          "wrong": 17,
+          "reject": 315,
+          "false_links": 19,
+          "n": 512
+        },
+        "to_audio": {
+          "threshold": 0.9880085672031521,
+          "forced_hits": 494,
+          "hits": 296,
+          "wrong": 8,
+          "reject": 208,
+          "false_links": 20,
+          "n": 512
+        }
+      },
+      "fixed": {
+        "to_visual": {
+          "threshold": 0.987590895477225,
+          "forced_hits": 492,
+          "hits": 376,
+          "wrong": 7,
+          "reject": 129,
+          "false_links": 20,
+          "n": 512
+        },
+        "to_audio": {
+          "threshold": 0.8965591231471016,
+          "forced_hits": 495,
+          "hits": 378,
+          "wrong": 9,
+          "reject": 125,
+          "false_links": 25,
+          "n": 512
+        }
+      },
+      "full": {
+        "to_visual": {
+          "threshold": 0.9799470519690623,
+          "forced_hits": 509,
+          "hits": 474,
+          "wrong": 1,
+          "reject": 37,
+          "false_links": 23,
+          "n": 512
+        },
+        "to_audio": {
+          "threshold": 0.7143572661670212,
+          "forced_hits": 512,
+          "hits": 512,
+          "wrong": 0,
+          "reject": 0,
+          "false_links": 21,
+          "n": 512
+        }
+      }
+    },
+    {
+      "seed": 92003,
+      "learned": {
+        "to_visual": {
+          "threshold": 0.9985974293201645,
+          "forced_hits": 434,
+          "hits": 175,
+          "wrong": 17,
+          "reject": 320,
+          "false_links": 33,
+          "n": 512
+        },
+        "to_audio": {
+          "threshold": 0.9831684933574453,
+          "forced_hits": 488,
+          "hits": 311,
+          "wrong": 9,
+          "reject": 192,
+          "false_links": 30,
+          "n": 512
+        }
+      },
+      "fixed": {
+        "to_visual": {
+          "threshold": 0.989733717465087,
+          "forced_hits": 493,
+          "hits": 382,
+          "wrong": 8,
+          "reject": 122,
+          "false_links": 42,
+          "n": 512
+        },
+        "to_audio": {
+          "threshold": 0.8644794139592871,
+          "forced_hits": 490,
+          "hits": 394,
+          "wrong": 6,
+          "reject": 112,
+          "false_links": 39,
+          "n": 512
+        }
+      },
+      "full": {
+        "to_visual": {
+          "threshold": 0.9808947249663409,
+          "forced_hits": 509,
+          "hits": 477,
+          "wrong": 1,
+          "reject": 34,
+          "false_links": 27,
+          "n": 512
+        },
+        "to_audio": {
+          "threshold": 0.7151192225630629,
+          "forced_hits": 512,
+          "hits": 512,
+          "wrong": 0,
+          "reject": 0,
+          "false_links": 29,
+          "n": 512
+        }
+      }
+    },
+    {
+      "seed": 92004,
+      "learned": {
+        "to_visual": {
+          "threshold": 0.9987995427918697,
+          "forced_hits": 448,
+          "hits": 181,
+          "wrong": 7,
+          "reject": 324,
+          "false_links": 20,
+          "n": 512
+        },
+        "to_audio": {
+          "threshold": 0.982516764547528,
+          "forced_hits": 495,
+          "hits": 317,
+          "wrong": 8,
+          "reject": 187,
+          "false_links": 26,
+          "n": 512
+        }
+      },
+      "fixed": {
+        "to_visual": {
+          "threshold": 0.9869040044173651,
+          "forced_hits": 498,
+          "hits": 359,
+          "wrong": 7,
+          "reject": 146,
+          "false_links": 29,
+          "n": 512
+        },
+        "to_audio": {
+          "threshold": 0.8805598895707184,
+          "forced_hits": 490,
+          "hits": 384,
+          "wrong": 5,
+          "reject": 123,
+          "false_links": 22,
+          "n": 512
+        }
+      },
+      "full": {
+        "to_visual": {
+          "threshold": 0.9823328209479589,
+          "forced_hits": 508,
+          "hits": 462,
+          "wrong": 0,
+          "reject": 50,
+          "false_links": 14,
+          "n": 512
+        },
+        "to_audio": {
+          "threshold": 0.7172562989767888,
+          "forced_hits": 512,
+          "hits": 512,
+          "wrong": 0,
+          "reject": 0,
+          "false_links": 21,
+          "n": 512
+        }
+      }
+    },
+    {
+      "seed": 92005,
+      "learned": {
+        "to_visual": {
+          "threshold": 0.9983152656752691,
+          "forced_hits": 457,
+          "hits": 242,
+          "wrong": 13,
+          "reject": 257,
+          "false_links": 28,
+          "n": 512
+        },
+        "to_audio": {
+          "threshold": 0.9720947517053729,
+          "forced_hits": 489,
+          "hits": 312,
+          "wrong": 8,
+          "reject": 192,
+          "false_links": 29,
+          "n": 512
+        }
+      },
+      "fixed": {
+        "to_visual": {
+          "threshold": 0.9912880300213855,
+          "forced_hits": 502,
+          "hits": 401,
+          "wrong": 3,
+          "reject": 108,
+          "false_links": 27,
+          "n": 512
+        },
+        "to_audio": {
+          "threshold": 0.8988298995289732,
+          "forced_hits": 497,
+          "hits": 368,
+          "wrong": 1,
+          "reject": 143,
+          "false_links": 29,
+          "n": 512
+        }
+      },
+      "full": {
+        "to_visual": {
+          "threshold": 0.9811180430333459,
+          "forced_hits": 509,
+          "hits": 474,
+          "wrong": 2,
+          "reject": 36,
+          "false_links": 14,
+          "n": 512
+        },
+        "to_audio": {
+          "threshold": 0.7256743540323752,
+          "forced_hits": 512,
+          "hits": 512,
+          "wrong": 0,
+          "reject": 0,
+          "false_links": 17,
+          "n": 512
+        }
+      }
+    },
+    {
+      "seed": 92006,
+      "learned": {
+        "to_visual": {
+          "threshold": 0.9986604649142267,
+          "forced_hits": 450,
+          "hits": 182,
+          "wrong": 9,
+          "reject": 321,
+          "false_links": 24,
+          "n": 512
+        },
+        "to_audio": {
+          "threshold": 0.981302613931847,
+          "forced_hits": 496,
+          "hits": 316,
+          "wrong": 5,
+          "reject": 191,
+          "false_links": 22,
+          "n": 512
+        }
+      },
+      "fixed": {
+        "to_visual": {
+          "threshold": 0.9888301214325844,
+          "forced_hits": 495,
+          "hits": 374,
+          "wrong": 6,
+          "reject": 132,
+          "false_links": 26,
+          "n": 512
+        },
+        "to_audio": {
+          "threshold": 0.8827703940888366,
+          "forced_hits": 487,
+          "hits": 360,
+          "wrong": 7,
+          "reject": 145,
+          "false_links": 30,
+          "n": 512
+        }
+      },
+      "full": {
+        "to_visual": {
+          "threshold": 0.9821225265852531,
+          "forced_hits": 508,
+          "hits": 445,
+          "wrong": 1,
+          "reject": 66,
+          "false_links": 20,
+          "n": 512
+        },
+        "to_audio": {
+          "threshold": 0.6959449397934642,
+          "forced_hits": 512,
+          "hits": 512,
+          "wrong": 0,
+          "reject": 0,
+          "false_links": 29,
+          "n": 512
+        }
+      }
+    },
+    {
+      "seed": 92007,
+      "learned": {
+        "to_visual": {
+          "threshold": 0.9988431756958055,
+          "forced_hits": 448,
+          "hits": 199,
+          "wrong": 10,
+          "reject": 303,
+          "false_links": 25,
+          "n": 512
+        },
+        "to_audio": {
+          "threshold": 0.9909816529564596,
+          "forced_hits": 488,
+          "hits": 315,
+          "wrong": 8,
+          "reject": 189,
+          "false_links": 22,
+          "n": 512
+        }
+      },
+      "fixed": {
+        "to_visual": {
+          "threshold": 0.9888959338932564,
+          "forced_hits": 493,
+          "hits": 324,
+          "wrong": 9,
+          "reject": 179,
+          "false_links": 25,
+          "n": 512
+        },
+        "to_audio": {
+          "threshold": 0.9023684583453491,
+          "forced_hits": 502,
+          "hits": 379,
+          "wrong": 2,
+          "reject": 131,
+          "false_links": 26,
+          "n": 512
+        }
+      },
+      "full": {
+        "to_visual": {
+          "threshold": 0.9797509318532086,
+          "forced_hits": 508,
+          "hits": 477,
+          "wrong": 2,
+          "reject": 33,
+          "false_links": 34,
+          "n": 512
+        },
+        "to_audio": {
+          "threshold": 0.7224629961546509,
+          "forced_hits": 512,
+          "hits": 512,
+          "wrong": 0,
+          "reject": 0,
+          "false_links": 22,
+          "n": 512
+        }
+      }
+    },
+    {
+      "seed": 92008,
+      "learned": {
+        "to_visual": {
+          "threshold": 0.9985274418812805,
+          "forced_hits": 446,
+          "hits": 169,
+          "wrong": 10,
+          "reject": 333,
+          "false_links": 25,
+          "n": 512
+        },
+        "to_audio": {
+          "threshold": 0.9836575850166431,
+          "forced_hits": 500,
+          "hits": 318,
+          "wrong": 2,
+          "reject": 192,
+          "false_links": 20,
+          "n": 512
+        }
+      },
+      "fixed": {
+        "to_visual": {
+          "threshold": 0.9877955513980876,
+          "forced_hits": 502,
+          "hits": 386,
+          "wrong": 5,
+          "reject": 121,
+          "false_links": 23,
+          "n": 512
+        },
+        "to_audio": {
+          "threshold": 0.8924102335777022,
+          "forced_hits": 489,
+          "hits": 360,
+          "wrong": 8,
+          "reject": 144,
+          "false_links": 25,
+          "n": 512
+        }
+      },
+      "full": {
+        "to_visual": {
+          "threshold": 0.9808597518431756,
+          "forced_hits": 512,
+          "hits": 479,
+          "wrong": 0,
+          "reject": 33,
+          "false_links": 15,
+          "n": 512
+        },
+        "to_audio": {
+          "threshold": 0.721463784155939,
+          "forced_hits": 512,
+          "hits": 512,
+          "wrong": 0,
+          "reject": 0,
+          "false_links": 16,
+          "n": 512
+        }
+      }
+    }
+  ]
+}

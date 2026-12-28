@@ -1,0 +1,2265 @@
+{
+  "numpy": "2.3.5",
+  "grad_max_error": 2.598435962924972e-11,
+  "N_per_world": 2048,
+  "seeds": [
+    {
+      "seed": 37001,
+      "loss_A_first_last": [
+        3.4662270935618738,
+        2.1152505718962797
+      ],
+      "loss_B_first_last": [
+        6.172374706451015,
+        2.204442821024552
+      ],
+      "changed_l2": {
+        "M": 2.043847014667951,
+        "vW": 13.755251442568019,
+        "vb": 3.070978075698071,
+        "vU": 2.2478731068147995,
+        "aW": 5.3948714709853665,
+        "ab": 1.0270022076621788,
+        "aU": 2.7233765584952345
+      },
+      "B_bridge_change_l2": 5.683856211676342,
+      "frozen_encoders_unchanged": true,
+      "values": {
+        "neural": 2976,
+        "basic": 128
+      },
+      "us_per_trial": {
+        "neural": 4.52719140625,
+        "basic": 18.9121015625
+      },
+      "A": {
+        "neural": {
+          "only_A": {
+            "pair_v": 253,
+            "pair_a": 250,
+            "route": 256
+          },
+          "overwrite_B": {
+            "pair_v": 95,
+            "pair_a": 75,
+            "route": 0
+          },
+          "known": {
+            "pair_v": 253,
+            "pair_a": 250,
+            "route": 256
+          },
+          "random": {
+            "pair_v": 175,
+            "pair_a": 163,
+            "route": 129
+          },
+          "misleading": {
+            "pair_v": 95,
+            "pair_a": 75,
+            "route": 0
+          },
+          "hist1": {
+            "pair_v": 249,
+            "pair_a": 246,
+            "route": 252
+          },
+          "hist2": {
+            "pair_v": 253,
+            "pair_a": 250,
+            "route": 256
+          },
+          "hist4": {
+            "pair_v": 253,
+            "pair_a": 250,
+            "route": 256
+          },
+          "hist8": {
+            "pair_v": 253,
+            "pair_a": 250,
+            "route": 256,
+            "four_v": 250,
+            "four_a": 241,
+            "shuffle_audio": 124
+          }
+        },
+        "basic": {
+          "only_A": {
+            "pair_v": 256,
+            "pair_a": 256,
+            "route": 256
+          },
+          "overwrite_B": {
+            "pair_v": 71,
+            "pair_a": 63,
+            "route": 0
+          },
+          "known": {
+            "pair_v": 256,
+            "pair_a": 256,
+            "route": 256
+          },
+          "random": {
+            "pair_v": 163,
+            "pair_a": 158,
+            "route": 129
+          },
+          "misleading": {
+            "pair_v": 71,
+            "pair_a": 63,
+            "route": 0
+          },
+          "hist1": {
+            "pair_v": 255,
+            "pair_a": 255,
+            "route": 255
+          },
+          "hist2": {
+            "pair_v": 256,
+            "pair_a": 256,
+            "route": 256
+          },
+          "hist4": {
+            "pair_v": 256,
+            "pair_a": 256,
+            "route": 256
+          },
+          "hist8": {
+            "pair_v": 256,
+            "pair_a": 256,
+            "route": 256,
+            "four_v": 256,
+            "four_a": 254,
+            "shuffle_audio": 138
+          }
+        },
+        "reset_v": {
+          "pair_v": 133,
+          "pair_a": 136,
+          "route": 256
+        },
+        "reset_a": {
+          "pair_v": 188,
+          "pair_a": 216,
+          "route": 256
+        }
+      },
+      "B": {
+        "neural": {
+          "only_A": {
+            "pair_v": 63,
+            "pair_a": 82,
+            "route": 0
+          },
+          "overwrite_B": {
+            "pair_v": 255,
+            "pair_a": 248,
+            "route": 256
+          },
+          "known": {
+            "pair_v": 255,
+            "pair_a": 248,
+            "route": 256
+          },
+          "random": {
+            "pair_v": 159,
+            "pair_a": 165,
+            "route": 129
+          },
+          "misleading": {
+            "pair_v": 63,
+            "pair_a": 82,
+            "route": 0
+          },
+          "hist1": {
+            "pair_v": 246,
+            "pair_a": 239,
+            "route": 242
+          },
+          "hist2": {
+            "pair_v": 252,
+            "pair_a": 247,
+            "route": 253
+          },
+          "hist4": {
+            "pair_v": 255,
+            "pair_a": 248,
+            "route": 256
+          },
+          "hist8": {
+            "pair_v": 255,
+            "pair_a": 248,
+            "route": 256,
+            "four_v": 252,
+            "four_a": 236,
+            "shuffle_audio": 118
+          }
+        },
+        "basic": {
+          "only_A": {
+            "pair_v": 57,
+            "pair_a": 63,
+            "route": 0
+          },
+          "overwrite_B": {
+            "pair_v": 256,
+            "pair_a": 254,
+            "route": 256
+          },
+          "known": {
+            "pair_v": 256,
+            "pair_a": 254,
+            "route": 256
+          },
+          "random": {
+            "pair_v": 154,
+            "pair_a": 151,
+            "route": 129
+          },
+          "misleading": {
+            "pair_v": 57,
+            "pair_a": 63,
+            "route": 0
+          },
+          "hist1": {
+            "pair_v": 254,
+            "pair_a": 252,
+            "route": 254
+          },
+          "hist2": {
+            "pair_v": 256,
+            "pair_a": 254,
+            "route": 256
+          },
+          "hist4": {
+            "pair_v": 256,
+            "pair_a": 254,
+            "route": 256
+          },
+          "hist8": {
+            "pair_v": 256,
+            "pair_a": 254,
+            "route": 256,
+            "four_v": 256,
+            "four_a": 252,
+            "shuffle_audio": 123
+          }
+        },
+        "reset_v": {
+          "pair_v": 121,
+          "pair_a": 132,
+          "route": 256
+        },
+        "reset_a": {
+          "pair_v": 197,
+          "pair_a": 188,
+          "route": 256
+        }
+      }
+    },
+    {
+      "seed": 37002,
+      "loss_A_first_last": [
+        3.4680242130505867,
+        2.0818303596900147
+      ],
+      "loss_B_first_last": [
+        6.3892768217269005,
+        2.2309660624584895
+      ],
+      "changed_l2": {
+        "M": 2.0443792638350375,
+        "vW": 15.500724916363724,
+        "vb": 2.8843372456414715,
+        "vU": 2.2223660662992457,
+        "aW": 4.588934371682712,
+        "ab": 0.6599449290221027,
+        "aU": 3.0601923830515174
+      },
+      "B_bridge_change_l2": 5.906850511814063,
+      "frozen_encoders_unchanged": true,
+      "values": {
+        "neural": 2976,
+        "basic": 128
+      },
+      "us_per_trial": {
+        "neural": 4.4577890625,
+        "basic": 18.78065625
+      },
+      "A": {
+        "neural": {
+          "only_A": {
+            "pair_v": 251,
+            "pair_a": 245,
+            "route": 256
+          },
+          "overwrite_B": {
+            "pair_v": 112,
+            "pair_a": 99,
+            "route": 0
+          },
+          "known": {
+            "pair_v": 251,
+            "pair_a": 245,
+            "route": 256
+          },
+          "random": {
+            "pair_v": 180,
+            "pair_a": 170,
+            "route": 124
+          },
+          "misleading": {
+            "pair_v": 112,
+            "pair_a": 99,
+            "route": 0
+          },
+          "hist1": {
+            "pair_v": 249,
+            "pair_a": 242,
+            "route": 251
+          },
+          "hist2": {
+            "pair_v": 251,
+            "pair_a": 245,
+            "route": 256
+          },
+          "hist4": {
+            "pair_v": 251,
+            "pair_a": 245,
+            "route": 256
+          },
+          "hist8": {
+            "pair_v": 251,
+            "pair_a": 245,
+            "route": 256,
+            "four_v": 245,
+            "four_a": 231,
+            "shuffle_audio": 129
+          }
+        },
+        "basic": {
+          "only_A": {
+            "pair_v": 256,
+            "pair_a": 251,
+            "route": 256
+          },
+          "overwrite_B": {
+            "pair_v": 130,
+            "pair_a": 104,
+            "route": 0
+          },
+          "known": {
+            "pair_v": 256,
+            "pair_a": 251,
+            "route": 256
+          },
+          "random": {
+            "pair_v": 196,
+            "pair_a": 179,
+            "route": 124
+          },
+          "misleading": {
+            "pair_v": 130,
+            "pair_a": 104,
+            "route": 0
+          },
+          "hist1": {
+            "pair_v": 256,
+            "pair_a": 249,
+            "route": 254
+          },
+          "hist2": {
+            "pair_v": 256,
+            "pair_a": 251,
+            "route": 256
+          },
+          "hist4": {
+            "pair_v": 256,
+            "pair_a": 251,
+            "route": 256
+          },
+          "hist8": {
+            "pair_v": 256,
+            "pair_a": 251,
+            "route": 256,
+            "four_v": 256,
+            "four_a": 245,
+            "shuffle_audio": 136
+          }
+        },
+        "reset_v": {
+          "pair_v": 128,
+          "pair_a": 123,
+          "route": 256
+        },
+        "reset_a": {
+          "pair_v": 215,
+          "pair_a": 222,
+          "route": 256
+        }
+      },
+      "B": {
+        "neural": {
+          "only_A": {
+            "pair_v": 115,
+            "pair_a": 104,
+            "route": 0
+          },
+          "overwrite_B": {
+            "pair_v": 252,
+            "pair_a": 246,
+            "route": 256
+          },
+          "known": {
+            "pair_v": 252,
+            "pair_a": 246,
+            "route": 256
+          },
+          "random": {
+            "pair_v": 172,
+            "pair_a": 170,
+            "route": 121
+          },
+          "misleading": {
+            "pair_v": 115,
+            "pair_a": 104,
+            "route": 0
+          },
+          "hist1": {
+            "pair_v": 241,
+            "pair_a": 229,
+            "route": 231
+          },
+          "hist2": {
+            "pair_v": 247,
+            "pair_a": 239,
+            "route": 247
+          },
+          "hist4": {
+            "pair_v": 252,
+            "pair_a": 246,
+            "route": 256
+          },
+          "hist8": {
+            "pair_v": 252,
+            "pair_a": 246,
+            "route": 256,
+            "four_v": 245,
+            "four_a": 240,
+            "shuffle_audio": 122
+          }
+        },
+        "basic": {
+          "only_A": {
+            "pair_v": 135,
+            "pair_a": 111,
+            "route": 0
+          },
+          "overwrite_B": {
+            "pair_v": 256,
+            "pair_a": 255,
+            "route": 256
+          },
+          "known": {
+            "pair_v": 256,
+            "pair_a": 255,
+            "route": 256
+          },
+          "random": {
+            "pair_v": 188,
+            "pair_a": 185,
+            "route": 121
+          },
+          "misleading": {
+            "pair_v": 135,
+            "pair_a": 111,
+            "route": 0
+          },
+          "hist1": {
+            "pair_v": 252,
+            "pair_a": 253,
+            "route": 251
+          },
+          "hist2": {
+            "pair_v": 255,
+            "pair_a": 255,
+            "route": 255
+          },
+          "hist4": {
+            "pair_v": 256,
+            "pair_a": 255,
+            "route": 256
+          },
+          "hist8": {
+            "pair_v": 256,
+            "pair_a": 255,
+            "route": 256,
+            "four_v": 255,
+            "four_a": 251,
+            "shuffle_audio": 124
+          }
+        },
+        "reset_v": {
+          "pair_v": 143,
+          "pair_a": 137,
+          "route": 256
+        },
+        "reset_a": {
+          "pair_v": 191,
+          "pair_a": 205,
+          "route": 256
+        }
+      }
+    },
+    {
+      "seed": 37003,
+      "loss_A_first_last": [
+        3.470611839318294,
+        2.1195812119187094
+      ],
+      "loss_B_first_last": [
+        5.374445813021568,
+        2.193095009518921
+      ],
+      "changed_l2": {
+        "M": 1.9970498537979007,
+        "vW": 14.736291724740632,
+        "vb": 3.07383766214121,
+        "vU": 2.466912152372165,
+        "aW": 5.296549751519749,
+        "ab": 0.7397981830184033,
+        "aU": 2.8249157416543644
+      },
+      "B_bridge_change_l2": 5.869774180492457,
+      "frozen_encoders_unchanged": true,
+      "values": {
+        "neural": 2976,
+        "basic": 128
+      },
+      "us_per_trial": {
+        "neural": 4.4183984375,
+        "basic": 19.69263671875
+      },
+      "A": {
+        "neural": {
+          "only_A": {
+            "pair_v": 250,
+            "pair_a": 247,
+            "route": 256
+          },
+          "overwrite_B": {
+            "pair_v": 121,
+            "pair_a": 127,
+            "route": 0
+          },
+          "known": {
+            "pair_v": 250,
+            "pair_a": 247,
+            "route": 256
+          },
+          "random": {
+            "pair_v": 186,
+            "pair_a": 192,
+            "route": 132
+          },
+          "misleading": {
+            "pair_v": 121,
+            "pair_a": 127,
+            "route": 0
+          },
+          "hist1": {
+            "pair_v": 246,
+            "pair_a": 243,
+            "route": 251
+          },
+          "hist2": {
+            "pair_v": 250,
+            "pair_a": 247,
+            "route": 256
+          },
+          "hist4": {
+            "pair_v": 250,
+            "pair_a": 247,
+            "route": 256
+          },
+          "hist8": {
+            "pair_v": 250,
+            "pair_a": 247,
+            "route": 256,
+            "four_v": 245,
+            "four_a": 240,
+            "shuffle_audio": 125
+          }
+        },
+        "basic": {
+          "only_A": {
+            "pair_v": 256,
+            "pair_a": 253,
+            "route": 256
+          },
+          "overwrite_B": {
+            "pair_v": 2,
+            "pair_a": 10,
+            "route": 0
+          },
+          "known": {
+            "pair_v": 256,
+            "pair_a": 253,
+            "route": 256
+          },
+          "random": {
+            "pair_v": 133,
+            "pair_a": 137,
+            "route": 132
+          },
+          "misleading": {
+            "pair_v": 2,
+            "pair_a": 10,
+            "route": 0
+          },
+          "hist1": {
+            "pair_v": 256,
+            "pair_a": 253,
+            "route": 256
+          },
+          "hist2": {
+            "pair_v": 256,
+            "pair_a": 253,
+            "route": 256
+          },
+          "hist4": {
+            "pair_v": 256,
+            "pair_a": 253,
+            "route": 256
+          },
+          "hist8": {
+            "pair_v": 256,
+            "pair_a": 253,
+            "route": 256,
+            "four_v": 256,
+            "four_a": 252,
+            "shuffle_audio": 135
+          }
+        },
+        "reset_v": {
+          "pair_v": 141,
+          "pair_a": 124,
+          "route": 256
+        },
+        "reset_a": {
+          "pair_v": 179,
+          "pair_a": 196,
+          "route": 256
+        }
+      },
+      "B": {
+        "neural": {
+          "only_A": {
+            "pair_v": 128,
+            "pair_a": 121,
+            "route": 0
+          },
+          "overwrite_B": {
+            "pair_v": 253,
+            "pair_a": 244,
+            "route": 256
+          },
+          "known": {
+            "pair_v": 253,
+            "pair_a": 244,
+            "route": 256
+          },
+          "random": {
+            "pair_v": 187,
+            "pair_a": 177,
+            "route": 126
+          },
+          "misleading": {
+            "pair_v": 128,
+            "pair_a": 121,
+            "route": 0
+          },
+          "hist1": {
+            "pair_v": 250,
+            "pair_a": 240,
+            "route": 246
+          },
+          "hist2": {
+            "pair_v": 253,
+            "pair_a": 242,
+            "route": 254
+          },
+          "hist4": {
+            "pair_v": 253,
+            "pair_a": 244,
+            "route": 256
+          },
+          "hist8": {
+            "pair_v": 253,
+            "pair_a": 244,
+            "route": 256,
+            "four_v": 241,
+            "four_a": 239,
+            "shuffle_audio": 117
+          }
+        },
+        "basic": {
+          "only_A": {
+            "pair_v": 1,
+            "pair_a": 9,
+            "route": 0
+          },
+          "overwrite_B": {
+            "pair_v": 256,
+            "pair_a": 254,
+            "route": 256
+          },
+          "known": {
+            "pair_v": 256,
+            "pair_a": 254,
+            "route": 256
+          },
+          "random": {
+            "pair_v": 126,
+            "pair_a": 127,
+            "route": 126
+          },
+          "misleading": {
+            "pair_v": 1,
+            "pair_a": 9,
+            "route": 0
+          },
+          "hist1": {
+            "pair_v": 256,
+            "pair_a": 254,
+            "route": 256
+          },
+          "hist2": {
+            "pair_v": 256,
+            "pair_a": 254,
+            "route": 256
+          },
+          "hist4": {
+            "pair_v": 256,
+            "pair_a": 254,
+            "route": 256
+          },
+          "hist8": {
+            "pair_v": 256,
+            "pair_a": 254,
+            "route": 256,
+            "four_v": 256,
+            "four_a": 250,
+            "shuffle_audio": 130
+          }
+        },
+        "reset_v": {
+          "pair_v": 117,
+          "pair_a": 114,
+          "route": 256
+        },
+        "reset_a": {
+          "pair_v": 194,
+          "pair_a": 193,
+          "route": 256
+        }
+      }
+    },
+    {
+      "seed": 37004,
+      "loss_A_first_last": [
+        3.474157559589199,
+        2.0976508267383602
+      ],
+      "loss_B_first_last": [
+        6.197077751808639,
+        2.187671419657894
+      ],
+      "changed_l2": {
+        "M": 2.0284429556205006,
+        "vW": 15.435991906772038,
+        "vb": 2.8411819832891028,
+        "vU": 2.4182453282544345,
+        "aW": 4.797689160718298,
+        "ab": 0.8702150561059452,
+        "aU": 3.153244044603213
+      },
+      "B_bridge_change_l2": 5.758343317242893,
+      "frozen_encoders_unchanged": true,
+      "values": {
+        "neural": 2976,
+        "basic": 128
+      },
+      "us_per_trial": {
+        "neural": 4.182421875,
+        "basic": 20.64494921875
+      },
+      "A": {
+        "neural": {
+          "only_A": {
+            "pair_v": 254,
+            "pair_a": 250,
+            "route": 256
+          },
+          "overwrite_B": {
+            "pair_v": 108,
+            "pair_a": 111,
+            "route": 0
+          },
+          "known": {
+            "pair_v": 254,
+            "pair_a": 250,
+            "route": 256
+          },
+          "random": {
+            "pair_v": 174,
+            "pair_a": 181,
+            "route": 121
+          },
+          "misleading": {
+            "pair_v": 108,
+            "pair_a": 111,
+            "route": 0
+          },
+          "hist1": {
+            "pair_v": 252,
+            "pair_a": 248,
+            "route": 254
+          },
+          "hist2": {
+            "pair_v": 254,
+            "pair_a": 250,
+            "route": 256
+          },
+          "hist4": {
+            "pair_v": 254,
+            "pair_a": 250,
+            "route": 256
+          },
+          "hist8": {
+            "pair_v": 254,
+            "pair_a": 250,
+            "route": 256,
+            "four_v": 253,
+            "four_a": 244,
+            "shuffle_audio": 145
+          }
+        },
+        "basic": {
+          "only_A": {
+            "pair_v": 256,
+            "pair_a": 255,
+            "route": 256
+          },
+          "overwrite_B": {
+            "pair_v": 1,
+            "pair_a": 8,
+            "route": 0
+          },
+          "known": {
+            "pair_v": 256,
+            "pair_a": 255,
+            "route": 256
+          },
+          "random": {
+            "pair_v": 122,
+            "pair_a": 125,
+            "route": 121
+          },
+          "misleading": {
+            "pair_v": 1,
+            "pair_a": 8,
+            "route": 0
+          },
+          "hist1": {
+            "pair_v": 256,
+            "pair_a": 255,
+            "route": 256
+          },
+          "hist2": {
+            "pair_v": 256,
+            "pair_a": 255,
+            "route": 256
+          },
+          "hist4": {
+            "pair_v": 256,
+            "pair_a": 255,
+            "route": 256
+          },
+          "hist8": {
+            "pair_v": 256,
+            "pair_a": 255,
+            "route": 256,
+            "four_v": 256,
+            "four_a": 254,
+            "shuffle_audio": 143
+          }
+        },
+        "reset_v": {
+          "pair_v": 112,
+          "pair_a": 125,
+          "route": 256
+        },
+        "reset_a": {
+          "pair_v": 211,
+          "pair_a": 243,
+          "route": 256
+        }
+      },
+      "B": {
+        "neural": {
+          "only_A": {
+            "pair_v": 108,
+            "pair_a": 120,
+            "route": 0
+          },
+          "overwrite_B": {
+            "pair_v": 255,
+            "pair_a": 252,
+            "route": 256
+          },
+          "known": {
+            "pair_v": 255,
+            "pair_a": 252,
+            "route": 256
+          },
+          "random": {
+            "pair_v": 191,
+            "pair_a": 189,
+            "route": 130
+          },
+          "misleading": {
+            "pair_v": 108,
+            "pair_a": 120,
+            "route": 0
+          },
+          "hist1": {
+            "pair_v": 253,
+            "pair_a": 249,
+            "route": 252
+          },
+          "hist2": {
+            "pair_v": 254,
+            "pair_a": 251,
+            "route": 255
+          },
+          "hist4": {
+            "pair_v": 255,
+            "pair_a": 252,
+            "route": 256
+          },
+          "hist8": {
+            "pair_v": 255,
+            "pair_a": 252,
+            "route": 256,
+            "four_v": 250,
+            "four_a": 242,
+            "shuffle_audio": 144
+          }
+        },
+        "basic": {
+          "only_A": {
+            "pair_v": 0,
+            "pair_a": 4,
+            "route": 0
+          },
+          "overwrite_B": {
+            "pair_v": 256,
+            "pair_a": 255,
+            "route": 256
+          },
+          "known": {
+            "pair_v": 256,
+            "pair_a": 255,
+            "route": 256
+          },
+          "random": {
+            "pair_v": 130,
+            "pair_a": 129,
+            "route": 130
+          },
+          "misleading": {
+            "pair_v": 0,
+            "pair_a": 4,
+            "route": 0
+          },
+          "hist1": {
+            "pair_v": 256,
+            "pair_a": 255,
+            "route": 256
+          },
+          "hist2": {
+            "pair_v": 256,
+            "pair_a": 255,
+            "route": 256
+          },
+          "hist4": {
+            "pair_v": 256,
+            "pair_a": 255,
+            "route": 256
+          },
+          "hist8": {
+            "pair_v": 256,
+            "pair_a": 255,
+            "route": 256,
+            "four_v": 255,
+            "four_a": 253,
+            "shuffle_audio": 142
+          }
+        },
+        "reset_v": {
+          "pair_v": 126,
+          "pair_a": 147,
+          "route": 256
+        },
+        "reset_a": {
+          "pair_v": 209,
+          "pair_a": 223,
+          "route": 256
+        }
+      }
+    },
+    {
+      "seed": 37005,
+      "loss_A_first_last": [
+        3.467594664919498,
+        2.122889440549428
+      ],
+      "loss_B_first_last": [
+        6.779847834076248,
+        2.22069493837194
+      ],
+      "changed_l2": {
+        "M": 1.9801692977314422,
+        "vW": 14.714859092543842,
+        "vb": 2.669823600123305,
+        "vU": 2.265047788429691,
+        "aW": 4.974047635030711,
+        "ab": 0.7804789692373884,
+        "aU": 3.0758309409519686
+      },
+      "B_bridge_change_l2": 6.283714131008565,
+      "frozen_encoders_unchanged": true,
+      "values": {
+        "neural": 2976,
+        "basic": 128
+      },
+      "us_per_trial": {
+        "neural": 3.935765625,
+        "basic": 16.0226953125
+      },
+      "A": {
+        "neural": {
+          "only_A": {
+            "pair_v": 255,
+            "pair_a": 254,
+            "route": 256
+          },
+          "overwrite_B": {
+            "pair_v": 67,
+            "pair_a": 59,
+            "route": 0
+          },
+          "known": {
+            "pair_v": 255,
+            "pair_a": 254,
+            "route": 256
+          },
+          "random": {
+            "pair_v": 163,
+            "pair_a": 158,
+            "route": 126
+          },
+          "misleading": {
+            "pair_v": 67,
+            "pair_a": 59,
+            "route": 0
+          },
+          "hist1": {
+            "pair_v": 252,
+            "pair_a": 251,
+            "route": 253
+          },
+          "hist2": {
+            "pair_v": 255,
+            "pair_a": 254,
+            "route": 256
+          },
+          "hist4": {
+            "pair_v": 255,
+            "pair_a": 254,
+            "route": 256
+          },
+          "hist8": {
+            "pair_v": 255,
+            "pair_a": 254,
+            "route": 256,
+            "four_v": 252,
+            "four_a": 248,
+            "shuffle_audio": 135
+          }
+        },
+        "basic": {
+          "only_A": {
+            "pair_v": 256,
+            "pair_a": 253,
+            "route": 256
+          },
+          "overwrite_B": {
+            "pair_v": 131,
+            "pair_a": 128,
+            "route": 0
+          },
+          "known": {
+            "pair_v": 256,
+            "pair_a": 253,
+            "route": 256
+          },
+          "random": {
+            "pair_v": 188,
+            "pair_a": 197,
+            "route": 126
+          },
+          "misleading": {
+            "pair_v": 131,
+            "pair_a": 128,
+            "route": 0
+          },
+          "hist1": {
+            "pair_v": 255,
+            "pair_a": 251,
+            "route": 254
+          },
+          "hist2": {
+            "pair_v": 256,
+            "pair_a": 253,
+            "route": 256
+          },
+          "hist4": {
+            "pair_v": 256,
+            "pair_a": 253,
+            "route": 256
+          },
+          "hist8": {
+            "pair_v": 256,
+            "pair_a": 253,
+            "route": 256,
+            "four_v": 256,
+            "four_a": 251,
+            "shuffle_audio": 123
+          }
+        },
+        "reset_v": {
+          "pair_v": 124,
+          "pair_a": 115,
+          "route": 256
+        },
+        "reset_a": {
+          "pair_v": 194,
+          "pair_a": 207,
+          "route": 256
+        }
+      },
+      "B": {
+        "neural": {
+          "only_A": {
+            "pair_v": 66,
+            "pair_a": 78,
+            "route": 0
+          },
+          "overwrite_B": {
+            "pair_v": 252,
+            "pair_a": 242,
+            "route": 256
+          },
+          "known": {
+            "pair_v": 252,
+            "pair_a": 242,
+            "route": 256
+          },
+          "random": {
+            "pair_v": 151,
+            "pair_a": 158,
+            "route": 113
+          },
+          "misleading": {
+            "pair_v": 66,
+            "pair_a": 78,
+            "route": 0
+          },
+          "hist1": {
+            "pair_v": 246,
+            "pair_a": 234,
+            "route": 245
+          },
+          "hist2": {
+            "pair_v": 251,
+            "pair_a": 241,
+            "route": 255
+          },
+          "hist4": {
+            "pair_v": 252,
+            "pair_a": 242,
+            "route": 256
+          },
+          "hist8": {
+            "pair_v": 252,
+            "pair_a": 242,
+            "route": 256,
+            "four_v": 245,
+            "four_a": 236,
+            "shuffle_audio": 135
+          }
+        },
+        "basic": {
+          "only_A": {
+            "pair_v": 132,
+            "pair_a": 122,
+            "route": 0
+          },
+          "overwrite_B": {
+            "pair_v": 256,
+            "pair_a": 254,
+            "route": 256
+          },
+          "known": {
+            "pair_v": 256,
+            "pair_a": 254,
+            "route": 256
+          },
+          "random": {
+            "pair_v": 191,
+            "pair_a": 177,
+            "route": 113
+          },
+          "misleading": {
+            "pair_v": 132,
+            "pair_a": 122,
+            "route": 0
+          },
+          "hist1": {
+            "pair_v": 255,
+            "pair_a": 252,
+            "route": 254
+          },
+          "hist2": {
+            "pair_v": 256,
+            "pair_a": 254,
+            "route": 256
+          },
+          "hist4": {
+            "pair_v": 256,
+            "pair_a": 254,
+            "route": 256
+          },
+          "hist8": {
+            "pair_v": 256,
+            "pair_a": 254,
+            "route": 256,
+            "four_v": 256,
+            "four_a": 249,
+            "shuffle_audio": 141
+          }
+        },
+        "reset_v": {
+          "pair_v": 128,
+          "pair_a": 125,
+          "route": 256
+        },
+        "reset_a": {
+          "pair_v": 195,
+          "pair_a": 196,
+          "route": 256
+        }
+      }
+    },
+    {
+      "seed": 37006,
+      "loss_A_first_last": [
+        3.4719553391747437,
+        2.1217916023212533
+      ],
+      "loss_B_first_last": [
+        4.920216621328348,
+        2.221645891881475
+      ],
+      "changed_l2": {
+        "M": 1.9333962729615954,
+        "vW": 14.267463134118957,
+        "vb": 2.9715460098944213,
+        "vU": 2.14403443811402,
+        "aW": 5.397877844618304,
+        "ab": 0.9574136626605686,
+        "aU": 2.851285864528082
+      },
+      "B_bridge_change_l2": 4.474260792165044,
+      "frozen_encoders_unchanged": true,
+      "values": {
+        "neural": 2976,
+        "basic": 128
+      },
+      "us_per_trial": {
+        "neural": 4.44914453125,
+        "basic": 20.02237890625
+      },
+      "A": {
+        "neural": {
+          "only_A": {
+            "pair_v": 250,
+            "pair_a": 247,
+            "route": 256
+          },
+          "overwrite_B": {
+            "pair_v": 118,
+            "pair_a": 155,
+            "route": 0
+          },
+          "known": {
+            "pair_v": 250,
+            "pair_a": 247,
+            "route": 256
+          },
+          "random": {
+            "pair_v": 175,
+            "pair_a": 200,
+            "route": 125
+          },
+          "misleading": {
+            "pair_v": 118,
+            "pair_a": 155,
+            "route": 0
+          },
+          "hist1": {
+            "pair_v": 246,
+            "pair_a": 246,
+            "route": 251
+          },
+          "hist2": {
+            "pair_v": 248,
+            "pair_a": 247,
+            "route": 254
+          },
+          "hist4": {
+            "pair_v": 250,
+            "pair_a": 247,
+            "route": 256
+          },
+          "hist8": {
+            "pair_v": 250,
+            "pair_a": 247,
+            "route": 256,
+            "four_v": 242,
+            "four_a": 243,
+            "shuffle_audio": 132
+          }
+        },
+        "basic": {
+          "only_A": {
+            "pair_v": 256,
+            "pair_a": 255,
+            "route": 256
+          },
+          "overwrite_B": {
+            "pair_v": 115,
+            "pair_a": 134,
+            "route": 0
+          },
+          "known": {
+            "pair_v": 256,
+            "pair_a": 255,
+            "route": 256
+          },
+          "random": {
+            "pair_v": 181,
+            "pair_a": 195,
+            "route": 125
+          },
+          "misleading": {
+            "pair_v": 115,
+            "pair_a": 134,
+            "route": 0
+          },
+          "hist1": {
+            "pair_v": 255,
+            "pair_a": 255,
+            "route": 254
+          },
+          "hist2": {
+            "pair_v": 256,
+            "pair_a": 255,
+            "route": 256
+          },
+          "hist4": {
+            "pair_v": 256,
+            "pair_a": 255,
+            "route": 256
+          },
+          "hist8": {
+            "pair_v": 256,
+            "pair_a": 255,
+            "route": 256,
+            "four_v": 255,
+            "four_a": 250,
+            "shuffle_audio": 129
+          }
+        },
+        "reset_v": {
+          "pair_v": 135,
+          "pair_a": 129,
+          "route": 256
+        },
+        "reset_a": {
+          "pair_v": 211,
+          "pair_a": 216,
+          "route": 256
+        }
+      },
+      "B": {
+        "neural": {
+          "only_A": {
+            "pair_v": 129,
+            "pair_a": 113,
+            "route": 0
+          },
+          "overwrite_B": {
+            "pair_v": 255,
+            "pair_a": 251,
+            "route": 256
+          },
+          "known": {
+            "pair_v": 255,
+            "pair_a": 251,
+            "route": 256
+          },
+          "random": {
+            "pair_v": 188,
+            "pair_a": 179,
+            "route": 120
+          },
+          "misleading": {
+            "pair_v": 129,
+            "pair_a": 113,
+            "route": 0
+          },
+          "hist1": {
+            "pair_v": 249,
+            "pair_a": 244,
+            "route": 245
+          },
+          "hist2": {
+            "pair_v": 255,
+            "pair_a": 251,
+            "route": 256
+          },
+          "hist4": {
+            "pair_v": 255,
+            "pair_a": 251,
+            "route": 256
+          },
+          "hist8": {
+            "pair_v": 255,
+            "pair_a": 251,
+            "route": 256,
+            "four_v": 245,
+            "four_a": 243,
+            "shuffle_audio": 115
+          }
+        },
+        "basic": {
+          "only_A": {
+            "pair_v": 128,
+            "pair_a": 124,
+            "route": 0
+          },
+          "overwrite_B": {
+            "pair_v": 255,
+            "pair_a": 253,
+            "route": 256
+          },
+          "known": {
+            "pair_v": 255,
+            "pair_a": 253,
+            "route": 256
+          },
+          "random": {
+            "pair_v": 187,
+            "pair_a": 187,
+            "route": 120
+          },
+          "misleading": {
+            "pair_v": 128,
+            "pair_a": 124,
+            "route": 0
+          },
+          "hist1": {
+            "pair_v": 252,
+            "pair_a": 248,
+            "route": 249
+          },
+          "hist2": {
+            "pair_v": 255,
+            "pair_a": 252,
+            "route": 255
+          },
+          "hist4": {
+            "pair_v": 255,
+            "pair_a": 253,
+            "route": 256
+          },
+          "hist8": {
+            "pair_v": 255,
+            "pair_a": 253,
+            "route": 256,
+            "four_v": 254,
+            "four_a": 250,
+            "shuffle_audio": 118
+          }
+        },
+        "reset_v": {
+          "pair_v": 124,
+          "pair_a": 126,
+          "route": 256
+        },
+        "reset_a": {
+          "pair_v": 207,
+          "pair_a": 213,
+          "route": 256
+        }
+      }
+    },
+    {
+      "seed": 37007,
+      "loss_A_first_last": [
+        3.4765323228747635,
+        2.1283261049595863
+      ],
+      "loss_B_first_last": [
+        5.157668722194633,
+        2.2032444757666774
+      ],
+      "changed_l2": {
+        "M": 1.6317963263908721,
+        "vW": 15.032027501658307,
+        "vb": 3.1057831084102387,
+        "vU": 2.064121798797763,
+        "aW": 5.119809926473803,
+        "ab": 1.1563458119577958,
+        "aU": 2.6360654612820906
+      },
+      "B_bridge_change_l2": 4.79208087559982,
+      "frozen_encoders_unchanged": true,
+      "values": {
+        "neural": 2976,
+        "basic": 128
+      },
+      "us_per_trial": {
+        "neural": 4.56603515625,
+        "basic": 36.3575703125
+      },
+      "A": {
+        "neural": {
+          "only_A": {
+            "pair_v": 251,
+            "pair_a": 250,
+            "route": 256
+          },
+          "overwrite_B": {
+            "pair_v": 119,
+            "pair_a": 110,
+            "route": 0
+          },
+          "known": {
+            "pair_v": 251,
+            "pair_a": 250,
+            "route": 256
+          },
+          "random": {
+            "pair_v": 176,
+            "pair_a": 170,
+            "route": 112
+          },
+          "misleading": {
+            "pair_v": 119,
+            "pair_a": 110,
+            "route": 0
+          },
+          "hist1": {
+            "pair_v": 250,
+            "pair_a": 249,
+            "route": 251
+          },
+          "hist2": {
+            "pair_v": 251,
+            "pair_a": 250,
+            "route": 255
+          },
+          "hist4": {
+            "pair_v": 251,
+            "pair_a": 250,
+            "route": 256
+          },
+          "hist8": {
+            "pair_v": 251,
+            "pair_a": 250,
+            "route": 256,
+            "four_v": 245,
+            "four_a": 242,
+            "shuffle_audio": 132
+          }
+        },
+        "basic": {
+          "only_A": {
+            "pair_v": 256,
+            "pair_a": 252,
+            "route": 256
+          },
+          "overwrite_B": {
+            "pair_v": 123,
+            "pair_a": 127,
+            "route": 0
+          },
+          "known": {
+            "pair_v": 256,
+            "pair_a": 252,
+            "route": 256
+          },
+          "random": {
+            "pair_v": 181,
+            "pair_a": 182,
+            "route": 112
+          },
+          "misleading": {
+            "pair_v": 123,
+            "pair_a": 127,
+            "route": 0
+          },
+          "hist1": {
+            "pair_v": 255,
+            "pair_a": 251,
+            "route": 254
+          },
+          "hist2": {
+            "pair_v": 256,
+            "pair_a": 252,
+            "route": 256
+          },
+          "hist4": {
+            "pair_v": 256,
+            "pair_a": 252,
+            "route": 256
+          },
+          "hist8": {
+            "pair_v": 256,
+            "pair_a": 252,
+            "route": 256,
+            "four_v": 256,
+            "four_a": 248,
+            "shuffle_audio": 136
+          }
+        },
+        "reset_v": {
+          "pair_v": 127,
+          "pair_a": 113,
+          "route": 256
+        },
+        "reset_a": {
+          "pair_v": 227,
+          "pair_a": 207,
+          "route": 256
+        }
+      },
+      "B": {
+        "neural": {
+          "only_A": {
+            "pair_v": 115,
+            "pair_a": 122,
+            "route": 0
+          },
+          "overwrite_B": {
+            "pair_v": 251,
+            "pair_a": 250,
+            "route": 256
+          },
+          "known": {
+            "pair_v": 251,
+            "pair_a": 250,
+            "route": 256
+          },
+          "random": {
+            "pair_v": 180,
+            "pair_a": 183,
+            "route": 128
+          },
+          "misleading": {
+            "pair_v": 115,
+            "pair_a": 122,
+            "route": 0
+          },
+          "hist1": {
+            "pair_v": 248,
+            "pair_a": 246,
+            "route": 249
+          },
+          "hist2": {
+            "pair_v": 250,
+            "pair_a": 249,
+            "route": 255
+          },
+          "hist4": {
+            "pair_v": 251,
+            "pair_a": 250,
+            "route": 256
+          },
+          "hist8": {
+            "pair_v": 251,
+            "pair_a": 250,
+            "route": 256,
+            "four_v": 246,
+            "four_a": 246,
+            "shuffle_audio": 124
+          }
+        },
+        "basic": {
+          "only_A": {
+            "pair_v": 122,
+            "pair_a": 114,
+            "route": 0
+          },
+          "overwrite_B": {
+            "pair_v": 255,
+            "pair_a": 256,
+            "route": 256
+          },
+          "known": {
+            "pair_v": 255,
+            "pair_a": 256,
+            "route": 256
+          },
+          "random": {
+            "pair_v": 180,
+            "pair_a": 182,
+            "route": 128
+          },
+          "misleading": {
+            "pair_v": 122,
+            "pair_a": 114,
+            "route": 0
+          },
+          "hist1": {
+            "pair_v": 255,
+            "pair_a": 256,
+            "route": 256
+          },
+          "hist2": {
+            "pair_v": 255,
+            "pair_a": 256,
+            "route": 256
+          },
+          "hist4": {
+            "pair_v": 255,
+            "pair_a": 256,
+            "route": 256
+          },
+          "hist8": {
+            "pair_v": 255,
+            "pair_a": 256,
+            "route": 256,
+            "four_v": 255,
+            "four_a": 253,
+            "shuffle_audio": 125
+          }
+        },
+        "reset_v": {
+          "pair_v": 127,
+          "pair_a": 123,
+          "route": 256
+        },
+        "reset_a": {
+          "pair_v": 207,
+          "pair_a": 199,
+          "route": 256
+        }
+      }
+    },
+    {
+      "seed": 37008,
+      "loss_A_first_last": [
+        3.4613331680171315,
+        2.1642545494959746
+      ],
+      "loss_B_first_last": [
+        6.777643404248181,
+        2.281647909104192
+      ],
+      "changed_l2": {
+        "M": 1.7776994089183533,
+        "vW": 14.307036095451222,
+        "vb": 2.8773013177863564,
+        "vU": 2.03975048315509,
+        "aW": 4.894708280507038,
+        "ab": 1.0333522982725087,
+        "aU": 2.7538260904081113
+      },
+      "B_bridge_change_l2": 6.454228808660089,
+      "frozen_encoders_unchanged": true,
+      "values": {
+        "neural": 2976,
+        "basic": 128
+      },
+      "us_per_trial": {
+        "neural": 4.53928125,
+        "basic": 16.66212109375
+      },
+      "A": {
+        "neural": {
+          "only_A": {
+            "pair_v": 249,
+            "pair_a": 250,
+            "route": 256
+          },
+          "overwrite_B": {
+            "pair_v": 50,
+            "pair_a": 46,
+            "route": 0
+          },
+          "known": {
+            "pair_v": 249,
+            "pair_a": 250,
+            "route": 256
+          },
+          "random": {
+            "pair_v": 155,
+            "pair_a": 158,
+            "route": 136
+          },
+          "misleading": {
+            "pair_v": 50,
+            "pair_a": 46,
+            "route": 0
+          },
+          "hist1": {
+            "pair_v": 248,
+            "pair_a": 249,
+            "route": 255
+          },
+          "hist2": {
+            "pair_v": 249,
+            "pair_a": 250,
+            "route": 256
+          },
+          "hist4": {
+            "pair_v": 249,
+            "pair_a": 250,
+            "route": 256
+          },
+          "hist8": {
+            "pair_v": 249,
+            "pair_a": 250,
+            "route": 256,
+            "four_v": 242,
+            "four_a": 239,
+            "shuffle_audio": 139
+          }
+        },
+        "basic": {
+          "only_A": {
+            "pair_v": 255,
+            "pair_a": 252,
+            "route": 256
+          },
+          "overwrite_B": {
+            "pair_v": 70,
+            "pair_a": 69,
+            "route": 0
+          },
+          "known": {
+            "pair_v": 255,
+            "pair_a": 252,
+            "route": 256
+          },
+          "random": {
+            "pair_v": 169,
+            "pair_a": 168,
+            "route": 136
+          },
+          "misleading": {
+            "pair_v": 70,
+            "pair_a": 69,
+            "route": 0
+          },
+          "hist1": {
+            "pair_v": 250,
+            "pair_a": 248,
+            "route": 251
+          },
+          "hist2": {
+            "pair_v": 254,
+            "pair_a": 252,
+            "route": 255
+          },
+          "hist4": {
+            "pair_v": 255,
+            "pair_a": 252,
+            "route": 256
+          },
+          "hist8": {
+            "pair_v": 255,
+            "pair_a": 252,
+            "route": 256,
+            "four_v": 253,
+            "four_a": 242,
+            "shuffle_audio": 121
+          }
+        },
+        "reset_v": {
+          "pair_v": 128,
+          "pair_a": 135,
+          "route": 256
+        },
+        "reset_a": {
+          "pair_v": 222,
+          "pair_a": 224,
+          "route": 256
+        }
+      },
+      "B": {
+        "neural": {
+          "only_A": {
+            "pair_v": 69,
+            "pair_a": 72,
+            "route": 0
+          },
+          "overwrite_B": {
+            "pair_v": 244,
+            "pair_a": 250,
+            "route": 256
+          },
+          "known": {
+            "pair_v": 244,
+            "pair_a": 250,
+            "route": 256
+          },
+          "random": {
+            "pair_v": 150,
+            "pair_a": 157,
+            "route": 126
+          },
+          "misleading": {
+            "pair_v": 69,
+            "pair_a": 72,
+            "route": 0
+          },
+          "hist1": {
+            "pair_v": 235,
+            "pair_a": 241,
+            "route": 243
+          },
+          "hist2": {
+            "pair_v": 243,
+            "pair_a": 249,
+            "route": 254
+          },
+          "hist4": {
+            "pair_v": 244,
+            "pair_a": 250,
+            "route": 256
+          },
+          "hist8": {
+            "pair_v": 244,
+            "pair_a": 250,
+            "route": 256,
+            "four_v": 234,
+            "four_a": 239,
+            "shuffle_audio": 142
+          }
+        },
+        "basic": {
+          "only_A": {
+            "pair_v": 63,
+            "pair_a": 68,
+            "route": 0
+          },
+          "overwrite_B": {
+            "pair_v": 256,
+            "pair_a": 255,
+            "route": 256
+          },
+          "known": {
+            "pair_v": 256,
+            "pair_a": 255,
+            "route": 256
+          },
+          "random": {
+            "pair_v": 155,
+            "pair_a": 164,
+            "route": 126
+          },
+          "misleading": {
+            "pair_v": 63,
+            "pair_a": 68,
+            "route": 0
+          },
+          "hist1": {
+            "pair_v": 255,
+            "pair_a": 254,
+            "route": 255
+          },
+          "hist2": {
+            "pair_v": 256,
+            "pair_a": 255,
+            "route": 256
+          },
+          "hist4": {
+            "pair_v": 256,
+            "pair_a": 255,
+            "route": 256
+          },
+          "hist8": {
+            "pair_v": 256,
+            "pair_a": 255,
+            "route": 256,
+            "four_v": 256,
+            "four_a": 254,
+            "shuffle_audio": 132
+          }
+        },
+        "reset_v": {
+          "pair_v": 129,
+          "pair_a": 147,
+          "route": 256
+        },
+        "reset_a": {
+          "pair_v": 178,
+          "pair_a": 213,
+          "route": 256
+        }
+      }
+    }
+  ],
+  "counts": {
+    "A": {
+      "neural": {
+        "only_A": {
+          "pair_v": 2013,
+          "pair_a": 1993,
+          "route": 2048
+        },
+        "overwrite_B": {
+          "pair_v": 790,
+          "pair_a": 782,
+          "route": 0
+        },
+        "known": {
+          "pair_v": 2013,
+          "pair_a": 1993,
+          "route": 2048
+        },
+        "random": {
+          "pair_v": 1384,
+          "pair_a": 1392,
+          "route": 1005
+        },
+        "misleading": {
+          "pair_v": 790,
+          "pair_a": 782,
+          "route": 0
+        },
+        "hist1": {
+          "pair_v": 1992,
+          "pair_a": 1974,
+          "route": 2018
+        },
+        "hist2": {
+          "pair_v": 2011,
+          "pair_a": 1993,
+          "route": 2045
+        },
+        "hist4": {
+          "pair_v": 2013,
+          "pair_a": 1993,
+          "route": 2048
+        },
+        "hist8": {
+          "pair_v": 2013,
+          "pair_a": 1993,
+          "route": 2048,
+          "four_v": 1974,
+          "four_a": 1928,
+          "shuffle_audio": 1061
+        }
+      },
+      "basic": {
+        "only_A": {
+          "pair_v": 2047,
+          "pair_a": 2027,
+          "route": 2048
+        },
+        "overwrite_B": {
+          "pair_v": 643,
+          "pair_a": 643,
+          "route": 0
+        },
+        "known": {
+          "pair_v": 2047,
+          "pair_a": 2027,
+          "route": 2048
+        },
+        "random": {
+          "pair_v": 1333,
+          "pair_a": 1341,
+          "route": 1005
+        },
+        "misleading": {
+          "pair_v": 643,
+          "pair_a": 643,
+          "route": 0
+        },
+        "hist1": {
+          "pair_v": 2038,
+          "pair_a": 2017,
+          "route": 2034
+        },
+        "hist2": {
+          "pair_v": 2046,
+          "pair_a": 2027,
+          "route": 2047
+        },
+        "hist4": {
+          "pair_v": 2047,
+          "pair_a": 2027,
+          "route": 2048
+        },
+        "hist8": {
+          "pair_v": 2047,
+          "pair_a": 2027,
+          "route": 2048,
+          "four_v": 2044,
+          "four_a": 1996,
+          "shuffle_audio": 1061
+        }
+      },
+      "reset_v": {
+        "pair_v": 1028,
+        "pair_a": 1000,
+        "route": 2048
+      },
+      "reset_a": {
+        "pair_v": 1647,
+        "pair_a": 1731,
+        "route": 2048
+      }
+    },
+    "B": {
+      "neural": {
+        "only_A": {
+          "pair_v": 793,
+          "pair_a": 812,
+          "route": 0
+        },
+        "overwrite_B": {
+          "pair_v": 2017,
+          "pair_a": 1983,
+          "route": 2048
+        },
+        "known": {
+          "pair_v": 2017,
+          "pair_a": 1983,
+          "route": 2048
+        },
+        "random": {
+          "pair_v": 1378,
+          "pair_a": 1378,
+          "route": 993
+        },
+        "misleading": {
+          "pair_v": 793,
+          "pair_a": 812,
+          "route": 0
+        },
+        "hist1": {
+          "pair_v": 1968,
+          "pair_a": 1922,
+          "route": 1953
+        },
+        "hist2": {
+          "pair_v": 2005,
+          "pair_a": 1969,
+          "route": 2029
+        },
+        "hist4": {
+          "pair_v": 2017,
+          "pair_a": 1983,
+          "route": 2048
+        },
+        "hist8": {
+          "pair_v": 2017,
+          "pair_a": 1983,
+          "route": 2048,
+          "four_v": 1958,
+          "four_a": 1921,
+          "shuffle_audio": 1017
+        }
+      },
+      "basic": {
+        "only_A": {
+          "pair_v": 638,
+          "pair_a": 615,
+          "route": 0
+        },
+        "overwrite_B": {
+          "pair_v": 2046,
+          "pair_a": 2036,
+          "route": 2048
+        },
+        "known": {
+          "pair_v": 2046,
+          "pair_a": 2036,
+          "route": 2048
+        },
+        "random": {
+          "pair_v": 1311,
+          "pair_a": 1302,
+          "route": 993
+        },
+        "misleading": {
+          "pair_v": 638,
+          "pair_a": 615,
+          "route": 0
+        },
+        "hist1": {
+          "pair_v": 2035,
+          "pair_a": 2024,
+          "route": 2031
+        },
+        "hist2": {
+          "pair_v": 2045,
+          "pair_a": 2035,
+          "route": 2046
+        },
+        "hist4": {
+          "pair_v": 2046,
+          "pair_a": 2036,
+          "route": 2048
+        },
+        "hist8": {
+          "pair_v": 2046,
+          "pair_a": 2036,
+          "route": 2048,
+          "four_v": 2043,
+          "four_a": 2012,
+          "shuffle_audio": 1035
+        }
+      },
+      "reset_v": {
+        "pair_v": 1015,
+        "pair_a": 1051,
+        "route": 2048
+      },
+      "reset_a": {
+        "pair_v": 1578,
+        "pair_a": 1630,
+        "route": 2048
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "BAG-0001",
+  "revizyon": 1,
+  "tarih": "2026-12-28",
+  "baslik": "Görüntü ve ses için 32 baytlık olay belleği",
+  "hat": "Duyusal bellek",
+  "oturumlar": ["DK-T01", "DK-T02", "DK-T03", "DK-T04", "DK-T05", "DK-T06", "DK-T07", "DK-T08", "DK-T09", "DK-T10"],
+  "durum": "Deneysel",
+  "onceki": [],
+  "dayanak": ["AVUL T100 duyusal üreteçleri", "Piksel ve ses pilotu"],
+  "etiketler": ["görüntü", "ses", "kısa süreli bellek", "4 bit", "CPU"],
+  "tekrar": "python3 -B tekrarla.py --parallel",
+  "kanit": ["sonuc/oran_1200.json", "sonuc/koruma.json", "sonuc/akis_tek.json", "sonuc/kontrol.json"],
+  "sinir": "Sentetik veri. Zor görüntü sınaması başarısız. Telefonda ölçüm yapılmadı."
+}

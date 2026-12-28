@@ -1,0 +1,335 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "config": {
+    "n_per_group_per_seed": 512,
+    "batch": 64,
+    "candidates": 4,
+    "frames": 24,
+    "pulses": 6,
+    "rgb_shape": [
+      2,
+      2,
+      3
+    ],
+    "fps": 40,
+    "pcm16_hz": 16000,
+    "delays_ms": [
+      0,
+      25,
+      50,
+      75
+    ],
+    "alpha": 0.05
+  },
+  "totals": {
+    "dev_false": {
+      "count": 200,
+      "n": 4096,
+      "pct": 4.8828,
+      "seed_sd_pp": 0.0,
+      "min_pct": 4.8828,
+      "max_pct": 4.8828
+    },
+    "correct": {
+      "count": 4080,
+      "n": 4096,
+      "pct": 99.6094,
+      "seed_sd_pp": 0.5425,
+      "min_pct": 98.4375,
+      "max_pct": 100.0
+    },
+    "wrong": {
+      "count": 5,
+      "n": 4096,
+      "pct": 0.1221,
+      "seed_sd_pp": 0.1453,
+      "min_pct": 0.0,
+      "max_pct": 0.3906
+    },
+    "rejected": {
+      "count": 11,
+      "n": 4096,
+      "pct": 0.2686,
+      "seed_sd_pp": 0.4035,
+      "min_pct": 0.0,
+      "max_pct": 1.1719
+    },
+    "no_rejection_correct": {
+      "count": 4091,
+      "n": 4096,
+      "pct": 99.8779,
+      "seed_sd_pp": 0.1453,
+      "min_pct": 99.6094,
+      "max_pct": 100.0
+    },
+    "unrelated_false": {
+      "count": 234,
+      "n": 4096,
+      "pct": 5.7129,
+      "seed_sd_pp": 1.2733,
+      "min_pct": 3.3203,
+      "max_pct": 7.2266
+    },
+    "near_false": {
+      "count": 3346,
+      "n": 4096,
+      "pct": 81.6895,
+      "seed_sd_pp": 5.7084,
+      "min_pct": 74.2188,
+      "max_pct": 90.625
+    },
+    "correct_per_lag": {
+      "counts": [
+        1020,
+        1021,
+        1017,
+        1022
+      ],
+      "n_each": 1024
+    },
+    "correct_per_slot": {
+      "counts": [
+        1020,
+        1022,
+        1018,
+        1020
+      ],
+      "n_each": 1024
+    }
+  },
+  "runs": [
+    {
+      "seed": 741,
+      "threshold": 0.5791442920370944,
+      "dev_false": 25,
+      "redraws": {
+        "dev": 0,
+        "match": 0,
+        "unrelated": 0,
+        "near": 0
+      },
+      "correct": 512,
+      "wrong": 0,
+      "rejected": 0,
+      "no_rejection_correct": 512,
+      "correct_per_lag": [
+        128,
+        128,
+        128,
+        128
+      ],
+      "correct_per_slot": [
+        128,
+        128,
+        128,
+        128
+      ],
+      "unrelated_false": 31,
+      "near_false": 438
+    },
+    {
+      "seed": 742,
+      "threshold": 0.5563100051741947,
+      "dev_false": 25,
+      "redraws": {
+        "dev": 0,
+        "match": 0,
+        "unrelated": 0,
+        "near": 0
+      },
+      "correct": 512,
+      "wrong": 0,
+      "rejected": 0,
+      "no_rejection_correct": 512,
+      "correct_per_lag": [
+        128,
+        128,
+        128,
+        128
+      ],
+      "correct_per_slot": [
+        128,
+        128,
+        128,
+        128
+      ],
+      "unrelated_false": 33,
+      "near_false": 464
+    },
+    {
+      "seed": 743,
+      "threshold": 0.6054958204239701,
+      "dev_false": 25,
+      "redraws": {
+        "dev": 0,
+        "match": 0,
+        "unrelated": 0,
+        "near": 0
+      },
+      "correct": 504,
+      "wrong": 2,
+      "rejected": 6,
+      "no_rejection_correct": 510,
+      "correct_per_lag": [
+        126,
+        126,
+        125,
+        127
+      ],
+      "correct_per_slot": [
+        126,
+        126,
+        126,
+        126
+      ],
+      "unrelated_false": 17,
+      "near_false": 380
+    },
+    {
+      "seed": 744,
+      "threshold": 0.5777168523725861,
+      "dev_false": 25,
+      "redraws": {
+        "dev": 0,
+        "match": 0,
+        "unrelated": 0,
+        "near": 0
+      },
+      "correct": 512,
+      "wrong": 0,
+      "rejected": 0,
+      "no_rejection_correct": 512,
+      "correct_per_lag": [
+        128,
+        128,
+        128,
+        128
+      ],
+      "correct_per_slot": [
+        128,
+        128,
+        128,
+        128
+      ],
+      "unrelated_false": 30,
+      "near_false": 407
+    },
+    {
+      "seed": 745,
+      "threshold": 0.5924034441793651,
+      "dev_false": 25,
+      "redraws": {
+        "dev": 0,
+        "match": 0,
+        "unrelated": 0,
+        "near": 0
+      },
+      "correct": 512,
+      "wrong": 0,
+      "rejected": 0,
+      "no_rejection_correct": 512,
+      "correct_per_lag": [
+        128,
+        128,
+        128,
+        128
+      ],
+      "correct_per_slot": [
+        128,
+        128,
+        128,
+        128
+      ],
+      "unrelated_false": 31,
+      "near_false": 381
+    },
+    {
+      "seed": 746,
+      "threshold": 0.5808354354174741,
+      "dev_false": 25,
+      "redraws": {
+        "dev": 0,
+        "match": 0,
+        "unrelated": 0,
+        "near": 0
+      },
+      "correct": 510,
+      "wrong": 1,
+      "rejected": 1,
+      "no_rejection_correct": 511,
+      "correct_per_lag": [
+        128,
+        128,
+        127,
+        127
+      ],
+      "correct_per_slot": [
+        127,
+        128,
+        127,
+        128
+      ],
+      "unrelated_false": 33,
+      "near_false": 418
+    },
+    {
+      "seed": 747,
+      "threshold": 0.5702960255731683,
+      "dev_false": 25,
+      "redraws": {
+        "dev": 0,
+        "match": 0,
+        "unrelated": 0,
+        "near": 0
+      },
+      "correct": 509,
+      "wrong": 1,
+      "rejected": 2,
+      "no_rejection_correct": 511,
+      "correct_per_lag": [
+        127,
+        127,
+        127,
+        128
+      ],
+      "correct_per_slot": [
+        128,
+        128,
+        126,
+        127
+      ],
+      "unrelated_false": 37,
+      "near_false": 441
+    },
+    {
+      "seed": 748,
+      "threshold": 0.5855532370918014,
+      "dev_false": 25,
+      "redraws": {
+        "dev": 0,
+        "match": 0,
+        "unrelated": 0,
+        "near": 0
+      },
+      "correct": 509,
+      "wrong": 1,
+      "rejected": 2,
+      "no_rejection_correct": 511,
+      "correct_per_lag": [
+        127,
+        128,
+        126,
+        128
+      ],
+      "correct_per_slot": [
+        127,
+        128,
+        127,
+        127
+      ],
+      "unrelated_false": 22,
+      "near_false": 417
+    }
+  ]
+}

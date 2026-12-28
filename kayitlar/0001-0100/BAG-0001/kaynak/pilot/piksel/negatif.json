@@ -1,0 +1,1157 @@
+{
+  "numpy": "2.3.5",
+  "n_per_direction": 4096,
+  "counts": {
+    "trained": {
+      "hist8": {
+        "pair_v": 4030,
+        "pair_a": 3976,
+        "route": 4096,
+        "four_v": 3932,
+        "four_a": 3849,
+        "shuffle_audio": 2078
+      },
+      "known": {
+        "pair_v": 4030,
+        "pair_a": 3976,
+        "route": 4096
+      }
+    },
+    "train_audio_shift": {
+      "hist8": {
+        "pair_v": 2030,
+        "pair_a": 2006,
+        "route": 2012,
+        "four_v": 1012,
+        "four_a": 984,
+        "shuffle_audio": 1989
+      },
+      "known": {
+        "pair_v": 2028,
+        "pair_a": 1974,
+        "route": 4096
+      }
+    },
+    "frozen_audio": {
+      "hist8": {
+        "pair_v": 4022,
+        "pair_a": 3964,
+        "route": 4094,
+        "four_v": 3922,
+        "four_a": 3796,
+        "shuffle_audio": 2072
+      },
+      "known": {
+        "pair_v": 4022,
+        "pair_a": 3964,
+        "route": 4096
+      }
+    }
+  },
+  "seeds": [
+    {
+      "seed": 37001,
+      "trained": {
+        "A_change_l2": {
+          "M": 2.043847014667951,
+          "vW": 13.755251442568019,
+          "vb": 3.070978075698071,
+          "vU": 2.2478731068147995,
+          "aW": 5.3948714709853665,
+          "ab": 1.0270022076621788,
+          "aU": 2.7233765584952345
+        },
+        "B_bridge_change_l2": 5.683856211676342,
+        "B_encoders_unchanged": true,
+        "counts": {
+          "A": {
+            "hist8": {
+              "pair_v": 253,
+              "pair_a": 250,
+              "route": 256,
+              "four_v": 250,
+              "four_a": 241,
+              "shuffle_audio": 124
+            },
+            "known": {
+              "pair_v": 253,
+              "pair_a": 250,
+              "route": 256
+            }
+          },
+          "B": {
+            "hist8": {
+              "pair_v": 255,
+              "pair_a": 248,
+              "route": 256,
+              "four_v": 252,
+              "four_a": 236,
+              "shuffle_audio": 118
+            },
+            "known": {
+              "pair_v": 255,
+              "pair_a": 248,
+              "route": 256
+            }
+          }
+        }
+      },
+      "train_audio_shift": {
+        "A_change_l2": {
+          "M": 1.8279728299701465,
+          "vW": 13.777999816011755,
+          "vb": 0.9067997151538942,
+          "vU": 2.753777447727424,
+          "aW": 4.945024013691175,
+          "ab": 0.9626780676121077,
+          "aU": 2.600718217658575
+        },
+        "B_bridge_change_l2": 4.436419780294829,
+        "B_encoders_unchanged": true,
+        "counts": {
+          "A": {
+            "hist8": {
+              "pair_v": 120,
+              "pair_a": 119,
+              "route": 144,
+              "four_v": 65,
+              "four_a": 62,
+              "shuffle_audio": 111
+            },
+            "known": {
+              "pair_v": 139,
+              "pair_a": 130,
+              "route": 256
+            }
+          },
+          "B": {
+            "hist8": {
+              "pair_v": 124,
+              "pair_a": 117,
+              "route": 143,
+              "four_v": 65,
+              "four_a": 57,
+              "shuffle_audio": 129
+            },
+            "known": {
+              "pair_v": 116,
+              "pair_a": 119,
+              "route": 256
+            }
+          }
+        }
+      },
+      "frozen_audio": {
+        "A_change_l2": {
+          "M": 5.321560134969145,
+          "vW": 19.112190344011488,
+          "vb": 3.9428455923569588,
+          "vU": 4.963018452073706,
+          "aW": 0.0,
+          "ab": 0.0,
+          "aU": 0.0
+        },
+        "B_bridge_change_l2": 10.457337790389861,
+        "B_encoders_unchanged": true,
+        "counts": {
+          "A": {
+            "hist8": {
+              "pair_v": 253,
+              "pair_a": 250,
+              "route": 256,
+              "four_v": 249,
+              "four_a": 245,
+              "shuffle_audio": 130
+            },
+            "known": {
+              "pair_v": 253,
+              "pair_a": 250,
+              "route": 256
+            }
+          },
+          "B": {
+            "hist8": {
+              "pair_v": 253,
+              "pair_a": 252,
+              "route": 256,
+              "four_v": 249,
+              "four_a": 246,
+              "shuffle_audio": 119
+            },
+            "known": {
+              "pair_v": 253,
+              "pair_a": 252,
+              "route": 256
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 37002,
+      "trained": {
+        "A_change_l2": {
+          "M": 2.0443792638350375,
+          "vW": 15.500724916363724,
+          "vb": 2.8843372456414715,
+          "vU": 2.2223660662992457,
+          "aW": 4.588934371682712,
+          "ab": 0.6599449290221027,
+          "aU": 3.0601923830515174
+        },
+        "B_bridge_change_l2": 5.906850511814063,
+        "B_encoders_unchanged": true,
+        "counts": {
+          "A": {
+            "hist8": {
+              "pair_v": 251,
+              "pair_a": 245,
+              "route": 256,
+              "four_v": 245,
+              "four_a": 231,
+              "shuffle_audio": 129
+            },
+            "known": {
+              "pair_v": 251,
+              "pair_a": 245,
+              "route": 256
+            }
+          },
+          "B": {
+            "hist8": {
+              "pair_v": 252,
+              "pair_a": 246,
+              "route": 256,
+              "four_v": 245,
+              "four_a": 240,
+              "shuffle_audio": 122
+            },
+            "known": {
+              "pair_v": 252,
+              "pair_a": 246,
+              "route": 256
+            }
+          }
+        }
+      },
+      "train_audio_shift": {
+        "A_change_l2": {
+          "M": 1.8429046368213793,
+          "vW": 14.149292841834855,
+          "vb": 1.3033491501816168,
+          "vU": 2.279610588306317,
+          "aW": 4.4753398354184295,
+          "ab": 0.6897978329452777,
+          "aU": 2.2667399968014346
+        },
+        "B_bridge_change_l2": 4.153762776870028,
+        "B_encoders_unchanged": true,
+        "counts": {
+          "A": {
+            "hist8": {
+              "pair_v": 120,
+              "pair_a": 129,
+              "route": 130,
+              "four_v": 59,
+              "four_a": 63,
+              "shuffle_audio": 119
+            },
+            "known": {
+              "pair_v": 116,
+              "pair_a": 126,
+              "route": 256
+            }
+          },
+          "B": {
+            "hist8": {
+              "pair_v": 135,
+              "pair_a": 130,
+              "route": 97,
+              "four_v": 65,
+              "four_a": 75,
+              "shuffle_audio": 133
+            },
+            "known": {
+              "pair_v": 125,
+              "pair_a": 119,
+              "route": 256
+            }
+          }
+        }
+      },
+      "frozen_audio": {
+        "A_change_l2": {
+          "M": 5.078976662246504,
+          "vW": 20.212375610011396,
+          "vb": 3.696867931353985,
+          "vU": 4.96300198248958,
+          "aW": 0.0,
+          "ab": 0.0,
+          "aU": 0.0
+        },
+        "B_bridge_change_l2": 10.264284019125707,
+        "B_encoders_unchanged": true,
+        "counts": {
+          "A": {
+            "hist8": {
+              "pair_v": 248,
+              "pair_a": 246,
+              "route": 256,
+              "four_v": 235,
+              "four_a": 228,
+              "shuffle_audio": 124
+            },
+            "known": {
+              "pair_v": 248,
+              "pair_a": 246,
+              "route": 256
+            }
+          },
+          "B": {
+            "hist8": {
+              "pair_v": 251,
+              "pair_a": 249,
+              "route": 254,
+              "four_v": 241,
+              "four_a": 225,
+              "shuffle_audio": 128
+            },
+            "known": {
+              "pair_v": 251,
+              "pair_a": 249,
+              "route": 256
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 37003,
+      "trained": {
+        "A_change_l2": {
+          "M": 1.9970498537979007,
+          "vW": 14.736291724740632,
+          "vb": 3.07383766214121,
+          "vU": 2.466912152372165,
+          "aW": 5.296549751519749,
+          "ab": 0.7397981830184033,
+          "aU": 2.8249157416543644
+        },
+        "B_bridge_change_l2": 5.869774180492457,
+        "B_encoders_unchanged": true,
+        "counts": {
+          "A": {
+            "hist8": {
+              "pair_v": 250,
+              "pair_a": 247,
+              "route": 256,
+              "four_v": 245,
+              "four_a": 240,
+              "shuffle_audio": 125
+            },
+            "known": {
+              "pair_v": 250,
+              "pair_a": 247,
+              "route": 256
+            }
+          },
+          "B": {
+            "hist8": {
+              "pair_v": 253,
+              "pair_a": 244,
+              "route": 256,
+              "four_v": 241,
+              "four_a": 239,
+              "shuffle_audio": 117
+            },
+            "known": {
+              "pair_v": 253,
+              "pair_a": 244,
+              "route": 256
+            }
+          }
+        }
+      },
+      "train_audio_shift": {
+        "A_change_l2": {
+          "M": 1.5962120589141156,
+          "vW": 13.963390933366286,
+          "vb": 1.2342097708856399,
+          "vU": 2.614108345719655,
+          "aW": 4.564869916476129,
+          "ab": 0.6828964750150267,
+          "aU": 2.241188026444321
+        },
+        "B_bridge_change_l2": 3.8723031920495115,
+        "B_encoders_unchanged": true,
+        "counts": {
+          "A": {
+            "hist8": {
+              "pair_v": 124,
+              "pair_a": 123,
+              "route": 141,
+              "four_v": 59,
+              "four_a": 58,
+              "shuffle_audio": 129
+            },
+            "known": {
+              "pair_v": 130,
+              "pair_a": 119,
+              "route": 256
+            }
+          },
+          "B": {
+            "hist8": {
+              "pair_v": 117,
+              "pair_a": 126,
+              "route": 155,
+              "four_v": 66,
+              "four_a": 54,
+              "shuffle_audio": 126
+            },
+            "known": {
+              "pair_v": 128,
+              "pair_a": 138,
+              "route": 256
+            }
+          }
+        }
+      },
+      "frozen_audio": {
+        "A_change_l2": {
+          "M": 5.29585963480764,
+          "vW": 21.992224003882356,
+          "vb": 3.939903755907403,
+          "vU": 6.156176293189877,
+          "aW": 0.0,
+          "ab": 0.0,
+          "aU": 0.0
+        },
+        "B_bridge_change_l2": 10.291205985572553,
+        "B_encoders_unchanged": true,
+        "counts": {
+          "A": {
+            "hist8": {
+              "pair_v": 250,
+              "pair_a": 246,
+              "route": 256,
+              "four_v": 237,
+              "four_a": 235,
+              "shuffle_audio": 132
+            },
+            "known": {
+              "pair_v": 250,
+              "pair_a": 246,
+              "route": 256
+            }
+          },
+          "B": {
+            "hist8": {
+              "pair_v": 240,
+              "pair_a": 229,
+              "route": 256,
+              "four_v": 231,
+              "four_a": 196,
+              "shuffle_audio": 121
+            },
+            "known": {
+              "pair_v": 240,
+              "pair_a": 229,
+              "route": 256
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 37004,
+      "trained": {
+        "A_change_l2": {
+          "M": 2.0284429556205006,
+          "vW": 15.435991906772038,
+          "vb": 2.8411819832891028,
+          "vU": 2.4182453282544345,
+          "aW": 4.797689160718298,
+          "ab": 0.8702150561059452,
+          "aU": 3.153244044603213
+        },
+        "B_bridge_change_l2": 5.758343317242893,
+        "B_encoders_unchanged": true,
+        "counts": {
+          "A": {
+            "hist8": {
+              "pair_v": 254,
+              "pair_a": 250,
+              "route": 256,
+              "four_v": 253,
+              "four_a": 244,
+              "shuffle_audio": 145
+            },
+            "known": {
+              "pair_v": 254,
+              "pair_a": 250,
+              "route": 256
+            }
+          },
+          "B": {
+            "hist8": {
+              "pair_v": 255,
+              "pair_a": 252,
+              "route": 256,
+              "four_v": 250,
+              "four_a": 242,
+              "shuffle_audio": 144
+            },
+            "known": {
+              "pair_v": 255,
+              "pair_a": 252,
+              "route": 256
+            }
+          }
+        }
+      },
+      "train_audio_shift": {
+        "A_change_l2": {
+          "M": 1.7571285665879703,
+          "vW": 13.763032288657174,
+          "vb": 1.1704036323939735,
+          "vU": 2.34743832804754,
+          "aW": 4.525767062895104,
+          "ab": 0.8240275571182859,
+          "aU": 2.405618182656572
+        },
+        "B_bridge_change_l2": 4.4026996258170294,
+        "B_encoders_unchanged": true,
+        "counts": {
+          "A": {
+            "hist8": {
+              "pair_v": 121,
+              "pair_a": 138,
+              "route": 111,
+              "four_v": 65,
+              "four_a": 59,
+              "shuffle_audio": 117
+            },
+            "known": {
+              "pair_v": 130,
+              "pair_a": 135,
+              "route": 256
+            }
+          },
+          "B": {
+            "hist8": {
+              "pair_v": 128,
+              "pair_a": 130,
+              "route": 84,
+              "four_v": 63,
+              "four_a": 65,
+              "shuffle_audio": 130
+            },
+            "known": {
+              "pair_v": 125,
+              "pair_a": 128,
+              "route": 256
+            }
+          }
+        }
+      },
+      "frozen_audio": {
+        "A_change_l2": {
+          "M": 5.634251943018151,
+          "vW": 18.647328943819822,
+          "vb": 4.05639964590362,
+          "vU": 5.346604622455237,
+          "aW": 0.0,
+          "ab": 0.0,
+          "aU": 0.0
+        },
+        "B_bridge_change_l2": 10.942180242795837,
+        "B_encoders_unchanged": true,
+        "counts": {
+          "A": {
+            "hist8": {
+              "pair_v": 254,
+              "pair_a": 255,
+              "route": 256,
+              "four_v": 254,
+              "four_a": 252,
+              "shuffle_audio": 152
+            },
+            "known": {
+              "pair_v": 254,
+              "pair_a": 255,
+              "route": 256
+            }
+          },
+          "B": {
+            "hist8": {
+              "pair_v": 255,
+              "pair_a": 253,
+              "route": 256,
+              "four_v": 254,
+              "four_a": 249,
+              "shuffle_audio": 136
+            },
+            "known": {
+              "pair_v": 255,
+              "pair_a": 253,
+              "route": 256
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 37005,
+      "trained": {
+        "A_change_l2": {
+          "M": 1.9801692977314422,
+          "vW": 14.714859092543842,
+          "vb": 2.669823600123305,
+          "vU": 2.265047788429691,
+          "aW": 4.974047635030711,
+          "ab": 0.7804789692373884,
+          "aU": 3.0758309409519686
+        },
+        "B_bridge_change_l2": 6.283714131008565,
+        "B_encoders_unchanged": true,
+        "counts": {
+          "A": {
+            "hist8": {
+              "pair_v": 255,
+              "pair_a": 254,
+              "route": 256,
+              "four_v": 252,
+              "four_a": 248,
+              "shuffle_audio": 135
+            },
+            "known": {
+              "pair_v": 255,
+              "pair_a": 254,
+              "route": 256
+            }
+          },
+          "B": {
+            "hist8": {
+              "pair_v": 252,
+              "pair_a": 242,
+              "route": 256,
+              "four_v": 245,
+              "four_a": 236,
+              "shuffle_audio": 135
+            },
+            "known": {
+              "pair_v": 252,
+              "pair_a": 242,
+              "route": 256
+            }
+          }
+        }
+      },
+      "train_audio_shift": {
+        "A_change_l2": {
+          "M": 1.6125117090563015,
+          "vW": 13.043310026642546,
+          "vb": 1.1308797483726232,
+          "vU": 2.4411288541389617,
+          "aW": 4.7247934210428175,
+          "ab": 0.44837708659672837,
+          "aU": 2.6980436235602476
+        },
+        "B_bridge_change_l2": 4.65751004865251,
+        "B_encoders_unchanged": true,
+        "counts": {
+          "A": {
+            "hist8": {
+              "pair_v": 137,
+              "pair_a": 123,
+              "route": 132,
+              "four_v": 76,
+              "four_a": 66,
+              "shuffle_audio": 117
+            },
+            "known": {
+              "pair_v": 127,
+              "pair_a": 121,
+              "route": 256
+            }
+          },
+          "B": {
+            "hist8": {
+              "pair_v": 133,
+              "pair_a": 127,
+              "route": 99,
+              "four_v": 66,
+              "four_a": 63,
+              "shuffle_audio": 122
+            },
+            "known": {
+              "pair_v": 134,
+              "pair_a": 137,
+              "route": 256
+            }
+          }
+        }
+      },
+      "frozen_audio": {
+        "A_change_l2": {
+          "M": 5.435620192774202,
+          "vW": 19.72320938913596,
+          "vb": 4.051803208997308,
+          "vU": 5.539302887227371,
+          "aW": 0.0,
+          "ab": 0.0,
+          "aU": 0.0
+        },
+        "B_bridge_change_l2": 10.924575900360965,
+        "B_encoders_unchanged": true,
+        "counts": {
+          "A": {
+            "hist8": {
+              "pair_v": 255,
+              "pair_a": 254,
+              "route": 256,
+              "four_v": 251,
+              "four_a": 250,
+              "shuffle_audio": 121
+            },
+            "known": {
+              "pair_v": 255,
+              "pair_a": 254,
+              "route": 256
+            }
+          },
+          "B": {
+            "hist8": {
+              "pair_v": 253,
+              "pair_a": 248,
+              "route": 256,
+              "four_v": 250,
+              "four_a": 245,
+              "shuffle_audio": 137
+            },
+            "known": {
+              "pair_v": 253,
+              "pair_a": 248,
+              "route": 256
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 37006,
+      "trained": {
+        "A_change_l2": {
+          "M": 1.9333962729615954,
+          "vW": 14.267463134118957,
+          "vb": 2.9715460098944213,
+          "vU": 2.14403443811402,
+          "aW": 5.397877844618304,
+          "ab": 0.9574136626605686,
+          "aU": 2.851285864528082
+        },
+        "B_bridge_change_l2": 4.474260792165044,
+        "B_encoders_unchanged": true,
+        "counts": {
+          "A": {
+            "hist8": {
+              "pair_v": 250,
+              "pair_a": 247,
+              "route": 256,
+              "four_v": 242,
+              "four_a": 243,
+              "shuffle_audio": 132
+            },
+            "known": {
+              "pair_v": 250,
+              "pair_a": 247,
+              "route": 256
+            }
+          },
+          "B": {
+            "hist8": {
+              "pair_v": 255,
+              "pair_a": 251,
+              "route": 256,
+              "four_v": 245,
+              "four_a": 243,
+              "shuffle_audio": 115
+            },
+            "known": {
+              "pair_v": 255,
+              "pair_a": 251,
+              "route": 256
+            }
+          }
+        }
+      },
+      "train_audio_shift": {
+        "A_change_l2": {
+          "M": 1.752315515325775,
+          "vW": 14.10165733395287,
+          "vb": 1.1311059469727565,
+          "vU": 2.466172403970319,
+          "aW": 4.262346546711579,
+          "ab": 0.8744873582280651,
+          "aU": 2.4178219447882765
+        },
+        "B_bridge_change_l2": 4.290356489145917,
+        "B_encoders_unchanged": true,
+        "counts": {
+          "A": {
+            "hist8": {
+              "pair_v": 121,
+              "pair_a": 123,
+              "route": 152,
+              "four_v": 53,
+              "four_a": 61,
+              "shuffle_audio": 124
+            },
+            "known": {
+              "pair_v": 135,
+              "pair_a": 131,
+              "route": 256
+            }
+          },
+          "B": {
+            "hist8": {
+              "pair_v": 144,
+              "pair_a": 132,
+              "route": 123,
+              "four_v": 72,
+              "four_a": 76,
+              "shuffle_audio": 139
+            },
+            "known": {
+              "pair_v": 141,
+              "pair_a": 128,
+              "route": 256
+            }
+          }
+        }
+      },
+      "frozen_audio": {
+        "A_change_l2": {
+          "M": 5.856023374015976,
+          "vW": 19.64139672884168,
+          "vb": 4.174227336017018,
+          "vU": 5.535059327516766,
+          "aW": 0.0,
+          "ab": 0.0,
+          "aU": 0.0
+        },
+        "B_bridge_change_l2": 10.989577581238763,
+        "B_encoders_unchanged": true,
+        "counts": {
+          "A": {
+            "hist8": {
+              "pair_v": 254,
+              "pair_a": 252,
+              "route": 256,
+              "four_v": 249,
+              "four_a": 241,
+              "shuffle_audio": 115
+            },
+            "known": {
+              "pair_v": 254,
+              "pair_a": 252,
+              "route": 256
+            }
+          },
+          "B": {
+            "hist8": {
+              "pair_v": 248,
+              "pair_a": 238,
+              "route": 256,
+              "four_v": 235,
+              "four_a": 229,
+              "shuffle_audio": 129
+            },
+            "known": {
+              "pair_v": 248,
+              "pair_a": 238,
+              "route": 256
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 37007,
+      "trained": {
+        "A_change_l2": {
+          "M": 1.6317963263908721,
+          "vW": 15.032027501658307,
+          "vb": 3.1057831084102387,
+          "vU": 2.064121798797763,
+          "aW": 5.119809926473803,
+          "ab": 1.1563458119577958,
+          "aU": 2.6360654612820906
+        },
+        "B_bridge_change_l2": 4.79208087559982,
+        "B_encoders_unchanged": true,
+        "counts": {
+          "A": {
+            "hist8": {
+              "pair_v": 251,
+              "pair_a": 250,
+              "route": 256,
+              "four_v": 245,
+              "four_a": 242,
+              "shuffle_audio": 132
+            },
+            "known": {
+              "pair_v": 251,
+              "pair_a": 250,
+              "route": 256
+            }
+          },
+          "B": {
+            "hist8": {
+              "pair_v": 251,
+              "pair_a": 250,
+              "route": 256,
+              "four_v": 246,
+              "four_a": 246,
+              "shuffle_audio": 124
+            },
+            "known": {
+              "pair_v": 251,
+              "pair_a": 250,
+              "route": 256
+            }
+          }
+        }
+      },
+      "train_audio_shift": {
+        "A_change_l2": {
+          "M": 1.7938599169000717,
+          "vW": 13.095195236263447,
+          "vb": 1.5884781511274513,
+          "vU": 2.6001619574342545,
+          "aW": 4.63870094582566,
+          "ab": 0.5546813217155918,
+          "aU": 2.3207882922546594
+        },
+        "B_bridge_change_l2": 4.057692392629886,
+        "B_encoders_unchanged": true,
+        "counts": {
+          "A": {
+            "hist8": {
+              "pair_v": 129,
+              "pair_a": 117,
+              "route": 116,
+              "four_v": 59,
+              "four_a": 58,
+              "shuffle_audio": 124
+            },
+            "known": {
+              "pair_v": 129,
+              "pair_a": 107,
+              "route": 256
+            }
+          },
+          "B": {
+            "hist8": {
+              "pair_v": 132,
+              "pair_a": 115,
+              "route": 144,
+              "four_v": 63,
+              "four_a": 52,
+              "shuffle_audio": 125
+            },
+            "known": {
+              "pair_v": 136,
+              "pair_a": 112,
+              "route": 256
+            }
+          }
+        }
+      },
+      "frozen_audio": {
+        "A_change_l2": {
+          "M": 4.8963031904550816,
+          "vW": 18.278769170551953,
+          "vb": 3.782149136721984,
+          "vU": 4.792724860274176,
+          "aW": 0.0,
+          "ab": 0.0,
+          "aU": 0.0
+        },
+        "B_bridge_change_l2": 9.196967619007006,
+        "B_encoders_unchanged": true,
+        "counts": {
+          "A": {
+            "hist8": {
+              "pair_v": 255,
+              "pair_a": 246,
+              "route": 256,
+              "four_v": 251,
+              "four_a": 238,
+              "shuffle_audio": 135
+            },
+            "known": {
+              "pair_v": 255,
+              "pair_a": 246,
+              "route": 256
+            }
+          },
+          "B": {
+            "hist8": {
+              "pair_v": 253,
+              "pair_a": 248,
+              "route": 256,
+              "four_v": 249,
+              "four_a": 242,
+              "shuffle_audio": 129
+            },
+            "known": {
+              "pair_v": 253,
+              "pair_a": 248,
+              "route": 256
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 37008,
+      "trained": {
+        "A_change_l2": {
+          "M": 1.7776994089183533,
+          "vW": 14.307036095451222,
+          "vb": 2.8773013177863564,
+          "vU": 2.03975048315509,
+          "aW": 4.894708280507038,
+          "ab": 1.0333522982725087,
+          "aU": 2.7538260904081113
+        },
+        "B_bridge_change_l2": 6.454228808660089,
+        "B_encoders_unchanged": true,
+        "counts": {
+          "A": {
+            "hist8": {
+              "pair_v": 249,
+              "pair_a": 250,
+              "route": 256,
+              "four_v": 242,
+              "four_a": 239,
+              "shuffle_audio": 139
+            },
+            "known": {
+              "pair_v": 249,
+              "pair_a": 250,
+              "route": 256
+            }
+          },
+          "B": {
+            "hist8": {
+              "pair_v": 244,
+              "pair_a": 250,
+              "route": 256,
+              "four_v": 234,
+              "four_a": 239,
+              "shuffle_audio": 142
+            },
+            "known": {
+              "pair_v": 244,
+              "pair_a": 250,
+              "route": 256
+            }
+          }
+        }
+      },
+      "train_audio_shift": {
+        "A_change_l2": {
+          "M": 1.6467335591346428,
+          "vW": 14.293425568790857,
+          "vb": 1.2751310068652166,
+          "vU": 2.458220875409424,
+          "aW": 5.316594277485096,
+          "ab": 0.7952549906566596,
+          "aU": 2.7550643869210036
+        },
+        "B_bridge_change_l2": 4.740477375885269,
+        "B_encoders_unchanged": true,
+        "counts": {
+          "A": {
+            "hist8": {
+              "pair_v": 126,
+              "pair_a": 137,
+              "route": 104,
+              "four_v": 60,
+              "four_a": 67,
+              "shuffle_audio": 131
+            },
+            "known": {
+              "pair_v": 106,
+              "pair_a": 111,
+              "route": 256
+            }
+          },
+          "B": {
+            "hist8": {
+              "pair_v": 119,
+              "pair_a": 120,
+              "route": 137,
+              "four_v": 56,
+              "four_a": 48,
+              "shuffle_audio": 113
+            },
+            "known": {
+              "pair_v": 111,
+              "pair_a": 113,
+              "route": 256
+            }
+          }
+        }
+      },
+      "frozen_audio": {
+        "A_change_l2": {
+          "M": 5.720833033986325,
+          "vW": 19.881446792397767,
+          "vb": 4.090847703214407,
+          "vU": 5.488241372094701,
+          "aW": 0.0,
+          "ab": 0.0,
+          "aU": 0.0
+        },
+        "B_bridge_change_l2": 10.7370343635986,
+        "B_encoders_unchanged": true,
+        "counts": {
+          "A": {
+            "hist8": {
+              "pair_v": 248,
+              "pair_a": 248,
+              "route": 256,
+              "four_v": 240,
+              "four_a": 235,
+              "shuffle_audio": 122
+            },
+            "known": {
+              "pair_v": 248,
+              "pair_a": 248,
+              "route": 256
+            }
+          },
+          "B": {
+            "hist8": {
+              "pair_v": 252,
+              "pair_a": 250,
+              "route": 256,
+              "four_v": 247,
+              "four_a": 240,
+              "shuffle_audio": 142
+            },
+            "known": {
+              "pair_v": 252,
+              "pair_a": 250,
+              "route": 256
+            }
+          }
+        }
+      }
+    }
+  ]
+}

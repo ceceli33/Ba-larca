@@ -1,0 +1,352 @@
+{
+  "cuts": [
+    5,
+    30
+  ],
+  "seeds": [
+    1301,
+    1302,
+    1303,
+    1304,
+    1305,
+    1306,
+    1307,
+    1308
+  ],
+  "rows": [
+    {
+      "same": {
+        "agree": 124,
+        "permitted": 112,
+        "target": 112
+      },
+      "stress": {
+        "agree": 40,
+        "permitted": 19,
+        "target": 19
+      },
+      "new": {
+        "agree": 0,
+        "permitted": 0,
+        "target": 0
+      },
+      "both_different": {
+        "agree": 60,
+        "permitted": 0,
+        "target": 0
+      },
+      "audio_different": {
+        "agree": 83,
+        "permitted": 3,
+        "target": 0
+      },
+      "image_different": {
+        "agree": 92,
+        "permitted": 58,
+        "target": 0
+      },
+      "wrong_pair": {
+        "agree": 0,
+        "permitted": 0,
+        "target": 0
+      }
+    },
+    {
+      "same": {
+        "agree": 122,
+        "permitted": 120,
+        "target": 120
+      },
+      "stress": {
+        "agree": 48,
+        "permitted": 22,
+        "target": 22
+      },
+      "new": {
+        "agree": 0,
+        "permitted": 0,
+        "target": 0
+      },
+      "both_different": {
+        "agree": 49,
+        "permitted": 0,
+        "target": 0
+      },
+      "audio_different": {
+        "agree": 88,
+        "permitted": 4,
+        "target": 0
+      },
+      "image_different": {
+        "agree": 71,
+        "permitted": 44,
+        "target": 0
+      },
+      "wrong_pair": {
+        "agree": 0,
+        "permitted": 0,
+        "target": 0
+      }
+    },
+    {
+      "same": {
+        "agree": 117,
+        "permitted": 106,
+        "target": 106
+      },
+      "stress": {
+        "agree": 42,
+        "permitted": 16,
+        "target": 16
+      },
+      "new": {
+        "agree": 0,
+        "permitted": 0,
+        "target": 0
+      },
+      "both_different": {
+        "agree": 51,
+        "permitted": 3,
+        "target": 0
+      },
+      "audio_different": {
+        "agree": 82,
+        "permitted": 3,
+        "target": 0
+      },
+      "image_different": {
+        "agree": 80,
+        "permitted": 47,
+        "target": 0
+      },
+      "wrong_pair": {
+        "agree": 0,
+        "permitted": 0,
+        "target": 0
+      }
+    },
+    {
+      "same": {
+        "agree": 124,
+        "permitted": 121,
+        "target": 121
+      },
+      "stress": {
+        "agree": 33,
+        "permitted": 13,
+        "target": 13
+      },
+      "new": {
+        "agree": 0,
+        "permitted": 0,
+        "target": 0
+      },
+      "both_different": {
+        "agree": 59,
+        "permitted": 2,
+        "target": 0
+      },
+      "audio_different": {
+        "agree": 79,
+        "permitted": 5,
+        "target": 0
+      },
+      "image_different": {
+        "agree": 94,
+        "permitted": 61,
+        "target": 0
+      },
+      "wrong_pair": {
+        "agree": 0,
+        "permitted": 0,
+        "target": 0
+      }
+    },
+    {
+      "same": {
+        "agree": 124,
+        "permitted": 121,
+        "target": 121
+      },
+      "stress": {
+        "agree": 44,
+        "permitted": 20,
+        "target": 20
+      },
+      "new": {
+        "agree": 0,
+        "permitted": 0,
+        "target": 0
+      },
+      "both_different": {
+        "agree": 64,
+        "permitted": 0,
+        "target": 0
+      },
+      "audio_different": {
+        "agree": 82,
+        "permitted": 3,
+        "target": 0
+      },
+      "image_different": {
+        "agree": 99,
+        "permitted": 68,
+        "target": 0
+      },
+      "wrong_pair": {
+        "agree": 0,
+        "permitted": 0,
+        "target": 0
+      }
+    },
+    {
+      "same": {
+        "agree": 119,
+        "permitted": 113,
+        "target": 113
+      },
+      "stress": {
+        "agree": 43,
+        "permitted": 14,
+        "target": 14
+      },
+      "new": {
+        "agree": 0,
+        "permitted": 0,
+        "target": 0
+      },
+      "both_different": {
+        "agree": 52,
+        "permitted": 2,
+        "target": 0
+      },
+      "audio_different": {
+        "agree": 75,
+        "permitted": 2,
+        "target": 0
+      },
+      "image_different": {
+        "agree": 86,
+        "permitted": 46,
+        "target": 0
+      },
+      "wrong_pair": {
+        "agree": 0,
+        "permitted": 0,
+        "target": 0
+      }
+    },
+    {
+      "same": {
+        "agree": 118,
+        "permitted": 112,
+        "target": 112
+      },
+      "stress": {
+        "agree": 41,
+        "permitted": 17,
+        "target": 17
+      },
+      "new": {
+        "agree": 0,
+        "permitted": 0,
+        "target": 0
+      },
+      "both_different": {
+        "agree": 52,
+        "permitted": 0,
+        "target": 0
+      },
+      "audio_different": {
+        "agree": 79,
+        "permitted": 0,
+        "target": 0
+      },
+      "image_different": {
+        "agree": 78,
+        "permitted": 49,
+        "target": 0
+      },
+      "wrong_pair": {
+        "agree": 0,
+        "permitted": 0,
+        "target": 0
+      }
+    },
+    {
+      "same": {
+        "agree": 123,
+        "permitted": 118,
+        "target": 118
+      },
+      "stress": {
+        "agree": 46,
+        "permitted": 22,
+        "target": 22
+      },
+      "new": {
+        "agree": 0,
+        "permitted": 0,
+        "target": 0
+      },
+      "both_different": {
+        "agree": 54,
+        "permitted": 0,
+        "target": 0
+      },
+      "audio_different": {
+        "agree": 80,
+        "permitted": 3,
+        "target": 0
+      },
+      "image_different": {
+        "agree": 77,
+        "permitted": 45,
+        "target": 0
+      },
+      "wrong_pair": {
+        "agree": 0,
+        "permitted": 0,
+        "target": 0
+      }
+    }
+  ],
+  "n": 1000,
+  "total": {
+    "same": {
+      "agree": 971,
+      "permitted": 923,
+      "target": 923
+    },
+    "stress": {
+      "agree": 337,
+      "permitted": 143,
+      "target": 143
+    },
+    "new": {
+      "agree": 0,
+      "permitted": 0,
+      "target": 0
+    },
+    "both_different": {
+      "agree": 441,
+      "permitted": 7,
+      "target": 0
+    },
+    "audio_different": {
+      "agree": 648,
+      "permitted": 23,
+      "target": 0
+    },
+    "image_different": {
+      "agree": 677,
+      "permitted": 418,
+      "target": 0
+    },
+    "wrong_pair": {
+      "agree": 0,
+      "permitted": 0,
+      "target": 0
+    }
+  }
+}

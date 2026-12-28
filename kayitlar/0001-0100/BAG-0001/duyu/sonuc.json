@@ -1,0 +1,1961 @@
+{
+  "source": {
+    "gorme100/vision.py": "aa3d47a9f66ff7efceaaa5478b30f528159df56159fb8804ac3e7f4461da0f9d",
+    "ses100/hearing.py": "1f5621581b945bba056919b3cf5cdc6220a82de416d955abaeddc2a39029c345"
+  },
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "header": "<IHBB",
+  "raw_bytes": 20288,
+  "group_size": 12,
+  "roots": [
+    {
+      "seed": 720300,
+      "calibration": 180,
+      "test": 648,
+      "results": {
+        "64": {
+          "bytes_per_event": 296,
+          "payload": 288,
+          "bytes_centers_f64": 736,
+          "correct": [
+            637,
+            648,
+            647,
+            511,
+            503
+          ],
+          "percent": {
+            "shape": 98.30246913580247,
+            "color": 100.0,
+            "size": 99.84567901234568,
+            "sound": 78.85802469135803,
+            "all_four": 77.62345679012346,
+            "image_id": 99.22839506172839,
+            "sound_id": 100.0,
+            "pair_id": 99.53703703703704,
+            "read2_image_id": 96.14197530864197,
+            "read2_sound_id": 100.0,
+            "read2_pair_id": 97.8395061728395
+          }
+        },
+        "32": {
+          "bytes_per_event": 152,
+          "payload": 144,
+          "bytes_centers_f64": 736,
+          "correct": [
+            637,
+            648,
+            647,
+            511,
+            503
+          ],
+          "percent": {
+            "shape": 98.30246913580247,
+            "color": 100.0,
+            "size": 99.84567901234568,
+            "sound": 78.85802469135803,
+            "all_four": 77.62345679012346,
+            "image_id": 99.22839506172839,
+            "sound_id": 100.0,
+            "pair_id": 99.53703703703704,
+            "read2_image_id": 96.14197530864197,
+            "read2_sound_id": 100.0,
+            "read2_pair_id": 97.8395061728395
+          }
+        },
+        "8": {
+          "bytes_per_event": 44,
+          "payload": 36,
+          "bytes_centers_f64": 736,
+          "correct": [
+            637,
+            648,
+            647,
+            510,
+            502
+          ],
+          "percent": {
+            "shape": 98.30246913580247,
+            "color": 100.0,
+            "size": 99.84567901234568,
+            "sound": 78.70370370370371,
+            "all_four": 77.46913580246914,
+            "image_id": 99.22839506172839,
+            "sound_id": 100.0,
+            "pair_id": 99.53703703703704,
+            "read2_image_id": 96.14197530864197,
+            "read2_sound_id": 100.0,
+            "read2_pair_id": 97.8395061728395
+          }
+        },
+        "4": {
+          "bytes_per_event": 26,
+          "payload": 18,
+          "bytes_centers_f64": 736,
+          "correct": [
+            637,
+            648,
+            647,
+            512,
+            503
+          ],
+          "percent": {
+            "shape": 98.30246913580247,
+            "color": 100.0,
+            "size": 99.84567901234568,
+            "sound": 79.01234567901234,
+            "all_four": 77.62345679012346,
+            "image_id": 98.07098765432099,
+            "sound_id": 100.0,
+            "pair_id": 99.53703703703704,
+            "read2_image_id": 92.97839506172839,
+            "read2_sound_id": 99.92283950617285,
+            "read2_pair_id": 97.91666666666666
+          }
+        },
+        "2": {
+          "bytes_per_event": 17,
+          "payload": 9,
+          "bytes_centers_f64": 736,
+          "correct": [
+            635,
+            648,
+            643,
+            529,
+            519
+          ],
+          "percent": {
+            "shape": 97.99382716049382,
+            "color": 100.0,
+            "size": 99.22839506172839,
+            "sound": 81.6358024691358,
+            "all_four": 80.0925925925926,
+            "image_id": 52.23765432098766,
+            "sound_id": 95.9619341563786,
+            "pair_id": 99.07407407407408,
+            "read2_image_id": 48.97119341563786,
+            "read2_sound_id": 93.261316872428,
+            "read2_pair_id": 96.61779835390946
+          }
+        },
+        "1": {
+          "bytes_per_event": 13,
+          "payload": 5,
+          "bytes_centers_f64": 736,
+          "correct": [
+            638,
+            648,
+            643,
+            527,
+            519
+          ],
+          "percent": {
+            "shape": 98.4567901234568,
+            "color": 100.0,
+            "size": 99.22839506172839,
+            "sound": 81.32716049382715,
+            "all_four": 80.0925925925926,
+            "image_id": 48.68827160493827,
+            "sound_id": 74.21553497942386,
+            "pair_id": 95.26748971193416,
+            "read2_image_id": 46.882716049382715,
+            "read2_sound_id": 71.94958847736626,
+            "read2_pair_id": 93.18415637860082
+          }
+        },
+        "0": {
+          "bytes_per_event": 9,
+          "payload": 1,
+          "bytes_centers_f64": 736,
+          "correct": [
+            637,
+            648,
+            647,
+            511,
+            503
+          ],
+          "percent": {
+            "shape": 98.30246913580247,
+            "color": 100.0,
+            "size": 99.84567901234568,
+            "sound": 78.85802469135803,
+            "all_four": 77.62345679012346,
+            "image_id": 9.552702955480735,
+            "sound_id": 14.180384087791495,
+            "pair_id": 15.430200372329999,
+            "read2_image_id": 9.332678638234194,
+            "read2_sound_id": 14.034024103468546,
+            "read2_pair_id": 15.044642857142854
+          }
+        }
+      }
+    },
+    {
+      "seed": 720301,
+      "calibration": 180,
+      "test": 648,
+      "results": {
+        "64": {
+          "bytes_per_event": 296,
+          "payload": 288,
+          "bytes_centers_f64": 736,
+          "correct": [
+            638,
+            648,
+            648,
+            545,
+            538
+          ],
+          "percent": {
+            "shape": 98.4567901234568,
+            "color": 100.0,
+            "size": 100.0,
+            "sound": 84.10493827160494,
+            "all_four": 83.0246913580247,
+            "image_id": 99.22839506172839,
+            "sound_id": 100.0,
+            "pair_id": 99.84567901234568,
+            "read2_image_id": 96.4506172839506,
+            "read2_sound_id": 100.0,
+            "read2_pair_id": 98.76543209876543
+          }
+        },
+        "32": {
+          "bytes_per_event": 152,
+          "payload": 144,
+          "bytes_centers_f64": 736,
+          "correct": [
+            638,
+            648,
+            648,
+            545,
+            538
+          ],
+          "percent": {
+            "shape": 98.4567901234568,
+            "color": 100.0,
+            "size": 100.0,
+            "sound": 84.10493827160494,
+            "all_four": 83.0246913580247,
+            "image_id": 99.22839506172839,
+            "sound_id": 100.0,
+            "pair_id": 99.84567901234568,
+            "read2_image_id": 96.4506172839506,
+            "read2_sound_id": 100.0,
+            "read2_pair_id": 98.76543209876543
+          }
+        },
+        "8": {
+          "bytes_per_event": 44,
+          "payload": 36,
+          "bytes_centers_f64": 736,
+          "correct": [
+            638,
+            648,
+            648,
+            545,
+            538
+          ],
+          "percent": {
+            "shape": 98.4567901234568,
+            "color": 100.0,
+            "size": 100.0,
+            "sound": 84.10493827160494,
+            "all_four": 83.0246913580247,
+            "image_id": 99.22839506172839,
+            "sound_id": 100.0,
+            "pair_id": 99.84567901234568,
+            "read2_image_id": 96.4506172839506,
+            "read2_sound_id": 100.0,
+            "read2_pair_id": 98.76543209876543
+          }
+        },
+        "4": {
+          "bytes_per_event": 26,
+          "payload": 18,
+          "bytes_centers_f64": 736,
+          "correct": [
+            638,
+            648,
+            648,
+            544,
+            538
+          ],
+          "percent": {
+            "shape": 98.4567901234568,
+            "color": 100.0,
+            "size": 100.0,
+            "sound": 83.9506172839506,
+            "all_four": 83.0246913580247,
+            "image_id": 98.4567901234568,
+            "sound_id": 100.0,
+            "pair_id": 99.84567901234568,
+            "read2_image_id": 93.33847736625513,
+            "read2_sound_id": 100.0,
+            "read2_pair_id": 98.8425925925926
+          }
+        },
+        "2": {
+          "bytes_per_event": 17,
+          "payload": 9,
+          "bytes_centers_f64": 736,
+          "correct": [
+            637,
+            648,
+            644,
+            575,
+            567
+          ],
+          "percent": {
+            "shape": 98.30246913580247,
+            "color": 100.0,
+            "size": 99.38271604938271,
+            "sound": 88.73456790123457,
+            "all_four": 87.5,
+            "image_id": 54.017489711934154,
+            "sound_id": 92.77777777777779,
+            "pair_id": 98.18672839506173,
+            "read2_image_id": 51.478909465020585,
+            "read2_sound_id": 90.1337448559671,
+            "read2_pair_id": 95.87191358024691
+          }
+        },
+        "1": {
+          "bytes_per_event": 13,
+          "payload": 5,
+          "bytes_centers_f64": 736,
+          "correct": [
+            639,
+            648,
+            644,
+            547,
+            540
+          ],
+          "percent": {
+            "shape": 98.61111111111111,
+            "color": 100.0,
+            "size": 99.38271604938271,
+            "sound": 84.41358024691358,
+            "all_four": 83.33333333333334,
+            "image_id": 49.65424750146972,
+            "sound_id": 71.37345679012346,
+            "pair_id": 93.35133744855966,
+            "read2_image_id": 48.91607877718989,
+            "read2_sound_id": 69.68878600823045,
+            "read2_pair_id": 92.12962962962963
+          }
+        },
+        "0": {
+          "bytes_per_event": 9,
+          "payload": 1,
+          "bytes_centers_f64": 736,
+          "correct": [
+            638,
+            648,
+            648,
+            545,
+            538
+          ],
+          "percent": {
+            "shape": 98.4567901234568,
+            "color": 100.0,
+            "size": 100.0,
+            "sound": 84.10493827160494,
+            "all_four": 83.0246913580247,
+            "image_id": 9.722222222222223,
+            "sound_id": 14.19753086419753,
+            "pair_id": 15.58641975308642,
+            "read2_image_id": 8.886316872427983,
+            "read2_sound_id": 13.93775720164609,
+            "read2_pair_id": 14.490740740740742
+          }
+        }
+      }
+    },
+    {
+      "seed": 720302,
+      "calibration": 180,
+      "test": 648,
+      "results": {
+        "64": {
+          "bytes_per_event": 296,
+          "payload": 288,
+          "bytes_centers_f64": 736,
+          "correct": [
+            635,
+            648,
+            647,
+            539,
+            526
+          ],
+          "percent": {
+            "shape": 97.99382716049382,
+            "color": 100.0,
+            "size": 99.84567901234568,
+            "sound": 83.17901234567901,
+            "all_four": 81.17283950617285,
+            "image_id": 99.53703703703704,
+            "sound_id": 100.0,
+            "pair_id": 99.69135802469135,
+            "read2_image_id": 96.91358024691358,
+            "read2_sound_id": 99.84567901234568,
+            "read2_pair_id": 98.76543209876543
+          }
+        },
+        "32": {
+          "bytes_per_event": 152,
+          "payload": 144,
+          "bytes_centers_f64": 736,
+          "correct": [
+            635,
+            648,
+            647,
+            539,
+            526
+          ],
+          "percent": {
+            "shape": 97.99382716049382,
+            "color": 100.0,
+            "size": 99.84567901234568,
+            "sound": 83.17901234567901,
+            "all_four": 81.17283950617285,
+            "image_id": 99.53703703703704,
+            "sound_id": 100.0,
+            "pair_id": 99.69135802469135,
+            "read2_image_id": 96.91358024691358,
+            "read2_sound_id": 99.84567901234568,
+            "read2_pair_id": 98.76543209876543
+          }
+        },
+        "8": {
+          "bytes_per_event": 44,
+          "payload": 36,
+          "bytes_centers_f64": 736,
+          "correct": [
+            635,
+            648,
+            647,
+            540,
+            527
+          ],
+          "percent": {
+            "shape": 97.99382716049382,
+            "color": 100.0,
+            "size": 99.84567901234568,
+            "sound": 83.33333333333334,
+            "all_four": 81.32716049382715,
+            "image_id": 99.53703703703704,
+            "sound_id": 100.0,
+            "pair_id": 99.69135802469135,
+            "read2_image_id": 96.91358024691358,
+            "read2_sound_id": 100.0,
+            "read2_pair_id": 98.76543209876543
+          }
+        },
+        "4": {
+          "bytes_per_event": 26,
+          "payload": 18,
+          "bytes_centers_f64": 736,
+          "correct": [
+            635,
+            648,
+            647,
+            547,
+            534
+          ],
+          "percent": {
+            "shape": 97.99382716049382,
+            "color": 100.0,
+            "size": 99.84567901234568,
+            "sound": 84.41358024691358,
+            "all_four": 82.4074074074074,
+            "image_id": 98.8425925925926,
+            "sound_id": 99.84567901234568,
+            "pair_id": 99.69135802469135,
+            "read2_image_id": 94.52160493827161,
+            "read2_sound_id": 99.53703703703704,
+            "read2_pair_id": 98.76543209876543
+          }
+        },
+        "2": {
+          "bytes_per_event": 17,
+          "payload": 9,
+          "bytes_centers_f64": 736,
+          "correct": [
+            634,
+            648,
+            643,
+            556,
+            543
+          ],
+          "percent": {
+            "shape": 97.8395061728395,
+            "color": 100.0,
+            "size": 99.22839506172839,
+            "sound": 85.80246913580247,
+            "all_four": 83.79629629629629,
+            "image_id": 54.32098765432099,
+            "sound_id": 93.62139917695474,
+            "pair_id": 99.15123456790124,
+            "read2_image_id": 50.72677836566724,
+            "read2_sound_id": 90.95164609053498,
+            "read2_pair_id": 98.27674897119341
+          }
+        },
+        "1": {
+          "bytes_per_event": 13,
+          "payload": 5,
+          "bytes_centers_f64": 736,
+          "correct": [
+            636,
+            648,
+            643,
+            518,
+            505
+          ],
+          "percent": {
+            "shape": 98.14814814814815,
+            "color": 100.0,
+            "size": 99.22839506172839,
+            "sound": 79.93827160493827,
+            "all_four": 77.9320987654321,
+            "image_id": 51.18312757201645,
+            "sound_id": 73.86831275720164,
+            "pair_id": 95.21604938271605,
+            "read2_image_id": 49.044679600235156,
+            "read2_sound_id": 72.14653145208702,
+            "read2_pair_id": 94.27726337448559
+          }
+        },
+        "0": {
+          "bytes_per_event": 9,
+          "payload": 1,
+          "bytes_centers_f64": 736,
+          "correct": [
+            635,
+            648,
+            647,
+            539,
+            526
+          ],
+          "percent": {
+            "shape": 97.99382716049382,
+            "color": 100.0,
+            "size": 99.84567901234568,
+            "sound": 83.17901234567901,
+            "all_four": 81.17283950617285,
+            "image_id": 10.169753086419755,
+            "sound_id": 14.04320987654321,
+            "pair_id": 15.87962962962963,
+            "read2_image_id": 9.502431724653947,
+            "read2_sound_id": 13.818464628649812,
+            "read2_pair_id": 14.987757869702314
+          }
+        }
+      }
+    },
+    {
+      "seed": 720303,
+      "calibration": 180,
+      "test": 648,
+      "results": {
+        "64": {
+          "bytes_per_event": 296,
+          "payload": 288,
+          "bytes_centers_f64": 736,
+          "correct": [
+            642,
+            648,
+            648,
+            514,
+            510
+          ],
+          "percent": {
+            "shape": 99.07407407407408,
+            "color": 100.0,
+            "size": 100.0,
+            "sound": 79.32098765432099,
+            "all_four": 78.70370370370371,
+            "image_id": 99.53703703703704,
+            "sound_id": 100.0,
+            "pair_id": 99.69135802469135,
+            "read2_image_id": 97.22222222222221,
+            "read2_sound_id": 100.0,
+            "read2_pair_id": 98.91975308641975
+          }
+        },
+        "32": {
+          "bytes_per_event": 152,
+          "payload": 144,
+          "bytes_centers_f64": 736,
+          "correct": [
+            642,
+            648,
+            648,
+            514,
+            510
+          ],
+          "percent": {
+            "shape": 99.07407407407408,
+            "color": 100.0,
+            "size": 100.0,
+            "sound": 79.32098765432099,
+            "all_four": 78.70370370370371,
+            "image_id": 99.53703703703704,
+            "sound_id": 100.0,
+            "pair_id": 99.69135802469135,
+            "read2_image_id": 97.22222222222221,
+            "read2_sound_id": 100.0,
+            "read2_pair_id": 98.91975308641975
+          }
+        },
+        "8": {
+          "bytes_per_event": 44,
+          "payload": 36,
+          "bytes_centers_f64": 736,
+          "correct": [
+            642,
+            648,
+            648,
+            515,
+            511
+          ],
+          "percent": {
+            "shape": 99.07407407407408,
+            "color": 100.0,
+            "size": 100.0,
+            "sound": 79.4753086419753,
+            "all_four": 78.85802469135803,
+            "image_id": 99.53703703703704,
+            "sound_id": 100.0,
+            "pair_id": 99.69135802469135,
+            "read2_image_id": 97.22222222222221,
+            "read2_sound_id": 100.0,
+            "read2_pair_id": 98.91975308641975
+          }
+        },
+        "4": {
+          "bytes_per_event": 26,
+          "payload": 18,
+          "bytes_centers_f64": 736,
+          "correct": [
+            641,
+            648,
+            648,
+            510,
+            506
+          ],
+          "percent": {
+            "shape": 98.91975308641975,
+            "color": 100.0,
+            "size": 100.0,
+            "sound": 78.70370370370371,
+            "all_four": 78.08641975308642,
+            "image_id": 98.37962962962963,
+            "sound_id": 100.0,
+            "pair_id": 99.69135802469135,
+            "read2_image_id": 94.1358024691358,
+            "read2_sound_id": 99.76851851851852,
+            "read2_pair_id": 98.76543209876543
+          }
+        },
+        "2": {
+          "bytes_per_event": 17,
+          "payload": 9,
+          "bytes_centers_f64": 736,
+          "correct": [
+            639,
+            648,
+            644,
+            545,
+            535
+          ],
+          "percent": {
+            "shape": 98.61111111111111,
+            "color": 100.0,
+            "size": 99.38271604938271,
+            "sound": 84.10493827160494,
+            "all_four": 82.56172839506173,
+            "image_id": 51.91762198706643,
+            "sound_id": 92.21193415637859,
+            "pair_id": 97.8395061728395,
+            "read2_image_id": 48.27821869488536,
+            "read2_sound_id": 89.7608024691358,
+            "read2_pair_id": 96.14197530864197
+          }
+        },
+        "1": {
+          "bytes_per_event": 13,
+          "payload": 5,
+          "bytes_centers_f64": 736,
+          "correct": [
+            641,
+            648,
+            644,
+            498,
+            488
+          ],
+          "percent": {
+            "shape": 98.91975308641975,
+            "color": 100.0,
+            "size": 99.38271604938271,
+            "sound": 76.85185185185185,
+            "all_four": 75.30864197530865,
+            "image_id": 47.365152851263964,
+            "sound_id": 74.53703703703704,
+            "pair_id": 94.58590534979423,
+            "read2_image_id": 45.256099353321574,
+            "read2_sound_id": 73.44393004115226,
+            "read2_pair_id": 92.90123456790124
+          }
+        },
+        "0": {
+          "bytes_per_event": 9,
+          "payload": 1,
+          "bytes_centers_f64": 736,
+          "correct": [
+            642,
+            648,
+            648,
+            514,
+            510
+          ],
+          "percent": {
+            "shape": 99.07407407407408,
+            "color": 100.0,
+            "size": 100.0,
+            "sound": 79.32098765432099,
+            "all_four": 78.70370370370371,
+            "image_id": 8.873456790123457,
+            "sound_id": 14.454732510288066,
+            "pair_id": 15.14917695473251,
+            "read2_image_id": 8.71539468761691,
+            "read2_sound_id": 14.480452674897121,
+            "read2_pair_id": 14.96999314128944
+          }
+        }
+      }
+    },
+    {
+      "seed": 720304,
+      "calibration": 180,
+      "test": 648,
+      "results": {
+        "64": {
+          "bytes_per_event": 296,
+          "payload": 288,
+          "bytes_centers_f64": 736,
+          "correct": [
+            633,
+            648,
+            648,
+            555,
+            544
+          ],
+          "percent": {
+            "shape": 97.68518518518519,
+            "color": 100.0,
+            "size": 100.0,
+            "sound": 85.64814814814815,
+            "all_four": 83.9506172839506,
+            "image_id": 99.22839506172839,
+            "sound_id": 100.0,
+            "pair_id": 99.84567901234568,
+            "read2_image_id": 95.06172839506173,
+            "read2_sound_id": 100.0,
+            "read2_pair_id": 97.22222222222221
+          }
+        },
+        "32": {
+          "bytes_per_event": 152,
+          "payload": 144,
+          "bytes_centers_f64": 736,
+          "correct": [
+            633,
+            648,
+            648,
+            555,
+            544
+          ],
+          "percent": {
+            "shape": 97.68518518518519,
+            "color": 100.0,
+            "size": 100.0,
+            "sound": 85.64814814814815,
+            "all_four": 83.9506172839506,
+            "image_id": 99.22839506172839,
+            "sound_id": 100.0,
+            "pair_id": 99.84567901234568,
+            "read2_image_id": 95.06172839506173,
+            "read2_sound_id": 100.0,
+            "read2_pair_id": 97.22222222222221
+          }
+        },
+        "8": {
+          "bytes_per_event": 44,
+          "payload": 36,
+          "bytes_centers_f64": 736,
+          "correct": [
+            633,
+            648,
+            648,
+            556,
+            545
+          ],
+          "percent": {
+            "shape": 97.68518518518519,
+            "color": 100.0,
+            "size": 100.0,
+            "sound": 85.80246913580247,
+            "all_four": 84.10493827160494,
+            "image_id": 99.38271604938271,
+            "sound_id": 100.0,
+            "pair_id": 99.84567901234568,
+            "read2_image_id": 95.06172839506173,
+            "read2_sound_id": 100.0,
+            "read2_pair_id": 97.22222222222221
+          }
+        },
+        "4": {
+          "bytes_per_event": 26,
+          "payload": 18,
+          "bytes_centers_f64": 736,
+          "correct": [
+            633,
+            648,
+            648,
+            561,
+            550
+          ],
+          "percent": {
+            "shape": 97.68518518518519,
+            "color": 100.0,
+            "size": 100.0,
+            "sound": 86.57407407407408,
+            "all_four": 84.87654320987654,
+            "image_id": 98.61111111111111,
+            "sound_id": 100.0,
+            "pair_id": 99.84567901234568,
+            "read2_image_id": 91.76954732510289,
+            "read2_sound_id": 100.0,
+            "read2_pair_id": 97.22222222222221
+          }
+        },
+        "2": {
+          "bytes_per_event": 17,
+          "payload": 9,
+          "bytes_centers_f64": 736,
+          "correct": [
+            635,
+            648,
+            644,
+            571,
+            559
+          ],
+          "percent": {
+            "shape": 97.99382716049382,
+            "color": 100.0,
+            "size": 99.38271604938271,
+            "sound": 88.11728395061729,
+            "all_four": 86.26543209876543,
+            "image_id": 50.969650205761305,
+            "sound_id": 94.26440329218106,
+            "pair_id": 98.58539094650205,
+            "read2_image_id": 46.35435038212815,
+            "read2_sound_id": 91.30658436213992,
+            "read2_pair_id": 96.16769547325103
+          }
+        },
+        "1": {
+          "bytes_per_event": 13,
+          "payload": 5,
+          "bytes_centers_f64": 736,
+          "correct": [
+            636,
+            648,
+            644,
+            577,
+            564
+          ],
+          "percent": {
+            "shape": 98.14814814814815,
+            "color": 100.0,
+            "size": 99.38271604938271,
+            "sound": 89.0432098765432,
+            "all_four": 87.03703703703704,
+            "image_id": 47.163065843621396,
+            "sound_id": 71.33487654320987,
+            "pair_id": 92.86265432098766,
+            "read2_image_id": 44.50874485596707,
+            "read2_sound_id": 69.6900720164609,
+            "read2_pair_id": 90.86934156378601
+          }
+        },
+        "0": {
+          "bytes_per_event": 9,
+          "payload": 1,
+          "bytes_centers_f64": 736,
+          "correct": [
+            633,
+            648,
+            648,
+            555,
+            544
+          ],
+          "percent": {
+            "shape": 97.68518518518519,
+            "color": 100.0,
+            "size": 100.0,
+            "sound": 85.64814814814815,
+            "all_four": 83.9506172839506,
+            "image_id": 9.683641975308642,
+            "sound_id": 14.403292181069958,
+            "pair_id": 15.801183127572017,
+            "read2_image_id": 8.847736625514404,
+            "read2_sound_id": 14.417438271604938,
+            "read2_pair_id": 15.028292181069958
+          }
+        }
+      }
+    },
+    {
+      "seed": 720305,
+      "calibration": 180,
+      "test": 648,
+      "results": {
+        "64": {
+          "bytes_per_event": 296,
+          "payload": 288,
+          "bytes_centers_f64": 736,
+          "correct": [
+            639,
+            648,
+            648,
+            531,
+            524
+          ],
+          "percent": {
+            "shape": 98.61111111111111,
+            "color": 100.0,
+            "size": 100.0,
+            "sound": 81.94444444444444,
+            "all_four": 80.8641975308642,
+            "image_id": 99.84567901234568,
+            "sound_id": 100.0,
+            "pair_id": 100.0,
+            "read2_image_id": 97.0679012345679,
+            "read2_sound_id": 100.0,
+            "read2_pair_id": 97.99382716049382
+          }
+        },
+        "32": {
+          "bytes_per_event": 152,
+          "payload": 144,
+          "bytes_centers_f64": 736,
+          "correct": [
+            639,
+            648,
+            648,
+            531,
+            524
+          ],
+          "percent": {
+            "shape": 98.61111111111111,
+            "color": 100.0,
+            "size": 100.0,
+            "sound": 81.94444444444444,
+            "all_four": 80.8641975308642,
+            "image_id": 99.84567901234568,
+            "sound_id": 100.0,
+            "pair_id": 100.0,
+            "read2_image_id": 97.0679012345679,
+            "read2_sound_id": 100.0,
+            "read2_pair_id": 97.99382716049382
+          }
+        },
+        "8": {
+          "bytes_per_event": 44,
+          "payload": 36,
+          "bytes_centers_f64": 736,
+          "correct": [
+            639,
+            648,
+            648,
+            531,
+            524
+          ],
+          "percent": {
+            "shape": 98.61111111111111,
+            "color": 100.0,
+            "size": 100.0,
+            "sound": 81.94444444444444,
+            "all_four": 80.8641975308642,
+            "image_id": 99.84567901234568,
+            "sound_id": 100.0,
+            "pair_id": 100.0,
+            "read2_image_id": 97.0679012345679,
+            "read2_sound_id": 100.0,
+            "read2_pair_id": 97.99382716049382
+          }
+        },
+        "4": {
+          "bytes_per_event": 26,
+          "payload": 18,
+          "bytes_centers_f64": 736,
+          "correct": [
+            639,
+            648,
+            648,
+            532,
+            525
+          ],
+          "percent": {
+            "shape": 98.61111111111111,
+            "color": 100.0,
+            "size": 100.0,
+            "sound": 82.09876543209876,
+            "all_four": 81.01851851851852,
+            "image_id": 98.99691358024691,
+            "sound_id": 100.0,
+            "pair_id": 100.0,
+            "read2_image_id": 93.85288065843622,
+            "read2_sound_id": 100.0,
+            "read2_pair_id": 97.99382716049382
+          }
+        },
+        "2": {
+          "bytes_per_event": 17,
+          "payload": 9,
+          "bytes_centers_f64": 736,
+          "correct": [
+            638,
+            648,
+            646,
+            549,
+            539
+          ],
+          "percent": {
+            "shape": 98.4567901234568,
+            "color": 100.0,
+            "size": 99.69135802469135,
+            "sound": 84.72222222222221,
+            "all_four": 83.17901234567901,
+            "image_id": 52.276234567901234,
+            "sound_id": 94.03292181069958,
+            "pair_id": 99.22839506172839,
+            "read2_image_id": 49.17181069958848,
+            "read2_sound_id": 91.57664609053498,
+            "read2_pair_id": 96.88786008230453
+          }
+        },
+        "1": {
+          "bytes_per_event": 13,
+          "payload": 5,
+          "bytes_centers_f64": 736,
+          "correct": [
+            640,
+            648,
+            646,
+            540,
+            531
+          ],
+          "percent": {
+            "shape": 98.76543209876543,
+            "color": 100.0,
+            "size": 99.69135802469135,
+            "sound": 83.33333333333334,
+            "all_four": 81.94444444444444,
+            "image_id": 49.083259847148724,
+            "sound_id": 72.32510288065843,
+            "pair_id": 93.14557613168725,
+            "read2_image_id": 47.00764256319812,
+            "read2_sound_id": 70.66358024691358,
+            "read2_pair_id": 91.48662551440329
+          }
+        },
+        "0": {
+          "bytes_per_event": 9,
+          "payload": 1,
+          "bytes_centers_f64": 736,
+          "correct": [
+            639,
+            648,
+            648,
+            531,
+            524
+          ],
+          "percent": {
+            "shape": 98.61111111111111,
+            "color": 100.0,
+            "size": 100.0,
+            "sound": 81.94444444444444,
+            "all_four": 80.8641975308642,
+            "image_id": 9.25925925925926,
+            "sound_id": 15.416666666666668,
+            "pair_id": 16.64951989026063,
+            "read2_image_id": 9.090909090909092,
+            "read2_sound_id": 15.123145030552438,
+            "read2_pair_id": 16.04221224591595
+          }
+        }
+      }
+    },
+    {
+      "seed": 720306,
+      "calibration": 180,
+      "test": 648,
+      "results": {
+        "64": {
+          "bytes_per_event": 296,
+          "payload": 288,
+          "bytes_centers_f64": 736,
+          "correct": [
+            633,
+            648,
+            648,
+            534,
+            524
+          ],
+          "percent": {
+            "shape": 97.68518518518519,
+            "color": 100.0,
+            "size": 100.0,
+            "sound": 82.4074074074074,
+            "all_four": 80.8641975308642,
+            "image_id": 99.22839506172839,
+            "sound_id": 100.0,
+            "pair_id": 99.22839506172839,
+            "read2_image_id": 95.5246913580247,
+            "read2_sound_id": 100.0,
+            "read2_pair_id": 97.53086419753086
+          }
+        },
+        "32": {
+          "bytes_per_event": 152,
+          "payload": 144,
+          "bytes_centers_f64": 736,
+          "correct": [
+            633,
+            648,
+            648,
+            534,
+            524
+          ],
+          "percent": {
+            "shape": 97.68518518518519,
+            "color": 100.0,
+            "size": 100.0,
+            "sound": 82.4074074074074,
+            "all_four": 80.8641975308642,
+            "image_id": 99.22839506172839,
+            "sound_id": 100.0,
+            "pair_id": 99.22839506172839,
+            "read2_image_id": 95.5246913580247,
+            "read2_sound_id": 100.0,
+            "read2_pair_id": 97.53086419753086
+          }
+        },
+        "8": {
+          "bytes_per_event": 44,
+          "payload": 36,
+          "bytes_centers_f64": 736,
+          "correct": [
+            633,
+            648,
+            648,
+            534,
+            524
+          ],
+          "percent": {
+            "shape": 97.68518518518519,
+            "color": 100.0,
+            "size": 100.0,
+            "sound": 82.4074074074074,
+            "all_four": 80.8641975308642,
+            "image_id": 99.22839506172839,
+            "sound_id": 100.0,
+            "pair_id": 99.22839506172839,
+            "read2_image_id": 95.5246913580247,
+            "read2_sound_id": 100.0,
+            "read2_pair_id": 97.53086419753086
+          }
+        },
+        "4": {
+          "bytes_per_event": 26,
+          "payload": 18,
+          "bytes_centers_f64": 736,
+          "correct": [
+            633,
+            648,
+            648,
+            536,
+            527
+          ],
+          "percent": {
+            "shape": 97.68518518518519,
+            "color": 100.0,
+            "size": 100.0,
+            "sound": 82.71604938271605,
+            "all_four": 81.32716049382715,
+            "image_id": 98.53395061728395,
+            "sound_id": 100.0,
+            "pair_id": 99.22839506172839,
+            "read2_image_id": 93.18415637860082,
+            "read2_sound_id": 99.84567901234568,
+            "read2_pair_id": 97.53086419753086
+          }
+        },
+        "2": {
+          "bytes_per_event": 17,
+          "payload": 9,
+          "bytes_centers_f64": 736,
+          "correct": [
+            632,
+            648,
+            643,
+            546,
+            530
+          ],
+          "percent": {
+            "shape": 97.53086419753086,
+            "color": 100.0,
+            "size": 99.22839506172839,
+            "sound": 84.25925925925925,
+            "all_four": 81.79012345679013,
+            "image_id": 51.21399176954733,
+            "sound_id": 93.87860082304526,
+            "pair_id": 98.4567901234568,
+            "read2_image_id": 47.772633744855966,
+            "read2_sound_id": 90.27777777777779,
+            "read2_pair_id": 95.39609053497942
+          }
+        },
+        "1": {
+          "bytes_per_event": 13,
+          "payload": 5,
+          "bytes_centers_f64": 736,
+          "correct": [
+            631,
+            648,
+            643,
+            525,
+            509
+          ],
+          "percent": {
+            "shape": 97.37654320987654,
+            "color": 100.0,
+            "size": 99.22839506172839,
+            "sound": 81.01851851851852,
+            "all_four": 78.5493827160494,
+            "image_id": 48.366769547325106,
+            "sound_id": 73.34104938271605,
+            "pair_id": 94.4187242798354,
+            "read2_image_id": 45.49125514403292,
+            "read2_sound_id": 71.86213991769547,
+            "read2_pair_id": 91.98559670781891
+          }
+        },
+        "0": {
+          "bytes_per_event": 9,
+          "payload": 1,
+          "bytes_centers_f64": 736,
+          "correct": [
+            633,
+            648,
+            648,
+            534,
+            524
+          ],
+          "percent": {
+            "shape": 97.68518518518519,
+            "color": 100.0,
+            "size": 100.0,
+            "sound": 82.4074074074074,
+            "all_four": 80.8641975308642,
+            "image_id": 9.65792181069959,
+            "sound_id": 14.60758377425044,
+            "pair_id": 16.167940427199685,
+            "read2_image_id": 9.025205761316872,
+            "read2_sound_id": 14.523564569860866,
+            "read2_pair_id": 15.211578973153047
+          }
+        }
+      }
+    },
+    {
+      "seed": 720307,
+      "calibration": 180,
+      "test": 648,
+      "results": {
+        "64": {
+          "bytes_per_event": 296,
+          "payload": 288,
+          "bytes_centers_f64": 736,
+          "correct": [
+            639,
+            648,
+            647,
+            549,
+            542
+          ],
+          "percent": {
+            "shape": 98.61111111111111,
+            "color": 100.0,
+            "size": 99.84567901234568,
+            "sound": 84.72222222222221,
+            "all_four": 83.64197530864197,
+            "image_id": 99.53703703703704,
+            "sound_id": 100.0,
+            "pair_id": 99.84567901234568,
+            "read2_image_id": 97.99382716049382,
+            "read2_sound_id": 100.0,
+            "read2_pair_id": 98.91975308641975
+          }
+        },
+        "32": {
+          "bytes_per_event": 152,
+          "payload": 144,
+          "bytes_centers_f64": 736,
+          "correct": [
+            639,
+            648,
+            647,
+            549,
+            542
+          ],
+          "percent": {
+            "shape": 98.61111111111111,
+            "color": 100.0,
+            "size": 99.84567901234568,
+            "sound": 84.72222222222221,
+            "all_four": 83.64197530864197,
+            "image_id": 99.53703703703704,
+            "sound_id": 100.0,
+            "pair_id": 99.84567901234568,
+            "read2_image_id": 97.99382716049382,
+            "read2_sound_id": 100.0,
+            "read2_pair_id": 98.91975308641975
+          }
+        },
+        "8": {
+          "bytes_per_event": 44,
+          "payload": 36,
+          "bytes_centers_f64": 736,
+          "correct": [
+            639,
+            648,
+            647,
+            549,
+            542
+          ],
+          "percent": {
+            "shape": 98.61111111111111,
+            "color": 100.0,
+            "size": 99.84567901234568,
+            "sound": 84.72222222222221,
+            "all_four": 83.64197530864197,
+            "image_id": 99.53703703703704,
+            "sound_id": 100.0,
+            "pair_id": 99.84567901234568,
+            "read2_image_id": 97.8395061728395,
+            "read2_sound_id": 100.0,
+            "read2_pair_id": 98.91975308641975
+          }
+        },
+        "4": {
+          "bytes_per_event": 26,
+          "payload": 18,
+          "bytes_centers_f64": 736,
+          "correct": [
+            638,
+            648,
+            647,
+            548,
+            540
+          ],
+          "percent": {
+            "shape": 98.4567901234568,
+            "color": 100.0,
+            "size": 99.84567901234568,
+            "sound": 84.5679012345679,
+            "all_four": 83.33333333333334,
+            "image_id": 98.97119341563784,
+            "sound_id": 100.0,
+            "pair_id": 99.84567901234568,
+            "read2_image_id": 95.60185185185185,
+            "read2_sound_id": 99.84567901234568,
+            "read2_pair_id": 98.91975308641975
+          }
+        },
+        "2": {
+          "bytes_per_event": 17,
+          "payload": 9,
+          "bytes_centers_f64": 736,
+          "correct": [
+            638,
+            648,
+            644,
+            562,
+            552
+          ],
+          "percent": {
+            "shape": 98.4567901234568,
+            "color": 100.0,
+            "size": 99.38271604938271,
+            "sound": 86.72839506172839,
+            "all_four": 85.18518518518519,
+            "image_id": 52.597736625514415,
+            "sound_id": 93.59567901234568,
+            "pair_id": 98.43106995884774,
+            "read2_image_id": 50.25322671156005,
+            "read2_sound_id": 91.08796296296296,
+            "read2_pair_id": 96.74639917695474
+          }
+        },
+        "1": {
+          "bytes_per_event": 13,
+          "payload": 5,
+          "bytes_centers_f64": 736,
+          "correct": [
+            639,
+            648,
+            644,
+            564,
+            556
+          ],
+          "percent": {
+            "shape": 98.61111111111111,
+            "color": 100.0,
+            "size": 99.38271604938271,
+            "sound": 87.03703703703704,
+            "all_four": 85.80246913580247,
+            "image_id": 48.122427983539104,
+            "sound_id": 72.51800411522635,
+            "pair_id": 93.49279835390945,
+            "read2_image_id": 46.5752431724654,
+            "read2_sound_id": 70.57613168724279,
+            "read2_pair_id": 91.99331275720166
+          }
+        },
+        "0": {
+          "bytes_per_event": 9,
+          "payload": 1,
+          "bytes_centers_f64": 736,
+          "correct": [
+            639,
+            648,
+            647,
+            549,
+            542
+          ],
+          "percent": {
+            "shape": 98.61111111111111,
+            "color": 100.0,
+            "size": 99.84567901234568,
+            "sound": 84.72222222222221,
+            "all_four": 83.64197530864197,
+            "image_id": 9.567901234567902,
+            "sound_id": 14.351851851851851,
+            "pair_id": 15.58641975308642,
+            "read2_image_id": 8.805415263748598,
+            "read2_sound_id": 14.19753086419753,
+            "read2_pair_id": 14.679783950617283
+          }
+        }
+      }
+    }
+  ],
+  "summary": {
+    "64": {
+      "bytes": 296,
+      "f64_centers": 736,
+      "correct": [
+        5096,
+        5184,
+        5181,
+        4278,
+        4211
+      ],
+      "percent": {
+        "shape": 98.30247,
+        "color": 100.0,
+        "size": 99.94213,
+        "sound": 82.52315,
+        "all_four": 81.23071,
+        "image_id": 99.4213,
+        "sound_id": 100.0,
+        "pair_id": 99.71065,
+        "read2_image_id": 96.54707,
+        "read2_sound_id": 99.98071,
+        "read2_pair_id": 98.2446
+      },
+      "range_across_seeds_pct": {
+        "shape": [
+          97.68519,
+          99.07407
+        ],
+        "color": [
+          100.0,
+          100.0
+        ],
+        "size": [
+          99.84568,
+          100.0
+        ],
+        "sound": [
+          78.85802,
+          85.64815
+        ],
+        "all_four": [
+          77.62346,
+          83.95062
+        ],
+        "image_id": [
+          99.2284,
+          99.84568
+        ],
+        "sound_id": [
+          100.0,
+          100.0
+        ],
+        "pair_id": [
+          99.2284,
+          100.0
+        ],
+        "read2_image_id": [
+          95.06173,
+          97.99383
+        ],
+        "read2_sound_id": [
+          99.84568,
+          100.0
+        ],
+        "read2_pair_id": [
+          97.22222,
+          98.91975
+        ]
+      }
+    },
+    "32": {
+      "bytes": 152,
+      "f64_centers": 736,
+      "correct": [
+        5096,
+        5184,
+        5181,
+        4278,
+        4211
+      ],
+      "percent": {
+        "shape": 98.30247,
+        "color": 100.0,
+        "size": 99.94213,
+        "sound": 82.52315,
+        "all_four": 81.23071,
+        "image_id": 99.4213,
+        "sound_id": 100.0,
+        "pair_id": 99.71065,
+        "read2_image_id": 96.54707,
+        "read2_sound_id": 99.98071,
+        "read2_pair_id": 98.2446
+      },
+      "range_across_seeds_pct": {
+        "shape": [
+          97.68519,
+          99.07407
+        ],
+        "color": [
+          100.0,
+          100.0
+        ],
+        "size": [
+          99.84568,
+          100.0
+        ],
+        "sound": [
+          78.85802,
+          85.64815
+        ],
+        "all_four": [
+          77.62346,
+          83.95062
+        ],
+        "image_id": [
+          99.2284,
+          99.84568
+        ],
+        "sound_id": [
+          100.0,
+          100.0
+        ],
+        "pair_id": [
+          99.2284,
+          100.0
+        ],
+        "read2_image_id": [
+          95.06173,
+          97.99383
+        ],
+        "read2_sound_id": [
+          99.84568,
+          100.0
+        ],
+        "read2_pair_id": [
+          97.22222,
+          98.91975
+        ]
+      }
+    },
+    "8": {
+      "bytes": 44,
+      "f64_centers": 736,
+      "correct": [
+        5096,
+        5184,
+        5181,
+        4280,
+        4213
+      ],
+      "percent": {
+        "shape": 98.30247,
+        "color": 100.0,
+        "size": 99.94213,
+        "sound": 82.56173,
+        "all_four": 81.26929,
+        "image_id": 99.44059,
+        "sound_id": 100.0,
+        "pair_id": 99.71065,
+        "read2_image_id": 96.52778,
+        "read2_sound_id": 100.0,
+        "read2_pair_id": 98.2446
+      },
+      "range_across_seeds_pct": {
+        "shape": [
+          97.68519,
+          99.07407
+        ],
+        "color": [
+          100.0,
+          100.0
+        ],
+        "size": [
+          99.84568,
+          100.0
+        ],
+        "sound": [
+          78.7037,
+          85.80247
+        ],
+        "all_four": [
+          77.46914,
+          84.10494
+        ],
+        "image_id": [
+          99.2284,
+          99.84568
+        ],
+        "sound_id": [
+          100.0,
+          100.0
+        ],
+        "pair_id": [
+          99.2284,
+          100.0
+        ],
+        "read2_image_id": [
+          95.06173,
+          97.83951
+        ],
+        "read2_sound_id": [
+          100.0,
+          100.0
+        ],
+        "read2_pair_id": [
+          97.22222,
+          98.91975
+        ]
+      }
+    },
+    "4": {
+      "bytes": 26,
+      "f64_centers": 736,
+      "correct": [
+        5094,
+        5184,
+        5181,
+        4290,
+        4223
+      ],
+      "percent": {
+        "shape": 98.26389,
+        "color": 100.0,
+        "size": 99.94213,
+        "sound": 82.75463,
+        "all_four": 81.46219,
+        "image_id": 98.6079,
+        "sound_id": 99.98071,
+        "pair_id": 99.71065,
+        "read2_image_id": 93.67284,
+        "read2_sound_id": 99.86497,
+        "read2_pair_id": 98.2446
+      },
+      "range_across_seeds_pct": {
+        "shape": [
+          97.68519,
+          98.91975
+        ],
+        "color": [
+          100.0,
+          100.0
+        ],
+        "size": [
+          99.84568,
+          100.0
+        ],
+        "sound": [
+          78.7037,
+          86.57407
+        ],
+        "all_four": [
+          77.62346,
+          84.87654
+        ],
+        "image_id": [
+          98.07099,
+          98.99691
+        ],
+        "sound_id": [
+          99.84568,
+          100.0
+        ],
+        "pair_id": [
+          99.2284,
+          100.0
+        ],
+        "read2_image_id": [
+          91.76955,
+          95.60185
+        ],
+        "read2_sound_id": [
+          99.53704,
+          100.0
+        ],
+        "read2_pair_id": [
+          97.22222,
+          98.91975
+        ]
+      }
+    },
+    "2": {
+      "bytes": 17,
+      "f64_centers": 736,
+      "correct": [
+        5088,
+        5184,
+        5151,
+        4433,
+        4344
+      ],
+      "percent": {
+        "shape": 98.14815,
+        "color": 100.0,
+        "size": 99.36343,
+        "sound": 85.51312,
+        "all_four": 83.7963,
+        "image_id": 52.44392,
+        "sound_id": 93.79308,
+        "pair_id": 98.61915,
+        "read2_image_id": 49.12589,
+        "read2_sound_id": 91.04456,
+        "read2_pair_id": 96.51331
+      },
+      "range_across_seeds_pct": {
+        "shape": [
+          97.53086,
+          98.61111
+        ],
+        "color": [
+          100.0,
+          100.0
+        ],
+        "size": [
+          99.2284,
+          99.69136
+        ],
+        "sound": [
+          81.6358,
+          88.73457
+        ],
+        "all_four": [
+          80.09259,
+          87.5
+        ],
+        "image_id": [
+          50.96965,
+          54.32099
+        ],
+        "sound_id": [
+          92.21193,
+          95.96193
+        ],
+        "pair_id": [
+          97.83951,
+          99.2284
+        ],
+        "read2_image_id": [
+          46.35435,
+          51.47891
+        ],
+        "read2_sound_id": [
+          89.7608,
+          93.26132
+        ],
+        "read2_pair_id": [
+          95.39609,
+          98.27675
+        ]
+      }
+    },
+    "1": {
+      "bytes": 13,
+      "f64_centers": 736,
+      "correct": [
+        5100,
+        5184,
+        5151,
+        4296,
+        4212
+      ],
+      "percent": {
+        "shape": 98.37963,
+        "color": 100.0,
+        "size": 99.36343,
+        "sound": 82.87037,
+        "all_four": 81.25,
+        "image_id": 48.70329,
+        "sound_id": 72.93917,
+        "pair_id": 94.04257,
+        "read2_image_id": 46.71031,
+        "read2_sound_id": 71.25259,
+        "read2_pair_id": 92.3534
+      },
+      "range_across_seeds_pct": {
+        "shape": [
+          97.37654,
+          98.91975
+        ],
+        "color": [
+          100.0,
+          100.0
+        ],
+        "size": [
+          99.2284,
+          99.69136
+        ],
+        "sound": [
+          76.85185,
+          89.04321
+        ],
+        "all_four": [
+          75.30864,
+          87.03704
+        ],
+        "image_id": [
+          47.16307,
+          51.18313
+        ],
+        "sound_id": [
+          71.33488,
+          74.53704
+        ],
+        "pair_id": [
+          92.86265,
+          95.26749
+        ],
+        "read2_image_id": [
+          44.50874,
+          49.04468
+        ],
+        "read2_sound_id": [
+          69.68879,
+          73.44393
+        ],
+        "read2_pair_id": [
+          90.86934,
+          94.27726
+        ]
+      }
+    },
+    "0": {
+      "bytes": 9,
+      "f64_centers": 736,
+      "correct": [
+        5096,
+        5184,
+        5181,
+        4278,
+        4211
+      ],
+      "percent": {
+        "shape": 98.30247,
+        "color": 100.0,
+        "size": 99.94213,
+        "sound": 82.52315,
+        "all_four": 81.23071,
+        "image_id": 9.56086,
+        "sound_id": 14.45691,
+        "pair_id": 15.78131,
+        "read2_image_id": 9.02576,
+        "read2_sound_id": 14.31655,
+        "read2_pair_id": 15.05688
+      },
+      "range_across_seeds_pct": {
+        "shape": [
+          97.68519,
+          99.07407
+        ],
+        "color": [
+          100.0,
+          100.0
+        ],
+        "size": [
+          99.84568,
+          100.0
+        ],
+        "sound": [
+          78.85802,
+          85.64815
+        ],
+        "all_four": [
+          77.62346,
+          83.95062
+        ],
+        "image_id": [
+          8.87346,
+          10.16975
+        ],
+        "sound_id": [
+          14.04321,
+          15.41667
+        ],
+        "pair_id": [
+          15.14918,
+          16.64952
+        ],
+        "read2_image_id": [
+          8.71539,
+          9.50243
+        ],
+        "read2_sound_id": [
+          13.81846,
+          15.12315
+        ],
+        "read2_pair_id": [
+          14.49074,
+          16.04221
+        ]
+      }
+    }
+  }
+}

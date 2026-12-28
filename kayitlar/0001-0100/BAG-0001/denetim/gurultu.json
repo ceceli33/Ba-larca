@@ -1,0 +1,1144 @@
+{
+  "counts": {
+    "learned": {
+      "to_visual": {
+        "old": {
+          "forced_hits": 3568,
+          "hits": 1487,
+          "wrong": 95,
+          "reject": 2514,
+          "false_links": 197,
+          "n": 4096
+        },
+        "renewed": {
+          "forced_hits": 2214,
+          "hits": 195,
+          "wrong": 153,
+          "reject": 3748,
+          "false_links": 197,
+          "n": 4096
+        }
+      },
+      "to_audio": {
+        "old": {
+          "forced_hits": 3924,
+          "hits": 2469,
+          "wrong": 58,
+          "reject": 1569,
+          "false_links": 201,
+          "n": 4096
+        },
+        "renewed": {
+          "forced_hits": 2945,
+          "hits": 598,
+          "wrong": 163,
+          "reject": 3335,
+          "false_links": 201,
+          "n": 4096
+        }
+      }
+    },
+    "fixed": {
+      "to_visual": {
+        "old": {
+          "forced_hits": 3974,
+          "hits": 2984,
+          "wrong": 52,
+          "reject": 1060,
+          "false_links": 235,
+          "n": 4096
+        },
+        "renewed": {
+          "forced_hits": 2752,
+          "hits": 349,
+          "wrong": 162,
+          "reject": 3585,
+          "false_links": 235,
+          "n": 4096
+        }
+      },
+      "to_audio": {
+        "old": {
+          "forced_hits": 3944,
+          "hits": 3000,
+          "wrong": 43,
+          "reject": 1053,
+          "false_links": 230,
+          "n": 4096
+        },
+        "renewed": {
+          "forced_hits": 2323,
+          "hits": 490,
+          "wrong": 126,
+          "reject": 3480,
+          "false_links": 230,
+          "n": 4096
+        }
+      }
+    },
+    "full": {
+      "to_visual": {
+        "old": {
+          "forced_hits": 4074,
+          "hits": 3770,
+          "wrong": 7,
+          "reject": 319,
+          "false_links": 190,
+          "n": 4096
+        },
+        "renewed": {
+          "forced_hits": 3073,
+          "hits": 466,
+          "wrong": 127,
+          "reject": 3503,
+          "false_links": 190,
+          "n": 4096
+        }
+      },
+      "to_audio": {
+        "old": {
+          "forced_hits": 4096,
+          "hits": 4096,
+          "wrong": 0,
+          "reject": 0,
+          "false_links": 180,
+          "n": 4096
+        },
+        "renewed": {
+          "forced_hits": 3760,
+          "hits": 1719,
+          "wrong": 44,
+          "reject": 2333,
+          "false_links": 180,
+          "n": 4096
+        }
+      }
+    }
+  },
+  "per_seed": {
+    "92001": {
+      "learned": {
+        "to_visual": {
+          "old": {
+            "hits": 159,
+            "wrong": 12,
+            "forced_hits": 448,
+            "reject": 341,
+            "n": 512,
+            "false_links": 23
+          },
+          "renewed": {
+            "hits": 15,
+            "wrong": 22,
+            "forced_hits": 291,
+            "reject": 475,
+            "n": 512,
+            "false_links": 23
+          },
+          "threshold": 0.9988223480364599,
+          "bytes_per_event": 128
+        },
+        "to_audio": {
+          "old": {
+            "hits": 284,
+            "wrong": 10,
+            "forced_hits": 474,
+            "reject": 218,
+            "n": 512,
+            "false_links": 32
+          },
+          "renewed": {
+            "hits": 70,
+            "wrong": 16,
+            "forced_hits": 342,
+            "reject": 426,
+            "n": 512,
+            "false_links": 32
+          },
+          "threshold": 0.9800532295439428,
+          "bytes_per_event": 128
+        }
+      },
+      "fixed": {
+        "to_visual": {
+          "old": {
+            "hits": 382,
+            "wrong": 7,
+            "forced_hits": 499,
+            "reject": 123,
+            "n": 512,
+            "false_links": 43
+          },
+          "renewed": {
+            "hits": 55,
+            "wrong": 19,
+            "forced_hits": 349,
+            "reject": 438,
+            "n": 512,
+            "false_links": 43
+          },
+          "threshold": 0.9879864907106929,
+          "bytes_per_event": 128
+        },
+        "to_audio": {
+          "old": {
+            "hits": 377,
+            "wrong": 5,
+            "forced_hits": 494,
+            "reject": 130,
+            "n": 512,
+            "false_links": 34
+          },
+          "renewed": {
+            "hits": 58,
+            "wrong": 18,
+            "forced_hits": 278,
+            "reject": 436,
+            "n": 512,
+            "false_links": 34
+          },
+          "threshold": 0.8754407658186227,
+          "bytes_per_event": 128
+        }
+      },
+      "full": {
+        "to_visual": {
+          "old": {
+            "hits": 482,
+            "wrong": 0,
+            "forced_hits": 511,
+            "reject": 30,
+            "n": 512,
+            "false_links": 43
+          },
+          "renewed": {
+            "hits": 73,
+            "wrong": 21,
+            "forced_hits": 384,
+            "reject": 418,
+            "n": 512,
+            "false_links": 43
+          },
+          "threshold": 0.9787030734491825,
+          "bytes_per_event": 1280
+        },
+        "to_audio": {
+          "old": {
+            "hits": 512,
+            "wrong": 0,
+            "forced_hits": 512,
+            "reject": 0,
+            "n": 512,
+            "false_links": 25
+          },
+          "renewed": {
+            "hits": 213,
+            "wrong": 10,
+            "forced_hits": 462,
+            "reject": 289,
+            "n": 512,
+            "false_links": 25
+          },
+          "threshold": 0.721047287863088,
+          "bytes_per_event": 1280
+        }
+      }
+    },
+    "92002": {
+      "learned": {
+        "to_visual": {
+          "old": {
+            "hits": 180,
+            "wrong": 17,
+            "forced_hits": 437,
+            "reject": 315,
+            "n": 512,
+            "false_links": 19
+          },
+          "renewed": {
+            "hits": 24,
+            "wrong": 24,
+            "forced_hits": 267,
+            "reject": 464,
+            "n": 512,
+            "false_links": 19
+          },
+          "threshold": 0.998356210197302,
+          "bytes_per_event": 128
+        },
+        "to_audio": {
+          "old": {
+            "hits": 296,
+            "wrong": 8,
+            "forced_hits": 494,
+            "reject": 208,
+            "n": 512,
+            "false_links": 20
+          },
+          "renewed": {
+            "hits": 70,
+            "wrong": 14,
+            "forced_hits": 394,
+            "reject": 428,
+            "n": 512,
+            "false_links": 20
+          },
+          "threshold": 0.9880085672031521,
+          "bytes_per_event": 128
+        }
+      },
+      "fixed": {
+        "to_visual": {
+          "old": {
+            "hits": 376,
+            "wrong": 7,
+            "forced_hits": 492,
+            "reject": 129,
+            "n": 512,
+            "false_links": 20
+          },
+          "renewed": {
+            "hits": 35,
+            "wrong": 16,
+            "forced_hits": 330,
+            "reject": 461,
+            "n": 512,
+            "false_links": 20
+          },
+          "threshold": 0.987590895477225,
+          "bytes_per_event": 128
+        },
+        "to_audio": {
+          "old": {
+            "hits": 378,
+            "wrong": 9,
+            "forced_hits": 495,
+            "reject": 125,
+            "n": 512,
+            "false_links": 25
+          },
+          "renewed": {
+            "hits": 69,
+            "wrong": 8,
+            "forced_hits": 312,
+            "reject": 435,
+            "n": 512,
+            "false_links": 25
+          },
+          "threshold": 0.8965591231471016,
+          "bytes_per_event": 128
+        }
+      },
+      "full": {
+        "to_visual": {
+          "old": {
+            "hits": 474,
+            "wrong": 1,
+            "forced_hits": 509,
+            "reject": 37,
+            "n": 512,
+            "false_links": 23
+          },
+          "renewed": {
+            "hits": 73,
+            "wrong": 21,
+            "forced_hits": 385,
+            "reject": 418,
+            "n": 512,
+            "false_links": 23
+          },
+          "threshold": 0.9799470519690623,
+          "bytes_per_event": 1280
+        },
+        "to_audio": {
+          "old": {
+            "hits": 512,
+            "wrong": 0,
+            "forced_hits": 512,
+            "reject": 0,
+            "n": 512,
+            "false_links": 21
+          },
+          "renewed": {
+            "hits": 225,
+            "wrong": 5,
+            "forced_hits": 473,
+            "reject": 282,
+            "n": 512,
+            "false_links": 21
+          },
+          "threshold": 0.7143572661670212,
+          "bytes_per_event": 1280
+        }
+      }
+    },
+    "92003": {
+      "learned": {
+        "to_visual": {
+          "old": {
+            "hits": 175,
+            "wrong": 17,
+            "forced_hits": 434,
+            "reject": 320,
+            "n": 512,
+            "false_links": 33
+          },
+          "renewed": {
+            "hits": 22,
+            "wrong": 27,
+            "forced_hits": 221,
+            "reject": 463,
+            "n": 512,
+            "false_links": 33
+          },
+          "threshold": 0.9985974293201645,
+          "bytes_per_event": 128
+        },
+        "to_audio": {
+          "old": {
+            "hits": 311,
+            "wrong": 9,
+            "forced_hits": 488,
+            "reject": 192,
+            "n": 512,
+            "false_links": 30
+          },
+          "renewed": {
+            "hits": 83,
+            "wrong": 28,
+            "forced_hits": 370,
+            "reject": 401,
+            "n": 512,
+            "false_links": 30
+          },
+          "threshold": 0.9831684933574453,
+          "bytes_per_event": 128
+        }
+      },
+      "fixed": {
+        "to_visual": {
+          "old": {
+            "hits": 382,
+            "wrong": 8,
+            "forced_hits": 493,
+            "reject": 122,
+            "n": 512,
+            "false_links": 42
+          },
+          "renewed": {
+            "hits": 49,
+            "wrong": 30,
+            "forced_hits": 346,
+            "reject": 433,
+            "n": 512,
+            "false_links": 42
+          },
+          "threshold": 0.989733717465087,
+          "bytes_per_event": 128
+        },
+        "to_audio": {
+          "old": {
+            "hits": 394,
+            "wrong": 6,
+            "forced_hits": 490,
+            "reject": 112,
+            "n": 512,
+            "false_links": 39
+          },
+          "renewed": {
+            "hits": 62,
+            "wrong": 25,
+            "forced_hits": 266,
+            "reject": 425,
+            "n": 512,
+            "false_links": 39
+          },
+          "threshold": 0.8644794139592871,
+          "bytes_per_event": 128
+        }
+      },
+      "full": {
+        "to_visual": {
+          "old": {
+            "hits": 477,
+            "wrong": 1,
+            "forced_hits": 509,
+            "reject": 34,
+            "n": 512,
+            "false_links": 27
+          },
+          "renewed": {
+            "hits": 60,
+            "wrong": 17,
+            "forced_hits": 390,
+            "reject": 435,
+            "n": 512,
+            "false_links": 27
+          },
+          "threshold": 0.9808947249663409,
+          "bytes_per_event": 1280
+        },
+        "to_audio": {
+          "old": {
+            "hits": 512,
+            "wrong": 0,
+            "forced_hits": 512,
+            "reject": 0,
+            "n": 512,
+            "false_links": 29
+          },
+          "renewed": {
+            "hits": 214,
+            "wrong": 4,
+            "forced_hits": 479,
+            "reject": 294,
+            "n": 512,
+            "false_links": 29
+          },
+          "threshold": 0.7151192225630629,
+          "bytes_per_event": 1280
+        }
+      }
+    },
+    "92004": {
+      "learned": {
+        "to_visual": {
+          "old": {
+            "hits": 181,
+            "wrong": 7,
+            "forced_hits": 448,
+            "reject": 324,
+            "n": 512,
+            "false_links": 20
+          },
+          "renewed": {
+            "hits": 20,
+            "wrong": 13,
+            "forced_hits": 290,
+            "reject": 479,
+            "n": 512,
+            "false_links": 20
+          },
+          "threshold": 0.9987995427918697,
+          "bytes_per_event": 128
+        },
+        "to_audio": {
+          "old": {
+            "hits": 317,
+            "wrong": 8,
+            "forced_hits": 495,
+            "reject": 187,
+            "n": 512,
+            "false_links": 26
+          },
+          "renewed": {
+            "hits": 66,
+            "wrong": 32,
+            "forced_hits": 349,
+            "reject": 414,
+            "n": 512,
+            "false_links": 26
+          },
+          "threshold": 0.982516764547528,
+          "bytes_per_event": 128
+        }
+      },
+      "fixed": {
+        "to_visual": {
+          "old": {
+            "hits": 359,
+            "wrong": 7,
+            "forced_hits": 498,
+            "reject": 146,
+            "n": 512,
+            "false_links": 29
+          },
+          "renewed": {
+            "hits": 32,
+            "wrong": 13,
+            "forced_hits": 353,
+            "reject": 467,
+            "n": 512,
+            "false_links": 29
+          },
+          "threshold": 0.9869040044173651,
+          "bytes_per_event": 128
+        },
+        "to_audio": {
+          "old": {
+            "hits": 384,
+            "wrong": 5,
+            "forced_hits": 490,
+            "reject": 123,
+            "n": 512,
+            "false_links": 22
+          },
+          "renewed": {
+            "hits": 54,
+            "wrong": 14,
+            "forced_hits": 272,
+            "reject": 444,
+            "n": 512,
+            "false_links": 22
+          },
+          "threshold": 0.8805598895707184,
+          "bytes_per_event": 128
+        }
+      },
+      "full": {
+        "to_visual": {
+          "old": {
+            "hits": 462,
+            "wrong": 0,
+            "forced_hits": 508,
+            "reject": 50,
+            "n": 512,
+            "false_links": 14
+          },
+          "renewed": {
+            "hits": 48,
+            "wrong": 10,
+            "forced_hits": 403,
+            "reject": 454,
+            "n": 512,
+            "false_links": 14
+          },
+          "threshold": 0.9823328209479589,
+          "bytes_per_event": 1280
+        },
+        "to_audio": {
+          "old": {
+            "hits": 512,
+            "wrong": 0,
+            "forced_hits": 512,
+            "reject": 0,
+            "n": 512,
+            "false_links": 21
+          },
+          "renewed": {
+            "hits": 217,
+            "wrong": 5,
+            "forced_hits": 465,
+            "reject": 290,
+            "n": 512,
+            "false_links": 21
+          },
+          "threshold": 0.7172562989767888,
+          "bytes_per_event": 1280
+        }
+      }
+    },
+    "92005": {
+      "learned": {
+        "to_visual": {
+          "old": {
+            "hits": 242,
+            "wrong": 13,
+            "forced_hits": 457,
+            "reject": 257,
+            "n": 512,
+            "false_links": 28
+          },
+          "renewed": {
+            "hits": 36,
+            "wrong": 24,
+            "forced_hits": 290,
+            "reject": 452,
+            "n": 512,
+            "false_links": 28
+          },
+          "threshold": 0.9983152656752691,
+          "bytes_per_event": 128
+        },
+        "to_audio": {
+          "old": {
+            "hits": 312,
+            "wrong": 8,
+            "forced_hits": 489,
+            "reject": 192,
+            "n": 512,
+            "false_links": 29
+          },
+          "renewed": {
+            "hits": 87,
+            "wrong": 19,
+            "forced_hits": 360,
+            "reject": 406,
+            "n": 512,
+            "false_links": 29
+          },
+          "threshold": 0.9720947517053729,
+          "bytes_per_event": 128
+        }
+      },
+      "fixed": {
+        "to_visual": {
+          "old": {
+            "hits": 401,
+            "wrong": 3,
+            "forced_hits": 502,
+            "reject": 108,
+            "n": 512,
+            "false_links": 27
+          },
+          "renewed": {
+            "hits": 46,
+            "wrong": 24,
+            "forced_hits": 344,
+            "reject": 442,
+            "n": 512,
+            "false_links": 27
+          },
+          "threshold": 0.9912880300213855,
+          "bytes_per_event": 128
+        },
+        "to_audio": {
+          "old": {
+            "hits": 368,
+            "wrong": 1,
+            "forced_hits": 497,
+            "reject": 143,
+            "n": 512,
+            "false_links": 29
+          },
+          "renewed": {
+            "hits": 55,
+            "wrong": 13,
+            "forced_hits": 290,
+            "reject": 444,
+            "n": 512,
+            "false_links": 29
+          },
+          "threshold": 0.8988298995289732,
+          "bytes_per_event": 128
+        }
+      },
+      "full": {
+        "to_visual": {
+          "old": {
+            "hits": 474,
+            "wrong": 2,
+            "forced_hits": 509,
+            "reject": 36,
+            "n": 512,
+            "false_links": 14
+          },
+          "renewed": {
+            "hits": 63,
+            "wrong": 15,
+            "forced_hits": 396,
+            "reject": 434,
+            "n": 512,
+            "false_links": 14
+          },
+          "threshold": 0.9811180430333459,
+          "bytes_per_event": 1280
+        },
+        "to_audio": {
+          "old": {
+            "hits": 512,
+            "wrong": 0,
+            "forced_hits": 512,
+            "reject": 0,
+            "n": 512,
+            "false_links": 17
+          },
+          "renewed": {
+            "hits": 184,
+            "wrong": 2,
+            "forced_hits": 472,
+            "reject": 326,
+            "n": 512,
+            "false_links": 17
+          },
+          "threshold": 0.7256743540323752,
+          "bytes_per_event": 1280
+        }
+      }
+    },
+    "92006": {
+      "learned": {
+        "to_visual": {
+          "old": {
+            "hits": 182,
+            "wrong": 9,
+            "forced_hits": 450,
+            "reject": 321,
+            "n": 512,
+            "false_links": 24
+          },
+          "renewed": {
+            "hits": 31,
+            "wrong": 16,
+            "forced_hits": 291,
+            "reject": 465,
+            "n": 512,
+            "false_links": 24
+          },
+          "threshold": 0.9986604649142267,
+          "bytes_per_event": 128
+        },
+        "to_audio": {
+          "old": {
+            "hits": 316,
+            "wrong": 5,
+            "forced_hits": 496,
+            "reject": 191,
+            "n": 512,
+            "false_links": 22
+          },
+          "renewed": {
+            "hits": 89,
+            "wrong": 16,
+            "forced_hits": 382,
+            "reject": 407,
+            "n": 512,
+            "false_links": 22
+          },
+          "threshold": 0.981302613931847,
+          "bytes_per_event": 128
+        }
+      },
+      "fixed": {
+        "to_visual": {
+          "old": {
+            "hits": 374,
+            "wrong": 6,
+            "forced_hits": 495,
+            "reject": 132,
+            "n": 512,
+            "false_links": 26
+          },
+          "renewed": {
+            "hits": 47,
+            "wrong": 27,
+            "forced_hits": 331,
+            "reject": 438,
+            "n": 512,
+            "false_links": 26
+          },
+          "threshold": 0.9888301214325844,
+          "bytes_per_event": 128
+        },
+        "to_audio": {
+          "old": {
+            "hits": 360,
+            "wrong": 7,
+            "forced_hits": 487,
+            "reject": 145,
+            "n": 512,
+            "false_links": 30
+          },
+          "renewed": {
+            "hits": 58,
+            "wrong": 20,
+            "forced_hits": 274,
+            "reject": 434,
+            "n": 512,
+            "false_links": 30
+          },
+          "threshold": 0.8827703940888366,
+          "bytes_per_event": 128
+        }
+      },
+      "full": {
+        "to_visual": {
+          "old": {
+            "hits": 445,
+            "wrong": 1,
+            "forced_hits": 508,
+            "reject": 66,
+            "n": 512,
+            "false_links": 20
+          },
+          "renewed": {
+            "hits": 47,
+            "wrong": 11,
+            "forced_hits": 371,
+            "reject": 454,
+            "n": 512,
+            "false_links": 20
+          },
+          "threshold": 0.9821225265852531,
+          "bytes_per_event": 1280
+        },
+        "to_audio": {
+          "old": {
+            "hits": 512,
+            "wrong": 0,
+            "forced_hits": 512,
+            "reject": 0,
+            "n": 512,
+            "false_links": 29
+          },
+          "renewed": {
+            "hits": 240,
+            "wrong": 8,
+            "forced_hits": 464,
+            "reject": 264,
+            "n": 512,
+            "false_links": 29
+          },
+          "threshold": 0.6959449397934642,
+          "bytes_per_event": 1280
+        }
+      }
+    },
+    "92007": {
+      "learned": {
+        "to_visual": {
+          "old": {
+            "hits": 199,
+            "wrong": 10,
+            "forced_hits": 448,
+            "reject": 303,
+            "n": 512,
+            "false_links": 25
+          },
+          "renewed": {
+            "hits": 21,
+            "wrong": 11,
+            "forced_hits": 290,
+            "reject": 480,
+            "n": 512,
+            "false_links": 25
+          },
+          "threshold": 0.9988431756958055,
+          "bytes_per_event": 128
+        },
+        "to_audio": {
+          "old": {
+            "hits": 315,
+            "wrong": 8,
+            "forced_hits": 488,
+            "reject": 189,
+            "n": 512,
+            "false_links": 22
+          },
+          "renewed": {
+            "hits": 59,
+            "wrong": 23,
+            "forced_hits": 361,
+            "reject": 430,
+            "n": 512,
+            "false_links": 22
+          },
+          "threshold": 0.9909816529564596,
+          "bytes_per_event": 128
+        }
+      },
+      "fixed": {
+        "to_visual": {
+          "old": {
+            "hits": 324,
+            "wrong": 9,
+            "forced_hits": 493,
+            "reject": 179,
+            "n": 512,
+            "false_links": 25
+          },
+          "renewed": {
+            "hits": 33,
+            "wrong": 14,
+            "forced_hits": 335,
+            "reject": 465,
+            "n": 512,
+            "false_links": 25
+          },
+          "threshold": 0.9888959338932564,
+          "bytes_per_event": 128
+        },
+        "to_audio": {
+          "old": {
+            "hits": 379,
+            "wrong": 2,
+            "forced_hits": 502,
+            "reject": 131,
+            "n": 512,
+            "false_links": 26
+          },
+          "renewed": {
+            "hits": 71,
+            "wrong": 11,
+            "forced_hits": 341,
+            "reject": 430,
+            "n": 512,
+            "false_links": 26
+          },
+          "threshold": 0.9023684583453491,
+          "bytes_per_event": 128
+        }
+      },
+      "full": {
+        "to_visual": {
+          "old": {
+            "hits": 477,
+            "wrong": 2,
+            "forced_hits": 508,
+            "reject": 33,
+            "n": 512,
+            "false_links": 34
+          },
+          "renewed": {
+            "hits": 67,
+            "wrong": 22,
+            "forced_hits": 371,
+            "reject": 423,
+            "n": 512,
+            "false_links": 34
+          },
+          "threshold": 0.9797509318532086,
+          "bytes_per_event": 1280
+        },
+        "to_audio": {
+          "old": {
+            "hits": 512,
+            "wrong": 0,
+            "forced_hits": 512,
+            "reject": 0,
+            "n": 512,
+            "false_links": 22
+          },
+          "renewed": {
+            "hits": 212,
+            "wrong": 4,
+            "forced_hits": 475,
+            "reject": 296,
+            "n": 512,
+            "false_links": 22
+          },
+          "threshold": 0.7224629961546509,
+          "bytes_per_event": 1280
+        }
+      }
+    },
+    "92008": {
+      "learned": {
+        "to_visual": {
+          "old": {
+            "hits": 169,
+            "wrong": 10,
+            "forced_hits": 446,
+            "reject": 333,
+            "n": 512,
+            "false_links": 25
+          },
+          "renewed": {
+            "hits": 26,
+            "wrong": 16,
+            "forced_hits": 274,
+            "reject": 470,
+            "n": 512,
+            "false_links": 25
+          },
+          "threshold": 0.9985274418812805,
+          "bytes_per_event": 128
+        },
+        "to_audio": {
+          "old": {
+            "hits": 318,
+            "wrong": 2,
+            "forced_hits": 500,
+            "reject": 192,
+            "n": 512,
+            "false_links": 20
+          },
+          "renewed": {
+            "hits": 74,
+            "wrong": 15,
+            "forced_hits": 387,
+            "reject": 423,
+            "n": 512,
+            "false_links": 20
+          },
+          "threshold": 0.9836575850166431,
+          "bytes_per_event": 128
+        }
+      },
+      "fixed": {
+        "to_visual": {
+          "old": {
+            "hits": 386,
+            "wrong": 5,
+            "forced_hits": 502,
+            "reject": 121,
+            "n": 512,
+            "false_links": 23
+          },
+          "renewed": {
+            "hits": 52,
+            "wrong": 19,
+            "forced_hits": 364,
+            "reject": 441,
+            "n": 512,
+            "false_links": 23
+          },
+          "threshold": 0.9877955513980876,
+          "bytes_per_event": 128
+        },
+        "to_audio": {
+          "old": {
+            "hits": 360,
+            "wrong": 8,
+            "forced_hits": 489,
+            "reject": 144,
+            "n": 512,
+            "false_links": 25
+          },
+          "renewed": {
+            "hits": 63,
+            "wrong": 17,
+            "forced_hits": 290,
+            "reject": 432,
+            "n": 512,
+            "false_links": 25
+          },
+          "threshold": 0.8924102335777022,
+          "bytes_per_event": 128
+        }
+      },
+      "full": {
+        "to_visual": {
+          "old": {
+            "hits": 479,
+            "wrong": 0,
+            "forced_hits": 512,
+            "reject": 33,
+            "n": 512,
+            "false_links": 15
+          },
+          "renewed": {
+            "hits": 35,
+            "wrong": 10,
+            "forced_hits": 373,
+            "reject": 467,
+            "n": 512,
+            "false_links": 15
+          },
+          "threshold": 0.9808597518431756,
+          "bytes_per_event": 1280
+        },
+        "to_audio": {
+          "old": {
+            "hits": 512,
+            "wrong": 0,
+            "forced_hits": 512,
+            "reject": 0,
+            "n": 512,
+            "false_links": 16
+          },
+          "renewed": {
+            "hits": 214,
+            "wrong": 6,
+            "forced_hits": 470,
+            "reject": 292,
+            "n": 512,
+            "false_links": 16
+          },
+          "threshold": 0.721463784155939,
+          "bytes_per_event": 1280
+        }
+      }
+    }
+  }
+}

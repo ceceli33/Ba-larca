@@ -1,0 +1,31 @@
+{
+  "bad_bytes_caught": 4096,
+  "none_rejected": 2,
+  "partial_rejected": 2,
+  "paired": 96,
+  "mismatched": 0,
+  "loop": {
+    "n": 172800,
+    "bytes": 4096,
+    "first_tick": 172674,
+    "last_tick": 172799,
+    "evicted": 172674
+  },
+  "gate": {
+    "standard": {
+      "first_hit": 125,
+      "miss": 0,
+      "repeats_written": 14,
+      "writes": 139
+    },
+    "hard": {
+      "first_hit": 125,
+      "miss": 0,
+      "repeats_written": 798,
+      "writes": 923
+    },
+    "presented": 1000,
+    "distinct": 125,
+    "rule": "mean square difference vs last write >= 0.015"
+  }
+}
