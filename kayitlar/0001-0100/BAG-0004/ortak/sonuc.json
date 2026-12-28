@@ -1,0 +1,4440 @@
+{
+  "model_bytes": 243227,
+  "model_sha256": "e3d7377d5fd5ed60fff04325d0a11a1bceb596ae936d3a871c74d043f03ab451",
+  "vocabulary": [
+    "sıfır",
+    "bir",
+    "iki",
+    "üç",
+    "dört",
+    "beş",
+    "altı",
+    "yedi",
+    "sekiz",
+    "dokuz"
+  ],
+  "seeds": [
+    4110,
+    4111,
+    41200,
+    41300
+  ],
+  "sizes": {
+    "4": {
+      "thresholds": {
+        "v": -1,
+        "a": -1,
+        "sum": 0,
+        "mix": 0,
+        "float_v": 0.272988048063,
+        "float_a": 0.11447449156499999,
+        "word": 0
+      },
+      "stored_concept": 73,
+      "per_word": {
+        "sıfır": 7,
+        "bir": 6,
+        "iki": 8,
+        "üç": 8,
+        "dört": 8,
+        "beş": 10,
+        "altı": 8,
+        "yedi": 9,
+        "sekiz": 8,
+        "dokuz": 8
+      },
+      "semantics_only_unique": 0,
+      "dev_new_accept": {
+        "v": 0,
+        "a": 0,
+        "sum": 2,
+        "mix": 1,
+        "float_v": 2,
+        "float_a": 2,
+        "word": 0,
+        "dual": 0,
+        "float_dual": 0
+      },
+      "normal": {
+        "total": {
+          "concept": {
+            "v_old": 237,
+            "v_new": 242,
+            "a_old": 223,
+            "a_new": 225,
+            "va_old": 274,
+            "va_new": 280
+          },
+          "arms": {
+            "v": {
+              "right": 0,
+              "wrong": 0,
+              "reject": 320,
+              "joint": 0,
+              "new_accept": 0
+            },
+            "a": {
+              "right": 0,
+              "wrong": 0,
+              "reject": 320,
+              "joint": 0,
+              "new_accept": 0
+            },
+            "sum": {
+              "right": 17,
+              "wrong": 1,
+              "reject": 302,
+              "joint": 16,
+              "new_accept": 5,
+              "false_pair": 6
+            },
+            "mix": {
+              "right": 12,
+              "wrong": 1,
+              "reject": 307,
+              "joint": 10,
+              "new_accept": 4,
+              "false_pair": 2
+            },
+            "float_v": {
+              "right": 137,
+              "wrong": 0,
+              "reject": 183,
+              "joint": 118,
+              "new_accept": 27
+            },
+            "float_a": {
+              "right": 312,
+              "wrong": 0,
+              "reject": 8,
+              "joint": 288,
+              "new_accept": 88
+            },
+            "word": {
+              "right": 0,
+              "wrong": 0,
+              "reject": 320,
+              "joint": 0,
+              "new_accept": 0,
+              "false_pair": 0
+            },
+            "dual": {
+              "right": 0,
+              "wrong": 0,
+              "reject": 320,
+              "joint": 0,
+              "new_accept": 0,
+              "false_pair": 0
+            },
+            "float_dual": {
+              "right": 133,
+              "wrong": 0,
+              "reject": 187,
+              "joint": 116,
+              "new_accept": 3,
+              "false_pair": 0
+            }
+          },
+          "transfer": {
+            "v_live": {
+              "right": 0,
+              "other_same": 0,
+              "other_class": 0,
+              "reject": 320
+            },
+            "v_wrong": {
+              "right": 0,
+              "other_same": 0,
+              "other_class": 0,
+              "reject": 320
+            },
+            "a_live": {
+              "right": 0,
+              "other_same": 0,
+              "other_class": 0,
+              "reject": 320
+            },
+            "a_wrong": {
+              "right": 0,
+              "other_same": 0,
+              "other_class": 0,
+              "reject": 320
+            }
+          }
+        },
+        "runs": [
+          {
+            "concept": {
+              "v_old": 56,
+              "v_new": 59,
+              "a_old": 57,
+              "a_new": 56,
+              "va_old": 65,
+              "va_new": 69
+            },
+            "arms": {
+              "v": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "a": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "sum": {
+                "right": 1,
+                "wrong": 0,
+                "reject": 79,
+                "joint": 1,
+                "new_accept": 3,
+                "false_pair": 1
+              },
+              "mix": {
+                "right": 1,
+                "wrong": 0,
+                "reject": 79,
+                "joint": 0,
+                "new_accept": 1,
+                "false_pair": 1
+              },
+              "float_v": {
+                "right": 28,
+                "wrong": 0,
+                "reject": 52,
+                "joint": 22,
+                "new_accept": 7
+              },
+              "float_a": {
+                "right": 79,
+                "wrong": 0,
+                "reject": 1,
+                "joint": 73,
+                "new_accept": 21
+              },
+              "word": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "dual": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "float_dual": {
+                "right": 27,
+                "wrong": 0,
+                "reject": 53,
+                "joint": 22,
+                "new_accept": 0,
+                "false_pair": 0
+              }
+            },
+            "transfer": {
+              "v_live": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "v_wrong": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "a_live": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "a_wrong": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              }
+            }
+          },
+          {
+            "concept": {
+              "v_old": 63,
+              "v_new": 63,
+              "a_old": 55,
+              "a_new": 57,
+              "va_old": 70,
+              "va_new": 70
+            },
+            "arms": {
+              "v": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "a": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "sum": {
+                "right": 7,
+                "wrong": 1,
+                "reject": 72,
+                "joint": 6,
+                "new_accept": 1,
+                "false_pair": 3
+              },
+              "mix": {
+                "right": 4,
+                "wrong": 0,
+                "reject": 76,
+                "joint": 4,
+                "new_accept": 2,
+                "false_pair": 0
+              },
+              "float_v": {
+                "right": 40,
+                "wrong": 0,
+                "reject": 40,
+                "joint": 34,
+                "new_accept": 5
+              },
+              "float_a": {
+                "right": 77,
+                "wrong": 0,
+                "reject": 3,
+                "joint": 71,
+                "new_accept": 21
+              },
+              "word": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "dual": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "float_dual": {
+                "right": 38,
+                "wrong": 0,
+                "reject": 42,
+                "joint": 33,
+                "new_accept": 1,
+                "false_pair": 0
+              }
+            },
+            "transfer": {
+              "v_live": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "v_wrong": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "a_live": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "a_wrong": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              }
+            }
+          },
+          {
+            "concept": {
+              "v_old": 58,
+              "v_new": 62,
+              "a_old": 55,
+              "a_new": 55,
+              "va_old": 69,
+              "va_new": 71
+            },
+            "arms": {
+              "v": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "a": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "sum": {
+                "right": 5,
+                "wrong": 0,
+                "reject": 75,
+                "joint": 5,
+                "new_accept": 1,
+                "false_pair": 0
+              },
+              "mix": {
+                "right": 4,
+                "wrong": 1,
+                "reject": 75,
+                "joint": 4,
+                "new_accept": 1,
+                "false_pair": 1
+              },
+              "float_v": {
+                "right": 33,
+                "wrong": 0,
+                "reject": 47,
+                "joint": 29,
+                "new_accept": 8
+              },
+              "float_a": {
+                "right": 78,
+                "wrong": 0,
+                "reject": 2,
+                "joint": 72,
+                "new_accept": 23
+              },
+              "word": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "dual": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "float_dual": {
+                "right": 32,
+                "wrong": 0,
+                "reject": 48,
+                "joint": 28,
+                "new_accept": 1,
+                "false_pair": 0
+              }
+            },
+            "transfer": {
+              "v_live": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "v_wrong": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "a_live": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "a_wrong": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              }
+            }
+          },
+          {
+            "concept": {
+              "v_old": 60,
+              "v_new": 58,
+              "a_old": 56,
+              "a_new": 57,
+              "va_old": 70,
+              "va_new": 70
+            },
+            "arms": {
+              "v": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "a": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "sum": {
+                "right": 4,
+                "wrong": 0,
+                "reject": 76,
+                "joint": 4,
+                "new_accept": 0,
+                "false_pair": 2
+              },
+              "mix": {
+                "right": 3,
+                "wrong": 0,
+                "reject": 77,
+                "joint": 2,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "float_v": {
+                "right": 36,
+                "wrong": 0,
+                "reject": 44,
+                "joint": 33,
+                "new_accept": 7
+              },
+              "float_a": {
+                "right": 78,
+                "wrong": 0,
+                "reject": 2,
+                "joint": 72,
+                "new_accept": 23
+              },
+              "word": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "dual": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "float_dual": {
+                "right": 36,
+                "wrong": 0,
+                "reject": 44,
+                "joint": 33,
+                "new_accept": 1,
+                "false_pair": 0
+              }
+            },
+            "transfer": {
+              "v_live": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "v_wrong": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "a_live": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "a_wrong": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              }
+            }
+          }
+        ]
+      },
+      "hard": {
+        "total": {
+          "concept": {
+            "v_old": 184,
+            "v_new": 186,
+            "a_old": 145,
+            "a_new": 138,
+            "va_old": 213,
+            "va_new": 214
+          },
+          "arms": {
+            "v": {
+              "right": 0,
+              "wrong": 0,
+              "reject": 320,
+              "joint": 0,
+              "new_accept": 0
+            },
+            "a": {
+              "right": 0,
+              "wrong": 0,
+              "reject": 320,
+              "joint": 0,
+              "new_accept": 0
+            },
+            "sum": {
+              "right": 0,
+              "wrong": 0,
+              "reject": 320,
+              "joint": 0,
+              "new_accept": 2,
+              "false_pair": 0
+            },
+            "mix": {
+              "right": 0,
+              "wrong": 2,
+              "reject": 318,
+              "joint": 0,
+              "new_accept": 6,
+              "false_pair": 3
+            },
+            "float_v": {
+              "right": 4,
+              "wrong": 0,
+              "reject": 316,
+              "joint": 2,
+              "new_accept": 0
+            },
+            "float_a": {
+              "right": 1,
+              "wrong": 0,
+              "reject": 319,
+              "joint": 1,
+              "new_accept": 0
+            },
+            "word": {
+              "right": 0,
+              "wrong": 0,
+              "reject": 320,
+              "joint": 0,
+              "new_accept": 0,
+              "false_pair": 0
+            },
+            "dual": {
+              "right": 0,
+              "wrong": 0,
+              "reject": 320,
+              "joint": 0,
+              "new_accept": 0,
+              "false_pair": 0
+            },
+            "float_dual": {
+              "right": 0,
+              "wrong": 0,
+              "reject": 320,
+              "joint": 0,
+              "new_accept": 0,
+              "false_pair": 0
+            }
+          },
+          "transfer": {
+            "v_live": {
+              "right": 0,
+              "other_same": 0,
+              "other_class": 0,
+              "reject": 320
+            },
+            "v_wrong": {
+              "right": 0,
+              "other_same": 0,
+              "other_class": 0,
+              "reject": 320
+            },
+            "a_live": {
+              "right": 0,
+              "other_same": 0,
+              "other_class": 0,
+              "reject": 320
+            },
+            "a_wrong": {
+              "right": 0,
+              "other_same": 0,
+              "other_class": 0,
+              "reject": 320
+            }
+          }
+        },
+        "runs": [
+          {
+            "concept": {
+              "v_old": 41,
+              "v_new": 46,
+              "a_old": 36,
+              "a_new": 33,
+              "va_old": 51,
+              "va_new": 51
+            },
+            "arms": {
+              "v": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "a": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "sum": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "mix": {
+                "right": 0,
+                "wrong": 1,
+                "reject": 79,
+                "joint": 0,
+                "new_accept": 1,
+                "false_pair": 0
+              },
+              "float_v": {
+                "right": 1,
+                "wrong": 0,
+                "reject": 79,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "float_a": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "word": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "dual": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "float_dual": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              }
+            },
+            "transfer": {
+              "v_live": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "v_wrong": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "a_live": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "a_wrong": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              }
+            }
+          },
+          {
+            "concept": {
+              "v_old": 47,
+              "v_new": 45,
+              "a_old": 36,
+              "a_new": 35,
+              "va_old": 53,
+              "va_new": 53
+            },
+            "arms": {
+              "v": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "a": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "sum": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 1,
+                "false_pair": 0
+              },
+              "mix": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 1,
+                "false_pair": 0
+              },
+              "float_v": {
+                "right": 1,
+                "wrong": 0,
+                "reject": 79,
+                "joint": 1,
+                "new_accept": 0
+              },
+              "float_a": {
+                "right": 1,
+                "wrong": 0,
+                "reject": 79,
+                "joint": 1,
+                "new_accept": 0
+              },
+              "word": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "dual": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "float_dual": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              }
+            },
+            "transfer": {
+              "v_live": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "v_wrong": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "a_live": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "a_wrong": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              }
+            }
+          },
+          {
+            "concept": {
+              "v_old": 48,
+              "v_new": 48,
+              "a_old": 37,
+              "a_new": 35,
+              "va_old": 54,
+              "va_new": 54
+            },
+            "arms": {
+              "v": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "a": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "sum": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 1,
+                "false_pair": 0
+              },
+              "mix": {
+                "right": 0,
+                "wrong": 1,
+                "reject": 79,
+                "joint": 0,
+                "new_accept": 2,
+                "false_pair": 2
+              },
+              "float_v": {
+                "right": 1,
+                "wrong": 0,
+                "reject": 79,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "float_a": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "word": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "dual": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "float_dual": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              }
+            },
+            "transfer": {
+              "v_live": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "v_wrong": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "a_live": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "a_wrong": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              }
+            }
+          },
+          {
+            "concept": {
+              "v_old": 48,
+              "v_new": 47,
+              "a_old": 36,
+              "a_new": 35,
+              "va_old": 55,
+              "va_new": 56
+            },
+            "arms": {
+              "v": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "a": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "sum": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "mix": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 2,
+                "false_pair": 1
+              },
+              "float_v": {
+                "right": 1,
+                "wrong": 0,
+                "reject": 79,
+                "joint": 1,
+                "new_accept": 0
+              },
+              "float_a": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "word": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "dual": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "float_dual": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              }
+            },
+            "transfer": {
+              "v_live": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "v_wrong": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "a_live": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "a_wrong": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              }
+            }
+          }
+        ]
+      }
+    },
+    "8": {
+      "thresholds": {
+        "v": 1,
+        "a": 0,
+        "sum": 6,
+        "mix": 7,
+        "float_v": 0.272988048063,
+        "float_a": 0.11447449156499999,
+        "word": 0
+      },
+      "stored_concept": 73,
+      "per_word": {
+        "sıfır": 7,
+        "bir": 6,
+        "iki": 8,
+        "üç": 8,
+        "dört": 8,
+        "beş": 10,
+        "altı": 8,
+        "yedi": 9,
+        "sekiz": 8,
+        "dokuz": 8
+      },
+      "semantics_only_unique": 0,
+      "dev_new_accept": {
+        "v": 1,
+        "a": 1,
+        "sum": 0,
+        "mix": 2,
+        "float_v": 2,
+        "float_a": 2,
+        "word": 0,
+        "dual": 0,
+        "float_dual": 0
+      },
+      "normal": {
+        "total": {
+          "concept": {
+            "v_old": 237,
+            "v_new": 242,
+            "a_old": 223,
+            "a_new": 225,
+            "va_old": 274,
+            "va_new": 280
+          },
+          "arms": {
+            "v": {
+              "right": 8,
+              "wrong": 1,
+              "reject": 311,
+              "joint": 6,
+              "new_accept": 3
+            },
+            "a": {
+              "right": 58,
+              "wrong": 4,
+              "reject": 258,
+              "joint": 51,
+              "new_accept": 5
+            },
+            "sum": {
+              "right": 136,
+              "wrong": 6,
+              "reject": 178,
+              "joint": 123,
+              "new_accept": 16,
+              "false_pair": 45
+            },
+            "mix": {
+              "right": 111,
+              "wrong": 12,
+              "reject": 197,
+              "joint": 95,
+              "new_accept": 25,
+              "false_pair": 49
+            },
+            "float_v": {
+              "right": 137,
+              "wrong": 0,
+              "reject": 183,
+              "joint": 118,
+              "new_accept": 27
+            },
+            "float_a": {
+              "right": 312,
+              "wrong": 0,
+              "reject": 8,
+              "joint": 288,
+              "new_accept": 88
+            },
+            "word": {
+              "right": 0,
+              "wrong": 0,
+              "reject": 320,
+              "joint": 0,
+              "new_accept": 0,
+              "false_pair": 0
+            },
+            "dual": {
+              "right": 3,
+              "wrong": 0,
+              "reject": 317,
+              "joint": 1,
+              "new_accept": 0,
+              "false_pair": 0
+            },
+            "float_dual": {
+              "right": 133,
+              "wrong": 0,
+              "reject": 187,
+              "joint": 116,
+              "new_accept": 3,
+              "false_pair": 0
+            }
+          },
+          "transfer": {
+            "v_live": {
+              "right": 6,
+              "other_same": 2,
+              "other_class": 0,
+              "reject": 312
+            },
+            "v_wrong": {
+              "right": 0,
+              "other_same": 9,
+              "other_class": 0,
+              "reject": 311
+            },
+            "a_live": {
+              "right": 25,
+              "other_same": 17,
+              "other_class": 5,
+              "reject": 273
+            },
+            "a_wrong": {
+              "right": 0,
+              "other_same": 34,
+              "other_class": 4,
+              "reject": 282
+            }
+          }
+        },
+        "runs": [
+          {
+            "concept": {
+              "v_old": 56,
+              "v_new": 59,
+              "a_old": 57,
+              "a_new": 56,
+              "va_old": 65,
+              "va_new": 69
+            },
+            "arms": {
+              "v": {
+                "right": 1,
+                "wrong": 0,
+                "reject": 79,
+                "joint": 1,
+                "new_accept": 0
+              },
+              "a": {
+                "right": 20,
+                "wrong": 1,
+                "reject": 59,
+                "joint": 18,
+                "new_accept": 3
+              },
+              "sum": {
+                "right": 38,
+                "wrong": 3,
+                "reject": 39,
+                "joint": 34,
+                "new_accept": 7,
+                "false_pair": 8
+              },
+              "mix": {
+                "right": 27,
+                "wrong": 4,
+                "reject": 49,
+                "joint": 22,
+                "new_accept": 5,
+                "false_pair": 9
+              },
+              "float_v": {
+                "right": 28,
+                "wrong": 0,
+                "reject": 52,
+                "joint": 22,
+                "new_accept": 7
+              },
+              "float_a": {
+                "right": 79,
+                "wrong": 0,
+                "reject": 1,
+                "joint": 73,
+                "new_accept": 21
+              },
+              "word": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "dual": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "float_dual": {
+                "right": 27,
+                "wrong": 0,
+                "reject": 53,
+                "joint": 22,
+                "new_accept": 0,
+                "false_pair": 0
+              }
+            },
+            "transfer": {
+              "v_live": {
+                "right": 0,
+                "other_same": 1,
+                "other_class": 0,
+                "reject": 79
+              },
+              "v_wrong": {
+                "right": 0,
+                "other_same": 1,
+                "other_class": 0,
+                "reject": 79
+              },
+              "a_live": {
+                "right": 7,
+                "other_same": 5,
+                "other_class": 3,
+                "reject": 65
+              },
+              "a_wrong": {
+                "right": 0,
+                "other_same": 9,
+                "other_class": 3,
+                "reject": 68
+              }
+            }
+          },
+          {
+            "concept": {
+              "v_old": 63,
+              "v_new": 63,
+              "a_old": 55,
+              "a_new": 57,
+              "va_old": 70,
+              "va_new": 70
+            },
+            "arms": {
+              "v": {
+                "right": 3,
+                "wrong": 0,
+                "reject": 77,
+                "joint": 2,
+                "new_accept": 0
+              },
+              "a": {
+                "right": 13,
+                "wrong": 1,
+                "reject": 66,
+                "joint": 11,
+                "new_accept": 0
+              },
+              "sum": {
+                "right": 35,
+                "wrong": 1,
+                "reject": 44,
+                "joint": 31,
+                "new_accept": 3,
+                "false_pair": 14
+              },
+              "mix": {
+                "right": 28,
+                "wrong": 3,
+                "reject": 49,
+                "joint": 23,
+                "new_accept": 6,
+                "false_pair": 13
+              },
+              "float_v": {
+                "right": 40,
+                "wrong": 0,
+                "reject": 40,
+                "joint": 34,
+                "new_accept": 5
+              },
+              "float_a": {
+                "right": 77,
+                "wrong": 0,
+                "reject": 3,
+                "joint": 71,
+                "new_accept": 21
+              },
+              "word": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "dual": {
+                "right": 1,
+                "wrong": 0,
+                "reject": 79,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "float_dual": {
+                "right": 38,
+                "wrong": 0,
+                "reject": 42,
+                "joint": 33,
+                "new_accept": 1,
+                "false_pair": 0
+              }
+            },
+            "transfer": {
+              "v_live": {
+                "right": 3,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 77
+              },
+              "v_wrong": {
+                "right": 0,
+                "other_same": 3,
+                "other_class": 0,
+                "reject": 77
+              },
+              "a_live": {
+                "right": 7,
+                "other_same": 3,
+                "other_class": 1,
+                "reject": 69
+              },
+              "a_wrong": {
+                "right": 0,
+                "other_same": 9,
+                "other_class": 0,
+                "reject": 71
+              }
+            }
+          },
+          {
+            "concept": {
+              "v_old": 58,
+              "v_new": 62,
+              "a_old": 55,
+              "a_new": 55,
+              "va_old": 69,
+              "va_new": 71
+            },
+            "arms": {
+              "v": {
+                "right": 1,
+                "wrong": 0,
+                "reject": 79,
+                "joint": 0,
+                "new_accept": 1
+              },
+              "a": {
+                "right": 12,
+                "wrong": 1,
+                "reject": 67,
+                "joint": 11,
+                "new_accept": 0
+              },
+              "sum": {
+                "right": 34,
+                "wrong": 0,
+                "reject": 46,
+                "joint": 31,
+                "new_accept": 3,
+                "false_pair": 9
+              },
+              "mix": {
+                "right": 29,
+                "wrong": 2,
+                "reject": 49,
+                "joint": 26,
+                "new_accept": 6,
+                "false_pair": 14
+              },
+              "float_v": {
+                "right": 33,
+                "wrong": 0,
+                "reject": 47,
+                "joint": 29,
+                "new_accept": 8
+              },
+              "float_a": {
+                "right": 78,
+                "wrong": 0,
+                "reject": 2,
+                "joint": 72,
+                "new_accept": 23
+              },
+              "word": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "dual": {
+                "right": 1,
+                "wrong": 0,
+                "reject": 79,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "float_dual": {
+                "right": 32,
+                "wrong": 0,
+                "reject": 48,
+                "joint": 28,
+                "new_accept": 1,
+                "false_pair": 0
+              }
+            },
+            "transfer": {
+              "v_live": {
+                "right": 1,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 79
+              },
+              "v_wrong": {
+                "right": 0,
+                "other_same": 1,
+                "other_class": 0,
+                "reject": 79
+              },
+              "a_live": {
+                "right": 7,
+                "other_same": 3,
+                "other_class": 0,
+                "reject": 70
+              },
+              "a_wrong": {
+                "right": 0,
+                "other_same": 7,
+                "other_class": 1,
+                "reject": 72
+              }
+            }
+          },
+          {
+            "concept": {
+              "v_old": 60,
+              "v_new": 58,
+              "a_old": 56,
+              "a_new": 57,
+              "va_old": 70,
+              "va_new": 70
+            },
+            "arms": {
+              "v": {
+                "right": 3,
+                "wrong": 1,
+                "reject": 76,
+                "joint": 3,
+                "new_accept": 2
+              },
+              "a": {
+                "right": 13,
+                "wrong": 1,
+                "reject": 66,
+                "joint": 11,
+                "new_accept": 2
+              },
+              "sum": {
+                "right": 29,
+                "wrong": 2,
+                "reject": 49,
+                "joint": 27,
+                "new_accept": 3,
+                "false_pair": 14
+              },
+              "mix": {
+                "right": 27,
+                "wrong": 3,
+                "reject": 50,
+                "joint": 24,
+                "new_accept": 8,
+                "false_pair": 13
+              },
+              "float_v": {
+                "right": 36,
+                "wrong": 0,
+                "reject": 44,
+                "joint": 33,
+                "new_accept": 7
+              },
+              "float_a": {
+                "right": 78,
+                "wrong": 0,
+                "reject": 2,
+                "joint": 72,
+                "new_accept": 23
+              },
+              "word": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "dual": {
+                "right": 1,
+                "wrong": 0,
+                "reject": 79,
+                "joint": 1,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "float_dual": {
+                "right": 36,
+                "wrong": 0,
+                "reject": 44,
+                "joint": 33,
+                "new_accept": 1,
+                "false_pair": 0
+              }
+            },
+            "transfer": {
+              "v_live": {
+                "right": 2,
+                "other_same": 1,
+                "other_class": 0,
+                "reject": 77
+              },
+              "v_wrong": {
+                "right": 0,
+                "other_same": 4,
+                "other_class": 0,
+                "reject": 76
+              },
+              "a_live": {
+                "right": 4,
+                "other_same": 6,
+                "other_class": 1,
+                "reject": 69
+              },
+              "a_wrong": {
+                "right": 0,
+                "other_same": 9,
+                "other_class": 0,
+                "reject": 71
+              }
+            }
+          }
+        ]
+      },
+      "hard": {
+        "total": {
+          "concept": {
+            "v_old": 184,
+            "v_new": 186,
+            "a_old": 145,
+            "a_new": 138,
+            "va_old": 213,
+            "va_new": 214
+          },
+          "arms": {
+            "v": {
+              "right": 0,
+              "wrong": 0,
+              "reject": 320,
+              "joint": 0,
+              "new_accept": 0
+            },
+            "a": {
+              "right": 0,
+              "wrong": 2,
+              "reject": 318,
+              "joint": 0,
+              "new_accept": 0
+            },
+            "sum": {
+              "right": 3,
+              "wrong": 0,
+              "reject": 317,
+              "joint": 1,
+              "new_accept": 0,
+              "false_pair": 1
+            },
+            "mix": {
+              "right": 0,
+              "wrong": 2,
+              "reject": 318,
+              "joint": 0,
+              "new_accept": 4,
+              "false_pair": 2
+            },
+            "float_v": {
+              "right": 4,
+              "wrong": 0,
+              "reject": 316,
+              "joint": 2,
+              "new_accept": 0
+            },
+            "float_a": {
+              "right": 1,
+              "wrong": 0,
+              "reject": 319,
+              "joint": 1,
+              "new_accept": 0
+            },
+            "word": {
+              "right": 0,
+              "wrong": 0,
+              "reject": 320,
+              "joint": 0,
+              "new_accept": 0,
+              "false_pair": 0
+            },
+            "dual": {
+              "right": 0,
+              "wrong": 0,
+              "reject": 320,
+              "joint": 0,
+              "new_accept": 0,
+              "false_pair": 0
+            },
+            "float_dual": {
+              "right": 0,
+              "wrong": 0,
+              "reject": 320,
+              "joint": 0,
+              "new_accept": 0,
+              "false_pair": 0
+            }
+          },
+          "transfer": {
+            "v_live": {
+              "right": 0,
+              "other_same": 0,
+              "other_class": 0,
+              "reject": 320
+            },
+            "v_wrong": {
+              "right": 0,
+              "other_same": 0,
+              "other_class": 0,
+              "reject": 320
+            },
+            "a_live": {
+              "right": 0,
+              "other_same": 0,
+              "other_class": 1,
+              "reject": 319
+            },
+            "a_wrong": {
+              "right": 0,
+              "other_same": 1,
+              "other_class": 0,
+              "reject": 319
+            }
+          }
+        },
+        "runs": [
+          {
+            "concept": {
+              "v_old": 41,
+              "v_new": 46,
+              "a_old": 36,
+              "a_new": 33,
+              "va_old": 51,
+              "va_new": 51
+            },
+            "arms": {
+              "v": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "a": {
+                "right": 0,
+                "wrong": 1,
+                "reject": 79,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "sum": {
+                "right": 1,
+                "wrong": 0,
+                "reject": 79,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "mix": {
+                "right": 0,
+                "wrong": 1,
+                "reject": 79,
+                "joint": 0,
+                "new_accept": 1,
+                "false_pair": 0
+              },
+              "float_v": {
+                "right": 1,
+                "wrong": 0,
+                "reject": 79,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "float_a": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "word": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "dual": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "float_dual": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              }
+            },
+            "transfer": {
+              "v_live": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "v_wrong": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "a_live": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 1,
+                "reject": 79
+              },
+              "a_wrong": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              }
+            }
+          },
+          {
+            "concept": {
+              "v_old": 47,
+              "v_new": 45,
+              "a_old": 36,
+              "a_new": 35,
+              "va_old": 53,
+              "va_new": 53
+            },
+            "arms": {
+              "v": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "a": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "sum": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "mix": {
+                "right": 0,
+                "wrong": 1,
+                "reject": 79,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "float_v": {
+                "right": 1,
+                "wrong": 0,
+                "reject": 79,
+                "joint": 1,
+                "new_accept": 0
+              },
+              "float_a": {
+                "right": 1,
+                "wrong": 0,
+                "reject": 79,
+                "joint": 1,
+                "new_accept": 0
+              },
+              "word": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "dual": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "float_dual": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              }
+            },
+            "transfer": {
+              "v_live": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "v_wrong": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "a_live": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "a_wrong": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              }
+            }
+          },
+          {
+            "concept": {
+              "v_old": 48,
+              "v_new": 48,
+              "a_old": 37,
+              "a_new": 35,
+              "va_old": 54,
+              "va_new": 54
+            },
+            "arms": {
+              "v": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "a": {
+                "right": 0,
+                "wrong": 1,
+                "reject": 79,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "sum": {
+                "right": 1,
+                "wrong": 0,
+                "reject": 79,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "mix": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 2,
+                "false_pair": 1
+              },
+              "float_v": {
+                "right": 1,
+                "wrong": 0,
+                "reject": 79,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "float_a": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "word": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "dual": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "float_dual": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              }
+            },
+            "transfer": {
+              "v_live": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "v_wrong": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "a_live": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "a_wrong": {
+                "right": 0,
+                "other_same": 1,
+                "other_class": 0,
+                "reject": 79
+              }
+            }
+          },
+          {
+            "concept": {
+              "v_old": 48,
+              "v_new": 47,
+              "a_old": 36,
+              "a_new": 35,
+              "va_old": 55,
+              "va_new": 56
+            },
+            "arms": {
+              "v": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "a": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "sum": {
+                "right": 1,
+                "wrong": 0,
+                "reject": 79,
+                "joint": 1,
+                "new_accept": 0,
+                "false_pair": 1
+              },
+              "mix": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 1,
+                "false_pair": 1
+              },
+              "float_v": {
+                "right": 1,
+                "wrong": 0,
+                "reject": 79,
+                "joint": 1,
+                "new_accept": 0
+              },
+              "float_a": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "word": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "dual": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "float_dual": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              }
+            },
+            "transfer": {
+              "v_live": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "v_wrong": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "a_live": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "a_wrong": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              }
+            }
+          }
+        ]
+      }
+    },
+    "16": {
+      "thresholds": {
+        "v": 7,
+        "a": 4,
+        "sum": 19,
+        "mix": 21,
+        "float_v": 0.272988048063,
+        "float_a": 0.11447449156499999,
+        "word": 0
+      },
+      "stored_concept": 73,
+      "per_word": {
+        "sıfır": 7,
+        "bir": 6,
+        "iki": 8,
+        "üç": 8,
+        "dört": 8,
+        "beş": 10,
+        "altı": 8,
+        "yedi": 9,
+        "sekiz": 8,
+        "dokuz": 8
+      },
+      "semantics_only_unique": 0,
+      "dev_new_accept": {
+        "v": 2,
+        "a": 2,
+        "sum": 1,
+        "mix": 2,
+        "float_v": 2,
+        "float_a": 2,
+        "word": 0,
+        "dual": 0,
+        "float_dual": 0
+      },
+      "normal": {
+        "total": {
+          "concept": {
+            "v_old": 237,
+            "v_new": 242,
+            "a_old": 223,
+            "a_new": 225,
+            "va_old": 274,
+            "va_new": 280
+          },
+          "arms": {
+            "v": {
+              "right": 19,
+              "wrong": 1,
+              "reject": 300,
+              "joint": 15,
+              "new_accept": 3
+            },
+            "a": {
+              "right": 207,
+              "wrong": 7,
+              "reject": 106,
+              "joint": 192,
+              "new_accept": 26
+            },
+            "sum": {
+              "right": 234,
+              "wrong": 1,
+              "reject": 85,
+              "joint": 217,
+              "new_accept": 16,
+              "false_pair": 71
+            },
+            "mix": {
+              "right": 185,
+              "wrong": 3,
+              "reject": 132,
+              "joint": 166,
+              "new_accept": 21,
+              "false_pair": 65
+            },
+            "float_v": {
+              "right": 137,
+              "wrong": 0,
+              "reject": 183,
+              "joint": 118,
+              "new_accept": 27
+            },
+            "float_a": {
+              "right": 312,
+              "wrong": 0,
+              "reject": 8,
+              "joint": 288,
+              "new_accept": 88
+            },
+            "word": {
+              "right": 0,
+              "wrong": 0,
+              "reject": 320,
+              "joint": 0,
+              "new_accept": 0,
+              "false_pair": 0
+            },
+            "dual": {
+              "right": 11,
+              "wrong": 0,
+              "reject": 309,
+              "joint": 8,
+              "new_accept": 0,
+              "false_pair": 0
+            },
+            "float_dual": {
+              "right": 133,
+              "wrong": 0,
+              "reject": 187,
+              "joint": 116,
+              "new_accept": 3,
+              "false_pair": 0
+            }
+          },
+          "transfer": {
+            "v_live": {
+              "right": 17,
+              "other_same": 2,
+              "other_class": 0,
+              "reject": 301
+            },
+            "v_wrong": {
+              "right": 0,
+              "other_same": 19,
+              "other_class": 0,
+              "reject": 301
+            },
+            "a_live": {
+              "right": 133,
+              "other_same": 45,
+              "other_class": 17,
+              "reject": 125
+            },
+            "a_wrong": {
+              "right": 6,
+              "other_same": 172,
+              "other_class": 17,
+              "reject": 125
+            }
+          }
+        },
+        "runs": [
+          {
+            "concept": {
+              "v_old": 56,
+              "v_new": 59,
+              "a_old": 57,
+              "a_new": 56,
+              "va_old": 65,
+              "va_new": 69
+            },
+            "arms": {
+              "v": {
+                "right": 5,
+                "wrong": 0,
+                "reject": 75,
+                "joint": 4,
+                "new_accept": 1
+              },
+              "a": {
+                "right": 52,
+                "wrong": 2,
+                "reject": 26,
+                "joint": 48,
+                "new_accept": 5
+              },
+              "sum": {
+                "right": 58,
+                "wrong": 0,
+                "reject": 22,
+                "joint": 54,
+                "new_accept": 4,
+                "false_pair": 16
+              },
+              "mix": {
+                "right": 40,
+                "wrong": 1,
+                "reject": 39,
+                "joint": 35,
+                "new_accept": 6,
+                "false_pair": 15
+              },
+              "float_v": {
+                "right": 28,
+                "wrong": 0,
+                "reject": 52,
+                "joint": 22,
+                "new_accept": 7
+              },
+              "float_a": {
+                "right": 79,
+                "wrong": 0,
+                "reject": 1,
+                "joint": 73,
+                "new_accept": 21
+              },
+              "word": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "dual": {
+                "right": 2,
+                "wrong": 0,
+                "reject": 78,
+                "joint": 1,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "float_dual": {
+                "right": 27,
+                "wrong": 0,
+                "reject": 53,
+                "joint": 22,
+                "new_accept": 0,
+                "false_pair": 0
+              }
+            },
+            "transfer": {
+              "v_live": {
+                "right": 4,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 76
+              },
+              "v_wrong": {
+                "right": 0,
+                "other_same": 5,
+                "other_class": 0,
+                "reject": 75
+              },
+              "a_live": {
+                "right": 29,
+                "other_same": 14,
+                "other_class": 5,
+                "reject": 32
+              },
+              "a_wrong": {
+                "right": 1,
+                "other_same": 44,
+                "other_class": 4,
+                "reject": 31
+              }
+            }
+          },
+          {
+            "concept": {
+              "v_old": 63,
+              "v_new": 63,
+              "a_old": 55,
+              "a_new": 57,
+              "va_old": 70,
+              "va_new": 70
+            },
+            "arms": {
+              "v": {
+                "right": 5,
+                "wrong": 0,
+                "reject": 75,
+                "joint": 3,
+                "new_accept": 1
+              },
+              "a": {
+                "right": 51,
+                "wrong": 2,
+                "reject": 27,
+                "joint": 48,
+                "new_accept": 6
+              },
+              "sum": {
+                "right": 58,
+                "wrong": 0,
+                "reject": 22,
+                "joint": 54,
+                "new_accept": 2,
+                "false_pair": 19
+              },
+              "mix": {
+                "right": 49,
+                "wrong": 0,
+                "reject": 31,
+                "joint": 43,
+                "new_accept": 4,
+                "false_pair": 15
+              },
+              "float_v": {
+                "right": 40,
+                "wrong": 0,
+                "reject": 40,
+                "joint": 34,
+                "new_accept": 5
+              },
+              "float_a": {
+                "right": 77,
+                "wrong": 0,
+                "reject": 3,
+                "joint": 71,
+                "new_accept": 21
+              },
+              "word": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "dual": {
+                "right": 3,
+                "wrong": 0,
+                "reject": 77,
+                "joint": 2,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "float_dual": {
+                "right": 38,
+                "wrong": 0,
+                "reject": 42,
+                "joint": 33,
+                "new_accept": 1,
+                "false_pair": 0
+              }
+            },
+            "transfer": {
+              "v_live": {
+                "right": 5,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 75
+              },
+              "v_wrong": {
+                "right": 0,
+                "other_same": 5,
+                "other_class": 0,
+                "reject": 75
+              },
+              "a_live": {
+                "right": 37,
+                "other_same": 10,
+                "other_class": 3,
+                "reject": 30
+              },
+              "a_wrong": {
+                "right": 3,
+                "other_same": 43,
+                "other_class": 4,
+                "reject": 30
+              }
+            }
+          },
+          {
+            "concept": {
+              "v_old": 58,
+              "v_new": 62,
+              "a_old": 55,
+              "a_new": 55,
+              "va_old": 69,
+              "va_new": 71
+            },
+            "arms": {
+              "v": {
+                "right": 5,
+                "wrong": 1,
+                "reject": 74,
+                "joint": 4,
+                "new_accept": 0
+              },
+              "a": {
+                "right": 52,
+                "wrong": 2,
+                "reject": 26,
+                "joint": 48,
+                "new_accept": 8
+              },
+              "sum": {
+                "right": 58,
+                "wrong": 1,
+                "reject": 21,
+                "joint": 53,
+                "new_accept": 6,
+                "false_pair": 19
+              },
+              "mix": {
+                "right": 44,
+                "wrong": 1,
+                "reject": 35,
+                "joint": 40,
+                "new_accept": 3,
+                "false_pair": 19
+              },
+              "float_v": {
+                "right": 33,
+                "wrong": 0,
+                "reject": 47,
+                "joint": 29,
+                "new_accept": 8
+              },
+              "float_a": {
+                "right": 78,
+                "wrong": 0,
+                "reject": 2,
+                "joint": 72,
+                "new_accept": 23
+              },
+              "word": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "dual": {
+                "right": 3,
+                "wrong": 0,
+                "reject": 77,
+                "joint": 2,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "float_dual": {
+                "right": 32,
+                "wrong": 0,
+                "reject": 48,
+                "joint": 28,
+                "new_accept": 1,
+                "false_pair": 0
+              }
+            },
+            "transfer": {
+              "v_live": {
+                "right": 4,
+                "other_same": 2,
+                "other_class": 0,
+                "reject": 74
+              },
+              "v_wrong": {
+                "right": 0,
+                "other_same": 6,
+                "other_class": 0,
+                "reject": 74
+              },
+              "a_live": {
+                "right": 35,
+                "other_same": 10,
+                "other_class": 3,
+                "reject": 32
+              },
+              "a_wrong": {
+                "right": 0,
+                "other_same": 45,
+                "other_class": 4,
+                "reject": 31
+              }
+            }
+          },
+          {
+            "concept": {
+              "v_old": 60,
+              "v_new": 58,
+              "a_old": 56,
+              "a_new": 57,
+              "va_old": 70,
+              "va_new": 70
+            },
+            "arms": {
+              "v": {
+                "right": 4,
+                "wrong": 0,
+                "reject": 76,
+                "joint": 4,
+                "new_accept": 1
+              },
+              "a": {
+                "right": 52,
+                "wrong": 1,
+                "reject": 27,
+                "joint": 48,
+                "new_accept": 7
+              },
+              "sum": {
+                "right": 60,
+                "wrong": 0,
+                "reject": 20,
+                "joint": 56,
+                "new_accept": 4,
+                "false_pair": 17
+              },
+              "mix": {
+                "right": 52,
+                "wrong": 1,
+                "reject": 27,
+                "joint": 48,
+                "new_accept": 8,
+                "false_pair": 16
+              },
+              "float_v": {
+                "right": 36,
+                "wrong": 0,
+                "reject": 44,
+                "joint": 33,
+                "new_accept": 7
+              },
+              "float_a": {
+                "right": 78,
+                "wrong": 0,
+                "reject": 2,
+                "joint": 72,
+                "new_accept": 23
+              },
+              "word": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "dual": {
+                "right": 3,
+                "wrong": 0,
+                "reject": 77,
+                "joint": 3,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "float_dual": {
+                "right": 36,
+                "wrong": 0,
+                "reject": 44,
+                "joint": 33,
+                "new_accept": 1,
+                "false_pair": 0
+              }
+            },
+            "transfer": {
+              "v_live": {
+                "right": 4,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 76
+              },
+              "v_wrong": {
+                "right": 0,
+                "other_same": 3,
+                "other_class": 0,
+                "reject": 77
+              },
+              "a_live": {
+                "right": 32,
+                "other_same": 11,
+                "other_class": 6,
+                "reject": 31
+              },
+              "a_wrong": {
+                "right": 2,
+                "other_same": 40,
+                "other_class": 5,
+                "reject": 33
+              }
+            }
+          }
+        ]
+      },
+      "hard": {
+        "total": {
+          "concept": {
+            "v_old": 184,
+            "v_new": 186,
+            "a_old": 145,
+            "a_new": 138,
+            "va_old": 213,
+            "va_new": 214
+          },
+          "arms": {
+            "v": {
+              "right": 1,
+              "wrong": 0,
+              "reject": 319,
+              "joint": 1,
+              "new_accept": 2
+            },
+            "a": {
+              "right": 0,
+              "wrong": 0,
+              "reject": 320,
+              "joint": 0,
+              "new_accept": 0
+            },
+            "sum": {
+              "right": 1,
+              "wrong": 0,
+              "reject": 319,
+              "joint": 0,
+              "new_accept": 0,
+              "false_pair": 0
+            },
+            "mix": {
+              "right": 0,
+              "wrong": 0,
+              "reject": 320,
+              "joint": 0,
+              "new_accept": 0,
+              "false_pair": 0
+            },
+            "float_v": {
+              "right": 4,
+              "wrong": 0,
+              "reject": 316,
+              "joint": 2,
+              "new_accept": 0
+            },
+            "float_a": {
+              "right": 1,
+              "wrong": 0,
+              "reject": 319,
+              "joint": 1,
+              "new_accept": 0
+            },
+            "word": {
+              "right": 0,
+              "wrong": 0,
+              "reject": 320,
+              "joint": 0,
+              "new_accept": 0,
+              "false_pair": 0
+            },
+            "dual": {
+              "right": 0,
+              "wrong": 0,
+              "reject": 320,
+              "joint": 0,
+              "new_accept": 0,
+              "false_pair": 0
+            },
+            "float_dual": {
+              "right": 0,
+              "wrong": 0,
+              "reject": 320,
+              "joint": 0,
+              "new_accept": 0,
+              "false_pair": 0
+            }
+          },
+          "transfer": {
+            "v_live": {
+              "right": 0,
+              "other_same": 0,
+              "other_class": 1,
+              "reject": 319
+            },
+            "v_wrong": {
+              "right": 0,
+              "other_same": 1,
+              "other_class": 0,
+              "reject": 319
+            },
+            "a_live": {
+              "right": 0,
+              "other_same": 0,
+              "other_class": 0,
+              "reject": 320
+            },
+            "a_wrong": {
+              "right": 0,
+              "other_same": 0,
+              "other_class": 0,
+              "reject": 320
+            }
+          }
+        },
+        "runs": [
+          {
+            "concept": {
+              "v_old": 41,
+              "v_new": 46,
+              "a_old": 36,
+              "a_new": 33,
+              "va_old": 51,
+              "va_new": 51
+            },
+            "arms": {
+              "v": {
+                "right": 1,
+                "wrong": 0,
+                "reject": 79,
+                "joint": 1,
+                "new_accept": 0
+              },
+              "a": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "sum": {
+                "right": 1,
+                "wrong": 0,
+                "reject": 79,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "mix": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "float_v": {
+                "right": 1,
+                "wrong": 0,
+                "reject": 79,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "float_a": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "word": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "dual": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "float_dual": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              }
+            },
+            "transfer": {
+              "v_live": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 1,
+                "reject": 79
+              },
+              "v_wrong": {
+                "right": 0,
+                "other_same": 1,
+                "other_class": 0,
+                "reject": 79
+              },
+              "a_live": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "a_wrong": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              }
+            }
+          },
+          {
+            "concept": {
+              "v_old": 47,
+              "v_new": 45,
+              "a_old": 36,
+              "a_new": 35,
+              "va_old": 53,
+              "va_new": 53
+            },
+            "arms": {
+              "v": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 1
+              },
+              "a": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "sum": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "mix": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "float_v": {
+                "right": 1,
+                "wrong": 0,
+                "reject": 79,
+                "joint": 1,
+                "new_accept": 0
+              },
+              "float_a": {
+                "right": 1,
+                "wrong": 0,
+                "reject": 79,
+                "joint": 1,
+                "new_accept": 0
+              },
+              "word": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "dual": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "float_dual": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              }
+            },
+            "transfer": {
+              "v_live": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "v_wrong": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "a_live": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "a_wrong": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              }
+            }
+          },
+          {
+            "concept": {
+              "v_old": 48,
+              "v_new": 48,
+              "a_old": 37,
+              "a_new": 35,
+              "va_old": 54,
+              "va_new": 54
+            },
+            "arms": {
+              "v": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 1
+              },
+              "a": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "sum": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "mix": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "float_v": {
+                "right": 1,
+                "wrong": 0,
+                "reject": 79,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "float_a": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "word": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "dual": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "float_dual": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              }
+            },
+            "transfer": {
+              "v_live": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "v_wrong": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "a_live": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "a_wrong": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              }
+            }
+          },
+          {
+            "concept": {
+              "v_old": 48,
+              "v_new": 47,
+              "a_old": 36,
+              "a_new": 35,
+              "va_old": 55,
+              "va_new": 56
+            },
+            "arms": {
+              "v": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "a": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "sum": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "mix": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "float_v": {
+                "right": 1,
+                "wrong": 0,
+                "reject": 79,
+                "joint": 1,
+                "new_accept": 0
+              },
+              "float_a": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "word": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "dual": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "float_dual": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              }
+            },
+            "transfer": {
+              "v_live": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "v_wrong": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "a_live": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "a_wrong": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              }
+            }
+          }
+        ]
+      }
+    },
+    "32": {
+      "thresholds": {
+        "v": 22,
+        "a": 14,
+        "sum": 44,
+        "mix": 47,
+        "float_v": 0.272988048063,
+        "float_a": 0.11447449156499999,
+        "word": 0
+      },
+      "stored_concept": 73,
+      "per_word": {
+        "sıfır": 7,
+        "bir": 6,
+        "iki": 8,
+        "üç": 8,
+        "dört": 8,
+        "beş": 10,
+        "altı": 8,
+        "yedi": 9,
+        "sekiz": 8,
+        "dokuz": 8
+      },
+      "semantics_only_unique": 0,
+      "dev_new_accept": {
+        "v": 2,
+        "a": 2,
+        "sum": 1,
+        "mix": 2,
+        "float_v": 2,
+        "float_a": 2,
+        "word": 0,
+        "dual": 0,
+        "float_dual": 0
+      },
+      "normal": {
+        "total": {
+          "concept": {
+            "v_old": 237,
+            "v_new": 242,
+            "a_old": 223,
+            "a_new": 225,
+            "va_old": 274,
+            "va_new": 280
+          },
+          "arms": {
+            "v": {
+              "right": 58,
+              "wrong": 0,
+              "reject": 262,
+              "joint": 47,
+              "new_accept": 12
+            },
+            "a": {
+              "right": 270,
+              "wrong": 2,
+              "reject": 48,
+              "joint": 251,
+              "new_accept": 64
+            },
+            "sum": {
+              "right": 261,
+              "wrong": 0,
+              "reject": 59,
+              "joint": 243,
+              "new_accept": 17,
+              "false_pair": 78
+            },
+            "mix": {
+              "right": 214,
+              "wrong": 0,
+              "reject": 106,
+              "joint": 194,
+              "new_accept": 18,
+              "false_pair": 49
+            },
+            "float_v": {
+              "right": 137,
+              "wrong": 0,
+              "reject": 183,
+              "joint": 118,
+              "new_accept": 27
+            },
+            "float_a": {
+              "right": 312,
+              "wrong": 0,
+              "reject": 8,
+              "joint": 288,
+              "new_accept": 88
+            },
+            "word": {
+              "right": 0,
+              "wrong": 0,
+              "reject": 320,
+              "joint": 0,
+              "new_accept": 0,
+              "false_pair": 0
+            },
+            "dual": {
+              "right": 46,
+              "wrong": 0,
+              "reject": 274,
+              "joint": 38,
+              "new_accept": 2,
+              "false_pair": 0
+            },
+            "float_dual": {
+              "right": 133,
+              "wrong": 0,
+              "reject": 187,
+              "joint": 116,
+              "new_accept": 3,
+              "false_pair": 0
+            }
+          },
+          "transfer": {
+            "v_live": {
+              "right": 57,
+              "other_same": 0,
+              "other_class": 0,
+              "reject": 263
+            },
+            "v_wrong": {
+              "right": 1,
+              "other_same": 57,
+              "other_class": 0,
+              "reject": 262
+            },
+            "a_live": {
+              "right": 203,
+              "other_same": 53,
+              "other_class": 8,
+              "reject": 56
+            },
+            "a_wrong": {
+              "right": 6,
+              "other_same": 252,
+              "other_class": 7,
+              "reject": 55
+            }
+          }
+        },
+        "runs": [
+          {
+            "concept": {
+              "v_old": 56,
+              "v_new": 59,
+              "a_old": 57,
+              "a_new": 56,
+              "va_old": 65,
+              "va_new": 69
+            },
+            "arms": {
+              "v": {
+                "right": 13,
+                "wrong": 0,
+                "reject": 67,
+                "joint": 9,
+                "new_accept": 2
+              },
+              "a": {
+                "right": 66,
+                "wrong": 0,
+                "reject": 14,
+                "joint": 62,
+                "new_accept": 16
+              },
+              "sum": {
+                "right": 65,
+                "wrong": 0,
+                "reject": 15,
+                "joint": 61,
+                "new_accept": 4,
+                "false_pair": 18
+              },
+              "mix": {
+                "right": 54,
+                "wrong": 0,
+                "reject": 26,
+                "joint": 48,
+                "new_accept": 3,
+                "false_pair": 10
+              },
+              "float_v": {
+                "right": 28,
+                "wrong": 0,
+                "reject": 52,
+                "joint": 22,
+                "new_accept": 7
+              },
+              "float_a": {
+                "right": 79,
+                "wrong": 0,
+                "reject": 1,
+                "joint": 73,
+                "new_accept": 21
+              },
+              "word": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "dual": {
+                "right": 9,
+                "wrong": 0,
+                "reject": 71,
+                "joint": 6,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "float_dual": {
+                "right": 27,
+                "wrong": 0,
+                "reject": 53,
+                "joint": 22,
+                "new_accept": 0,
+                "false_pair": 0
+              }
+            },
+            "transfer": {
+              "v_live": {
+                "right": 13,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 67
+              },
+              "v_wrong": {
+                "right": 0,
+                "other_same": 13,
+                "other_class": 0,
+                "reject": 67
+              },
+              "a_live": {
+                "right": 51,
+                "other_same": 12,
+                "other_class": 2,
+                "reject": 15
+              },
+              "a_wrong": {
+                "right": 3,
+                "other_same": 59,
+                "other_class": 3,
+                "reject": 15
+              }
+            }
+          },
+          {
+            "concept": {
+              "v_old": 63,
+              "v_new": 63,
+              "a_old": 55,
+              "a_new": 57,
+              "va_old": 70,
+              "va_new": 70
+            },
+            "arms": {
+              "v": {
+                "right": 15,
+                "wrong": 0,
+                "reject": 65,
+                "joint": 12,
+                "new_accept": 2
+              },
+              "a": {
+                "right": 69,
+                "wrong": 1,
+                "reject": 10,
+                "joint": 64,
+                "new_accept": 15
+              },
+              "sum": {
+                "right": 65,
+                "wrong": 0,
+                "reject": 15,
+                "joint": 60,
+                "new_accept": 3,
+                "false_pair": 22
+              },
+              "mix": {
+                "right": 55,
+                "wrong": 0,
+                "reject": 25,
+                "joint": 50,
+                "new_accept": 6,
+                "false_pair": 13
+              },
+              "float_v": {
+                "right": 40,
+                "wrong": 0,
+                "reject": 40,
+                "joint": 34,
+                "new_accept": 5
+              },
+              "float_a": {
+                "right": 77,
+                "wrong": 0,
+                "reject": 3,
+                "joint": 71,
+                "new_accept": 21
+              },
+              "word": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "dual": {
+                "right": 13,
+                "wrong": 0,
+                "reject": 67,
+                "joint": 11,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "float_dual": {
+                "right": 38,
+                "wrong": 0,
+                "reject": 42,
+                "joint": 33,
+                "new_accept": 1,
+                "false_pair": 0
+              }
+            },
+            "transfer": {
+              "v_live": {
+                "right": 15,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 65
+              },
+              "v_wrong": {
+                "right": 1,
+                "other_same": 14,
+                "other_class": 0,
+                "reject": 65
+              },
+              "a_live": {
+                "right": 53,
+                "other_same": 14,
+                "other_class": 2,
+                "reject": 11
+              },
+              "a_wrong": {
+                "right": 1,
+                "other_same": 67,
+                "other_class": 1,
+                "reject": 11
+              }
+            }
+          },
+          {
+            "concept": {
+              "v_old": 58,
+              "v_new": 62,
+              "a_old": 55,
+              "a_new": 55,
+              "va_old": 69,
+              "va_new": 71
+            },
+            "arms": {
+              "v": {
+                "right": 15,
+                "wrong": 0,
+                "reject": 65,
+                "joint": 12,
+                "new_accept": 4
+              },
+              "a": {
+                "right": 65,
+                "wrong": 1,
+                "reject": 14,
+                "joint": 61,
+                "new_accept": 18
+              },
+              "sum": {
+                "right": 66,
+                "wrong": 0,
+                "reject": 14,
+                "joint": 61,
+                "new_accept": 6,
+                "false_pair": 21
+              },
+              "mix": {
+                "right": 52,
+                "wrong": 0,
+                "reject": 28,
+                "joint": 47,
+                "new_accept": 4,
+                "false_pair": 13
+              },
+              "float_v": {
+                "right": 33,
+                "wrong": 0,
+                "reject": 47,
+                "joint": 29,
+                "new_accept": 8
+              },
+              "float_a": {
+                "right": 78,
+                "wrong": 0,
+                "reject": 2,
+                "joint": 72,
+                "new_accept": 23
+              },
+              "word": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "dual": {
+                "right": 11,
+                "wrong": 0,
+                "reject": 69,
+                "joint": 9,
+                "new_accept": 1,
+                "false_pair": 0
+              },
+              "float_dual": {
+                "right": 32,
+                "wrong": 0,
+                "reject": 48,
+                "joint": 28,
+                "new_accept": 1,
+                "false_pair": 0
+              }
+            },
+            "transfer": {
+              "v_live": {
+                "right": 14,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 66
+              },
+              "v_wrong": {
+                "right": 0,
+                "other_same": 15,
+                "other_class": 0,
+                "reject": 65
+              },
+              "a_live": {
+                "right": 51,
+                "other_same": 10,
+                "other_class": 3,
+                "reject": 16
+              },
+              "a_wrong": {
+                "right": 1,
+                "other_same": 62,
+                "other_class": 2,
+                "reject": 15
+              }
+            }
+          },
+          {
+            "concept": {
+              "v_old": 60,
+              "v_new": 58,
+              "a_old": 56,
+              "a_new": 57,
+              "va_old": 70,
+              "va_new": 70
+            },
+            "arms": {
+              "v": {
+                "right": 15,
+                "wrong": 0,
+                "reject": 65,
+                "joint": 14,
+                "new_accept": 4
+              },
+              "a": {
+                "right": 70,
+                "wrong": 0,
+                "reject": 10,
+                "joint": 64,
+                "new_accept": 15
+              },
+              "sum": {
+                "right": 65,
+                "wrong": 0,
+                "reject": 15,
+                "joint": 61,
+                "new_accept": 4,
+                "false_pair": 17
+              },
+              "mix": {
+                "right": 53,
+                "wrong": 0,
+                "reject": 27,
+                "joint": 49,
+                "new_accept": 5,
+                "false_pair": 13
+              },
+              "float_v": {
+                "right": 36,
+                "wrong": 0,
+                "reject": 44,
+                "joint": 33,
+                "new_accept": 7
+              },
+              "float_a": {
+                "right": 78,
+                "wrong": 0,
+                "reject": 2,
+                "joint": 72,
+                "new_accept": 23
+              },
+              "word": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "dual": {
+                "right": 13,
+                "wrong": 0,
+                "reject": 67,
+                "joint": 12,
+                "new_accept": 1,
+                "false_pair": 0
+              },
+              "float_dual": {
+                "right": 36,
+                "wrong": 0,
+                "reject": 44,
+                "joint": 33,
+                "new_accept": 1,
+                "false_pair": 0
+              }
+            },
+            "transfer": {
+              "v_live": {
+                "right": 15,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 65
+              },
+              "v_wrong": {
+                "right": 0,
+                "other_same": 15,
+                "other_class": 0,
+                "reject": 65
+              },
+              "a_live": {
+                "right": 48,
+                "other_same": 17,
+                "other_class": 1,
+                "reject": 14
+              },
+              "a_wrong": {
+                "right": 1,
+                "other_same": 64,
+                "other_class": 1,
+                "reject": 14
+              }
+            }
+          }
+        ]
+      },
+      "hard": {
+        "total": {
+          "concept": {
+            "v_old": 184,
+            "v_new": 186,
+            "a_old": 145,
+            "a_new": 138,
+            "va_old": 213,
+            "va_new": 214
+          },
+          "arms": {
+            "v": {
+              "right": 0,
+              "wrong": 0,
+              "reject": 320,
+              "joint": 0,
+              "new_accept": 0
+            },
+            "a": {
+              "right": 1,
+              "wrong": 0,
+              "reject": 319,
+              "joint": 1,
+              "new_accept": 0
+            },
+            "sum": {
+              "right": 0,
+              "wrong": 0,
+              "reject": 320,
+              "joint": 0,
+              "new_accept": 0,
+              "false_pair": 0
+            },
+            "mix": {
+              "right": 2,
+              "wrong": 0,
+              "reject": 318,
+              "joint": 0,
+              "new_accept": 0,
+              "false_pair": 0
+            },
+            "float_v": {
+              "right": 4,
+              "wrong": 0,
+              "reject": 316,
+              "joint": 2,
+              "new_accept": 0
+            },
+            "float_a": {
+              "right": 1,
+              "wrong": 0,
+              "reject": 319,
+              "joint": 1,
+              "new_accept": 0
+            },
+            "word": {
+              "right": 0,
+              "wrong": 0,
+              "reject": 320,
+              "joint": 0,
+              "new_accept": 0,
+              "false_pair": 0
+            },
+            "dual": {
+              "right": 0,
+              "wrong": 0,
+              "reject": 320,
+              "joint": 0,
+              "new_accept": 0,
+              "false_pair": 0
+            },
+            "float_dual": {
+              "right": 0,
+              "wrong": 0,
+              "reject": 320,
+              "joint": 0,
+              "new_accept": 0,
+              "false_pair": 0
+            }
+          },
+          "transfer": {
+            "v_live": {
+              "right": 0,
+              "other_same": 0,
+              "other_class": 0,
+              "reject": 320
+            },
+            "v_wrong": {
+              "right": 0,
+              "other_same": 0,
+              "other_class": 0,
+              "reject": 320
+            },
+            "a_live": {
+              "right": 0,
+              "other_same": 0,
+              "other_class": 1,
+              "reject": 319
+            },
+            "a_wrong": {
+              "right": 0,
+              "other_same": 1,
+              "other_class": 0,
+              "reject": 319
+            }
+          }
+        },
+        "runs": [
+          {
+            "concept": {
+              "v_old": 41,
+              "v_new": 46,
+              "a_old": 36,
+              "a_new": 33,
+              "va_old": 51,
+              "va_new": 51
+            },
+            "arms": {
+              "v": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "a": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "sum": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "mix": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "float_v": {
+                "right": 1,
+                "wrong": 0,
+                "reject": 79,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "float_a": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "word": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "dual": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "float_dual": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              }
+            },
+            "transfer": {
+              "v_live": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "v_wrong": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "a_live": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "a_wrong": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              }
+            }
+          },
+          {
+            "concept": {
+              "v_old": 47,
+              "v_new": 45,
+              "a_old": 36,
+              "a_new": 35,
+              "va_old": 53,
+              "va_new": 53
+            },
+            "arms": {
+              "v": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "a": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "sum": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "mix": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "float_v": {
+                "right": 1,
+                "wrong": 0,
+                "reject": 79,
+                "joint": 1,
+                "new_accept": 0
+              },
+              "float_a": {
+                "right": 1,
+                "wrong": 0,
+                "reject": 79,
+                "joint": 1,
+                "new_accept": 0
+              },
+              "word": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "dual": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "float_dual": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              }
+            },
+            "transfer": {
+              "v_live": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "v_wrong": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "a_live": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "a_wrong": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              }
+            }
+          },
+          {
+            "concept": {
+              "v_old": 48,
+              "v_new": 48,
+              "a_old": 37,
+              "a_new": 35,
+              "va_old": 54,
+              "va_new": 54
+            },
+            "arms": {
+              "v": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "a": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "sum": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "mix": {
+                "right": 1,
+                "wrong": 0,
+                "reject": 79,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "float_v": {
+                "right": 1,
+                "wrong": 0,
+                "reject": 79,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "float_a": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "word": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "dual": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "float_dual": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              }
+            },
+            "transfer": {
+              "v_live": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "v_wrong": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "a_live": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "a_wrong": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              }
+            }
+          },
+          {
+            "concept": {
+              "v_old": 48,
+              "v_new": 47,
+              "a_old": 36,
+              "a_new": 35,
+              "va_old": 55,
+              "va_new": 56
+            },
+            "arms": {
+              "v": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "a": {
+                "right": 1,
+                "wrong": 0,
+                "reject": 79,
+                "joint": 1,
+                "new_accept": 0
+              },
+              "sum": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "mix": {
+                "right": 1,
+                "wrong": 0,
+                "reject": 79,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "float_v": {
+                "right": 1,
+                "wrong": 0,
+                "reject": 79,
+                "joint": 1,
+                "new_accept": 0
+              },
+              "float_a": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0
+              },
+              "word": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "dual": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              },
+              "float_dual": {
+                "right": 0,
+                "wrong": 0,
+                "reject": 80,
+                "joint": 0,
+                "new_accept": 0,
+                "false_pair": 0
+              }
+            },
+            "transfer": {
+              "v_live": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "v_wrong": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 0,
+                "reject": 80
+              },
+              "a_live": {
+                "right": 0,
+                "other_same": 0,
+                "other_class": 1,
+                "reject": 79
+              },
+              "a_wrong": {
+                "right": 0,
+                "other_same": 1,
+                "other_class": 0,
+                "reject": 79
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

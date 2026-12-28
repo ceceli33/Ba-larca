@@ -1,0 +1,250 @@
+{
+  "first": {
+    "words": {
+      "sıfır": 7,
+      "bir": 6,
+      "iki": 8,
+      "üç": 8,
+      "dört": 8,
+      "beş": 10,
+      "altı": 8,
+      "yedi": 9,
+      "sekiz": 8,
+      "dokuz": 8
+    },
+    "correct_write": 73,
+    "normal": {
+      "0.0": {
+        "right": 310,
+        "joint": 288,
+        "wrong": 0,
+        "reject": 10,
+        "new": 53,
+        "new_audio": 20,
+        "new_visual": 39,
+        "swap": 0
+      },
+      "0.01": {
+        "right": 305,
+        "joint": 287,
+        "wrong": 0,
+        "reject": 15,
+        "new": 37,
+        "new_audio": 12,
+        "new_visual": 29,
+        "swap": 0
+      },
+      "0.025": {
+        "right": 293,
+        "joint": 276,
+        "wrong": 0,
+        "reject": 27,
+        "new": 24,
+        "new_audio": 9,
+        "new_visual": 25,
+        "swap": 0
+      },
+      "0.05": {
+        "right": 251,
+        "joint": 235,
+        "wrong": 0,
+        "reject": 69,
+        "new": 9,
+        "new_audio": 7,
+        "new_visual": 21,
+        "swap": 0
+      },
+      "0.1": {
+        "right": 137,
+        "joint": 124,
+        "wrong": 0,
+        "reject": 183,
+        "new": 0,
+        "new_audio": 1,
+        "new_visual": 9,
+        "swap": 0
+      }
+    },
+    "hard": {
+      "0.0": {
+        "right": 84,
+        "joint": 74,
+        "wrong": 0,
+        "reject": 236,
+        "new": 15,
+        "new_audio": 13,
+        "new_visual": 20,
+        "swap": 4
+      },
+      "0.01": {
+        "right": 72,
+        "joint": 64,
+        "wrong": 0,
+        "reject": 248,
+        "new": 12,
+        "new_audio": 10,
+        "new_visual": 15,
+        "swap": 1
+      },
+      "0.025": {
+        "right": 56,
+        "joint": 48,
+        "wrong": 0,
+        "reject": 264,
+        "new": 5,
+        "new_audio": 6,
+        "new_visual": 10,
+        "swap": 1
+      },
+      "0.05": {
+        "right": 38,
+        "joint": 34,
+        "wrong": 0,
+        "reject": 282,
+        "new": 0,
+        "new_audio": 1,
+        "new_visual": 3,
+        "swap": 0
+      },
+      "0.1": {
+        "right": 18,
+        "joint": 14,
+        "wrong": 0,
+        "reject": 302,
+        "new": 0,
+        "new_audio": 0,
+        "new_visual": 1,
+        "swap": 0
+      }
+    },
+    "one_bit": {
+      "same": 8960,
+      "any": 8960,
+      "n": 8960
+    }
+  },
+  "last": {
+    "words": {
+      "sıfır": 8,
+      "bir": 8,
+      "iki": 8,
+      "üç": 6,
+      "dört": 7,
+      "beş": 8,
+      "altı": 7,
+      "yedi": 8,
+      "sekiz": 11,
+      "dokuz": 9
+    },
+    "correct_write": 76,
+    "normal": {
+      "0.0": {
+        "right": 306,
+        "joint": 291,
+        "wrong": 0,
+        "reject": 14,
+        "new": 12,
+        "new_audio": 36,
+        "new_visual": 32,
+        "swap": 1
+      },
+      "0.01": {
+        "right": 300,
+        "joint": 286,
+        "wrong": 0,
+        "reject": 20,
+        "new": 8,
+        "new_audio": 26,
+        "new_visual": 28,
+        "swap": 1
+      },
+      "0.025": {
+        "right": 287,
+        "joint": 275,
+        "wrong": 0,
+        "reject": 33,
+        "new": 4,
+        "new_audio": 17,
+        "new_visual": 22,
+        "swap": 1
+      },
+      "0.05": {
+        "right": 259,
+        "joint": 247,
+        "wrong": 0,
+        "reject": 61,
+        "new": 3,
+        "new_audio": 5,
+        "new_visual": 18,
+        "swap": 1
+      },
+      "0.1": {
+        "right": 154,
+        "joint": 142,
+        "wrong": 0,
+        "reject": 166,
+        "new": 0,
+        "new_audio": 0,
+        "new_visual": 4,
+        "swap": 0
+      }
+    },
+    "hard": {
+      "0.0": {
+        "right": 83,
+        "joint": 76,
+        "wrong": 1,
+        "reject": 236,
+        "new": 10,
+        "new_audio": 11,
+        "new_visual": 16,
+        "swap": 20
+      },
+      "0.01": {
+        "right": 73,
+        "joint": 67,
+        "wrong": 1,
+        "reject": 246,
+        "new": 6,
+        "new_audio": 9,
+        "new_visual": 14,
+        "swap": 15
+      },
+      "0.025": {
+        "right": 50,
+        "joint": 45,
+        "wrong": 0,
+        "reject": 270,
+        "new": 2,
+        "new_audio": 4,
+        "new_visual": 6,
+        "swap": 11
+      },
+      "0.05": {
+        "right": 30,
+        "joint": 26,
+        "wrong": 0,
+        "reject": 290,
+        "new": 0,
+        "new_audio": 2,
+        "new_visual": 3,
+        "swap": 6
+      },
+      "0.1": {
+        "right": 6,
+        "joint": 6,
+        "wrong": 0,
+        "reject": 314,
+        "new": 0,
+        "new_audio": 1,
+        "new_visual": 0,
+        "swap": 0
+      }
+    },
+    "one_bit": {
+      "same": 8960,
+      "any": 8960,
+      "n": 8960
+    }
+  }
+}

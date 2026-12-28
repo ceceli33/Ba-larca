@@ -6,6 +6,14 @@ Bir rakamı tanımak ile aynı rakamın daha önce gördüğümüz yazısını b
 
 [Deney dizini](kayitlar/) · [Kayıtları tabloda ara](kayitlar/katalog.csv) · [Sürümler](https://github.com/ceceli33/Ba-larca/releases) · [Dosyalama düzeni](ARSIV.md) · [Lisans](LICENSE.md)
 
+## BAG-0004 · 16 baytta aynı kavramın farklı anılarını ayırmak
+
+[Deney defteri](kayitlar/0001-0100/BAG-0004/) · [Sürüm notları](kayitlar/0001-0100/BAG-0004/SURUM.md) · [R01 paketleri](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0004-r01)
+
+**16 baytlık olay kaydı** iki bayt başlık, yedi bayt görsel iz ve yedi bayt ses izinden oluşuyor. İkinci grupta 80 farklı olay dörder kez sorgulandı. Sistem 306/320 doğru adres buldu. Adres ve kayıtlı kavram birlikte 291/320 kez doğruydu. Gürültü artınca bu sayı 76’ya indi. İlk gruba geri dönüldüğünde yeni olayların 53/320’si eski sanıldı. Telefon performansı ölçülmedi.
+
+[QHM incelemesi](kayitlar/0001-0100/BAG-0004/qhm/RAPOR.md) · [AVUL incelemesi](kayitlar/0001-0100/BAG-0004/avul/RAPOR.md) · [İnsan sinirbilimi ve yanlış eşleme](kayitlar/0001-0100/BAG-0004/sinir/RAPOR.md) · [Kayıt biçimi ve tam karşılaştırma](kayitlar/0001-0100/BAG-0004/ortak/RAPOR.md)
+
 ## BAG-0003 · Ortak kavram, tekil olay ve gerektiğinde hatırlama
 
 [Deney defteri](kayitlar/0001-0100/BAG-0003/) · [Sürüm notları](kayitlar/0001-0100/BAG-0003/SURUM.md) · [R01 paketleri](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0003-r01)
@@ -35,10 +43,10 @@ Son ölçümde sekiz belleğin her birine 125 olay kaydedildi. Her duyu için 1.
 
 ## Son kaydı çalıştırma
 
-Depo kökünden Linux ve Python 3.12 ile çalıştırın. Sürüm ZIP’inde doğrudan `BAG-0003` klasörüne geçin. Her kaydın kendi bağımlılık listesi vardır.
+Depo kökünden Linux ve Python 3.12 ile çalıştırın. Sürüm ZIP’inde doğrudan `BAG-0004` klasörüne geçin. Her kaydın kendi bağımlılık listesi vardır.
 
 ```sh
-cd kayitlar/0001-0100/BAG-0003
+cd kayitlar/0001-0100/BAG-0004
 sha256sum -c SHA256SUMS
 python3 -m pip install -r requirements.txt
 python3 -B tekrarla.py
@@ -48,6 +56,6 @@ python3 -B tekrarla.py
 
 ## Diğer çalışmalarla ilişkisi
 
-Bağlarca bağımsız numaralandırılır. Bu ilk kayıttaki DK-T01–DK-T10, on araştırma oturumudur. [AVUL](https://github.com/ceceli33/Dibekgoz_0.1_-AVUL-) T100 ile bağlantı [iki duyusal üreteç ve önceki pilotun karşılaştırma kodlarıyla](kayitlar/0001-0100/BAG-0001/KAYNAKLAR.md) sınırlıdır. Deneyi çalıştırmak için başka depo, hesap veya eğitilmiş model gerekmez.
+Bağlarca bağımsız numaralandırılır. BAG-0001 ile BAG-0004 arasında her kayıtta on araştırma oturumu var. İlk kayıtta [AVUL](https://github.com/ceceli33/Dibekgoz_0.1_-AVUL-) T100 ile bağlantı [iki duyusal üreteç ve önceki pilotun karşılaştırma kodlarıyla](kayitlar/0001-0100/BAG-0001/KAYNAKLAR.md) sınırlıdır. BAG-0004, QHM ve AVUL’un kodlarını da inceler. Tekrar için başka depo, hesap veya hazır model gerekmez.
 
 Bağlarca, AVUL, [Dibekgöz](https://github.com/ceceli33/Dibekgoz) ve [Qwen-H3-Memory](https://github.com/ceceli33/Qwen-H3-Memory-) ile aynı AkbasCore Araştırma Yazılımı Lisansı koşullarını kullanır. Araştırma ve bağımsız tekrar serbesttir. Lisansın tanımladığı konsolide yıllık brüt geliri 50.000.000 ABD dolarına ulaşan veya bu eşiği aşan kuruluşların ticari kullanım için ayrı lisans alması gerekir. [Tam metin](LICENSE.md)

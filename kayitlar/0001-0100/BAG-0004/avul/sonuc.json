@@ -1,0 +1,528 @@
+{
+  "tohumlar": [
+    43001,
+    43256
+  ],
+  "kayit_bayt": 1680,
+  "degismezlik_kontrolu": 256,
+  "olcumler": {
+    "donus_00": {
+      "son_bag": {
+        "sorgu": 8192,
+        "tekil_dogru": 0,
+        "yanlis_kabul": 8192,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "esit": {
+        "sorgu": 8192,
+        "tekil_dogru": 4105,
+        "yanlis_kabul": 4087,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "son_kanit": {
+        "sorgu": 8192,
+        "tekil_dogru": 864,
+        "yanlis_kabul": 7328,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "pencere": {
+        "sorgu": 8192,
+        "tekil_dogru": 64,
+        "yanlis_kabul": 8128,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "temkinli": {
+        "sorgu": 8192,
+        "tekil_dogru": 32,
+        "yanlis_kabul": 7648,
+        "ret": 512,
+        "kavram_dogru": 7680
+      }
+    },
+    "donus_02": {
+      "son_bag": {
+        "sorgu": 8192,
+        "tekil_dogru": 0,
+        "yanlis_kabul": 8192,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "esit": {
+        "sorgu": 8192,
+        "tekil_dogru": 4105,
+        "yanlis_kabul": 4087,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "son_kanit": {
+        "sorgu": 8192,
+        "tekil_dogru": 7008,
+        "yanlis_kabul": 1184,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "pencere": {
+        "sorgu": 8192,
+        "tekil_dogru": 96,
+        "yanlis_kabul": 8096,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "temkinli": {
+        "sorgu": 8192,
+        "tekil_dogru": 32,
+        "yanlis_kabul": 4512,
+        "ret": 3648,
+        "kavram_dogru": 4544
+      }
+    },
+    "donus_04": {
+      "son_bag": {
+        "sorgu": 8192,
+        "tekil_dogru": 0,
+        "yanlis_kabul": 8192,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "esit": {
+        "sorgu": 8192,
+        "tekil_dogru": 4105,
+        "yanlis_kabul": 4087,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "son_kanit": {
+        "sorgu": 8192,
+        "tekil_dogru": 7424,
+        "yanlis_kabul": 768,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "pencere": {
+        "sorgu": 8192,
+        "tekil_dogru": 2176,
+        "yanlis_kabul": 6016,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "temkinli": {
+        "sorgu": 8192,
+        "tekil_dogru": 256,
+        "yanlis_kabul": 448,
+        "ret": 7488,
+        "kavram_dogru": 704
+      }
+    },
+    "donus_08": {
+      "son_bag": {
+        "sorgu": 8192,
+        "tekil_dogru": 0,
+        "yanlis_kabul": 8192,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "esit": {
+        "sorgu": 8192,
+        "tekil_dogru": 4105,
+        "yanlis_kabul": 4087,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "son_kanit": {
+        "sorgu": 8192,
+        "tekil_dogru": 7200,
+        "yanlis_kabul": 992,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "pencere": {
+        "sorgu": 8192,
+        "tekil_dogru": 8032,
+        "yanlis_kabul": 160,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "temkinli": {
+        "sorgu": 8192,
+        "tekil_dogru": 7520,
+        "yanlis_kabul": 0,
+        "ret": 672,
+        "kavram_dogru": 7520
+      }
+    },
+    "donus_16": {
+      "son_bag": {
+        "sorgu": 8192,
+        "tekil_dogru": 0,
+        "yanlis_kabul": 8192,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "esit": {
+        "sorgu": 8192,
+        "tekil_dogru": 4105,
+        "yanlis_kabul": 4087,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "son_kanit": {
+        "sorgu": 8192,
+        "tekil_dogru": 7360,
+        "yanlis_kabul": 832,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "pencere": {
+        "sorgu": 8192,
+        "tekil_dogru": 8128,
+        "yanlis_kabul": 64,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "temkinli": {
+        "sorgu": 8192,
+        "tekil_dogru": 7744,
+        "yanlis_kabul": 0,
+        "ret": 448,
+        "kavram_dogru": 7744
+      }
+    },
+    "devam_B": {
+      "son_bag": {
+        "sorgu": 8192,
+        "tekil_dogru": 8192,
+        "yanlis_kabul": 0,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "esit": {
+        "sorgu": 8192,
+        "tekil_dogru": 4087,
+        "yanlis_kabul": 4105,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "son_kanit": {
+        "sorgu": 8192,
+        "tekil_dogru": 7360,
+        "yanlis_kabul": 832,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "pencere": {
+        "sorgu": 8192,
+        "tekil_dogru": 8192,
+        "yanlis_kabul": 0,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "temkinli": {
+        "sorgu": 8192,
+        "tekil_dogru": 7744,
+        "yanlis_kabul": 0,
+        "ret": 448,
+        "kavram_dogru": 7744
+      }
+    },
+    "yerel_degisim": {
+      "son_bag": {
+        "sorgu": 8192,
+        "tekil_dogru": 4096,
+        "yanlis_kabul": 4096,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "esit": {
+        "sorgu": 8192,
+        "tekil_dogru": 4149,
+        "yanlis_kabul": 4043,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "son_kanit": {
+        "sorgu": 8192,
+        "tekil_dogru": 4096,
+        "yanlis_kabul": 4096,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "pencere": {
+        "sorgu": 8192,
+        "tekil_dogru": 4096,
+        "yanlis_kabul": 4096,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "temkinli": {
+        "sorgu": 8192,
+        "tekil_dogru": 3872,
+        "yanlis_kabul": 3872,
+        "ret": 448,
+        "kavram_dogru": 7744
+      }
+    },
+    "saklanmamis_C": {
+      "son_bag": {
+        "sorgu": 8192,
+        "tekil_dogru": 0,
+        "yanlis_kabul": 8192,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "esit": {
+        "sorgu": 8192,
+        "tekil_dogru": 0,
+        "yanlis_kabul": 8192,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "son_kanit": {
+        "sorgu": 8192,
+        "tekil_dogru": 0,
+        "yanlis_kabul": 8192,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "pencere": {
+        "sorgu": 8192,
+        "tekil_dogru": 0,
+        "yanlis_kabul": 8192,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "temkinli": {
+        "sorgu": 8192,
+        "tekil_dogru": 0,
+        "yanlis_kabul": 0,
+        "ret": 8192,
+        "kavram_dogru": 0
+      }
+    },
+    "gecmis_kaymis": {
+      "son_bag": {
+        "sorgu": 8192,
+        "tekil_dogru": 0,
+        "yanlis_kabul": 8192,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "esit": {
+        "sorgu": 8192,
+        "tekil_dogru": 4105,
+        "yanlis_kabul": 4087,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "son_kanit": {
+        "sorgu": 8192,
+        "tekil_dogru": 224,
+        "yanlis_kabul": 7968,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "pencere": {
+        "sorgu": 8192,
+        "tekil_dogru": 192,
+        "yanlis_kabul": 8000,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "temkinli": {
+        "sorgu": 8192,
+        "tekil_dogru": 0,
+        "yanlis_kabul": 0,
+        "ret": 8192,
+        "kavram_dogru": 0
+      }
+    },
+    "goruntu_yok": {
+      "son_bag": {
+        "sorgu": 8192,
+        "tekil_dogru": 0,
+        "yanlis_kabul": 8192,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "esit": {
+        "sorgu": 8192,
+        "tekil_dogru": 4105,
+        "yanlis_kabul": 4087,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "son_kanit": {
+        "sorgu": 8192,
+        "tekil_dogru": 7360,
+        "yanlis_kabul": 832,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "pencere": {
+        "sorgu": 8192,
+        "tekil_dogru": 8128,
+        "yanlis_kabul": 64,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "temkinli": {
+        "sorgu": 8192,
+        "tekil_dogru": 7744,
+        "yanlis_kabul": 0,
+        "ret": 448,
+        "kavram_dogru": 7744
+      }
+    },
+    "yanlis_goruntu_dogru_ses": {
+      "son_bag": {
+        "sorgu": 8192,
+        "tekil_dogru": 2696,
+        "yanlis_kabul": 5496,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "esit": {
+        "sorgu": 8192,
+        "tekil_dogru": 1360,
+        "yanlis_kabul": 6832,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "son_kanit": {
+        "sorgu": 8192,
+        "tekil_dogru": 256,
+        "yanlis_kabul": 7936,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "pencere": {
+        "sorgu": 8192,
+        "tekil_dogru": 24,
+        "yanlis_kabul": 8168,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "temkinli": {
+        "sorgu": 8192,
+        "tekil_dogru": 0,
+        "yanlis_kabul": 0,
+        "ret": 8192,
+        "kavram_dogru": 0
+      }
+    },
+    "yanlis_goruntu_ses_yok": {
+      "son_bag": {
+        "sorgu": 8192,
+        "tekil_dogru": 2696,
+        "yanlis_kabul": 5496,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "esit": {
+        "sorgu": 8192,
+        "tekil_dogru": 1360,
+        "yanlis_kabul": 6832,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "son_kanit": {
+        "sorgu": 8192,
+        "tekil_dogru": 256,
+        "yanlis_kabul": 7936,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "pencere": {
+        "sorgu": 8192,
+        "tekil_dogru": 24,
+        "yanlis_kabul": 8168,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "temkinli": {
+        "sorgu": 8192,
+        "tekil_dogru": 0,
+        "yanlis_kabul": 7744,
+        "ret": 448,
+        "kavram_dogru": 7744
+      }
+    },
+    "yeni_ayni_kavram": {
+      "son_bag": {
+        "sorgu": 8192,
+        "tekil_dogru": 0,
+        "yanlis_kabul": 8192,
+        "ret": 0,
+        "kavram_dogru": 8186
+      },
+      "esit": {
+        "sorgu": 8192,
+        "tekil_dogru": 0,
+        "yanlis_kabul": 8192,
+        "ret": 0,
+        "kavram_dogru": 8186
+      },
+      "son_kanit": {
+        "sorgu": 8192,
+        "tekil_dogru": 0,
+        "yanlis_kabul": 8192,
+        "ret": 0,
+        "kavram_dogru": 8186
+      },
+      "pencere": {
+        "sorgu": 8192,
+        "tekil_dogru": 0,
+        "yanlis_kabul": 8192,
+        "ret": 0,
+        "kavram_dogru": 8186
+      },
+      "temkinli": {
+        "sorgu": 8192,
+        "tekil_dogru": 0,
+        "yanlis_kabul": 32,
+        "ret": 8160,
+        "kavram_dogru": 32
+      }
+    },
+    "kopru_hasari": {
+      "son_bag": {
+        "sorgu": 8192,
+        "tekil_dogru": 0,
+        "yanlis_kabul": 8192,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "esit": {
+        "sorgu": 8192,
+        "tekil_dogru": 3099,
+        "yanlis_kabul": 5093,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "son_kanit": {
+        "sorgu": 8192,
+        "tekil_dogru": 5520,
+        "yanlis_kabul": 2672,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "pencere": {
+        "sorgu": 8192,
+        "tekil_dogru": 6096,
+        "yanlis_kabul": 2096,
+        "ret": 0,
+        "kavram_dogru": 8192
+      },
+      "temkinli": {
+        "sorgu": 8192,
+        "tekil_dogru": 5808,
+        "yanlis_kabul": 1936,
+        "ret": 448,
+        "kavram_dogru": 7744
+      }
+    }
+  }
+}

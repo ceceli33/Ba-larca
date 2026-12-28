@@ -1,0 +1,15 @@
+{
+  "id": "BAG-0004",
+  "revizyon": 1,
+  "tarih": "2026-12-28",
+  "baslik": "16 baytta aynı kavramın farklı anılarını ayırmak",
+  "hat": "Ortak dil ve olay belleği",
+  "oturumlar": ["DK4-T01", "DK4-T02", "DK4-T03", "DK4-T04", "DK4-T05", "DK4-T06", "DK4-T07", "DK4-T08", "DK4-T09", "DK4-T10"],
+  "durum": "Deneysel",
+  "onceki": ["BAG-0003"],
+  "dayanak": ["AVUL T90 ve T100", "QHM 100 ve 110", "BAG-0003 ortak kavram çalışması"],
+  "etiketler": ["kavram", "tekil olay", "el yazısı", "ses", "bağlam", "16 bayt", "CPU"],
+  "tekrar": "python3 -B tekrarla.py",
+  "kanit": ["ortak/sonuc.json", "qhm/sonuc.json", "avul/sonuc.json", "sinir/sonuc.json", "ortak/kontrol.json", "ortak/son.json", "ortak/sinama.json"],
+  "sinir": "İki konuşmacının kayıtları ve yapay ses-yazı eşleri. Zor koşul ve kısmen yeni olaylar sorunlu. Telefonda sınanmadı."
+}

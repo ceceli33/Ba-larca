@@ -1,0 +1,37 @@
+{
+  "normal": {
+    "right": 306,
+    "joint": 291,
+    "wrong": 0,
+    "reject": 14,
+    "new_accept": 12,
+    "false_pair": 1,
+    "new_audio": 36,
+    "new_visual": 32
+  },
+  "hard": {
+    "right": 83,
+    "joint": 76,
+    "wrong": 1,
+    "reject": 236,
+    "new_accept": 10,
+    "false_pair": 20,
+    "new_audio": 11,
+    "new_visual": 16
+  },
+  "metin": {
+    "kavram": "üç",
+    "aday_satırlar": [
+      14,
+      22,
+      50,
+      51,
+      66,
+      72
+    ],
+    "tekil_anı": null,
+    "durum": "duyusal ipucu gerekli"
+  },
+  "galeri_bayt": 1280,
+  "isaret_tamponu_bayt": 71680
+}
