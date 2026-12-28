@@ -1,0 +1,214 @@
+{
+  "DK2_T02": {
+    "role_count": 360,
+    "format_count": 7,
+    "matched": 2520,
+    "plain_only": 360,
+    "coded_states": 8568,
+    "role_min_bits": 9,
+    "with_provenance_min_bits": 14,
+    "unique_after_drop": {
+      "yer": 72,
+      "yön": 180,
+      "eylem": 180,
+      "kişi": 120,
+      "zaman": 120,
+      "olumsuzluk": 180
+    },
+    "negation_pairs": 180,
+    "full_collisions": 0,
+    "no_polarity_collisions": 180,
+    "manual": {
+      "cases": 16,
+      "correct": 12,
+      "rejected": 4,
+      "missed": [
+        "Yarın oraya gideceğim.",
+        "Ben de okula gideceğim.",
+        "İstasyona doğru gidiyor.",
+        "Oraya gidecem."
+      ],
+      "wrong": 0
+    },
+    "outside_scope": 12,
+    "rejected": 12
+  },
+  "DK2_T03": {
+    "groups": {
+      "bağlamsız": {
+        "queries": 72,
+        "right_place": 0,
+        "unknown": 72,
+        "wrong": 0,
+        "forced_park_correct": 0
+      },
+      "açık_yer": {
+        "queries": 288,
+        "right_place": 288,
+        "unknown": 0,
+        "wrong": 0,
+        "forced_park_correct": 72
+      },
+      "önceki_söz": {
+        "queries": 288,
+        "right_place": 288,
+        "unknown": 0,
+        "wrong": 0,
+        "forced_park_correct": 72
+      },
+      "işaret": {
+        "queries": 288,
+        "right_place": 288,
+        "unknown": 0,
+        "wrong": 0,
+        "forced_park_correct": 72
+      },
+      "uyum": {
+        "queries": 288,
+        "right_place": 288,
+        "unknown": 0,
+        "wrong": 0,
+        "forced_park_correct": 72
+      },
+      "çelişki": {
+        "queries": 288,
+        "right_place": 0,
+        "unknown": 288,
+        "wrong": 0,
+        "forced_park_correct": 0
+      },
+      "eski": {
+        "queries": 288,
+        "right_place": 0,
+        "unknown": 288,
+        "wrong": 0,
+        "forced_park_correct": 0
+      },
+      "başka_oturum": {
+        "queries": 288,
+        "right_place": 0,
+        "unknown": 288,
+        "wrong": 0,
+        "forced_park_correct": 0
+      },
+      "iki_aday": {
+        "queries": 288,
+        "right_place": 0,
+        "unknown": 288,
+        "wrong": 0,
+        "forced_park_correct": 0
+      },
+      "tek_yanlış_işaret": {
+        "queries": 288,
+        "right_place": 0,
+        "unknown": 0,
+        "wrong": 288,
+        "forced_park_correct": 72
+      }
+    },
+    "copy_previous": {
+      "same": 72,
+      "inverted": 0,
+      "read_text": 144
+    },
+    "paired_roles": 288,
+    "bit_flips": {
+      "single": 4608,
+      "accepted_single": 0,
+      "double": 34560,
+      "accepted_double": 22184,
+      "changed_role": 17864
+    },
+    "samples": [
+      {
+        "text": "Oraya gideceğim.",
+        "context": {
+          "prior": "",
+          "pointer": "",
+          "age": 0,
+          "same_session": true
+        },
+        "hex": "0081",
+        "decoded": [
+          [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0
+          ],
+          0,
+          0
+        ]
+      },
+      {
+        "text": "Oraya gideceğim.",
+        "context": {
+          "prior": "Park işaretlendi.",
+          "pointer": "",
+          "age": 0,
+          "same_session": true
+        },
+        "hex": "0185",
+        "decoded": [
+          [
+            1,
+            0,
+            0,
+            0,
+            2,
+            0
+          ],
+          1,
+          0
+        ]
+      },
+      {
+        "text": "Oraya gitmeyeceğim.",
+        "context": {
+          "prior": "Park işaretlendi.",
+          "pointer": "",
+          "age": 0,
+          "same_session": true
+        },
+        "hex": "0107",
+        "decoded": [
+          [
+            1,
+            0,
+            0,
+            0,
+            2,
+            1
+          ],
+          1,
+          0
+        ]
+      },
+      {
+        "text": "Oraya gideceğim.",
+        "context": {
+          "prior": "Park işaretlendi.",
+          "pointer": "okul",
+          "age": 0,
+          "same_session": true
+        },
+        "hex": "0081",
+        "decoded": [
+          [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0
+          ],
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "bytes_per_record": 2
+}

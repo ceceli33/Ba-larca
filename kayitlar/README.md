@@ -1,7 +1,7 @@
 # Bağlarca kayıt dizini
 
-**1 kayıt** · [CSV'de ara](katalog.csv) · [Dosyalama düzeni](../ARSIV.md)
+**2 kayıt** · [CSV'de ara](katalog.csv) · [Dosyalama düzeni](../ARSIV.md)
 
 | Numara aralığı | Kayıt sayısı | Son kayıt |
 |---|---:|---|
-| [0001-0100](0001-0100/) | 1 | BAG-0001 |
+| [0001-0100](0001-0100/) | 2 | BAG-0002 |

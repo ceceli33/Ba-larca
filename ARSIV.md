@@ -40,3 +40,7 @@ python3 -B araclar/arsiv.py kontrol
 Yayıma hazır olduğunda kökteki `YAYIN` dosyasına tek satır olarak hedef etiketi yazın. Örneğin BAG-0001’in ikinci revizyonu `bag-0001-r02` etiketini kullanır. `python3 -B araclar/arsiv.py paket` komutu yalnız seçilen kaydı ve lisansı yerel `dist/` dizininde paketler.
 
 Ana dalda `YAYIN` değişince [yayın iş akışı](.github/workflows/yayin.yml) bu etiketi, kayıt numarasını ve dosya özetlerini denetler. GitHub sürümüne tek kaydın ZIP’i ve sağlama toplamı eklenir. Yayımlanmış etiketler taşınmaz. Önceki sürümler eski etiketlerinden okunabilir. Bir kayıt için küçük paketi indirmek isteyenler sürüme eklenen `Baglarca-…zip` dosyasını seçebilir. GitHub’ın oluşturduğu kaynak arşivi o andaki depoyu içerir.
+
+## Veri ve yerel model dosyaları
+
+BAG-0002 ile başlayan bazı kayıtlar, açık veri kümelerinden hesaplanan ölçüm tablolarını içerir. Her kayıttaki `VERI.md` kaynakları, dönüşümleri ve veri lisanslarını belirtir. Bağlarca lisansının üçüncü taraf verileriyle ilgili maddesi geçerlidir. Özel depolama bağlantıları, ham sesler ve eğitimli model dosyaları yayımlanmaz. Tekrar komutları gereken ağırlıkları yerel olarak üretir.

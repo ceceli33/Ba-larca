@@ -1,10 +1,16 @@
 # Bağlarca
 
-**Derin Kod Araştırma Hattı** · Görüntü, ses ve küçük bellekler üzerine tekrarlanabilir CPU deneyleri
+**Derin Kod Araştırma Hattı** · Görüntü, ses, Türkçe ve küçük bellekler üzerine tekrarlanabilir CPU deneyleri
 
-Bir sesi yeniden duyduğumuzda ona eşlik eden görüntüyü bulmak için ne kadar bilgi saklamamız gerekir? Bağlarca'nın ilk çalışması, telefon veya sıradan bir bilgisayarda çalışabilecek bir belleğin bu soruyu ne ölçüde yanıtlayabildiğini araştırıyor.
+Bir rakamı tanımak ile aynı rakamın daha önce gördüğümüz yazısını bulmak arasında nasıl bir fark var? Bağlarca, telefon veya sıradan bir bilgisayar için küçük belleklerde hangi bilgilerin korunması gerektiğini araştırıyor.
 
 [Deney dizini](kayitlar/) · [Kayıtları tabloda ara](kayitlar/katalog.csv) · [Sürümler](https://github.com/ceceli33/Ba-larca/releases) · [Dosyalama düzeni](ARSIV.md) · [Lisans](LICENSE.md)
+
+## BAG-0002 · Görüntü, konuşma ve yazı için ortak temsil
+
+[Deney defteri](kayitlar/0001-0100/BAG-0002/) · [Sürüm notları](kayitlar/0001-0100/BAG-0002/SURUM.md) · [R01 paketleri](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0002-r01)
+
+İki ağ el yazısı ve İngilizce rakam seslerini on Türkçe sözcükle eşliyor. 16 baytlık ipucuyla 547 el yazısının 506’sı doğru tanındı. Eğitim dışındaki iki kişide ağ 63/100, basit sınıf ortalaması 74/100 doğru verdi. Altı görüntü biçimi, Türkçe olumsuzluk, bağlam ve görsel dikkat ayrıca sınandı.
 
 ## BAG-0001 · Görüntü ve ses için 32 baytlık olay belleği
 
@@ -21,17 +27,18 @@ Son ölçümde sekiz belleğin her birine 125 olay kaydedildi. Her duyu için 1.
 
 **Araştırma kararı.** 50 MB sentetik girişten kısa bir arama belleği oluşturuldu. Özgün ses veya fotoğraf bu kayıttan geri üretilemiyor. Görüntü yer değiştirdiğinde başarı düştü. Yapay sesler üretilirken ve ölçülürken aynı frekans aralıkları kullanıldı. Telefon performansı ve gerçek ortamda tanıma henüz ölçülmedi. Sürekli yazımda sabit dosyada son 63 saniye kalır.
 
-## Deneyi çalıştırma
+## Son kaydı çalıştırma
 
-Depo kökünden Linux ve Python 3.12 ile çalıştırın. NumPy dışında Python bağımlılığı yoktur. C99 derleyicisi mevcutsa C okuyucu da otomatik karşılaştırılır.
+Depo kökünden Linux ve Python 3.12 ile çalıştırın. Sürüm ZIP’inde doğrudan `BAG-0002` klasörüne geçin. Her kaydın kendi bağımlılık listesi vardır.
 
 ```sh
-cd kayitlar/0001-0100/BAG-0001
+cd kayitlar/0001-0100/BAG-0002
 sha256sum -c SHA256SUMS
 python3 -m pip install -r requirements.txt
-python3 -B bellek.py sonuc/oran_4096.avb
-python3 -B tekrarla.py --parallel
+python3 -B tekrarla.py
 ```
+
+İlk kayıt için `python3 -B tekrarla.py --parallel` komutu kullanılabilir. Gerekli modeller tekrar sırasında yerel olarak eğitilir. FSDD’den türetilen ölçüm tabloları CC BY-SA 4.0, UCI el yazısı verisi CC BY 4.0 kapsamındadır. Her kayıttaki veri notları kaynağı ve uygulanan dönüşümleri açıklar.
 
 ## Diğer çalışmalarla ilişkisi
 

@@ -1,0 +1,15 @@
+{
+  "id": "BAG-0002",
+  "revizyon": 1,
+  "tarih": "2026-12-28",
+  "baslik": "Görüntü, konuşma ve yazı için ortak temsil",
+  "hat": "Ortak temsil",
+  "oturumlar": ["DK2-T01", "DK2-T02", "DK2-T03", "DK2-T04", "DK2-T05", "DK2-T06", "DK2-T07", "DK2-T08", "DK2-T09", "DK2-T10"],
+  "durum": "Deneysel",
+  "onceki": ["BAG-0001"],
+  "dayanak": ["BAG-0001 duyusal bellek", "AVUL T100 hızlı adresleme", "UCI el yazıları", "FSDD v1.0.10"],
+  "etiketler": ["görüntü", "ses", "Türkçe", "ağırlıkların nicemlenmesi", "bağlam", "CPU"],
+  "tekrar": "python3 -B tekrarla.py",
+  "kanit": ["ortak/sonuc.json", "dil/sonuc.json", "odak/sonuc.json", "bellek/sonuc.json"],
+  "sinir": "On rakam adı ve kontrollü Türkçe cümleler. Yeni konuşmacılarda basit sınıf ortalaması daha başarılı. Telefon ve serbest internet içeriği ölçülmedi."
+}

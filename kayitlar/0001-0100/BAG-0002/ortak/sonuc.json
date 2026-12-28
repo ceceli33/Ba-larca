@@ -1,0 +1,2374 @@
+{
+  "primary": 711,
+  "words": [
+    "sıfır",
+    "bir",
+    "iki",
+    "üç",
+    "dört",
+    "beş",
+    "altı",
+    "yedi",
+    "sekiz",
+    "dokuz"
+  ],
+  "runs": [
+    {
+      "seed": 711,
+      "networks": {
+        "image": {
+          "n_train": 1250,
+          "parameters": 6240,
+          "bytes_int8": 7052,
+          "bytes_float32": 25476
+        },
+        "audio": {
+          "n_train": 120,
+          "parameters": 10464,
+          "bytes_int8": 11804,
+          "bytes_float32": 42900
+        }
+      },
+      "tests": {
+        "image": {
+          "1": {
+            "n": 547,
+            "correct": 504,
+            "tie": 6
+          },
+          "2": {
+            "n": 547,
+            "correct": 508,
+            "tie": 5
+          },
+          "4": {
+            "n": 547,
+            "correct": 506,
+            "tie": 1
+          },
+          "8": {
+            "n": 547,
+            "correct": 508,
+            "tie": 0
+          },
+          "32": {
+            "n": 547,
+            "correct": 508,
+            "tie": 0
+          },
+          "fp32_model": {
+            "n": 547,
+            "correct": 508,
+            "tie": 2
+          },
+          "shuffled": {
+            "n": 547,
+            "correct": 75,
+            "tie": 29
+          },
+          "simple_centroid": {
+            "n": 547,
+            "correct": 472,
+            "tie": 0
+          },
+          "other_modality": {
+            "n": 547,
+            "correct": 507,
+            "tie": 0
+          },
+          "per_label": [
+            {
+              "n": 53,
+              "correct": 51,
+              "tie": 0
+            },
+            {
+              "n": 55,
+              "correct": 47,
+              "tie": 1
+            },
+            {
+              "n": 53,
+              "correct": 50,
+              "tie": 0
+            },
+            {
+              "n": 54,
+              "correct": 46,
+              "tie": 0
+            },
+            {
+              "n": 58,
+              "correct": 54,
+              "tie": 0
+            },
+            {
+              "n": 56,
+              "correct": 55,
+              "tie": 0
+            },
+            {
+              "n": 55,
+              "correct": 55,
+              "tie": 0
+            },
+            {
+              "n": 55,
+              "correct": 50,
+              "tie": 0
+            },
+            {
+              "n": 53,
+              "correct": 49,
+              "tie": 0
+            },
+            {
+              "n": 55,
+              "correct": 49,
+              "tie": 0
+            }
+          ],
+          "missing_8": {
+            "n": 547,
+            "correct": 505,
+            "tie": 3
+          },
+          "flip_8": {
+            "n": 547,
+            "correct": 426,
+            "tie": 14
+          },
+          "missing_16": {
+            "n": 547,
+            "correct": 488,
+            "tie": 7
+          },
+          "flip_16": {
+            "n": 547,
+            "correct": 23,
+            "tie": 18
+          }
+        },
+        "known": {
+          "1": {
+            "n": 80,
+            "correct": 75,
+            "tie": 2
+          },
+          "2": {
+            "n": 80,
+            "correct": 76,
+            "tie": 1
+          },
+          "4": {
+            "n": 80,
+            "correct": 77,
+            "tie": 0
+          },
+          "8": {
+            "n": 80,
+            "correct": 77,
+            "tie": 0
+          },
+          "32": {
+            "n": 80,
+            "correct": 77,
+            "tie": 0
+          },
+          "fp32_model": {
+            "n": 80,
+            "correct": 77,
+            "tie": 0
+          },
+          "shuffled": {
+            "n": 80,
+            "correct": 10,
+            "tie": 2
+          },
+          "simple_centroid": {
+            "n": 80,
+            "correct": 73,
+            "tie": 0
+          },
+          "other_modality": {
+            "n": 80,
+            "correct": 76,
+            "tie": 0
+          },
+          "sources": {
+            "george": {
+              "n": 20,
+              "correct": 19,
+              "tie": 0
+            },
+            "jackson": {
+              "n": 20,
+              "correct": 20,
+              "tie": 0
+            },
+            "nicolas": {
+              "n": 20,
+              "correct": 18,
+              "tie": 0
+            },
+            "theo": {
+              "n": 20,
+              "correct": 20,
+              "tie": 0
+            }
+          },
+          "per_label": [
+            {
+              "n": 8,
+              "correct": 8,
+              "tie": 0
+            },
+            {
+              "n": 8,
+              "correct": 8,
+              "tie": 0
+            },
+            {
+              "n": 8,
+              "correct": 8,
+              "tie": 0
+            },
+            {
+              "n": 8,
+              "correct": 7,
+              "tie": 0
+            },
+            {
+              "n": 8,
+              "correct": 8,
+              "tie": 0
+            },
+            {
+              "n": 8,
+              "correct": 8,
+              "tie": 0
+            },
+            {
+              "n": 8,
+              "correct": 6,
+              "tie": 0
+            },
+            {
+              "n": 8,
+              "correct": 8,
+              "tie": 0
+            },
+            {
+              "n": 8,
+              "correct": 8,
+              "tie": 0
+            },
+            {
+              "n": 8,
+              "correct": 8,
+              "tie": 0
+            }
+          ],
+          "missing_8": {
+            "n": 80,
+            "correct": 76,
+            "tie": 0
+          },
+          "flip_8": {
+            "n": 80,
+            "correct": 63,
+            "tie": 1
+          },
+          "missing_16": {
+            "n": 80,
+            "correct": 73,
+            "tie": 1
+          },
+          "flip_16": {
+            "n": 80,
+            "correct": 1,
+            "tie": 1
+          }
+        },
+        "new": {
+          "1": {
+            "n": 100,
+            "correct": 60,
+            "tie": 11
+          },
+          "2": {
+            "n": 100,
+            "correct": 60,
+            "tie": 12
+          },
+          "4": {
+            "n": 100,
+            "correct": 63,
+            "tie": 3
+          },
+          "8": {
+            "n": 100,
+            "correct": 64,
+            "tie": 0
+          },
+          "32": {
+            "n": 100,
+            "correct": 64,
+            "tie": 0
+          },
+          "fp32_model": {
+            "n": 100,
+            "correct": 63,
+            "tie": 3
+          },
+          "shuffled": {
+            "n": 100,
+            "correct": 9,
+            "tie": 4
+          },
+          "simple_centroid": {
+            "n": 100,
+            "correct": 74,
+            "tie": 0
+          },
+          "other_modality": {
+            "n": 100,
+            "correct": 65,
+            "tie": 0
+          },
+          "sources": {
+            "lucas": {
+              "n": 50,
+              "correct": 35,
+              "tie": 1
+            },
+            "yweweler": {
+              "n": 50,
+              "correct": 28,
+              "tie": 2
+            }
+          },
+          "per_label": [
+            {
+              "n": 10,
+              "correct": 9,
+              "tie": 0
+            },
+            {
+              "n": 10,
+              "correct": 4,
+              "tie": 0
+            },
+            {
+              "n": 10,
+              "correct": 6,
+              "tie": 1
+            },
+            {
+              "n": 10,
+              "correct": 6,
+              "tie": 0
+            },
+            {
+              "n": 10,
+              "correct": 10,
+              "tie": 0
+            },
+            {
+              "n": 10,
+              "correct": 3,
+              "tie": 1
+            },
+            {
+              "n": 10,
+              "correct": 1,
+              "tie": 0
+            },
+            {
+              "n": 10,
+              "correct": 9,
+              "tie": 1
+            },
+            {
+              "n": 10,
+              "correct": 10,
+              "tie": 0
+            },
+            {
+              "n": 10,
+              "correct": 5,
+              "tie": 0
+            }
+          ],
+          "missing_8": {
+            "n": 100,
+            "correct": 66,
+            "tie": 0
+          },
+          "flip_8": {
+            "n": 100,
+            "correct": 40,
+            "tie": 5
+          },
+          "missing_16": {
+            "n": 100,
+            "correct": 56,
+            "tie": 3
+          },
+          "flip_16": {
+            "n": 100,
+            "correct": 11,
+            "tie": 7
+          }
+        }
+      },
+      "formats": {
+        "n": 547,
+        "first_index": 1250,
+        "pillow": "13.0.0",
+        "jpeg_library": "6.2",
+        "webp_library": "1.6.0",
+        "raw": {
+          "correct": 506,
+          "bytes_gray8": 35008,
+          "pixels": 35008
+        },
+        "formats": {
+          "PNG": {
+            "options": {},
+            "files": 547,
+            "bytes": 66844,
+            "bytes_min": 104,
+            "bytes_max": 134,
+            "bytes_mean": 122.2011,
+            "identical_images": 547,
+            "changed_pixels": 0,
+            "mae_0_16": 0.0,
+            "rmse_0_16": 0.0,
+            "correct": 506,
+            "changed_predictions": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "JPEG": {
+            "options": {
+              "quality": 60
+            },
+            "files": 547,
+            "bytes": 196620,
+            "bytes_min": 347,
+            "bytes_max": 365,
+            "bytes_mean": 359.45155,
+            "identical_images": 0,
+            "changed_pixels": 24087,
+            "mae_0_16": 0.52408771,
+            "rmse_0_16": 0.78603663,
+            "correct": 413,
+            "changed_predictions": 120,
+            "lost_correct": 98,
+            "gained_correct": 5
+          },
+          "BMP": {
+            "options": {},
+            "files": 547,
+            "bytes": 624674,
+            "bytes_min": 1142,
+            "bytes_max": 1142,
+            "bytes_mean": 1142.0,
+            "identical_images": 547,
+            "changed_pixels": 0,
+            "mae_0_16": 0.0,
+            "rmse_0_16": 0.0,
+            "correct": 506,
+            "changed_predictions": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "WEBP": {
+            "options": {
+              "quality": 60,
+              "lossless": false
+            },
+            "files": 547,
+            "bytes": 52048,
+            "bytes_min": 78,
+            "bytes_max": 104,
+            "bytes_mean": 95.15174,
+            "identical_images": 0,
+            "changed_pixels": 24181,
+            "mae_0_16": 0.22692504,
+            "rmse_0_16": 0.33280554,
+            "correct": 481,
+            "changed_predictions": 46,
+            "lost_correct": 28,
+            "gained_correct": 3
+          },
+          "TIFF": {
+            "options": {
+              "compression": "raw"
+            },
+            "files": 547,
+            "bytes": 101742,
+            "bytes_min": 186,
+            "bytes_max": 186,
+            "bytes_mean": 186.0,
+            "identical_images": 547,
+            "changed_pixels": 0,
+            "mae_0_16": 0.0,
+            "rmse_0_16": 0.0,
+            "correct": 506,
+            "changed_predictions": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "GIF": {
+            "options": {},
+            "files": 547,
+            "bytes": 69791,
+            "bytes_min": 86,
+            "bytes_max": 183,
+            "bytes_mean": 127.58867,
+            "identical_images": 547,
+            "changed_pixels": 0,
+            "mae_0_16": 0.0,
+            "rmse_0_16": 0.0,
+            "correct": 506,
+            "changed_predictions": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          }
+        }
+      },
+      "intent": {
+        "stops": {
+          "1": "park",
+          "2": "okul",
+          "3": "iskele",
+          "4": "istasyon"
+        },
+        "per_class": 10,
+        "available": {
+          "visual": {
+            "1": 55,
+            "2": 53,
+            "3": 54,
+            "4": 58
+          },
+          "audio": {
+            "1": 10,
+            "2": 10,
+            "3": 10,
+            "4": 10
+          }
+        },
+        "paired": 40,
+        "counts": {
+          "visual": {
+            "n": 40,
+            "correct": 36,
+            "wrong": 0,
+            "unknown": 4
+          },
+          "audio": {
+            "n": 40,
+            "correct": 26,
+            "wrong": 3,
+            "unknown": 11
+          },
+          "both": {
+            "n": 40,
+            "correct": 25,
+            "wrong": 0,
+            "unknown": 15
+          },
+          "no_cues": {
+            "n": 40,
+            "correct": 0,
+            "wrong": 0,
+            "unknown": 40
+          },
+          "crossed": {
+            "n": 40,
+            "correct": 0,
+            "wrong": 2,
+            "unknown": 38
+          },
+          "both_shifted": {
+            "n": 40,
+            "correct": 0,
+            "wrong": 25,
+            "unknown": 15
+          },
+          "recall_visual": {
+            "n": 40,
+            "correct": 36,
+            "wrong": 0,
+            "unknown": 4
+          },
+          "recall_audio": {
+            "n": 40,
+            "correct": 26,
+            "wrong": 3,
+            "unknown": 11
+          }
+        },
+        "invalid_in_pair": 14,
+        "valid_disagreement": 1,
+        "same_wrong_prediction": 0,
+        "memory": {
+          "visual": {
+            "pair_count": 40,
+            "bytes_for_both_polarities": 160,
+            "role_and_negation_kept": 40
+          },
+          "audio": {
+            "pair_count": 40,
+            "bytes_for_both_polarities": 160,
+            "role_and_negation_kept": 40
+          }
+        },
+        "bytes_per_statement": 2,
+        "rule": "İkili koşulda iki tahmin de geçerli ve aynı olmalı. crossed koşulunda her kabul hatalı. both_shifted iki kaynağı da bir sonraki duraktan alır. Belleği açarken satır adresi verilir."
+      },
+      "intent_known": {
+        "stops": {
+          "1": "park",
+          "2": "okul",
+          "3": "iskele",
+          "4": "istasyon"
+        },
+        "per_class": 8,
+        "available": {
+          "visual": {
+            "1": 55,
+            "2": 53,
+            "3": 54,
+            "4": 58
+          },
+          "audio": {
+            "1": 8,
+            "2": 8,
+            "3": 8,
+            "4": 8
+          }
+        },
+        "paired": 32,
+        "counts": {
+          "visual": {
+            "n": 32,
+            "correct": 29,
+            "wrong": 0,
+            "unknown": 3
+          },
+          "audio": {
+            "n": 32,
+            "correct": 31,
+            "wrong": 0,
+            "unknown": 1
+          },
+          "both": {
+            "n": 32,
+            "correct": 28,
+            "wrong": 0,
+            "unknown": 4
+          },
+          "no_cues": {
+            "n": 32,
+            "correct": 0,
+            "wrong": 0,
+            "unknown": 32
+          },
+          "crossed": {
+            "n": 32,
+            "correct": 0,
+            "wrong": 0,
+            "unknown": 32
+          },
+          "both_shifted": {
+            "n": 32,
+            "correct": 0,
+            "wrong": 28,
+            "unknown": 4
+          },
+          "recall_visual": {
+            "n": 32,
+            "correct": 29,
+            "wrong": 0,
+            "unknown": 3
+          },
+          "recall_audio": {
+            "n": 32,
+            "correct": 31,
+            "wrong": 0,
+            "unknown": 1
+          }
+        },
+        "invalid_in_pair": 4,
+        "valid_disagreement": 0,
+        "same_wrong_prediction": 0,
+        "memory": {
+          "visual": {
+            "pair_count": 32,
+            "bytes_for_both_polarities": 128,
+            "role_and_negation_kept": 32
+          },
+          "audio": {
+            "pair_count": 32,
+            "bytes_for_both_polarities": 128,
+            "role_and_negation_kept": 32
+          }
+        },
+        "bytes_per_statement": 2,
+        "rule": "İkili koşulda iki tahmin de geçerli ve aynı olmalı. crossed koşulunda her kabul hatalı. both_shifted iki kaynağı da bir sonraki duraktan alır. Belleği açarken satır adresi verilir."
+      },
+      "capacity": {
+        "classes": 10,
+        "queries": 547,
+        "accepted": 546,
+        "distinct_predicted_codes": 10,
+        "true_same_label_pairs": 14698,
+        "anchor_bytes": 40
+      }
+    },
+    {
+      "seed": 712,
+      "networks": {
+        "image": {
+          "n_train": 1250,
+          "parameters": 6240,
+          "bytes_int8": 7052,
+          "bytes_float32": 25476
+        },
+        "audio": {
+          "n_train": 120,
+          "parameters": 10464,
+          "bytes_int8": 11804,
+          "bytes_float32": 42900
+        }
+      },
+      "tests": {
+        "image": {
+          "1": {
+            "n": 547,
+            "correct": 500,
+            "tie": 12
+          },
+          "2": {
+            "n": 547,
+            "correct": 504,
+            "tie": 8
+          },
+          "4": {
+            "n": 547,
+            "correct": 507,
+            "tie": 2
+          },
+          "8": {
+            "n": 547,
+            "correct": 508,
+            "tie": 0
+          },
+          "32": {
+            "n": 547,
+            "correct": 507,
+            "tie": 0
+          },
+          "fp32_model": {
+            "n": 547,
+            "correct": 506,
+            "tie": 2
+          },
+          "shuffled": {
+            "n": 547,
+            "correct": 41,
+            "tie": 23
+          },
+          "simple_centroid": {
+            "n": 547,
+            "correct": 472,
+            "tie": 0
+          },
+          "other_modality": {
+            "n": 547,
+            "correct": 508,
+            "tie": 0
+          },
+          "per_label": [
+            {
+              "n": 53,
+              "correct": 51,
+              "tie": 0
+            },
+            {
+              "n": 55,
+              "correct": 46,
+              "tie": 1
+            },
+            {
+              "n": 53,
+              "correct": 51,
+              "tie": 0
+            },
+            {
+              "n": 54,
+              "correct": 44,
+              "tie": 0
+            },
+            {
+              "n": 58,
+              "correct": 55,
+              "tie": 0
+            },
+            {
+              "n": 56,
+              "correct": 55,
+              "tie": 0
+            },
+            {
+              "n": 55,
+              "correct": 54,
+              "tie": 0
+            },
+            {
+              "n": 55,
+              "correct": 54,
+              "tie": 0
+            },
+            {
+              "n": 53,
+              "correct": 49,
+              "tie": 0
+            },
+            {
+              "n": 55,
+              "correct": 48,
+              "tie": 1
+            }
+          ],
+          "missing_8": {
+            "n": 547,
+            "correct": 505,
+            "tie": 2
+          },
+          "flip_8": {
+            "n": 547,
+            "correct": 444,
+            "tie": 5
+          },
+          "missing_16": {
+            "n": 547,
+            "correct": 494,
+            "tie": 4
+          },
+          "flip_16": {
+            "n": 547,
+            "correct": 22,
+            "tie": 16
+          }
+        },
+        "known": {
+          "1": {
+            "n": 80,
+            "correct": 74,
+            "tie": 1
+          },
+          "2": {
+            "n": 80,
+            "correct": 75,
+            "tie": 0
+          },
+          "4": {
+            "n": 80,
+            "correct": 76,
+            "tie": 0
+          },
+          "8": {
+            "n": 80,
+            "correct": 76,
+            "tie": 0
+          },
+          "32": {
+            "n": 80,
+            "correct": 76,
+            "tie": 0
+          },
+          "fp32_model": {
+            "n": 80,
+            "correct": 76,
+            "tie": 0
+          },
+          "shuffled": {
+            "n": 80,
+            "correct": 1,
+            "tie": 2
+          },
+          "simple_centroid": {
+            "n": 80,
+            "correct": 73,
+            "tie": 0
+          },
+          "other_modality": {
+            "n": 80,
+            "correct": 76,
+            "tie": 0
+          },
+          "sources": {
+            "george": {
+              "n": 20,
+              "correct": 20,
+              "tie": 0
+            },
+            "jackson": {
+              "n": 20,
+              "correct": 19,
+              "tie": 0
+            },
+            "nicolas": {
+              "n": 20,
+              "correct": 17,
+              "tie": 0
+            },
+            "theo": {
+              "n": 20,
+              "correct": 20,
+              "tie": 0
+            }
+          },
+          "per_label": [
+            {
+              "n": 8,
+              "correct": 8,
+              "tie": 0
+            },
+            {
+              "n": 8,
+              "correct": 8,
+              "tie": 0
+            },
+            {
+              "n": 8,
+              "correct": 8,
+              "tie": 0
+            },
+            {
+              "n": 8,
+              "correct": 8,
+              "tie": 0
+            },
+            {
+              "n": 8,
+              "correct": 8,
+              "tie": 0
+            },
+            {
+              "n": 8,
+              "correct": 8,
+              "tie": 0
+            },
+            {
+              "n": 8,
+              "correct": 5,
+              "tie": 0
+            },
+            {
+              "n": 8,
+              "correct": 8,
+              "tie": 0
+            },
+            {
+              "n": 8,
+              "correct": 8,
+              "tie": 0
+            },
+            {
+              "n": 8,
+              "correct": 7,
+              "tie": 0
+            }
+          ],
+          "missing_8": {
+            "n": 80,
+            "correct": 75,
+            "tie": 0
+          },
+          "flip_8": {
+            "n": 80,
+            "correct": 56,
+            "tie": 3
+          },
+          "missing_16": {
+            "n": 80,
+            "correct": 72,
+            "tie": 1
+          },
+          "flip_16": {
+            "n": 80,
+            "correct": 6,
+            "tie": 4
+          }
+        },
+        "new": {
+          "1": {
+            "n": 100,
+            "correct": 61,
+            "tie": 10
+          },
+          "2": {
+            "n": 100,
+            "correct": 62,
+            "tie": 10
+          },
+          "4": {
+            "n": 100,
+            "correct": 67,
+            "tie": 2
+          },
+          "8": {
+            "n": 100,
+            "correct": 67,
+            "tie": 0
+          },
+          "32": {
+            "n": 100,
+            "correct": 67,
+            "tie": 0
+          },
+          "fp32_model": {
+            "n": 100,
+            "correct": 67,
+            "tie": 3
+          },
+          "shuffled": {
+            "n": 100,
+            "correct": 11,
+            "tie": 3
+          },
+          "simple_centroid": {
+            "n": 100,
+            "correct": 74,
+            "tie": 0
+          },
+          "other_modality": {
+            "n": 100,
+            "correct": 69,
+            "tie": 0
+          },
+          "sources": {
+            "lucas": {
+              "n": 50,
+              "correct": 38,
+              "tie": 2
+            },
+            "yweweler": {
+              "n": 50,
+              "correct": 29,
+              "tie": 0
+            }
+          },
+          "per_label": [
+            {
+              "n": 10,
+              "correct": 9,
+              "tie": 0
+            },
+            {
+              "n": 10,
+              "correct": 5,
+              "tie": 1
+            },
+            {
+              "n": 10,
+              "correct": 7,
+              "tie": 0
+            },
+            {
+              "n": 10,
+              "correct": 6,
+              "tie": 0
+            },
+            {
+              "n": 10,
+              "correct": 8,
+              "tie": 1
+            },
+            {
+              "n": 10,
+              "correct": 5,
+              "tie": 0
+            },
+            {
+              "n": 10,
+              "correct": 5,
+              "tie": 0
+            },
+            {
+              "n": 10,
+              "correct": 10,
+              "tie": 0
+            },
+            {
+              "n": 10,
+              "correct": 10,
+              "tie": 0
+            },
+            {
+              "n": 10,
+              "correct": 2,
+              "tie": 0
+            }
+          ],
+          "missing_8": {
+            "n": 100,
+            "correct": 66,
+            "tie": 1
+          },
+          "flip_8": {
+            "n": 100,
+            "correct": 46,
+            "tie": 4
+          },
+          "missing_16": {
+            "n": 100,
+            "correct": 52,
+            "tie": 5
+          },
+          "flip_16": {
+            "n": 100,
+            "correct": 4,
+            "tie": 8
+          }
+        }
+      }
+    },
+    {
+      "seed": 713,
+      "networks": {
+        "image": {
+          "n_train": 1250,
+          "parameters": 6240,
+          "bytes_int8": 7052,
+          "bytes_float32": 25476
+        },
+        "audio": {
+          "n_train": 120,
+          "parameters": 10464,
+          "bytes_int8": 11804,
+          "bytes_float32": 42900
+        }
+      },
+      "tests": {
+        "image": {
+          "1": {
+            "n": 547,
+            "correct": 498,
+            "tie": 14
+          },
+          "2": {
+            "n": 547,
+            "correct": 502,
+            "tie": 9
+          },
+          "4": {
+            "n": 547,
+            "correct": 506,
+            "tie": 1
+          },
+          "8": {
+            "n": 547,
+            "correct": 506,
+            "tie": 0
+          },
+          "32": {
+            "n": 547,
+            "correct": 507,
+            "tie": 0
+          },
+          "fp32_model": {
+            "n": 547,
+            "correct": 506,
+            "tie": 2
+          },
+          "shuffled": {
+            "n": 547,
+            "correct": 54,
+            "tie": 15
+          },
+          "simple_centroid": {
+            "n": 547,
+            "correct": 472,
+            "tie": 0
+          },
+          "other_modality": {
+            "n": 547,
+            "correct": 508,
+            "tie": 0
+          },
+          "per_label": [
+            {
+              "n": 53,
+              "correct": 52,
+              "tie": 0
+            },
+            {
+              "n": 55,
+              "correct": 49,
+              "tie": 0
+            },
+            {
+              "n": 53,
+              "correct": 49,
+              "tie": 0
+            },
+            {
+              "n": 54,
+              "correct": 44,
+              "tie": 0
+            },
+            {
+              "n": 58,
+              "correct": 55,
+              "tie": 1
+            },
+            {
+              "n": 56,
+              "correct": 55,
+              "tie": 0
+            },
+            {
+              "n": 55,
+              "correct": 54,
+              "tie": 0
+            },
+            {
+              "n": 55,
+              "correct": 54,
+              "tie": 0
+            },
+            {
+              "n": 53,
+              "correct": 45,
+              "tie": 0
+            },
+            {
+              "n": 55,
+              "correct": 49,
+              "tie": 0
+            }
+          ],
+          "missing_8": {
+            "n": 547,
+            "correct": 507,
+            "tie": 2
+          },
+          "flip_8": {
+            "n": 547,
+            "correct": 434,
+            "tie": 13
+          },
+          "missing_16": {
+            "n": 547,
+            "correct": 500,
+            "tie": 4
+          },
+          "flip_16": {
+            "n": 547,
+            "correct": 25,
+            "tie": 20
+          }
+        },
+        "known": {
+          "1": {
+            "n": 80,
+            "correct": 76,
+            "tie": 1
+          },
+          "2": {
+            "n": 80,
+            "correct": 76,
+            "tie": 1
+          },
+          "4": {
+            "n": 80,
+            "correct": 77,
+            "tie": 0
+          },
+          "8": {
+            "n": 80,
+            "correct": 77,
+            "tie": 0
+          },
+          "32": {
+            "n": 80,
+            "correct": 77,
+            "tie": 0
+          },
+          "fp32_model": {
+            "n": 80,
+            "correct": 77,
+            "tie": 0
+          },
+          "shuffled": {
+            "n": 80,
+            "correct": 7,
+            "tie": 3
+          },
+          "simple_centroid": {
+            "n": 80,
+            "correct": 73,
+            "tie": 0
+          },
+          "other_modality": {
+            "n": 80,
+            "correct": 76,
+            "tie": 0
+          },
+          "sources": {
+            "george": {
+              "n": 20,
+              "correct": 20,
+              "tie": 0
+            },
+            "jackson": {
+              "n": 20,
+              "correct": 19,
+              "tie": 0
+            },
+            "nicolas": {
+              "n": 20,
+              "correct": 18,
+              "tie": 0
+            },
+            "theo": {
+              "n": 20,
+              "correct": 20,
+              "tie": 0
+            }
+          },
+          "per_label": [
+            {
+              "n": 8,
+              "correct": 8,
+              "tie": 0
+            },
+            {
+              "n": 8,
+              "correct": 8,
+              "tie": 0
+            },
+            {
+              "n": 8,
+              "correct": 8,
+              "tie": 0
+            },
+            {
+              "n": 8,
+              "correct": 8,
+              "tie": 0
+            },
+            {
+              "n": 8,
+              "correct": 8,
+              "tie": 0
+            },
+            {
+              "n": 8,
+              "correct": 8,
+              "tie": 0
+            },
+            {
+              "n": 8,
+              "correct": 5,
+              "tie": 0
+            },
+            {
+              "n": 8,
+              "correct": 8,
+              "tie": 0
+            },
+            {
+              "n": 8,
+              "correct": 8,
+              "tie": 0
+            },
+            {
+              "n": 8,
+              "correct": 8,
+              "tie": 0
+            }
+          ],
+          "missing_8": {
+            "n": 80,
+            "correct": 76,
+            "tie": 1
+          },
+          "flip_8": {
+            "n": 80,
+            "correct": 56,
+            "tie": 2
+          },
+          "missing_16": {
+            "n": 80,
+            "correct": 73,
+            "tie": 0
+          },
+          "flip_16": {
+            "n": 80,
+            "correct": 10,
+            "tie": 6
+          }
+        },
+        "new": {
+          "1": {
+            "n": 100,
+            "correct": 60,
+            "tie": 11
+          },
+          "2": {
+            "n": 100,
+            "correct": 58,
+            "tie": 9
+          },
+          "4": {
+            "n": 100,
+            "correct": 64,
+            "tie": 3
+          },
+          "8": {
+            "n": 100,
+            "correct": 63,
+            "tie": 0
+          },
+          "32": {
+            "n": 100,
+            "correct": 63,
+            "tie": 0
+          },
+          "fp32_model": {
+            "n": 100,
+            "correct": 64,
+            "tie": 2
+          },
+          "shuffled": {
+            "n": 100,
+            "correct": 7,
+            "tie": 1
+          },
+          "simple_centroid": {
+            "n": 100,
+            "correct": 74,
+            "tie": 0
+          },
+          "other_modality": {
+            "n": 100,
+            "correct": 67,
+            "tie": 0
+          },
+          "sources": {
+            "lucas": {
+              "n": 50,
+              "correct": 33,
+              "tie": 1
+            },
+            "yweweler": {
+              "n": 50,
+              "correct": 31,
+              "tie": 2
+            }
+          },
+          "per_label": [
+            {
+              "n": 10,
+              "correct": 7,
+              "tie": 0
+            },
+            {
+              "n": 10,
+              "correct": 4,
+              "tie": 0
+            },
+            {
+              "n": 10,
+              "correct": 7,
+              "tie": 0
+            },
+            {
+              "n": 10,
+              "correct": 5,
+              "tie": 0
+            },
+            {
+              "n": 10,
+              "correct": 6,
+              "tie": 2
+            },
+            {
+              "n": 10,
+              "correct": 8,
+              "tie": 1
+            },
+            {
+              "n": 10,
+              "correct": 4,
+              "tie": 0
+            },
+            {
+              "n": 10,
+              "correct": 10,
+              "tie": 0
+            },
+            {
+              "n": 10,
+              "correct": 10,
+              "tie": 0
+            },
+            {
+              "n": 10,
+              "correct": 3,
+              "tie": 0
+            }
+          ],
+          "missing_8": {
+            "n": 100,
+            "correct": 63,
+            "tie": 0
+          },
+          "flip_8": {
+            "n": 100,
+            "correct": 44,
+            "tie": 1
+          },
+          "missing_16": {
+            "n": 100,
+            "correct": 56,
+            "tie": 4
+          },
+          "flip_16": {
+            "n": 100,
+            "correct": 10,
+            "tie": 1
+          }
+        }
+      }
+    },
+    {
+      "seed": 714,
+      "networks": {
+        "image": {
+          "n_train": 1250,
+          "parameters": 6240,
+          "bytes_int8": 7052,
+          "bytes_float32": 25476
+        },
+        "audio": {
+          "n_train": 120,
+          "parameters": 10464,
+          "bytes_int8": 11804,
+          "bytes_float32": 42900
+        }
+      },
+      "tests": {
+        "image": {
+          "1": {
+            "n": 547,
+            "correct": 503,
+            "tie": 11
+          },
+          "2": {
+            "n": 547,
+            "correct": 503,
+            "tie": 8
+          },
+          "4": {
+            "n": 547,
+            "correct": 508,
+            "tie": 0
+          },
+          "8": {
+            "n": 547,
+            "correct": 507,
+            "tie": 0
+          },
+          "32": {
+            "n": 547,
+            "correct": 507,
+            "tie": 0
+          },
+          "fp32_model": {
+            "n": 547,
+            "correct": 508,
+            "tie": 2
+          },
+          "shuffled": {
+            "n": 547,
+            "correct": 47,
+            "tie": 22
+          },
+          "simple_centroid": {
+            "n": 547,
+            "correct": 472,
+            "tie": 0
+          },
+          "other_modality": {
+            "n": 547,
+            "correct": 509,
+            "tie": 0
+          },
+          "per_label": [
+            {
+              "n": 53,
+              "correct": 51,
+              "tie": 0
+            },
+            {
+              "n": 55,
+              "correct": 46,
+              "tie": 0
+            },
+            {
+              "n": 53,
+              "correct": 52,
+              "tie": 0
+            },
+            {
+              "n": 54,
+              "correct": 45,
+              "tie": 0
+            },
+            {
+              "n": 58,
+              "correct": 55,
+              "tie": 0
+            },
+            {
+              "n": 56,
+              "correct": 55,
+              "tie": 0
+            },
+            {
+              "n": 55,
+              "correct": 54,
+              "tie": 0
+            },
+            {
+              "n": 55,
+              "correct": 52,
+              "tie": 0
+            },
+            {
+              "n": 53,
+              "correct": 48,
+              "tie": 0
+            },
+            {
+              "n": 55,
+              "correct": 50,
+              "tie": 0
+            }
+          ],
+          "missing_8": {
+            "n": 547,
+            "correct": 502,
+            "tie": 1
+          },
+          "flip_8": {
+            "n": 547,
+            "correct": 424,
+            "tie": 13
+          },
+          "missing_16": {
+            "n": 547,
+            "correct": 489,
+            "tie": 7
+          },
+          "flip_16": {
+            "n": 547,
+            "correct": 31,
+            "tie": 30
+          }
+        },
+        "known": {
+          "1": {
+            "n": 80,
+            "correct": 74,
+            "tie": 2
+          },
+          "2": {
+            "n": 80,
+            "correct": 74,
+            "tie": 1
+          },
+          "4": {
+            "n": 80,
+            "correct": 78,
+            "tie": 0
+          },
+          "8": {
+            "n": 80,
+            "correct": 78,
+            "tie": 0
+          },
+          "32": {
+            "n": 80,
+            "correct": 78,
+            "tie": 0
+          },
+          "fp32_model": {
+            "n": 80,
+            "correct": 77,
+            "tie": 1
+          },
+          "shuffled": {
+            "n": 80,
+            "correct": 8,
+            "tie": 3
+          },
+          "simple_centroid": {
+            "n": 80,
+            "correct": 73,
+            "tie": 0
+          },
+          "other_modality": {
+            "n": 80,
+            "correct": 77,
+            "tie": 0
+          },
+          "sources": {
+            "george": {
+              "n": 20,
+              "correct": 20,
+              "tie": 0
+            },
+            "jackson": {
+              "n": 20,
+              "correct": 20,
+              "tie": 0
+            },
+            "nicolas": {
+              "n": 20,
+              "correct": 18,
+              "tie": 0
+            },
+            "theo": {
+              "n": 20,
+              "correct": 20,
+              "tie": 0
+            }
+          },
+          "per_label": [
+            {
+              "n": 8,
+              "correct": 8,
+              "tie": 0
+            },
+            {
+              "n": 8,
+              "correct": 8,
+              "tie": 0
+            },
+            {
+              "n": 8,
+              "correct": 8,
+              "tie": 0
+            },
+            {
+              "n": 8,
+              "correct": 8,
+              "tie": 0
+            },
+            {
+              "n": 8,
+              "correct": 8,
+              "tie": 0
+            },
+            {
+              "n": 8,
+              "correct": 8,
+              "tie": 0
+            },
+            {
+              "n": 8,
+              "correct": 6,
+              "tie": 0
+            },
+            {
+              "n": 8,
+              "correct": 8,
+              "tie": 0
+            },
+            {
+              "n": 8,
+              "correct": 8,
+              "tie": 0
+            },
+            {
+              "n": 8,
+              "correct": 8,
+              "tie": 0
+            }
+          ],
+          "missing_8": {
+            "n": 80,
+            "correct": 75,
+            "tie": 0
+          },
+          "flip_8": {
+            "n": 80,
+            "correct": 53,
+            "tie": 2
+          },
+          "missing_16": {
+            "n": 80,
+            "correct": 70,
+            "tie": 0
+          },
+          "flip_16": {
+            "n": 80,
+            "correct": 4,
+            "tie": 1
+          }
+        },
+        "new": {
+          "1": {
+            "n": 100,
+            "correct": 58,
+            "tie": 10
+          },
+          "2": {
+            "n": 100,
+            "correct": 61,
+            "tie": 4
+          },
+          "4": {
+            "n": 100,
+            "correct": 66,
+            "tie": 1
+          },
+          "8": {
+            "n": 100,
+            "correct": 66,
+            "tie": 0
+          },
+          "32": {
+            "n": 100,
+            "correct": 66,
+            "tie": 0
+          },
+          "fp32_model": {
+            "n": 100,
+            "correct": 65,
+            "tie": 2
+          },
+          "shuffled": {
+            "n": 100,
+            "correct": 6,
+            "tie": 3
+          },
+          "simple_centroid": {
+            "n": 100,
+            "correct": 74,
+            "tie": 0
+          },
+          "other_modality": {
+            "n": 100,
+            "correct": 67,
+            "tie": 0
+          },
+          "sources": {
+            "lucas": {
+              "n": 50,
+              "correct": 38,
+              "tie": 1
+            },
+            "yweweler": {
+              "n": 50,
+              "correct": 28,
+              "tie": 0
+            }
+          },
+          "per_label": [
+            {
+              "n": 10,
+              "correct": 10,
+              "tie": 0
+            },
+            {
+              "n": 10,
+              "correct": 3,
+              "tie": 0
+            },
+            {
+              "n": 10,
+              "correct": 7,
+              "tie": 1
+            },
+            {
+              "n": 10,
+              "correct": 5,
+              "tie": 0
+            },
+            {
+              "n": 10,
+              "correct": 9,
+              "tie": 0
+            },
+            {
+              "n": 10,
+              "correct": 5,
+              "tie": 0
+            },
+            {
+              "n": 10,
+              "correct": 5,
+              "tie": 0
+            },
+            {
+              "n": 10,
+              "correct": 10,
+              "tie": 0
+            },
+            {
+              "n": 10,
+              "correct": 10,
+              "tie": 0
+            },
+            {
+              "n": 10,
+              "correct": 2,
+              "tie": 0
+            }
+          ],
+          "missing_8": {
+            "n": 100,
+            "correct": 63,
+            "tie": 2
+          },
+          "flip_8": {
+            "n": 100,
+            "correct": 44,
+            "tie": 1
+          },
+          "missing_16": {
+            "n": 100,
+            "correct": 60,
+            "tie": 5
+          },
+          "flip_16": {
+            "n": 100,
+            "correct": 6,
+            "tie": 1
+          }
+        }
+      }
+    },
+    {
+      "seed": 715,
+      "networks": {
+        "image": {
+          "n_train": 1250,
+          "parameters": 6240,
+          "bytes_int8": 7052,
+          "bytes_float32": 25476
+        },
+        "audio": {
+          "n_train": 120,
+          "parameters": 10464,
+          "bytes_int8": 11804,
+          "bytes_float32": 42900
+        }
+      },
+      "tests": {
+        "image": {
+          "1": {
+            "n": 547,
+            "correct": 494,
+            "tie": 17
+          },
+          "2": {
+            "n": 547,
+            "correct": 501,
+            "tie": 15
+          },
+          "4": {
+            "n": 547,
+            "correct": 504,
+            "tie": 3
+          },
+          "8": {
+            "n": 547,
+            "correct": 506,
+            "tie": 0
+          },
+          "32": {
+            "n": 547,
+            "correct": 506,
+            "tie": 0
+          },
+          "fp32_model": {
+            "n": 547,
+            "correct": 505,
+            "tie": 3
+          },
+          "shuffled": {
+            "n": 547,
+            "correct": 72,
+            "tie": 27
+          },
+          "simple_centroid": {
+            "n": 547,
+            "correct": 472,
+            "tie": 0
+          },
+          "other_modality": {
+            "n": 547,
+            "correct": 507,
+            "tie": 0
+          },
+          "per_label": [
+            {
+              "n": 53,
+              "correct": 51,
+              "tie": 0
+            },
+            {
+              "n": 55,
+              "correct": 47,
+              "tie": 0
+            },
+            {
+              "n": 53,
+              "correct": 50,
+              "tie": 0
+            },
+            {
+              "n": 54,
+              "correct": 45,
+              "tie": 0
+            },
+            {
+              "n": 58,
+              "correct": 53,
+              "tie": 0
+            },
+            {
+              "n": 56,
+              "correct": 55,
+              "tie": 1
+            },
+            {
+              "n": 55,
+              "correct": 54,
+              "tie": 0
+            },
+            {
+              "n": 55,
+              "correct": 52,
+              "tie": 0
+            },
+            {
+              "n": 53,
+              "correct": 48,
+              "tie": 0
+            },
+            {
+              "n": 55,
+              "correct": 49,
+              "tie": 2
+            }
+          ],
+          "missing_8": {
+            "n": 547,
+            "correct": 503,
+            "tie": 1
+          },
+          "flip_8": {
+            "n": 547,
+            "correct": 409,
+            "tie": 12
+          },
+          "missing_16": {
+            "n": 547,
+            "correct": 491,
+            "tie": 4
+          },
+          "flip_16": {
+            "n": 547,
+            "correct": 32,
+            "tie": 23
+          }
+        },
+        "known": {
+          "1": {
+            "n": 80,
+            "correct": 70,
+            "tie": 3
+          },
+          "2": {
+            "n": 80,
+            "correct": 73,
+            "tie": 2
+          },
+          "4": {
+            "n": 80,
+            "correct": 75,
+            "tie": 0
+          },
+          "8": {
+            "n": 80,
+            "correct": 76,
+            "tie": 0
+          },
+          "32": {
+            "n": 80,
+            "correct": 76,
+            "tie": 0
+          },
+          "fp32_model": {
+            "n": 80,
+            "correct": 75,
+            "tie": 0
+          },
+          "shuffled": {
+            "n": 80,
+            "correct": 6,
+            "tie": 0
+          },
+          "simple_centroid": {
+            "n": 80,
+            "correct": 73,
+            "tie": 0
+          },
+          "other_modality": {
+            "n": 80,
+            "correct": 77,
+            "tie": 0
+          },
+          "sources": {
+            "george": {
+              "n": 20,
+              "correct": 20,
+              "tie": 0
+            },
+            "jackson": {
+              "n": 20,
+              "correct": 19,
+              "tie": 0
+            },
+            "nicolas": {
+              "n": 20,
+              "correct": 17,
+              "tie": 0
+            },
+            "theo": {
+              "n": 20,
+              "correct": 19,
+              "tie": 0
+            }
+          },
+          "per_label": [
+            {
+              "n": 8,
+              "correct": 8,
+              "tie": 0
+            },
+            {
+              "n": 8,
+              "correct": 8,
+              "tie": 0
+            },
+            {
+              "n": 8,
+              "correct": 8,
+              "tie": 0
+            },
+            {
+              "n": 8,
+              "correct": 8,
+              "tie": 0
+            },
+            {
+              "n": 8,
+              "correct": 8,
+              "tie": 0
+            },
+            {
+              "n": 8,
+              "correct": 8,
+              "tie": 0
+            },
+            {
+              "n": 8,
+              "correct": 5,
+              "tie": 0
+            },
+            {
+              "n": 8,
+              "correct": 8,
+              "tie": 0
+            },
+            {
+              "n": 8,
+              "correct": 8,
+              "tie": 0
+            },
+            {
+              "n": 8,
+              "correct": 6,
+              "tie": 0
+            }
+          ],
+          "missing_8": {
+            "n": 80,
+            "correct": 76,
+            "tie": 1
+          },
+          "flip_8": {
+            "n": 80,
+            "correct": 61,
+            "tie": 1
+          },
+          "missing_16": {
+            "n": 80,
+            "correct": 74,
+            "tie": 0
+          },
+          "flip_16": {
+            "n": 80,
+            "correct": 8,
+            "tie": 3
+          }
+        },
+        "new": {
+          "1": {
+            "n": 100,
+            "correct": 67,
+            "tie": 8
+          },
+          "2": {
+            "n": 100,
+            "correct": 67,
+            "tie": 5
+          },
+          "4": {
+            "n": 100,
+            "correct": 70,
+            "tie": 0
+          },
+          "8": {
+            "n": 100,
+            "correct": 70,
+            "tie": 0
+          },
+          "32": {
+            "n": 100,
+            "correct": 70,
+            "tie": 0
+          },
+          "fp32_model": {
+            "n": 100,
+            "correct": 69,
+            "tie": 1
+          },
+          "shuffled": {
+            "n": 100,
+            "correct": 9,
+            "tie": 7
+          },
+          "simple_centroid": {
+            "n": 100,
+            "correct": 74,
+            "tie": 0
+          },
+          "other_modality": {
+            "n": 100,
+            "correct": 65,
+            "tie": 0
+          },
+          "sources": {
+            "lucas": {
+              "n": 50,
+              "correct": 36,
+              "tie": 0
+            },
+            "yweweler": {
+              "n": 50,
+              "correct": 34,
+              "tie": 0
+            }
+          },
+          "per_label": [
+            {
+              "n": 10,
+              "correct": 9,
+              "tie": 0
+            },
+            {
+              "n": 10,
+              "correct": 5,
+              "tie": 0
+            },
+            {
+              "n": 10,
+              "correct": 7,
+              "tie": 0
+            },
+            {
+              "n": 10,
+              "correct": 7,
+              "tie": 0
+            },
+            {
+              "n": 10,
+              "correct": 10,
+              "tie": 0
+            },
+            {
+              "n": 10,
+              "correct": 8,
+              "tie": 0
+            },
+            {
+              "n": 10,
+              "correct": 4,
+              "tie": 0
+            },
+            {
+              "n": 10,
+              "correct": 10,
+              "tie": 0
+            },
+            {
+              "n": 10,
+              "correct": 10,
+              "tie": 0
+            },
+            {
+              "n": 10,
+              "correct": 0,
+              "tie": 0
+            }
+          ],
+          "missing_8": {
+            "n": 100,
+            "correct": 62,
+            "tie": 0
+          },
+          "flip_8": {
+            "n": 100,
+            "correct": 45,
+            "tie": 1
+          },
+          "missing_16": {
+            "n": 100,
+            "correct": 61,
+            "tie": 1
+          },
+          "flip_16": {
+            "n": 100,
+            "correct": 6,
+            "tie": 9
+          }
+        }
+      }
+    }
+  ]
+}

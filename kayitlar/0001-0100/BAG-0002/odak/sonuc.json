@@ -1,0 +1,1592 @@
+{
+  "seeds": [
+    6351,
+    6352,
+    6353,
+    6354,
+    6355,
+    6356,
+    6357,
+    6358
+  ],
+  "per_seed": 128,
+  "header_bytes": 8,
+  "record_bytes": 160,
+  "bytes_per_batch": 20488,
+  "rows": [
+    {
+      "seed": 6351,
+      "case": "clear",
+      "methods": {
+        "grid5": {
+          "sse_all": 44187463.0198,
+          "sse_object": 36825271.0937,
+          "object_right": 0,
+          "object_tie": 4096,
+          "marker_right": 128,
+          "marker_tie": 0
+        },
+        "block1": {
+          "sse_all": 35400204.0,
+          "sse_object": 17140357.0,
+          "object_right": 1407,
+          "object_tie": 2689,
+          "marker_right": 0,
+          "marker_tie": 128
+        },
+        "one4": {
+          "sse_all": 91596863.424,
+          "sse_object": 3252356.7732,
+          "object_right": 3872,
+          "object_tie": 224,
+          "marker_right": 7,
+          "marker_tie": 121,
+          "focus_hit": 121
+        },
+        "two2": {
+          "sse_all": 108822936.0,
+          "sse_object": 19443971.0,
+          "object_right": 1844,
+          "object_tie": 2252,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 128
+        },
+        "one3": {
+          "sse_all": 45201452.3932,
+          "sse_object": 5647997.3862,
+          "object_right": 3599,
+          "object_tie": 497,
+          "marker_right": 60,
+          "marker_tie": 68,
+          "focus_hit": 121
+        },
+        "hint4": {
+          "sse_all": 90288474.3447,
+          "sse_object": 791775.0,
+          "object_right": 4096,
+          "object_tie": 0,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 128
+        }
+      }
+    },
+    {
+      "seed": 6352,
+      "case": "clear",
+      "methods": {
+        "grid5": {
+          "sse_all": 43845715.7159,
+          "sse_object": 36463939.4849,
+          "object_right": 0,
+          "object_tie": 4096,
+          "marker_right": 128,
+          "marker_tie": 0
+        },
+        "block1": {
+          "sse_all": 34793101.0,
+          "sse_object": 17081571.0,
+          "object_right": 1505,
+          "object_tie": 2591,
+          "marker_right": 0,
+          "marker_tie": 128
+        },
+        "one4": {
+          "sse_all": 91533284.8549,
+          "sse_object": 4176164.6667,
+          "object_right": 3776,
+          "object_tie": 320,
+          "marker_right": 10,
+          "marker_tie": 118,
+          "focus_hit": 118
+        },
+        "two2": {
+          "sse_all": 109137497.0,
+          "sse_object": 19655050.0,
+          "object_right": 1922,
+          "object_tie": 2174,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 128
+        },
+        "one3": {
+          "sse_all": 45571829.4103,
+          "sse_object": 6425299.0913,
+          "object_right": 3523,
+          "object_tie": 573,
+          "marker_right": 73,
+          "marker_tie": 55,
+          "focus_hit": 118
+        },
+        "hint4": {
+          "sse_all": 89643157.2789,
+          "sse_object": 789232.0,
+          "object_right": 4095,
+          "object_tie": 1,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 128
+        }
+      }
+    },
+    {
+      "seed": 6353,
+      "case": "clear",
+      "methods": {
+        "grid5": {
+          "sse_all": 43461222.8793,
+          "sse_object": 36073754.8377,
+          "object_right": 0,
+          "object_tie": 4096,
+          "marker_right": 128,
+          "marker_tie": 0
+        },
+        "block1": {
+          "sse_all": 34790577.0,
+          "sse_object": 16859121.0,
+          "object_right": 1514,
+          "object_tie": 2582,
+          "marker_right": 0,
+          "marker_tie": 128
+        },
+        "one4": {
+          "sse_all": 95311683.9138,
+          "sse_object": 4438395.8413,
+          "object_right": 3744,
+          "object_tie": 352,
+          "marker_right": 11,
+          "marker_tie": 117,
+          "focus_hit": 117
+        },
+        "two2": {
+          "sse_all": 106207224.0,
+          "sse_object": 19517534.0,
+          "object_right": 1967,
+          "object_tie": 2129,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 128
+        },
+        "one3": {
+          "sse_all": 46130274.1803,
+          "sse_object": 6702290.1289,
+          "object_right": 3487,
+          "object_tie": 609,
+          "marker_right": 65,
+          "marker_tie": 63,
+          "focus_hit": 117
+        },
+        "hint4": {
+          "sse_all": 93625675.6463,
+          "sse_object": 802472.0,
+          "object_right": 4096,
+          "object_tie": 0,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 128
+        }
+      }
+    },
+    {
+      "seed": 6354,
+      "case": "clear",
+      "methods": {
+        "grid5": {
+          "sse_all": 44557073.7471,
+          "sse_object": 37157554.1186,
+          "object_right": 0,
+          "object_tie": 4096,
+          "marker_right": 128,
+          "marker_tie": 0
+        },
+        "block1": {
+          "sse_all": 35392945.0,
+          "sse_object": 17076040.0,
+          "object_right": 1433,
+          "object_tie": 2663,
+          "marker_right": 0,
+          "marker_tie": 128
+        },
+        "one4": {
+          "sse_all": 91301221.8209,
+          "sse_object": 3144878.7302,
+          "object_right": 3872,
+          "object_tie": 224,
+          "marker_right": 7,
+          "marker_tie": 121,
+          "focus_hit": 121
+        },
+        "two2": {
+          "sse_all": 108774228.0,
+          "sse_object": 19567083.0,
+          "object_right": 1880,
+          "object_tie": 2216,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 128
+        },
+        "one3": {
+          "sse_all": 44557796.5545,
+          "sse_object": 5639112.582,
+          "object_right": 3613,
+          "object_tie": 483,
+          "marker_right": 74,
+          "marker_tie": 54,
+          "focus_hit": 121
+        },
+        "hint4": {
+          "sse_all": 90281605.9977,
+          "sse_object": 789852.0,
+          "object_right": 4096,
+          "object_tie": 0,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 128
+        }
+      }
+    },
+    {
+      "seed": 6355,
+      "case": "clear",
+      "methods": {
+        "grid5": {
+          "sse_all": 44839407.8158,
+          "sse_object": 37464090.8293,
+          "object_right": 0,
+          "object_tie": 4096,
+          "marker_right": 128,
+          "marker_tie": 0
+        },
+        "block1": {
+          "sse_all": 34878741.0,
+          "sse_object": 17137897.0,
+          "object_right": 1458,
+          "object_tie": 2638,
+          "marker_right": 0,
+          "marker_tie": 128
+        },
+        "one4": {
+          "sse_all": 90454724.1043,
+          "sse_object": 3218771.7982,
+          "object_right": 3872,
+          "object_tie": 224,
+          "marker_right": 7,
+          "marker_tie": 121,
+          "focus_hit": 121
+        },
+        "two2": {
+          "sse_all": 107860073.0,
+          "sse_object": 19684347.0,
+          "object_right": 1870,
+          "object_tie": 2226,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 128
+        },
+        "one3": {
+          "sse_all": 45760271.076,
+          "sse_object": 5715620.6492,
+          "object_right": 3609,
+          "object_tie": 487,
+          "marker_right": 76,
+          "marker_tie": 52,
+          "focus_hit": 121
+        },
+        "hint4": {
+          "sse_all": 89249667.2698,
+          "sse_object": 784172.0,
+          "object_right": 4096,
+          "object_tie": 0,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 128
+        }
+      }
+    },
+    {
+      "seed": 6356,
+      "case": "clear",
+      "methods": {
+        "grid5": {
+          "sse_all": 43440612.6004,
+          "sse_object": 36064221.6275,
+          "object_right": 0,
+          "object_tie": 4096,
+          "marker_right": 128,
+          "marker_tie": 0
+        },
+        "block1": {
+          "sse_all": 35069887.0,
+          "sse_object": 17068138.0,
+          "object_right": 1486,
+          "object_tie": 2610,
+          "marker_right": 0,
+          "marker_tie": 128
+        },
+        "one4": {
+          "sse_all": 92104848.4717,
+          "sse_object": 3337733.9456,
+          "object_right": 3872,
+          "object_tie": 224,
+          "marker_right": 7,
+          "marker_tie": 121,
+          "focus_hit": 121
+        },
+        "two2": {
+          "sse_all": 105117072.0,
+          "sse_object": 19701839.0,
+          "object_right": 1889,
+          "object_tie": 2207,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 128
+        },
+        "one3": {
+          "sse_all": 45039642.2473,
+          "sse_object": 5643201.289,
+          "object_right": 3589,
+          "object_tie": 507,
+          "marker_right": 72,
+          "marker_tie": 56,
+          "focus_hit": 121
+        },
+        "hint4": {
+          "sse_all": 90659543.7438,
+          "sse_object": 787656.0,
+          "object_right": 4096,
+          "object_tie": 0,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 128
+        }
+      }
+    },
+    {
+      "seed": 6357,
+      "case": "clear",
+      "methods": {
+        "grid5": {
+          "sse_all": 43583982.5858,
+          "sse_object": 36182475.0437,
+          "object_right": 0,
+          "object_tie": 4096,
+          "marker_right": 128,
+          "marker_tie": 0
+        },
+        "block1": {
+          "sse_all": 34829833.0,
+          "sse_object": 16969247.0,
+          "object_right": 1429,
+          "object_tie": 2667,
+          "marker_right": 0,
+          "marker_tie": 128
+        },
+        "one4": {
+          "sse_all": 91475694.2041,
+          "sse_object": 2762330.5465,
+          "object_right": 3903,
+          "object_tie": 193,
+          "marker_right": 6,
+          "marker_tie": 122,
+          "focus_hit": 122
+        },
+        "two2": {
+          "sse_all": 107498536.0,
+          "sse_object": 19388072.0,
+          "object_right": 1837,
+          "object_tie": 2259,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 128
+        },
+        "one3": {
+          "sse_all": 44252479.5966,
+          "sse_object": 5252769.5169,
+          "object_right": 3638,
+          "object_tie": 458,
+          "marker_right": 71,
+          "marker_tie": 57,
+          "focus_hit": 122
+        },
+        "hint4": {
+          "sse_all": 90532115.7959,
+          "sse_object": 789528.0,
+          "object_right": 4095,
+          "object_tie": 1,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 128
+        }
+      }
+    },
+    {
+      "seed": 6358,
+      "case": "clear",
+      "methods": {
+        "grid5": {
+          "sse_all": 43864551.6753,
+          "sse_object": 36444512.4162,
+          "object_right": 0,
+          "object_tie": 4096,
+          "marker_right": 128,
+          "marker_tie": 0
+        },
+        "block1": {
+          "sse_all": 34620956.0,
+          "sse_object": 16880924.0,
+          "object_right": 1455,
+          "object_tie": 2641,
+          "marker_right": 0,
+          "marker_tie": 128
+        },
+        "one4": {
+          "sse_all": 92240858.3379,
+          "sse_object": 3659247.1905,
+          "object_right": 3840,
+          "object_tie": 256,
+          "marker_right": 8,
+          "marker_tie": 120,
+          "focus_hit": 120
+        },
+        "two2": {
+          "sse_all": 104555152.0,
+          "sse_object": 19457212.0,
+          "object_right": 1860,
+          "object_tie": 2236,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 128
+        },
+        "one3": {
+          "sse_all": 46357653.8513,
+          "sse_object": 6059986.73,
+          "object_right": 3581,
+          "object_tie": 515,
+          "marker_right": 75,
+          "marker_tie": 53,
+          "focus_hit": 120
+        },
+        "hint4": {
+          "sse_all": 90475135.7982,
+          "sse_object": 780689.0,
+          "object_right": 4096,
+          "object_tie": 0,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 128
+        }
+      }
+    },
+    {
+      "seed": 6351,
+      "case": "distractor",
+      "methods": {
+        "grid5": {
+          "sse_all": 380693295.0676,
+          "sse_object": 36825271.0937,
+          "object_right": 0,
+          "object_tie": 4096,
+          "marker_right": 128,
+          "marker_tie": 0
+        },
+        "block1": {
+          "sse_all": 34598060.0,
+          "sse_object": 17140357.0,
+          "object_right": 1407,
+          "object_tie": 2689,
+          "marker_right": 0,
+          "marker_tie": 128
+        },
+        "one4": {
+          "sse_all": 136300782.0839,
+          "sse_object": 49101698.7778,
+          "object_right": 0,
+          "object_tie": 4096,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 0
+        },
+        "two2": {
+          "sse_all": 107470457.0,
+          "sse_object": 20874462.0,
+          "object_right": 1737,
+          "object_tie": 2359,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 121
+        },
+        "one3": {
+          "sse_all": 80613511.3925,
+          "sse_object": 40634687.8609,
+          "object_right": 0,
+          "object_tie": 4096,
+          "marker_right": 35,
+          "marker_tie": 93,
+          "focus_hit": 0
+        },
+        "hint4": {
+          "sse_all": 493812929.0567,
+          "sse_object": 791775.0,
+          "object_right": 4096,
+          "object_tie": 0,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 128
+        }
+      }
+    },
+    {
+      "seed": 6352,
+      "case": "distractor",
+      "methods": {
+        "grid5": {
+          "sse_all": 388089387.6618,
+          "sse_object": 36463939.4849,
+          "object_right": 0,
+          "object_tie": 4096,
+          "marker_right": 128,
+          "marker_tie": 0
+        },
+        "block1": {
+          "sse_all": 34044827.0,
+          "sse_object": 17081571.0,
+          "object_right": 1505,
+          "object_tie": 2591,
+          "marker_right": 0,
+          "marker_tie": 128
+        },
+        "one4": {
+          "sse_all": 134675650.3379,
+          "sse_object": 48071261.8027,
+          "object_right": 0,
+          "object_tie": 4096,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 0
+        },
+        "two2": {
+          "sse_all": 108242285.0,
+          "sse_object": 21610287.0,
+          "object_right": 1766,
+          "object_tie": 2330,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 118
+        },
+        "one3": {
+          "sse_all": 80744388.4399,
+          "sse_object": 40456102.0339,
+          "object_right": 0,
+          "object_tie": 4096,
+          "marker_right": 42,
+          "marker_tie": 86,
+          "focus_hit": 0
+        },
+        "hint4": {
+          "sse_all": 496249064.4671,
+          "sse_object": 789232.0,
+          "object_right": 4095,
+          "object_tie": 1,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 128
+        }
+      }
+    },
+    {
+      "seed": 6353,
+      "case": "distractor",
+      "methods": {
+        "grid5": {
+          "sse_all": 382086895.1956,
+          "sse_object": 36073754.8377,
+          "object_right": 0,
+          "object_tie": 4096,
+          "marker_right": 128,
+          "marker_tie": 0
+        },
+        "block1": {
+          "sse_all": 34100199.0,
+          "sse_object": 16859121.0,
+          "object_right": 1514,
+          "object_tie": 2582,
+          "marker_right": 0,
+          "marker_tie": 128
+        },
+        "one4": {
+          "sse_all": 137716649.9841,
+          "sse_object": 47010451.9025,
+          "object_right": 0,
+          "object_tie": 4096,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 0
+        },
+        "two2": {
+          "sse_all": 111322005.0,
+          "sse_object": 21512559.0,
+          "object_right": 1788,
+          "object_tie": 2308,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 117
+        },
+        "one3": {
+          "sse_all": 80307683.0043,
+          "sse_object": 40074546.1802,
+          "object_right": 0,
+          "object_tie": 4096,
+          "marker_right": 40,
+          "marker_tie": 88,
+          "focus_hit": 0
+        },
+        "hint4": {
+          "sse_all": 498092539.2426,
+          "sse_object": 802472.0,
+          "object_right": 4096,
+          "object_tie": 0,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 128
+        }
+      }
+    },
+    {
+      "seed": 6354,
+      "case": "distractor",
+      "methods": {
+        "grid5": {
+          "sse_all": 380599300.1384,
+          "sse_object": 37157554.1186,
+          "object_right": 0,
+          "object_tie": 4096,
+          "marker_right": 128,
+          "marker_tie": 0
+        },
+        "block1": {
+          "sse_all": 34608541.0,
+          "sse_object": 17076040.0,
+          "object_right": 1433,
+          "object_tie": 2663,
+          "marker_right": 0,
+          "marker_tie": 128
+        },
+        "one4": {
+          "sse_all": 132937456.7937,
+          "sse_object": 47983747.3651,
+          "object_right": 0,
+          "object_tie": 4096,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 0
+        },
+        "two2": {
+          "sse_all": 106779192.0,
+          "sse_object": 20893025.0,
+          "object_right": 1759,
+          "object_tie": 2337,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 121
+        },
+        "one3": {
+          "sse_all": 81306808.3326,
+          "sse_object": 41169360.4329,
+          "object_right": 0,
+          "object_tie": 4096,
+          "marker_right": 31,
+          "marker_tie": 97,
+          "focus_hit": 0
+        },
+        "hint4": {
+          "sse_all": 486066116.6825,
+          "sse_object": 789852.0,
+          "object_right": 4096,
+          "object_tie": 0,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 128
+        }
+      }
+    },
+    {
+      "seed": 6355,
+      "case": "distractor",
+      "methods": {
+        "grid5": {
+          "sse_all": 388094096.5297,
+          "sse_object": 37464090.8293,
+          "object_right": 0,
+          "object_tie": 4096,
+          "marker_right": 128,
+          "marker_tie": 0
+        },
+        "block1": {
+          "sse_all": 34210523.0,
+          "sse_object": 17137897.0,
+          "object_right": 1458,
+          "object_tie": 2638,
+          "marker_right": 0,
+          "marker_tie": 128
+        },
+        "one4": {
+          "sse_all": 134122447.1678,
+          "sse_object": 48363904.8005,
+          "object_right": 0,
+          "object_tie": 4096,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 0
+        },
+        "two2": {
+          "sse_all": 107087421.0,
+          "sse_object": 21098235.0,
+          "object_right": 1765,
+          "object_tie": 2331,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 121
+        },
+        "one3": {
+          "sse_all": 82292871.9012,
+          "sse_object": 41380201.2644,
+          "object_right": 0,
+          "object_tie": 4096,
+          "marker_right": 32,
+          "marker_tie": 96,
+          "focus_hit": 0
+        },
+        "hint4": {
+          "sse_all": 493735271.1111,
+          "sse_object": 784172.0,
+          "object_right": 4096,
+          "object_tie": 0,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 128
+        }
+      }
+    },
+    {
+      "seed": 6356,
+      "case": "distractor",
+      "methods": {
+        "grid5": {
+          "sse_all": 384951219.5369,
+          "sse_object": 36064221.6275,
+          "object_right": 0,
+          "object_tie": 4096,
+          "marker_right": 128,
+          "marker_tie": 0
+        },
+        "block1": {
+          "sse_all": 34326047.0,
+          "sse_object": 17068138.0,
+          "object_right": 1486,
+          "object_tie": 2610,
+          "marker_right": 0,
+          "marker_tie": 128
+        },
+        "one4": {
+          "sse_all": 133980863.7778,
+          "sse_object": 47560777.6961,
+          "object_right": 0,
+          "object_tie": 4096,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 0
+        },
+        "two2": {
+          "sse_all": 107975002.0,
+          "sse_object": 21220375.0,
+          "object_right": 1788,
+          "object_tie": 2308,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 121
+        },
+        "one3": {
+          "sse_all": 79966404.9436,
+          "sse_object": 40054777.1577,
+          "object_right": 0,
+          "object_tie": 4096,
+          "marker_right": 34,
+          "marker_tie": 94,
+          "focus_hit": 0
+        },
+        "hint4": {
+          "sse_all": 492078960.5828,
+          "sse_object": 787656.0,
+          "object_right": 4096,
+          "object_tie": 0,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 128
+        }
+      }
+    },
+    {
+      "seed": 6357,
+      "case": "distractor",
+      "methods": {
+        "grid5": {
+          "sse_all": 380299512.8772,
+          "sse_object": 36182475.0437,
+          "object_right": 0,
+          "object_tie": 4096,
+          "marker_right": 128,
+          "marker_tie": 0
+        },
+        "block1": {
+          "sse_all": 34096117.0,
+          "sse_object": 16969247.0,
+          "object_right": 1429,
+          "object_tie": 2667,
+          "marker_right": 0,
+          "marker_tie": 128
+        },
+        "one4": {
+          "sse_all": 133899690.3333,
+          "sse_object": 47909156.0703,
+          "object_right": 0,
+          "object_tie": 4096,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 0
+        },
+        "two2": {
+          "sse_all": 106786983.0,
+          "sse_object": 20498431.0,
+          "object_right": 1744,
+          "object_tie": 2352,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 122
+        },
+        "one3": {
+          "sse_all": 80486115.8333,
+          "sse_object": 40109702.6563,
+          "object_right": 0,
+          "object_tie": 4096,
+          "marker_right": 33,
+          "marker_tie": 95,
+          "focus_hit": 0
+        },
+        "hint4": {
+          "sse_all": 492346125.0023,
+          "sse_object": 789528.0,
+          "object_right": 4095,
+          "object_tie": 1,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 128
+        }
+      }
+    },
+    {
+      "seed": 6358,
+      "case": "distractor",
+      "methods": {
+        "grid5": {
+          "sse_all": 384067918.7367,
+          "sse_object": 36444512.4162,
+          "object_right": 0,
+          "object_tie": 4096,
+          "marker_right": 128,
+          "marker_tie": 0
+        },
+        "block1": {
+          "sse_all": 33907442.0,
+          "sse_object": 16880924.0,
+          "object_right": 1455,
+          "object_tie": 2641,
+          "marker_right": 0,
+          "marker_tie": 128
+        },
+        "one4": {
+          "sse_all": 134536102.2925,
+          "sse_object": 47687758.1678,
+          "object_right": 0,
+          "object_tie": 4096,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 0
+        },
+        "two2": {
+          "sse_all": 107807462.0,
+          "sse_object": 21166324.0,
+          "object_right": 1748,
+          "object_tie": 2348,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 120
+        },
+        "one3": {
+          "sse_all": 81443854.1146,
+          "sse_object": 40547400.3954,
+          "object_right": 0,
+          "object_tie": 4096,
+          "marker_right": 42,
+          "marker_tie": 86,
+          "focus_hit": 0
+        },
+        "hint4": {
+          "sse_all": 493818936.5374,
+          "sse_object": 780689.0,
+          "object_right": 4096,
+          "object_tie": 0,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 128
+        }
+      }
+    },
+    {
+      "seed": 6351,
+      "case": "offset",
+      "methods": {
+        "grid5": {
+          "sse_all": 61062788.7014,
+          "sse_object": 48761924.4443,
+          "object_right": 2078,
+          "object_tie": 450,
+          "marker_right": 128,
+          "marker_tie": 0
+        },
+        "block1": {
+          "sse_all": 70603920.0,
+          "sse_object": 47283471.0,
+          "object_right": 2068,
+          "object_tie": 1169,
+          "marker_right": 0,
+          "marker_tie": 128
+        },
+        "one4": {
+          "sse_all": 120794438.5079,
+          "sse_object": 34408106.8299,
+          "object_right": 2252,
+          "object_tie": 1453,
+          "marker_right": 32,
+          "marker_tie": 96,
+          "focus_hit": 83
+        },
+        "two2": {
+          "sse_all": 128002582.0,
+          "sse_object": 31576852.0,
+          "object_right": 1686,
+          "object_tie": 2099,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 121
+        },
+        "one3": {
+          "sse_all": 76209682.8331,
+          "sse_object": 33393547.8747,
+          "object_right": 2382,
+          "object_tie": 1151,
+          "marker_right": 80,
+          "marker_tie": 48,
+          "focus_hit": 83
+        },
+        "hint4": {
+          "sse_all": 116656554.2789,
+          "sse_object": 26315597.0612,
+          "object_right": 2944,
+          "object_tie": 802,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 128
+        }
+      }
+    },
+    {
+      "seed": 6352,
+      "case": "offset",
+      "methods": {
+        "grid5": {
+          "sse_all": 60331180.6826,
+          "sse_object": 48218145.4089,
+          "object_right": 2161,
+          "object_tie": 436,
+          "marker_right": 128,
+          "marker_tie": 0
+        },
+        "block1": {
+          "sse_all": 69252924.0,
+          "sse_object": 46216042.0,
+          "object_right": 2102,
+          "object_tie": 1157,
+          "marker_right": 0,
+          "marker_tie": 128
+        },
+        "one4": {
+          "sse_all": 118326267.7914,
+          "sse_object": 32836604.0476,
+          "object_right": 2380,
+          "object_tie": 1356,
+          "marker_right": 27,
+          "marker_tie": 101,
+          "focus_hit": 89
+        },
+        "two2": {
+          "sse_all": 126708208.0,
+          "sse_object": 32329989.0,
+          "object_right": 1792,
+          "object_tie": 1972,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 123
+        },
+        "one3": {
+          "sse_all": 74515942.6782,
+          "sse_object": 32276568.4213,
+          "object_right": 2481,
+          "object_tie": 1107,
+          "marker_right": 83,
+          "marker_tie": 45,
+          "focus_hit": 89
+        },
+        "hint4": {
+          "sse_all": 115321176.8277,
+          "sse_object": 25859606.4082,
+          "object_right": 2928,
+          "object_tie": 838,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 128
+        }
+      }
+    },
+    {
+      "seed": 6353,
+      "case": "offset",
+      "methods": {
+        "grid5": {
+          "sse_all": 58809785.6275,
+          "sse_object": 46895778.3132,
+          "object_right": 2137,
+          "object_tie": 484,
+          "marker_right": 128,
+          "marker_tie": 0
+        },
+        "block1": {
+          "sse_all": 68064096.0,
+          "sse_object": 45391487.0,
+          "object_right": 2066,
+          "object_tie": 1151,
+          "marker_right": 0,
+          "marker_tie": 128
+        },
+        "one4": {
+          "sse_all": 121792550.4082,
+          "sse_object": 34021440.5238,
+          "object_right": 2127,
+          "object_tie": 1585,
+          "marker_right": 39,
+          "marker_tie": 89,
+          "focus_hit": 78
+        },
+        "two2": {
+          "sse_all": 125338656.0,
+          "sse_object": 31542266.0,
+          "object_right": 1801,
+          "object_tie": 1953,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 124
+        },
+        "one3": {
+          "sse_all": 75442448.7295,
+          "sse_object": 33312926.2083,
+          "object_right": 2315,
+          "object_tie": 1241,
+          "marker_right": 83,
+          "marker_tie": 45,
+          "focus_hit": 78
+        },
+        "hint4": {
+          "sse_all": 117532887.9705,
+          "sse_object": 24123319.7778,
+          "object_right": 2917,
+          "object_tie": 867,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 128
+        }
+      }
+    },
+    {
+      "seed": 6354,
+      "case": "offset",
+      "methods": {
+        "grid5": {
+          "sse_all": 61987907.2893,
+          "sse_object": 49243859.4807,
+          "object_right": 2165,
+          "object_tie": 433,
+          "marker_right": 128,
+          "marker_tie": 0
+        },
+        "block1": {
+          "sse_all": 71638569.0,
+          "sse_object": 47560058.0,
+          "object_right": 2069,
+          "object_tie": 1160,
+          "marker_right": 0,
+          "marker_tie": 128
+        },
+        "one4": {
+          "sse_all": 117615829.8095,
+          "sse_object": 32666823.4195,
+          "object_right": 2405,
+          "object_tie": 1301,
+          "marker_right": 27,
+          "marker_tie": 101,
+          "focus_hit": 89
+        },
+        "two2": {
+          "sse_all": 123250308.0,
+          "sse_object": 31606097.0,
+          "object_right": 1759,
+          "object_tie": 2004,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 121
+        },
+        "one3": {
+          "sse_all": 74723974.1881,
+          "sse_object": 32289169.7887,
+          "object_right": 2511,
+          "object_tie": 1090,
+          "marker_right": 79,
+          "marker_tie": 49,
+          "focus_hit": 89
+        },
+        "hint4": {
+          "sse_all": 115587086.5079,
+          "sse_object": 26027787.1293,
+          "object_right": 2975,
+          "object_tie": 768,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 128
+        }
+      }
+    },
+    {
+      "seed": 6355,
+      "case": "offset",
+      "methods": {
+        "grid5": {
+          "sse_all": 61307616.7732,
+          "sse_object": 48901170.3642,
+          "object_right": 2136,
+          "object_tie": 457,
+          "marker_right": 128,
+          "marker_tie": 0
+        },
+        "block1": {
+          "sse_all": 70088367.0,
+          "sse_object": 46913138.0,
+          "object_right": 2091,
+          "object_tie": 1138,
+          "marker_right": 0,
+          "marker_tie": 128
+        },
+        "one4": {
+          "sse_all": 117680591.6916,
+          "sse_object": 32760474.5828,
+          "object_right": 2393,
+          "object_tie": 1326,
+          "marker_right": 29,
+          "marker_tie": 99,
+          "focus_hit": 87
+        },
+        "two2": {
+          "sse_all": 123650624.0,
+          "sse_object": 32462969.0,
+          "object_right": 1761,
+          "object_tie": 1975,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 119
+        },
+        "one3": {
+          "sse_all": 75291291.4501,
+          "sse_object": 32279827.3885,
+          "object_right": 2494,
+          "object_tie": 1111,
+          "marker_right": 79,
+          "marker_tie": 49,
+          "focus_hit": 87
+        },
+        "hint4": {
+          "sse_all": 115054834.7959,
+          "sse_object": 25905060.7506,
+          "object_right": 2991,
+          "object_tie": 754,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 128
+        }
+      }
+    },
+    {
+      "seed": 6356,
+      "case": "offset",
+      "methods": {
+        "grid5": {
+          "sse_all": 59894543.1103,
+          "sse_object": 47888970.5911,
+          "object_right": 2108,
+          "object_tie": 419,
+          "marker_right": 128,
+          "marker_tie": 0
+        },
+        "block1": {
+          "sse_all": 69311013.0,
+          "sse_object": 46221937.0,
+          "object_right": 2049,
+          "object_tie": 1137,
+          "marker_right": 0,
+          "marker_tie": 128
+        },
+        "one4": {
+          "sse_all": 120072324.1542,
+          "sse_object": 34948735.6122,
+          "object_right": 2251,
+          "object_tie": 1434,
+          "marker_right": 35,
+          "marker_tie": 93,
+          "focus_hit": 79
+        },
+        "two2": {
+          "sse_all": 125055981.0,
+          "sse_object": 33063934.0,
+          "object_right": 1744,
+          "object_tie": 1990,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 118
+        },
+        "one3": {
+          "sse_all": 76261745.3954,
+          "sse_object": 33890534.1166,
+          "object_right": 2396,
+          "object_tie": 1113,
+          "marker_right": 89,
+          "marker_tie": 39,
+          "focus_hit": 79
+        },
+        "hint4": {
+          "sse_all": 116379168.3673,
+          "sse_object": 26225220.7687,
+          "object_right": 2978,
+          "object_tie": 761,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 128
+        }
+      }
+    },
+    {
+      "seed": 6357,
+      "case": "offset",
+      "methods": {
+        "grid5": {
+          "sse_all": 60738297.5848,
+          "sse_object": 48352777.0978,
+          "object_right": 2096,
+          "object_tie": 447,
+          "marker_right": 128,
+          "marker_tie": 0
+        },
+        "block1": {
+          "sse_all": 70029951.0,
+          "sse_object": 46802195.0,
+          "object_right": 2100,
+          "object_tie": 1150,
+          "marker_right": 0,
+          "marker_tie": 128
+        },
+        "one4": {
+          "sse_all": 117882029.1111,
+          "sse_object": 32094292.2109,
+          "object_right": 2464,
+          "object_tie": 1259,
+          "marker_right": 24,
+          "marker_tie": 104,
+          "focus_hit": 89
+        },
+        "two2": {
+          "sse_all": 124633572.0,
+          "sse_object": 31401446.0,
+          "object_right": 1705,
+          "object_tie": 2071,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 122
+        },
+        "one3": {
+          "sse_all": 74103467.4938,
+          "sse_object": 31948393.5232,
+          "object_right": 2488,
+          "object_tie": 1107,
+          "marker_right": 79,
+          "marker_tie": 49,
+          "focus_hit": 89
+        },
+        "hint4": {
+          "sse_all": 115441381.9388,
+          "sse_object": 25787641.0385,
+          "object_right": 2989,
+          "object_tie": 783,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 128
+        }
+      }
+    },
+    {
+      "seed": 6358,
+      "case": "offset",
+      "methods": {
+        "grid5": {
+          "sse_all": 60383062.7086,
+          "sse_object": 48097036.3881,
+          "object_right": 2098,
+          "object_tie": 454,
+          "marker_right": 128,
+          "marker_tie": 0
+        },
+        "block1": {
+          "sse_all": 69478299.0,
+          "sse_object": 46705426.0,
+          "object_right": 1997,
+          "object_tie": 1184,
+          "marker_right": 0,
+          "marker_tie": 128
+        },
+        "one4": {
+          "sse_all": 119442673.9116,
+          "sse_object": 34425034.644,
+          "object_right": 2244,
+          "object_tie": 1454,
+          "marker_right": 39,
+          "marker_tie": 89,
+          "focus_hit": 85
+        },
+        "two2": {
+          "sse_all": 123984263.0,
+          "sse_object": 32664884.0,
+          "object_right": 1737,
+          "object_tie": 2015,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 122
+        },
+        "one3": {
+          "sse_all": 77545284.4477,
+          "sse_object": 33674471.4735,
+          "object_right": 2356,
+          "object_tie": 1190,
+          "marker_right": 89,
+          "marker_tie": 39,
+          "focus_hit": 85
+        },
+        "hint4": {
+          "sse_all": 115215176.5918,
+          "sse_object": 25069151.7574,
+          "object_right": 2946,
+          "object_tie": 824,
+          "marker_right": 0,
+          "marker_tie": 128,
+          "focus_hit": 128
+        }
+      }
+    }
+  ],
+  "summary": {
+    "clear": {
+      "grid5": {
+        "object_score": 0.5,
+        "object_ties": 32768,
+        "marker_score": 1.0,
+        "marker_ties": 0,
+        "object_rmse": 33.414,
+        "background_rmse": 3.877,
+        "frame_rmse": 9.158
+      },
+      "block1": {
+        "object_score": 0.678329,
+        "object_ties": 21081,
+        "marker_score": 0.5,
+        "marker_ties": 1024,
+        "object_rmse": 22.795,
+        "background_rmse": 6.042,
+        "frame_rmse": 8.167
+      },
+      "one4": {
+        "object_score": 0.969223,
+        "object_ties": 2017,
+        "marker_score": 0.530762,
+        "marker_ties": 961,
+        "object_rmse": 10.333,
+        "background_rmse": 13.419,
+        "frame_rmse": 13.247,
+        "focus_hits": 961
+      },
+      "two2": {
+        "object_score": 0.729935,
+        "object_ties": 17699,
+        "marker_score": 0.5,
+        "marker_ties": 1024,
+        "object_rmse": 24.427,
+        "background_rmse": 13.357,
+        "frame_rmse": 14.302,
+        "focus_hits": 1024
+      },
+      "one3": {
+        "object_score": 0.936996,
+        "object_ties": 4129,
+        "marker_score": 0.776367,
+        "marker_ties": 458,
+        "object_rmse": 13.402,
+        "background_rmse": 8.961,
+        "frame_rmse": 9.301,
+        "focus_hits": 961
+      },
+      "hint4": {
+        "object_score": 0.999969,
+        "object_ties": 2,
+        "marker_score": 0.5,
+        "marker_ties": 1024,
+        "object_rmse": 4.908,
+        "background_rmse": 13.517,
+        "frame_rmse": 13.145,
+        "focus_hits": 1024
+      }
+    },
+    "distractor": {
+      "grid5": {
+        "object_score": 0.5,
+        "object_ties": 32768,
+        "marker_score": 1.0,
+        "marker_ties": 0,
+        "object_rmse": 33.414,
+        "background_rmse": 26.571,
+        "frame_rmse": 27.05
+      },
+      "block1": {
+        "object_score": 0.678329,
+        "object_ties": 21081,
+        "marker_score": 0.5,
+        "marker_ties": 1024,
+        "object_rmse": 22.795,
+        "background_rmse": 5.917,
+        "frame_rmse": 8.081
+      },
+      "one4": {
+        "object_score": 0.5,
+        "object_ties": 32768,
+        "marker_score": 0.5,
+        "marker_ties": 1024,
+        "object_rmse": 38.258,
+        "background_rmse": 13.29,
+        "frame_rmse": 16.033,
+        "focus_hits": 0
+      },
+      "two2": {
+        "object_score": 0.715073,
+        "object_ties": 18673,
+        "marker_score": 0.5,
+        "marker_ties": 1024,
+        "object_rmse": 25.381,
+        "background_rmse": 13.291,
+        "frame_rmse": 14.348,
+        "focus_hits": 961
+      },
+      "one3": {
+        "object_score": 0.5,
+        "object_ties": 32768,
+        "marker_score": 0.641113,
+        "marker_ties": 735,
+        "object_rmse": 35.179,
+        "background_rmse": 9.06,
+        "frame_rmse": 12.422,
+        "focus_hits": 0
+      },
+      "hint4": {
+        "object_score": 0.999969,
+        "object_ties": 2,
+        "marker_score": 0.5,
+        "marker_ties": 1024,
+        "object_rmse": 4.908,
+        "background_rmse": 31.654,
+        "frame_rmse": 30.673,
+        "focus_hits": 1024
+      }
+    },
+    "offset": {
+      "grid5": {
+        "object_score": 0.572784,
+        "object_ties": 3580,
+        "marker_score": 1.0,
+        "marker_ties": 0,
+        "object_rmse": 38.391,
+        "background_rmse": 4.996,
+        "frame_rmse": 10.748
+      },
+      "block1": {
+        "object_score": 0.645905,
+        "object_ties": 9246,
+        "marker_score": 0.5,
+        "marker_ties": 1024,
+        "object_rmse": 37.726,
+        "background_rmse": 6.866,
+        "frame_rmse": 11.539
+      },
+      "one4": {
+        "object_score": 0.735474,
+        "object_ties": 11168,
+        "marker_score": 0.623047,
+        "marker_ties": 772,
+        "object_rmse": 31.984,
+        "background_rmse": 13.203,
+        "frame_rmse": 15.078,
+        "focus_hits": 679
+      },
+      "two2": {
+        "object_score": 0.672134,
+        "object_ties": 16079,
+        "marker_score": 0.5,
+        "marker_ties": 1024,
+        "object_rmse": 31.29,
+        "background_rmse": 13.755,
+        "frame_rmse": 15.446,
+        "focus_hits": 970
+      },
+      "one3": {
+        "object_score": 0.73175,
+        "object_ties": 9110,
+        "marker_score": 0.822754,
+        "marker_ties": 363,
+        "object_rmse": 31.678,
+        "background_rmse": 9.313,
+        "frame_rmse": 12.001,
+        "focus_hits": 679
+      },
+      "hint4": {
+        "object_score": 0.819901,
+        "object_ties": 6397,
+        "marker_score": 0.5,
+        "marker_ties": 1024,
+        "object_rmse": 27.986,
+        "background_rmse": 13.549,
+        "frame_rmse": 14.868,
+        "focus_hits": 1024
+      }
+    }
+  }
+}
