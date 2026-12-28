@@ -1,0 +1,15 @@
+{
+  "id": "BAG-0003",
+  "revizyon": 1,
+  "tarih": "2026-12-28",
+  "baslik": "Ortak kavram, tekil olay ve gerektiğinde hatırlama",
+  "hat": "Ortak dil ve olay belleği",
+  "oturumlar": ["DK3-T01", "DK3-T02", "DK3-T03", "DK3-T04", "DK3-T05", "DK3-T06", "DK3-T07", "DK3-T08", "DK3-T09", "DK3-T10"],
+  "durum": "Deneysel",
+  "onceki": ["BAG-0002"],
+  "dayanak": ["BAG-0002 ortak temsil deneyleri", "AVUL T61–T70", "QHM 91–100", "Dibekgöz 4L", "FSDD ses özellikleri", "UCI el yazısı rakamları"],
+  "etiketler": ["ortak dil", "olay belleği", "görüntü", "ses", "Türkçe", "bağlantı", "CPU"],
+  "tekrar": "python3 -B tekrarla.py",
+  "kanit": ["ortak/sonuc.json", "duyu/sonuc.json", "ses_kontrol.json", "anlam/sonuc.json", "uyku/sonuc.json", "aykiri/sonuc.json", "denetim.json", "ifade.json", "olay.json"],
+  "sinir": "Eğitimdeki gruplar ve duyusal eşler kontrollü olarak kuruldu. Yakın yeni olaylar ve eğitim dışı konuşmacılar için hedefler karşılanmadı. Telefon ölçümü yapılmadı."
+}

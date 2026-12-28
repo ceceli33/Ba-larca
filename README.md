@@ -6,6 +6,12 @@ Bir rakamı tanımak ile aynı rakamın daha önce gördüğümüz yazısını b
 
 [Deney dizini](kayitlar/) · [Kayıtları tabloda ara](kayitlar/katalog.csv) · [Sürümler](https://github.com/ceceli33/Ba-larca/releases) · [Dosyalama düzeni](ARSIV.md) · [Lisans](LICENSE.md)
 
+## BAG-0003 · Ortak kavram, tekil olay ve gerektiğinde hatırlama
+
+[Deney defteri](kayitlar/0001-0100/BAG-0003/) · [Sürüm notları](kayitlar/0001-0100/BAG-0003/SURUM.md) · [R01 paketleri](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0003-r01)
+
+Her sahnede üç yazı, üç ses ve üç sözcük vardı. Hangi sözcüğün hangi örneğe ait olduğu tek tek söylenmedi. Aynı el yazısını 500 adaydan bulmada dört baytlık ağ izi 373/4.000, aynı boyuttaki görsel ayrıntı izi 3.062/4.000 doğru verdi. Farklı anıları ayırmak için kavramın yanına ayrıntı eklemeyi öneriyoruz.
+
 ## BAG-0002 · Görüntü, konuşma ve yazı için ortak temsil
 
 [Deney defteri](kayitlar/0001-0100/BAG-0002/) · [Sürüm notları](kayitlar/0001-0100/BAG-0002/SURUM.md) · [R01 paketleri](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0002-r01)
@@ -29,10 +35,10 @@ Son ölçümde sekiz belleğin her birine 125 olay kaydedildi. Her duyu için 1.
 
 ## Son kaydı çalıştırma
 
-Depo kökünden Linux ve Python 3.12 ile çalıştırın. Sürüm ZIP’inde doğrudan `BAG-0002` klasörüne geçin. Her kaydın kendi bağımlılık listesi vardır.
+Depo kökünden Linux ve Python 3.12 ile çalıştırın. Sürüm ZIP’inde doğrudan `BAG-0003` klasörüne geçin. Her kaydın kendi bağımlılık listesi vardır.
 
 ```sh
-cd kayitlar/0001-0100/BAG-0002
+cd kayitlar/0001-0100/BAG-0003
 sha256sum -c SHA256SUMS
 python3 -m pip install -r requirements.txt
 python3 -B tekrarla.py

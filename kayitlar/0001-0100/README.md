@@ -6,3 +6,4 @@
 |---|---|---|---|---|
 | [BAG-0001](BAG-0001/) | 2026-12-28 | Görüntü ve ses için 32 baytlık olay belleği | Deneysel | [R01](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0001-r01) |
 | [BAG-0002](BAG-0002/) | 2026-12-28 | Görüntü, konuşma ve yazı için ortak temsil | Deneysel | [R01](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0002-r01) |
+| [BAG-0003](BAG-0003/) | 2026-12-28 | Ortak kavram, tekil olay ve gerektiğinde hatırlama | Deneysel | [R01](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0003-r01) |

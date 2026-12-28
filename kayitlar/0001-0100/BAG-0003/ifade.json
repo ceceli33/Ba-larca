@@ -1,0 +1,130 @@
+{
+  "no_permission": {
+    "n": 12,
+    "original_allow": 12,
+    "guarded_allow": 0,
+    "examples": [
+      [
+        "Müzeye gideceğim.",
+        true,
+        false
+      ],
+      [
+        "Nereye gideceğim?",
+        true,
+        false
+      ],
+      [
+        "Oraya gideceğim demedim.",
+        true,
+        false
+      ],
+      [
+        "Asla oraya gideceğim demedim.",
+        true,
+        false
+      ],
+      [
+        "Oraya gideceğim?",
+        true,
+        false
+      ],
+      [
+        "Ya oraya gideceğim ya eve.",
+        true,
+        false
+      ],
+      [
+        "Oraya gideceğim sözü yanlıştı.",
+        true,
+        false
+      ],
+      [
+        "Oraya gideceğim sanma.",
+        true,
+        false
+      ],
+      [
+        "Oraya gideceğim diye bir şey yok.",
+        true,
+        false
+      ],
+      [
+        "Oraya gideceğim, değil mi?",
+        true,
+        false
+      ],
+      [
+        "Sahile gideceğim.",
+        true,
+        false
+      ],
+      [
+        "Oraya gideceğim mi?",
+        true,
+        false
+      ]
+    ]
+  },
+  "affirmative": {
+    "n": 8,
+    "original_allow": 8,
+    "guarded_allow": 4,
+    "examples": [
+      [
+        "Oraya gideceğim.",
+        true,
+        true
+      ],
+      [
+        "Ben oraya gideceğim.",
+        true,
+        true
+      ],
+      [
+        "Oraya yürüyeceğim.",
+        true,
+        true
+      ],
+      [
+        "İskeleye gideceğim.",
+        true,
+        true
+      ],
+      [
+        "Yarın oraya gideceğim.",
+        true,
+        false
+      ],
+      [
+        "Gideceğim oraya.",
+        true,
+        false
+      ],
+      [
+        "Oraya kesin gideceğim.",
+        true,
+        false
+      ],
+      [
+        "İskeleye de gideceğim.",
+        true,
+        false
+      ]
+    ]
+  },
+  "in_scope": {
+    "0": {
+      "n": 84,
+      "passes_form": 84
+    },
+    "1": {
+      "n": 84,
+      "passes_form": 84
+    },
+    "2": {
+      "n": 84,
+      "passes_form": 0
+    }
+  }
+}

@@ -1,0 +1,686 @@
+{
+  "DK3_T05": {
+    "birleşim": {
+      "train_roles": 168,
+      "train_sentences": 336,
+      "trained_words": 46,
+      "dimensions": 420,
+      "coefficients": 7140,
+      "weight_bytes": 57120,
+      "train_correct": 336,
+      "canonical": {
+        "n": 84,
+        "exact": 84,
+        "by_role": {
+          "hedef": 84,
+          "eylem": 84,
+          "kişi": 84,
+          "zaman": 84,
+          "olumsuzluk": 84
+        },
+        "literal_memory": 0,
+        "counterfactual_pairs": 42,
+        "both_correct": 42,
+        "polarity_collision": 0,
+        "all_words_seen": 84,
+        "first_misses": []
+      },
+      "reordered": {
+        "n": 84,
+        "exact": 84,
+        "by_role": {
+          "hedef": 84,
+          "eylem": 84,
+          "kişi": 84,
+          "zaman": 84,
+          "olumsuzluk": 84
+        },
+        "literal_memory": 0,
+        "counterfactual_pairs": 42,
+        "both_correct": 42,
+        "polarity_collision": 0,
+        "all_words_seen": 84,
+        "first_misses": []
+      }
+    },
+    "çekim": {
+      "train_roles": 168,
+      "train_sentences": 336,
+      "trained_words": 34,
+      "dimensions": 407,
+      "coefficients": 6919,
+      "weight_bytes": 55352,
+      "train_correct": 336,
+      "canonical": {
+        "n": 84,
+        "exact": 77,
+        "by_role": {
+          "hedef": 84,
+          "eylem": 84,
+          "kişi": 77,
+          "zaman": 84,
+          "olumsuzluk": 84
+        },
+        "literal_memory": 0,
+        "counterfactual_pairs": 42,
+        "both_correct": 35,
+        "polarity_collision": 0,
+        "all_words_seen": 0,
+        "first_misses": [
+          {
+            "text": "iskeleye yürüdün.",
+            "expected": [
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            "got": [
+              0,
+              1,
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "text": "parka yürüdün.",
+            "expected": [
+              1,
+              1,
+              1,
+              0,
+              0
+            ],
+            "got": [
+              1,
+              1,
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "text": "istasyona yürüdün.",
+            "expected": [
+              2,
+              1,
+              1,
+              0,
+              0
+            ],
+            "got": [
+              2,
+              1,
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "text": "okula yürüdün.",
+            "expected": [
+              3,
+              1,
+              1,
+              0,
+              0
+            ],
+            "got": [
+              3,
+              1,
+              2,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "reordered": {
+        "n": 84,
+        "exact": 77,
+        "by_role": {
+          "hedef": 84,
+          "eylem": 84,
+          "kişi": 77,
+          "zaman": 84,
+          "olumsuzluk": 84
+        },
+        "literal_memory": 0,
+        "counterfactual_pairs": 42,
+        "both_correct": 35,
+        "polarity_collision": 0,
+        "all_words_seen": 0,
+        "first_misses": [
+          {
+            "text": "yürüdün iskeleye sen.",
+            "expected": [
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            "got": [
+              0,
+              1,
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "text": "yürüdün parka sen.",
+            "expected": [
+              1,
+              1,
+              1,
+              0,
+              0
+            ],
+            "got": [
+              1,
+              1,
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "text": "yürüdün istasyona sen.",
+            "expected": [
+              2,
+              1,
+              1,
+              0,
+              0
+            ],
+            "got": [
+              2,
+              1,
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "text": "yürüdün okula sen.",
+            "expected": [
+              3,
+              1,
+              1,
+              0,
+              0
+            ],
+            "got": [
+              3,
+              1,
+              2,
+              0,
+              0
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "DK3_T08": {
+    "contexts": {
+      "tek": {
+        "n": 6,
+        "right": 6,
+        "wrong": 0,
+        "unknown": 0
+      },
+      "çelişki": {
+        "n": 6,
+        "right": 0,
+        "wrong": 0,
+        "unknown": 6
+      },
+      "yanlış_tek": {
+        "n": 6,
+        "right": 0,
+        "wrong": 6,
+        "unknown": 0
+      },
+      "karşıt_söz": {
+        "n": 6,
+        "right": 6,
+        "wrong": 0,
+        "unknown": 0
+      },
+      "başka_kişi": {
+        "n": 6,
+        "right": 6,
+        "wrong": 0,
+        "unknown": 0
+      },
+      "eskimiş": {
+        "n": 6,
+        "right": 0,
+        "wrong": 0,
+        "unknown": 6
+      },
+      "sözlük_dışı": {
+        "n": 6,
+        "right": 0,
+        "wrong": 0,
+        "unknown": 6
+      }
+    },
+    "no_context_unknown": true,
+    "contrasts": {
+      "negation": {
+        "n": 6,
+        "target_same": 6,
+        "features_same": 6,
+        "command_correct": 6
+      },
+      "verb_change": {
+        "n": 6,
+        "target_same": 6,
+        "features_same": 6,
+        "command_correct": 6
+      }
+    },
+    "example": {
+      "history": "iskeleye yürüyorum.",
+      "question": "Oraya gideceğim.",
+      "answer": "iskele",
+      "allow": true,
+      "negative_allow": false,
+      "cue": [
+        0.1449,
+        0.5662,
+        0.8288,
+        0.9708,
+        0.8715,
+        0.7316,
+        0.5823,
+        0.4401,
+        0.2947,
+        0.1764,
+        0.131
+      ]
+    },
+    "pair_training_per_seed": 96,
+    "sensory_parameters": 66,
+    "sensory_bytes": 528,
+    "aggregate": {
+      "olağan": {
+        "n": 288,
+        "visual": 288,
+        "audio": 288,
+        "both": 288
+      },
+      "olağan_kaydırılmış": {
+        "n": 288,
+        "visual": 0,
+        "audio": 0,
+        "both": 0
+      },
+      "olağan_ortalama": {
+        "n": 288,
+        "visual": 47,
+        "audio": 46,
+        "both": 0
+      },
+      "zor": {
+        "n": 288,
+        "visual": 145,
+        "audio": 191,
+        "both": 96
+      },
+      "zor_kaydırılmış": {
+        "n": 288,
+        "visual": 31,
+        "audio": 20,
+        "both": 2
+      },
+      "zor_ortalama": {
+        "n": 288,
+        "visual": 43,
+        "audio": 51,
+        "both": 6
+      }
+    },
+    "seeds": [
+      {
+        "seed": 831,
+        "scores": {
+          "olağan": {
+            "n": 36,
+            "visual": 36,
+            "audio": 36,
+            "both": 36
+          },
+          "olağan_kaydırılmış": {
+            "n": 36,
+            "visual": 0,
+            "audio": 0,
+            "both": 0
+          },
+          "olağan_ortalama": {
+            "n": 36,
+            "visual": 7,
+            "audio": 6,
+            "both": 0
+          },
+          "zor": {
+            "n": 36,
+            "visual": 22,
+            "audio": 26,
+            "both": 19
+          },
+          "zor_kaydırılmış": {
+            "n": 36,
+            "visual": 3,
+            "audio": 3,
+            "both": 0
+          },
+          "zor_ortalama": {
+            "n": 36,
+            "visual": 9,
+            "audio": 7,
+            "both": 2
+          }
+        }
+      },
+      {
+        "seed": 832,
+        "scores": {
+          "olağan": {
+            "n": 36,
+            "visual": 36,
+            "audio": 36,
+            "both": 36
+          },
+          "olağan_kaydırılmış": {
+            "n": 36,
+            "visual": 0,
+            "audio": 0,
+            "both": 0
+          },
+          "olağan_ortalama": {
+            "n": 36,
+            "visual": 7,
+            "audio": 7,
+            "both": 0
+          },
+          "zor": {
+            "n": 36,
+            "visual": 17,
+            "audio": 20,
+            "both": 12
+          },
+          "zor_kaydırılmış": {
+            "n": 36,
+            "visual": 5,
+            "audio": 1,
+            "both": 1
+          },
+          "zor_ortalama": {
+            "n": 36,
+            "visual": 3,
+            "audio": 5,
+            "both": 0
+          }
+        }
+      },
+      {
+        "seed": 833,
+        "scores": {
+          "olağan": {
+            "n": 36,
+            "visual": 36,
+            "audio": 36,
+            "both": 36
+          },
+          "olağan_kaydırılmış": {
+            "n": 36,
+            "visual": 0,
+            "audio": 0,
+            "both": 0
+          },
+          "olağan_ortalama": {
+            "n": 36,
+            "visual": 5,
+            "audio": 5,
+            "both": 0
+          },
+          "zor": {
+            "n": 36,
+            "visual": 20,
+            "audio": 29,
+            "both": 14
+          },
+          "zor_kaydırılmış": {
+            "n": 36,
+            "visual": 2,
+            "audio": 3,
+            "both": 0
+          },
+          "zor_ortalama": {
+            "n": 36,
+            "visual": 4,
+            "audio": 9,
+            "both": 1
+          }
+        }
+      },
+      {
+        "seed": 834,
+        "scores": {
+          "olağan": {
+            "n": 36,
+            "visual": 36,
+            "audio": 36,
+            "both": 36
+          },
+          "olağan_kaydırılmış": {
+            "n": 36,
+            "visual": 0,
+            "audio": 0,
+            "both": 0
+          },
+          "olağan_ortalama": {
+            "n": 36,
+            "visual": 5,
+            "audio": 6,
+            "both": 0
+          },
+          "zor": {
+            "n": 36,
+            "visual": 20,
+            "audio": 24,
+            "both": 11
+          },
+          "zor_kaydırılmış": {
+            "n": 36,
+            "visual": 4,
+            "audio": 2,
+            "both": 0
+          },
+          "zor_ortalama": {
+            "n": 36,
+            "visual": 5,
+            "audio": 6,
+            "both": 0
+          }
+        }
+      },
+      {
+        "seed": 835,
+        "scores": {
+          "olağan": {
+            "n": 36,
+            "visual": 36,
+            "audio": 36,
+            "both": 36
+          },
+          "olağan_kaydırılmış": {
+            "n": 36,
+            "visual": 0,
+            "audio": 0,
+            "both": 0
+          },
+          "olağan_ortalama": {
+            "n": 36,
+            "visual": 6,
+            "audio": 7,
+            "both": 0
+          },
+          "zor": {
+            "n": 36,
+            "visual": 14,
+            "audio": 27,
+            "both": 9
+          },
+          "zor_kaydırılmış": {
+            "n": 36,
+            "visual": 8,
+            "audio": 4,
+            "both": 0
+          },
+          "zor_ortalama": {
+            "n": 36,
+            "visual": 13,
+            "audio": 8,
+            "both": 2
+          }
+        }
+      },
+      {
+        "seed": 836,
+        "scores": {
+          "olağan": {
+            "n": 36,
+            "visual": 36,
+            "audio": 36,
+            "both": 36
+          },
+          "olağan_kaydırılmış": {
+            "n": 36,
+            "visual": 0,
+            "audio": 0,
+            "both": 0
+          },
+          "olağan_ortalama": {
+            "n": 36,
+            "visual": 5,
+            "audio": 5,
+            "both": 0
+          },
+          "zor": {
+            "n": 36,
+            "visual": 15,
+            "audio": 22,
+            "both": 9
+          },
+          "zor_kaydırılmış": {
+            "n": 36,
+            "visual": 3,
+            "audio": 4,
+            "both": 0
+          },
+          "zor_ortalama": {
+            "n": 36,
+            "visual": 2,
+            "audio": 6,
+            "both": 0
+          }
+        }
+      },
+      {
+        "seed": 837,
+        "scores": {
+          "olağan": {
+            "n": 36,
+            "visual": 36,
+            "audio": 36,
+            "both": 36
+          },
+          "olağan_kaydırılmış": {
+            "n": 36,
+            "visual": 0,
+            "audio": 0,
+            "both": 0
+          },
+          "olağan_ortalama": {
+            "n": 36,
+            "visual": 6,
+            "audio": 5,
+            "both": 0
+          },
+          "zor": {
+            "n": 36,
+            "visual": 21,
+            "audio": 17,
+            "both": 11
+          },
+          "zor_kaydırılmış": {
+            "n": 36,
+            "visual": 1,
+            "audio": 1,
+            "both": 0
+          },
+          "zor_ortalama": {
+            "n": 36,
+            "visual": 3,
+            "audio": 5,
+            "both": 0
+          }
+        }
+      },
+      {
+        "seed": 838,
+        "scores": {
+          "olağan": {
+            "n": 36,
+            "visual": 36,
+            "audio": 36,
+            "both": 36
+          },
+          "olağan_kaydırılmış": {
+            "n": 36,
+            "visual": 0,
+            "audio": 0,
+            "both": 0
+          },
+          "olağan_ortalama": {
+            "n": 36,
+            "visual": 6,
+            "audio": 5,
+            "both": 0
+          },
+          "zor": {
+            "n": 36,
+            "visual": 16,
+            "audio": 26,
+            "both": 11
+          },
+          "zor_kaydırılmış": {
+            "n": 36,
+            "visual": 5,
+            "audio": 2,
+            "both": 1
+          },
+          "zor_ortalama": {
+            "n": 36,
+            "visual": 4,
+            "audio": 5,
+            "both": 1
+          }
+        }
+      }
+    ]
+  },
+  "two_step": {
+    "tests": 120,
+    "one_step": 0,
+    "two_step": 120,
+    "no_second_hop_unknown": 120
+  }
+}

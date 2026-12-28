@@ -1,0 +1,435 @@
+{
+  "n_per_round": 500,
+  "rounds": 8,
+  "seeds": [
+    501,
+    502,
+    503,
+    504,
+    505,
+    506,
+    507,
+    508
+  ],
+  "order": [
+    "correct",
+    "wrong",
+    "reject"
+  ],
+  "totals": {
+    "1": {
+      "word": [
+        0,
+        0,
+        4000
+      ],
+      "embedding": [
+        373,
+        1893,
+        1734
+      ],
+      "word_plus_projection": [
+        2577,
+        501,
+        922
+      ],
+      "projection": [
+        3062,
+        328,
+        610
+      ]
+    },
+    "3": {
+      "word": [
+        0,
+        0,
+        4000
+      ],
+      "embedding": [
+        91,
+        2100,
+        1809
+      ],
+      "word_plus_projection": [
+        926,
+        1486,
+        1588
+      ],
+      "projection": [
+        1257,
+        1303,
+        1440
+      ]
+    }
+  },
+  "rows": [
+    {
+      "1": {
+        "word": [
+          0,
+          0,
+          500
+        ],
+        "embedding": [
+          57,
+          232,
+          211
+        ],
+        "word_plus_projection": [
+          335,
+          74,
+          91
+        ],
+        "projection": [
+          393,
+          48,
+          59
+        ]
+      },
+      "3": {
+        "word": [
+          0,
+          0,
+          500
+        ],
+        "embedding": [
+          13,
+          259,
+          228
+        ],
+        "word_plus_projection": [
+          126,
+          176,
+          198
+        ],
+        "projection": [
+          150,
+          170,
+          180
+        ]
+      }
+    },
+    {
+      "1": {
+        "word": [
+          0,
+          0,
+          500
+        ],
+        "embedding": [
+          47,
+          238,
+          215
+        ],
+        "word_plus_projection": [
+          297,
+          71,
+          132
+        ],
+        "projection": [
+          361,
+          50,
+          89
+        ]
+      },
+      "3": {
+        "word": [
+          0,
+          0,
+          500
+        ],
+        "embedding": [
+          13,
+          243,
+          244
+        ],
+        "word_plus_projection": [
+          118,
+          189,
+          193
+        ],
+        "projection": [
+          157,
+          176,
+          167
+        ]
+      }
+    },
+    {
+      "1": {
+        "word": [
+          0,
+          0,
+          500
+        ],
+        "embedding": [
+          50,
+          230,
+          220
+        ],
+        "word_plus_projection": [
+          340,
+          58,
+          102
+        ],
+        "projection": [
+          398,
+          37,
+          65
+        ]
+      },
+      "3": {
+        "word": [
+          0,
+          0,
+          500
+        ],
+        "embedding": [
+          13,
+          277,
+          210
+        ],
+        "word_plus_projection": [
+          114,
+          183,
+          203
+        ],
+        "projection": [
+          155,
+          153,
+          192
+        ]
+      }
+    },
+    {
+      "1": {
+        "word": [
+          0,
+          0,
+          500
+        ],
+        "embedding": [
+          47,
+          245,
+          208
+        ],
+        "word_plus_projection": [
+          326,
+          61,
+          113
+        ],
+        "projection": [
+          387,
+          38,
+          75
+        ]
+      },
+      "3": {
+        "word": [
+          0,
+          0,
+          500
+        ],
+        "embedding": [
+          15,
+          257,
+          228
+        ],
+        "word_plus_projection": [
+          115,
+          180,
+          205
+        ],
+        "projection": [
+          174,
+          164,
+          162
+        ]
+      }
+    },
+    {
+      "1": {
+        "word": [
+          0,
+          0,
+          500
+        ],
+        "embedding": [
+          44,
+          233,
+          223
+        ],
+        "word_plus_projection": [
+          305,
+          64,
+          131
+        ],
+        "projection": [
+          367,
+          49,
+          84
+        ]
+      },
+      "3": {
+        "word": [
+          0,
+          0,
+          500
+        ],
+        "embedding": [
+          7,
+          276,
+          217
+        ],
+        "word_plus_projection": [
+          118,
+          181,
+          201
+        ],
+        "projection": [
+          160,
+          159,
+          181
+        ]
+      }
+    },
+    {
+      "1": {
+        "word": [
+          0,
+          0,
+          500
+        ],
+        "embedding": [
+          40,
+          250,
+          210
+        ],
+        "word_plus_projection": [
+          331,
+          56,
+          113
+        ],
+        "projection": [
+          387,
+          34,
+          79
+        ]
+      },
+      "3": {
+        "word": [
+          0,
+          0,
+          500
+        ],
+        "embedding": [
+          12,
+          264,
+          224
+        ],
+        "word_plus_projection": [
+          131,
+          169,
+          200
+        ],
+        "projection": [
+          169,
+          142,
+          189
+        ]
+      }
+    },
+    {
+      "1": {
+        "word": [
+          0,
+          0,
+          500
+        ],
+        "embedding": [
+          44,
+          243,
+          213
+        ],
+        "word_plus_projection": [
+          332,
+          54,
+          114
+        ],
+        "projection": [
+          395,
+          31,
+          74
+        ]
+      },
+      "3": {
+        "word": [
+          0,
+          0,
+          500
+        ],
+        "embedding": [
+          11,
+          249,
+          240
+        ],
+        "word_plus_projection": [
+          109,
+          204,
+          187
+        ],
+        "projection": [
+          157,
+          162,
+          181
+        ]
+      }
+    },
+    {
+      "1": {
+        "word": [
+          0,
+          0,
+          500
+        ],
+        "embedding": [
+          44,
+          222,
+          234
+        ],
+        "word_plus_projection": [
+          311,
+          63,
+          126
+        ],
+        "projection": [
+          374,
+          41,
+          85
+        ]
+      },
+      "3": {
+        "word": [
+          0,
+          0,
+          500
+        ],
+        "embedding": [
+          7,
+          275,
+          218
+        ],
+        "word_plus_projection": [
+          95,
+          204,
+          201
+        ],
+        "projection": [
+          135,
+          177,
+          188
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,1253 @@
+{
+  "seeds": [
+    941,
+    942,
+    943,
+    944,
+    945,
+    946,
+    947,
+    948
+  ],
+  "records_per_seed": 64,
+  "role_count": 16,
+  "value_count": 16,
+  "rows": [
+    {
+      "bytes": 4,
+      "load": 1,
+      "flip": 0,
+      "threshold": 7,
+      "codebook_bytes": 128,
+      "min_lossless_bits": 8,
+      "present": 512,
+      "absent": 7680,
+      "records": 512,
+      "tablo": {
+        "hit": 512,
+        "wrong": 0,
+        "miss": 0,
+        "false_accept": 0,
+        "exact_records": 512
+      },
+      "oy": {
+        "hit": 512,
+        "wrong": 0,
+        "miss": 0,
+        "false_accept": 5654,
+        "exact_records": 0
+      },
+      "eşikli_oy": {
+        "hit": 512,
+        "wrong": 0,
+        "miss": 0,
+        "false_accept": 118,
+        "exact_records": 403
+      }
+    },
+    {
+      "bytes": 4,
+      "load": 1,
+      "flip": 1,
+      "threshold": 7,
+      "codebook_bytes": 128,
+      "min_lossless_bits": 8,
+      "present": 512,
+      "absent": 7680,
+      "records": 512,
+      "tablo": {
+        "hit": 297,
+        "wrong": 202,
+        "miss": 13,
+        "false_accept": 248,
+        "exact_records": 187
+      },
+      "oy": {
+        "hit": 512,
+        "wrong": 0,
+        "miss": 0,
+        "false_accept": 5734,
+        "exact_records": 0
+      },
+      "eşikli_oy": {
+        "hit": 512,
+        "wrong": 0,
+        "miss": 0,
+        "false_accept": 121,
+        "exact_records": 399
+      }
+    },
+    {
+      "bytes": 4,
+      "load": 1,
+      "flip": 3,
+      "threshold": 7,
+      "codebook_bytes": 128,
+      "min_lossless_bits": 8,
+      "present": 512,
+      "absent": 7680,
+      "records": 512,
+      "tablo": {
+        "hit": 126,
+        "wrong": 336,
+        "miss": 50,
+        "false_accept": 702,
+        "exact_records": 22
+      },
+      "oy": {
+        "hit": 512,
+        "wrong": 0,
+        "miss": 0,
+        "false_accept": 5721,
+        "exact_records": 0
+      },
+      "eşikli_oy": {
+        "hit": 512,
+        "wrong": 0,
+        "miss": 0,
+        "false_accept": 133,
+        "exact_records": 387
+      }
+    },
+    {
+      "bytes": 4,
+      "load": 2,
+      "flip": 0,
+      "threshold": 7,
+      "codebook_bytes": 128,
+      "min_lossless_bits": 15,
+      "present": 1024,
+      "absent": 7168,
+      "records": 512,
+      "tablo": {
+        "hit": 1024,
+        "wrong": 0,
+        "miss": 0,
+        "false_accept": 0,
+        "exact_records": 512
+      },
+      "oy": {
+        "hit": 835,
+        "wrong": 90,
+        "miss": 99,
+        "false_accept": 5321,
+        "exact_records": 0
+      },
+      "eşikli_oy": {
+        "hit": 462,
+        "wrong": 10,
+        "miss": 552,
+        "false_accept": 127,
+        "exact_records": 57
+      }
+    },
+    {
+      "bytes": 4,
+      "load": 2,
+      "flip": 1,
+      "threshold": 7,
+      "codebook_bytes": 128,
+      "min_lossless_bits": 15,
+      "present": 1024,
+      "absent": 7168,
+      "records": 512,
+      "tablo": {
+        "hit": 614,
+        "wrong": 378,
+        "miss": 32,
+        "false_accept": 229,
+        "exact_records": 130
+      },
+      "oy": {
+        "hit": 801,
+        "wrong": 131,
+        "miss": 92,
+        "false_accept": 5259,
+        "exact_records": 0
+      },
+      "eşikli_oy": {
+        "hit": 375,
+        "wrong": 15,
+        "miss": 634,
+        "false_accept": 119,
+        "exact_records": 35
+      }
+    },
+    {
+      "bytes": 4,
+      "load": 2,
+      "flip": 3,
+      "threshold": 7,
+      "codebook_bytes": 128,
+      "min_lossless_bits": 15,
+      "present": 1024,
+      "absent": 7168,
+      "records": 512,
+      "tablo": {
+        "hit": 288,
+        "wrong": 615,
+        "miss": 121,
+        "false_accept": 636,
+        "exact_records": 5
+      },
+      "oy": {
+        "hit": 677,
+        "wrong": 205,
+        "miss": 142,
+        "false_accept": 5348,
+        "exact_records": 0
+      },
+      "eşikli_oy": {
+        "hit": 233,
+        "wrong": 16,
+        "miss": 775,
+        "false_accept": 97,
+        "exact_records": 8
+      }
+    },
+    {
+      "bytes": 4,
+      "load": 4,
+      "flip": 0,
+      "threshold": 7,
+      "codebook_bytes": 128,
+      "min_lossless_bits": 27,
+      "present": 2048,
+      "absent": 6144,
+      "records": 512,
+      "tablo": {
+        "hit": 2048,
+        "wrong": 0,
+        "miss": 0,
+        "false_accept": 0,
+        "exact_records": 512
+      },
+      "oy": {
+        "hit": 1197,
+        "wrong": 520,
+        "miss": 331,
+        "false_accept": 4527,
+        "exact_records": 0
+      },
+      "eşikli_oy": {
+        "hit": 363,
+        "wrong": 21,
+        "miss": 1664,
+        "false_accept": 82,
+        "exact_records": 0
+      }
+    },
+    {
+      "bytes": 4,
+      "load": 4,
+      "flip": 1,
+      "threshold": 7,
+      "codebook_bytes": 128,
+      "min_lossless_bits": 27,
+      "present": 2048,
+      "absent": 6144,
+      "records": 512,
+      "tablo": {
+        "hit": 1233,
+        "wrong": 579,
+        "miss": 236,
+        "false_accept": 183,
+        "exact_records": 25
+      },
+      "oy": {
+        "hit": 1099,
+        "wrong": 585,
+        "miss": 364,
+        "false_accept": 4563,
+        "exact_records": 0
+      },
+      "eşikli_oy": {
+        "hit": 276,
+        "wrong": 31,
+        "miss": 1741,
+        "false_accept": 79,
+        "exact_records": 0
+      }
+    },
+    {
+      "bytes": 4,
+      "load": 4,
+      "flip": 3,
+      "threshold": 7,
+      "codebook_bytes": 128,
+      "min_lossless_bits": 27,
+      "present": 2048,
+      "absent": 6144,
+      "records": 512,
+      "tablo": {
+        "hit": 623,
+        "wrong": 919,
+        "miss": 506,
+        "false_accept": 438,
+        "exact_records": 0
+      },
+      "oy": {
+        "hit": 902,
+        "wrong": 724,
+        "miss": 422,
+        "false_accept": 4587,
+        "exact_records": 0
+      },
+      "eşikli_oy": {
+        "hit": 152,
+        "wrong": 37,
+        "miss": 1859,
+        "false_accept": 88,
+        "exact_records": 0
+      }
+    },
+    {
+      "bytes": 4,
+      "load": 8,
+      "flip": 0,
+      "threshold": 7,
+      "codebook_bytes": 128,
+      "min_lossless_bits": 46,
+      "present": 4096,
+      "absent": 4096,
+      "records": 512,
+      "tablo": {
+        "hit": 2048,
+        "wrong": 0,
+        "miss": 2048,
+        "false_accept": 0,
+        "exact_records": 0
+      },
+      "oy": {
+        "hit": 1584,
+        "wrong": 1635,
+        "miss": 877,
+        "false_accept": 3042,
+        "exact_records": 0
+      },
+      "eşikli_oy": {
+        "hit": 238,
+        "wrong": 65,
+        "miss": 3793,
+        "false_accept": 53,
+        "exact_records": 0
+      }
+    },
+    {
+      "bytes": 4,
+      "load": 8,
+      "flip": 1,
+      "threshold": 7,
+      "codebook_bytes": 128,
+      "min_lossless_bits": 46,
+      "present": 4096,
+      "absent": 4096,
+      "records": 512,
+      "tablo": {
+        "hit": 1236,
+        "wrong": 636,
+        "miss": 2224,
+        "false_accept": 114,
+        "exact_records": 0
+      },
+      "oy": {
+        "hit": 1450,
+        "wrong": 1740,
+        "miss": 906,
+        "false_accept": 3033,
+        "exact_records": 0
+      },
+      "eşikli_oy": {
+        "hit": 190,
+        "wrong": 65,
+        "miss": 3841,
+        "false_accept": 55,
+        "exact_records": 0
+      }
+    },
+    {
+      "bytes": 4,
+      "load": 8,
+      "flip": 3,
+      "threshold": 7,
+      "codebook_bytes": 128,
+      "min_lossless_bits": 46,
+      "present": 4096,
+      "absent": 4096,
+      "records": 512,
+      "tablo": {
+        "hit": 630,
+        "wrong": 1034,
+        "miss": 2432,
+        "false_accept": 310,
+        "exact_records": 0
+      },
+      "oy": {
+        "hit": 1143,
+        "wrong": 1933,
+        "miss": 1020,
+        "false_accept": 3071,
+        "exact_records": 0
+      },
+      "eşikli_oy": {
+        "hit": 135,
+        "wrong": 59,
+        "miss": 3902,
+        "false_accept": 62,
+        "exact_records": 0
+      }
+    },
+    {
+      "bytes": 8,
+      "load": 1,
+      "flip": 0,
+      "threshold": 20,
+      "codebook_bytes": 256,
+      "min_lossless_bits": 8,
+      "present": 512,
+      "absent": 7680,
+      "records": 512,
+      "tablo": {
+        "hit": 512,
+        "wrong": 0,
+        "miss": 0,
+        "false_accept": 0,
+        "exact_records": 512
+      },
+      "oy": {
+        "hit": 512,
+        "wrong": 0,
+        "miss": 0,
+        "false_accept": 6157,
+        "exact_records": 0
+      },
+      "eşikli_oy": {
+        "hit": 512,
+        "wrong": 0,
+        "miss": 0,
+        "false_accept": 212,
+        "exact_records": 335
+      }
+    },
+    {
+      "bytes": 8,
+      "load": 1,
+      "flip": 1,
+      "threshold": 20,
+      "codebook_bytes": 256,
+      "min_lossless_bits": 8,
+      "present": 512,
+      "absent": 7680,
+      "records": 512,
+      "tablo": {
+        "hit": 422,
+        "wrong": 80,
+        "miss": 10,
+        "false_accept": 117,
+        "exact_records": 362
+      },
+      "oy": {
+        "hit": 512,
+        "wrong": 0,
+        "miss": 0,
+        "false_accept": 6133,
+        "exact_records": 0
+      },
+      "eşikli_oy": {
+        "hit": 512,
+        "wrong": 0,
+        "miss": 0,
+        "false_accept": 202,
+        "exact_records": 346
+      }
+    },
+    {
+      "bytes": 8,
+      "load": 1,
+      "flip": 6,
+      "threshold": 20,
+      "codebook_bytes": 256,
+      "min_lossless_bits": 8,
+      "present": 512,
+      "absent": 7680,
+      "records": 512,
+      "tablo": {
+        "hit": 162,
+        "wrong": 297,
+        "miss": 53,
+        "false_accept": 743,
+        "exact_records": 45
+      },
+      "oy": {
+        "hit": 512,
+        "wrong": 0,
+        "miss": 0,
+        "false_accept": 6149,
+        "exact_records": 0
+      },
+      "eşikli_oy": {
+        "hit": 512,
+        "wrong": 0,
+        "miss": 0,
+        "false_accept": 208,
+        "exact_records": 341
+      }
+    },
+    {
+      "bytes": 8,
+      "load": 2,
+      "flip": 0,
+      "threshold": 20,
+      "codebook_bytes": 256,
+      "min_lossless_bits": 15,
+      "present": 1024,
+      "absent": 7168,
+      "records": 512,
+      "tablo": {
+        "hit": 1024,
+        "wrong": 0,
+        "miss": 0,
+        "false_accept": 0,
+        "exact_records": 512
+      },
+      "oy": {
+        "hit": 1006,
+        "wrong": 11,
+        "miss": 7,
+        "false_accept": 5809,
+        "exact_records": 0
+      },
+      "eşikli_oy": {
+        "hit": 913,
+        "wrong": 4,
+        "miss": 107,
+        "false_accept": 215,
+        "exact_records": 256
+      }
+    },
+    {
+      "bytes": 8,
+      "load": 2,
+      "flip": 1,
+      "threshold": 20,
+      "codebook_bytes": 256,
+      "min_lossless_bits": 15,
+      "present": 1024,
+      "absent": 7168,
+      "records": 512,
+      "tablo": {
+        "hit": 838,
+        "wrong": 173,
+        "miss": 13,
+        "false_accept": 114,
+        "exact_records": 328
+      },
+      "oy": {
+        "hit": 1002,
+        "wrong": 12,
+        "miss": 10,
+        "false_accept": 5787,
+        "exact_records": 0
+      },
+      "eşikli_oy": {
+        "hit": 897,
+        "wrong": 3,
+        "miss": 124,
+        "false_accept": 207,
+        "exact_records": 252
+      }
+    },
+    {
+      "bytes": 8,
+      "load": 2,
+      "flip": 6,
+      "threshold": 20,
+      "codebook_bytes": 256,
+      "min_lossless_bits": 15,
+      "present": 1024,
+      "absent": 7168,
+      "records": 512,
+      "tablo": {
+        "hit": 339,
+        "wrong": 597,
+        "miss": 88,
+        "false_accept": 708,
+        "exact_records": 24
+      },
+      "oy": {
+        "hit": 925,
+        "wrong": 56,
+        "miss": 43,
+        "false_accept": 5743,
+        "exact_records": 0
+      },
+      "eşikli_oy": {
+        "hit": 683,
+        "wrong": 13,
+        "miss": 328,
+        "false_accept": 193,
+        "exact_records": 138
+      }
+    },
+    {
+      "bytes": 8,
+      "load": 4,
+      "flip": 0,
+      "threshold": 20,
+      "codebook_bytes": 256,
+      "min_lossless_bits": 27,
+      "present": 2048,
+      "absent": 6144,
+      "records": 512,
+      "tablo": {
+        "hit": 2048,
+        "wrong": 0,
+        "miss": 0,
+        "false_accept": 0,
+        "exact_records": 512
+      },
+      "oy": {
+        "hit": 1735,
+        "wrong": 191,
+        "miss": 122,
+        "false_accept": 4911,
+        "exact_records": 0
+      },
+      "eşikli_oy": {
+        "hit": 1117,
+        "wrong": 22,
+        "miss": 909,
+        "false_accept": 183,
+        "exact_records": 6
+      }
+    },
+    {
+      "bytes": 8,
+      "load": 4,
+      "flip": 1,
+      "threshold": 20,
+      "codebook_bytes": 256,
+      "min_lossless_bits": 27,
+      "present": 2048,
+      "absent": 6144,
+      "records": 512,
+      "tablo": {
+        "hit": 1666,
+        "wrong": 346,
+        "miss": 36,
+        "false_accept": 91,
+        "exact_records": 264
+      },
+      "oy": {
+        "hit": 1710,
+        "wrong": 223,
+        "miss": 115,
+        "false_accept": 4942,
+        "exact_records": 0
+      },
+      "eşikli_oy": {
+        "hit": 1070,
+        "wrong": 31,
+        "miss": 947,
+        "false_accept": 186,
+        "exact_records": 7
+      }
+    },
+    {
+      "bytes": 8,
+      "load": 4,
+      "flip": 6,
+      "threshold": 20,
+      "codebook_bytes": 256,
+      "min_lossless_bits": 27,
+      "present": 2048,
+      "absent": 6144,
+      "records": 512,
+      "tablo": {
+        "hit": 700,
+        "wrong": 1165,
+        "miss": 183,
+        "false_accept": 613,
+        "exact_records": 5
+      },
+      "oy": {
+        "hit": 1466,
+        "wrong": 403,
+        "miss": 179,
+        "false_accept": 4904,
+        "exact_records": 0
+      },
+      "eşikli_oy": {
+        "hit": 627,
+        "wrong": 31,
+        "miss": 1390,
+        "false_accept": 182,
+        "exact_records": 0
+      }
+    },
+    {
+      "bytes": 8,
+      "load": 8,
+      "flip": 0,
+      "threshold": 20,
+      "codebook_bytes": 256,
+      "min_lossless_bits": 46,
+      "present": 4096,
+      "absent": 4096,
+      "records": 512,
+      "tablo": {
+        "hit": 4096,
+        "wrong": 0,
+        "miss": 0,
+        "false_accept": 0,
+        "exact_records": 512
+      },
+      "oy": {
+        "hit": 2591,
+        "wrong": 1047,
+        "miss": 458,
+        "false_accept": 3314,
+        "exact_records": 0
+      },
+      "eşikli_oy": {
+        "hit": 936,
+        "wrong": 80,
+        "miss": 3080,
+        "false_accept": 120,
+        "exact_records": 0
+      }
+    },
+    {
+      "bytes": 8,
+      "load": 8,
+      "flip": 1,
+      "threshold": 20,
+      "codebook_bytes": 256,
+      "min_lossless_bits": 46,
+      "present": 4096,
+      "absent": 4096,
+      "records": 512,
+      "tablo": {
+        "hit": 3309,
+        "wrong": 720,
+        "miss": 67,
+        "false_accept": 60,
+        "exact_records": 125
+      },
+      "oy": {
+        "hit": 2474,
+        "wrong": 1106,
+        "miss": 516,
+        "false_accept": 3295,
+        "exact_records": 0
+      },
+      "eşikli_oy": {
+        "hit": 850,
+        "wrong": 79,
+        "miss": 3167,
+        "false_accept": 138,
+        "exact_records": 0
+      }
+    },
+    {
+      "bytes": 8,
+      "load": 8,
+      "flip": 6,
+      "threshold": 20,
+      "codebook_bytes": 256,
+      "min_lossless_bits": 46,
+      "present": 4096,
+      "absent": 4096,
+      "records": 512,
+      "tablo": {
+        "hit": 1451,
+        "wrong": 2227,
+        "miss": 418,
+        "false_accept": 378,
+        "exact_records": 0
+      },
+      "oy": {
+        "hit": 1982,
+        "wrong": 1547,
+        "miss": 567,
+        "false_accept": 3320,
+        "exact_records": 0
+      },
+      "eşikli_oy": {
+        "hit": 478,
+        "wrong": 99,
+        "miss": 3519,
+        "false_accept": 136,
+        "exact_records": 0
+      }
+    },
+    {
+      "bytes": 16,
+      "load": 1,
+      "flip": 0,
+      "threshold": 48,
+      "codebook_bytes": 512,
+      "min_lossless_bits": 8,
+      "present": 512,
+      "absent": 7680,
+      "records": 512,
+      "tablo": {
+        "hit": 512,
+        "wrong": 0,
+        "miss": 0,
+        "false_accept": 0,
+        "exact_records": 512
+      },
+      "oy": {
+        "hit": 512,
+        "wrong": 0,
+        "miss": 0,
+        "false_accept": 6547,
+        "exact_records": 0
+      },
+      "eşikli_oy": {
+        "hit": 512,
+        "wrong": 0,
+        "miss": 0,
+        "false_accept": 352,
+        "exact_records": 258
+      },
+      "üç_kopya": {
+        "hit": 512,
+        "wrong": 0,
+        "miss": 0,
+        "false_accept": 0,
+        "exact_records": 512
+      }
+    },
+    {
+      "bytes": 16,
+      "load": 1,
+      "flip": 1,
+      "threshold": 48,
+      "codebook_bytes": 512,
+      "min_lossless_bits": 8,
+      "present": 512,
+      "absent": 7680,
+      "records": 512,
+      "tablo": {
+        "hit": 465,
+        "wrong": 46,
+        "miss": 1,
+        "false_accept": 59,
+        "exact_records": 438
+      },
+      "oy": {
+        "hit": 512,
+        "wrong": 0,
+        "miss": 0,
+        "false_accept": 6571,
+        "exact_records": 0
+      },
+      "eşikli_oy": {
+        "hit": 512,
+        "wrong": 0,
+        "miss": 0,
+        "false_accept": 348,
+        "exact_records": 254
+      },
+      "üç_kopya": {
+        "hit": 512,
+        "wrong": 0,
+        "miss": 0,
+        "false_accept": 0,
+        "exact_records": 512
+      }
+    },
+    {
+      "bytes": 16,
+      "load": 1,
+      "flip": 13,
+      "threshold": 48,
+      "codebook_bytes": 512,
+      "min_lossless_bits": 8,
+      "present": 512,
+      "absent": 7680,
+      "records": 512,
+      "tablo": {
+        "hit": 165,
+        "wrong": 302,
+        "miss": 45,
+        "false_accept": 778,
+        "exact_records": 55
+      },
+      "oy": {
+        "hit": 512,
+        "wrong": 0,
+        "miss": 0,
+        "false_accept": 6603,
+        "exact_records": 0
+      },
+      "eşikli_oy": {
+        "hit": 512,
+        "wrong": 0,
+        "miss": 0,
+        "false_accept": 346,
+        "exact_records": 262
+      },
+      "üç_kopya": {
+        "hit": 366,
+        "wrong": 132,
+        "miss": 14,
+        "false_accept": 211,
+        "exact_records": 284
+      }
+    },
+    {
+      "bytes": 16,
+      "load": 2,
+      "flip": 0,
+      "threshold": 48,
+      "codebook_bytes": 512,
+      "min_lossless_bits": 15,
+      "present": 1024,
+      "absent": 7168,
+      "records": 512,
+      "tablo": {
+        "hit": 1024,
+        "wrong": 0,
+        "miss": 0,
+        "false_accept": 0,
+        "exact_records": 512
+      },
+      "oy": {
+        "hit": 1024,
+        "wrong": 0,
+        "miss": 0,
+        "false_accept": 6141,
+        "exact_records": 0
+      },
+      "eşikli_oy": {
+        "hit": 1023,
+        "wrong": 0,
+        "miss": 1,
+        "false_accept": 355,
+        "exact_records": 252
+      },
+      "üç_kopya": {
+        "hit": 1024,
+        "wrong": 0,
+        "miss": 0,
+        "false_accept": 0,
+        "exact_records": 512
+      }
+    },
+    {
+      "bytes": 16,
+      "load": 2,
+      "flip": 1,
+      "threshold": 48,
+      "codebook_bytes": 512,
+      "min_lossless_bits": 15,
+      "present": 1024,
+      "absent": 7168,
+      "records": 512,
+      "tablo": {
+        "hit": 930,
+        "wrong": 89,
+        "miss": 5,
+        "false_accept": 55,
+        "exact_records": 424
+      },
+      "oy": {
+        "hit": 1024,
+        "wrong": 0,
+        "miss": 0,
+        "false_accept": 6150,
+        "exact_records": 0
+      },
+      "eşikli_oy": {
+        "hit": 1023,
+        "wrong": 0,
+        "miss": 1,
+        "false_accept": 340,
+        "exact_records": 256
+      },
+      "üç_kopya": {
+        "hit": 1024,
+        "wrong": 0,
+        "miss": 0,
+        "false_accept": 0,
+        "exact_records": 512
+      }
+    },
+    {
+      "bytes": 16,
+      "load": 2,
+      "flip": 13,
+      "threshold": 48,
+      "codebook_bytes": 512,
+      "min_lossless_bits": 15,
+      "present": 1024,
+      "absent": 7168,
+      "records": 512,
+      "tablo": {
+        "hit": 333,
+        "wrong": 600,
+        "miss": 91,
+        "false_accept": 732,
+        "exact_records": 30
+      },
+      "oy": {
+        "hit": 1019,
+        "wrong": 2,
+        "miss": 3,
+        "false_accept": 6151,
+        "exact_records": 0
+      },
+      "eşikli_oy": {
+        "hit": 1003,
+        "wrong": 1,
+        "miss": 20,
+        "false_accept": 344,
+        "exact_records": 243
+      },
+      "üç_kopya": {
+        "hit": 739,
+        "wrong": 261,
+        "miss": 24,
+        "false_accept": 201,
+        "exact_records": 254
+      }
+    },
+    {
+      "bytes": 16,
+      "load": 4,
+      "flip": 0,
+      "threshold": 48,
+      "codebook_bytes": 512,
+      "min_lossless_bits": 27,
+      "present": 2048,
+      "absent": 6144,
+      "records": 512,
+      "tablo": {
+        "hit": 2048,
+        "wrong": 0,
+        "miss": 0,
+        "false_accept": 0,
+        "exact_records": 512
+      },
+      "oy": {
+        "hit": 2015,
+        "wrong": 21,
+        "miss": 12,
+        "false_accept": 5227,
+        "exact_records": 0
+      },
+      "eşikli_oy": {
+        "hit": 1915,
+        "wrong": 13,
+        "miss": 120,
+        "false_accept": 281,
+        "exact_records": 222
+      },
+      "üç_kopya": {
+        "hit": 2048,
+        "wrong": 0,
+        "miss": 0,
+        "false_accept": 0,
+        "exact_records": 512
+      }
+    },
+    {
+      "bytes": 16,
+      "load": 4,
+      "flip": 1,
+      "threshold": 48,
+      "codebook_bytes": 512,
+      "min_lossless_bits": 27,
+      "present": 2048,
+      "absent": 6144,
+      "records": 512,
+      "tablo": {
+        "hit": 1860,
+        "wrong": 178,
+        "miss": 10,
+        "false_accept": 50,
+        "exact_records": 405
+      },
+      "oy": {
+        "hit": 2014,
+        "wrong": 22,
+        "miss": 12,
+        "false_accept": 5213,
+        "exact_records": 0
+      },
+      "eşikli_oy": {
+        "hit": 1905,
+        "wrong": 13,
+        "miss": 130,
+        "false_accept": 262,
+        "exact_records": 217
+      },
+      "üç_kopya": {
+        "hit": 2048,
+        "wrong": 0,
+        "miss": 0,
+        "false_accept": 0,
+        "exact_records": 512
+      }
+    },
+    {
+      "bytes": 16,
+      "load": 4,
+      "flip": 13,
+      "threshold": 48,
+      "codebook_bytes": 512,
+      "min_lossless_bits": 27,
+      "present": 2048,
+      "absent": 6144,
+      "records": 512,
+      "tablo": {
+        "hit": 683,
+        "wrong": 1169,
+        "miss": 196,
+        "false_accept": 627,
+        "exact_records": 11
+      },
+      "oy": {
+        "hit": 1893,
+        "wrong": 108,
+        "miss": 47,
+        "false_accept": 5264,
+        "exact_records": 0
+      },
+      "eşikli_oy": {
+        "hit": 1526,
+        "wrong": 36,
+        "miss": 486,
+        "false_accept": 299,
+        "exact_records": 78
+      },
+      "üç_kopya": {
+        "hit": 1491,
+        "wrong": 506,
+        "miss": 51,
+        "false_accept": 175,
+        "exact_records": 194
+      }
+    },
+    {
+      "bytes": 16,
+      "load": 8,
+      "flip": 0,
+      "threshold": 48,
+      "codebook_bytes": 512,
+      "min_lossless_bits": 46,
+      "present": 4096,
+      "absent": 4096,
+      "records": 512,
+      "tablo": {
+        "hit": 4096,
+        "wrong": 0,
+        "miss": 0,
+        "false_accept": 0,
+        "exact_records": 512
+      },
+      "oy": {
+        "hit": 3581,
+        "wrong": 397,
+        "miss": 118,
+        "false_accept": 3545,
+        "exact_records": 0
+      },
+      "eşikli_oy": {
+        "hit": 2629,
+        "wrong": 76,
+        "miss": 1391,
+        "false_accept": 198,
+        "exact_records": 3
+      },
+      "üç_kopya": {
+        "hit": 3072,
+        "wrong": 0,
+        "miss": 1024,
+        "false_accept": 0,
+        "exact_records": 0
+      }
+    },
+    {
+      "bytes": 16,
+      "load": 8,
+      "flip": 1,
+      "threshold": 48,
+      "codebook_bytes": 512,
+      "min_lossless_bits": 46,
+      "present": 4096,
+      "absent": 4096,
+      "records": 512,
+      "tablo": {
+        "hit": 3719,
+        "wrong": 348,
+        "miss": 29,
+        "false_accept": 31,
+        "exact_records": 347
+      },
+      "oy": {
+        "hit": 3564,
+        "wrong": 392,
+        "miss": 140,
+        "false_accept": 3531,
+        "exact_records": 0
+      },
+      "eşikli_oy": {
+        "hit": 2537,
+        "wrong": 77,
+        "miss": 1482,
+        "false_accept": 190,
+        "exact_records": 2
+      },
+      "üç_kopya": {
+        "hit": 3072,
+        "wrong": 0,
+        "miss": 1024,
+        "false_accept": 0,
+        "exact_records": 0
+      }
+    },
+    {
+      "bytes": 16,
+      "load": 8,
+      "flip": 13,
+      "threshold": 48,
+      "codebook_bytes": 512,
+      "min_lossless_bits": 46,
+      "present": 4096,
+      "absent": 4096,
+      "records": 512,
+      "tablo": {
+        "hit": 1436,
+        "wrong": 2263,
+        "miss": 397,
+        "false_accept": 426,
+        "exact_records": 0
+      },
+      "oy": {
+        "hit": 2962,
+        "wrong": 873,
+        "miss": 261,
+        "false_accept": 3497,
+        "exact_records": 0
+      },
+      "eşikli_oy": {
+        "hit": 1568,
+        "wrong": 120,
+        "miss": 2408,
+        "false_accept": 181,
+        "exact_records": 0
+      },
+      "üç_kopya": {
+        "hit": 2216,
+        "wrong": 689,
+        "miss": 1191,
+        "false_accept": 93,
+        "exact_records": 0
+      }
+    }
+  ]
+}

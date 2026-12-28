@@ -1,0 +1,319 @@
+{
+  "exposure": {
+    "image": {
+      "unique": 1200,
+      "exposures": [
+        1,
+        1
+      ],
+      "after": {
+        "1": {
+          "single": 0,
+          "empty": 0,
+          "mean": 3.0
+        }
+      },
+      "inferred_train_correct_rows": 1192
+    },
+    "audio": {
+      "unique": 120,
+      "exposures": [
+        10,
+        10
+      ],
+      "after": {
+        "1": {
+          "single": 0,
+          "empty": 0,
+          "mean": 3.0
+        },
+        "2": {
+          "single": 65,
+          "empty": 0,
+          "mean": 1.5
+        },
+        "3": {
+          "single": 105,
+          "empty": 0,
+          "mean": 1.125
+        },
+        "5": {
+          "single": 119,
+          "empty": 0,
+          "mean": 1.0083333333333333
+        },
+        "10": {
+          "single": 120,
+          "empty": 0,
+          "mean": 1.0
+        }
+      },
+      "inferred_train_correct_rows": 1188
+    }
+  },
+  "results": {
+    "image": {
+      "centroid": {
+        "n": 547,
+        "right": 457,
+        "reject": 0
+      },
+      "centroid_4B": {
+        "n": 547,
+        "right": 433,
+        "reject": 54
+      },
+      "assign": {
+        "n": 547,
+        "right": 468,
+        "reject": 0
+      },
+      "assign_4B": {
+        "n": 547,
+        "right": 445,
+        "reject": 46
+      },
+      "shuffled": {
+        "n": 547,
+        "right": 47,
+        "reject": 0
+      },
+      "mlp": {
+        "n": 547,
+        "right": 381,
+        "reject": 0
+      }
+    },
+    "known": {
+      "centroid": {
+        "n": 120,
+        "right": 107,
+        "reject": 0
+      },
+      "centroid_4B": {
+        "n": 120,
+        "right": 104,
+        "reject": 8
+      },
+      "assign": {
+        "n": 120,
+        "right": 109,
+        "reject": 0
+      },
+      "assign_4B": {
+        "n": 120,
+        "right": 102,
+        "reject": 11
+      },
+      "shuffled": {
+        "n": 120,
+        "right": 17,
+        "reject": 0
+      },
+      "fixed_scene_centroid": {
+        "n": 120,
+        "right": 97,
+        "reject": 0
+      },
+      "mlp": {
+        "n": 120,
+        "right": 102,
+        "reject": 0
+      }
+    },
+    "unseen": {
+      "centroid": {
+        "n": 60,
+        "right": 45,
+        "reject": 0
+      },
+      "centroid_4B": {
+        "n": 60,
+        "right": 38,
+        "reject": 9
+      },
+      "assign": {
+        "n": 60,
+        "right": 46,
+        "reject": 0
+      },
+      "assign_4B": {
+        "n": 60,
+        "right": 42,
+        "reject": 9
+      },
+      "shuffled": {
+        "n": 60,
+        "right": 5,
+        "reject": 0
+      },
+      "fixed_scene_centroid": {
+        "n": 60,
+        "right": 40,
+        "reject": 0
+      },
+      "mlp": {
+        "n": 60,
+        "right": 22,
+        "reject": 0
+      }
+    },
+    "final": {
+      "centroid": {
+        "n": 80,
+        "right": 56,
+        "reject": 0
+      },
+      "centroid_4B": {
+        "n": 80,
+        "right": 44,
+        "reject": 21
+      },
+      "assign": {
+        "n": 80,
+        "right": 59,
+        "reject": 0
+      },
+      "assign_4B": {
+        "n": 80,
+        "right": 53,
+        "reject": 15
+      },
+      "shuffled": {
+        "n": 80,
+        "right": 9,
+        "reject": 0
+      },
+      "fixed_scene_centroid": {
+        "n": 80,
+        "right": 52,
+        "reject": 0
+      },
+      "mlp": {
+        "n": 80,
+        "right": 33,
+        "reject": 0
+      },
+      "simple_centroid": {
+        "n": 80,
+        "right": 59,
+        "reject": 0
+      },
+      "speaker_cv": {
+        "n": 80,
+        "right": 61,
+        "reject": 0
+      },
+      "joint_audit": {
+        "simple_centroid": {
+          "same": 80,
+          "same_error": 21,
+          "candidate_only": 0,
+          "assignment_only": 0
+        },
+        "speaker_cv": {
+          "same": 62,
+          "same_error": 10,
+          "candidate_only": 9,
+          "assignment_only": 7
+        }
+      },
+      "per_speaker": {
+        "lucas": {
+          "simple_centroid": {
+            "n": 40,
+            "right": 27,
+            "reject": 0
+          },
+          "speaker_cv": {
+            "n": 40,
+            "right": 29,
+            "reject": 0
+          },
+          "centroid": {
+            "n": 40,
+            "right": 25,
+            "reject": 0
+          },
+          "centroid_4B": {
+            "n": 40,
+            "right": 19,
+            "reject": 9
+          },
+          "assign": {
+            "n": 40,
+            "right": 27,
+            "reject": 0
+          },
+          "assign_4B": {
+            "n": 40,
+            "right": 23,
+            "reject": 7
+          },
+          "shuffled": {
+            "n": 40,
+            "right": 7,
+            "reject": 0
+          },
+          "fixed_scene_centroid": {
+            "n": 40,
+            "right": 25,
+            "reject": 0
+          },
+          "mlp": {
+            "n": 40,
+            "right": 9,
+            "reject": 0
+          }
+        },
+        "yweweler": {
+          "simple_centroid": {
+            "n": 40,
+            "right": 32,
+            "reject": 0
+          },
+          "speaker_cv": {
+            "n": 40,
+            "right": 32,
+            "reject": 0
+          },
+          "centroid": {
+            "n": 40,
+            "right": 31,
+            "reject": 0
+          },
+          "centroid_4B": {
+            "n": 40,
+            "right": 25,
+            "reject": 12
+          },
+          "assign": {
+            "n": 40,
+            "right": 32,
+            "reject": 0
+          },
+          "assign_4B": {
+            "n": 40,
+            "right": 30,
+            "reject": 8
+          },
+          "shuffled": {
+            "n": 40,
+            "right": 2,
+            "reject": 0
+          },
+          "fixed_scene_centroid": {
+            "n": 40,
+            "right": 27,
+            "reject": 0
+          },
+          "mlp": {
+            "n": 40,
+            "right": 24,
+            "reject": 0
+          }
+        }
+      }
+    }
+  }
+}

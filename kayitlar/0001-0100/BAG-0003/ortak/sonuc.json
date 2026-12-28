@@ -1,0 +1,5857 @@
+[
+  {
+    "seed": 3101,
+    "single": {
+      "image": {
+        "1": {
+          "n": 547,
+          "right": 490,
+          "reject": 0
+        },
+        "2": {
+          "n": 547,
+          "right": 495,
+          "reject": 0
+        },
+        "4": {
+          "n": 547,
+          "right": 503,
+          "reject": 0
+        },
+        "per_word": {
+          "bir": {
+            "n": 55,
+            "right": 46,
+            "reject": 0
+          },
+          "üç": {
+            "n": 54,
+            "right": 45,
+            "reject": 0
+          },
+          "beş": {
+            "n": 56,
+            "right": 54,
+            "reject": 0
+          },
+          "sekiz": {
+            "n": 53,
+            "right": 49,
+            "reject": 0
+          },
+          "sıfır": {
+            "n": 53,
+            "right": 51,
+            "reject": 0
+          },
+          "dokuz": {
+            "n": 55,
+            "right": 47,
+            "reject": 0
+          },
+          "iki": {
+            "n": 53,
+            "right": 50,
+            "reject": 0
+          },
+          "altı": {
+            "n": 55,
+            "right": 54,
+            "reject": 0
+          },
+          "yedi": {
+            "n": 55,
+            "right": 52,
+            "reject": 0
+          },
+          "dört": {
+            "n": 58,
+            "right": 55,
+            "reject": 0
+          }
+        },
+        "first12": [
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "yedi",
+            "chosen": "yedi"
+          },
+          {
+            "expected": "altı",
+            "chosen": "altı"
+          },
+          {
+            "expected": "sekiz",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "dört",
+            "chosen": "dört"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "bir",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "dört",
+            "chosen": "dört"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "beş",
+            "chosen": "beş"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "altı",
+            "chosen": "altı"
+          }
+        ],
+        "32": {
+          "n": 547,
+          "right": 504,
+          "reject": 0
+        },
+        "centroid": {
+          "n": 547,
+          "right": 471,
+          "reject": 0
+        }
+      },
+      "known": {
+        "1": {
+          "n": 120,
+          "right": 116,
+          "reject": 0
+        },
+        "2": {
+          "n": 120,
+          "right": 116,
+          "reject": 0
+        },
+        "4": {
+          "n": 120,
+          "right": 116,
+          "reject": 0
+        },
+        "per_word": {
+          "bir": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          },
+          "üç": {
+            "n": 12,
+            "right": 11,
+            "reject": 0
+          },
+          "beş": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          },
+          "sekiz": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          },
+          "sıfır": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          },
+          "dokuz": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          },
+          "iki": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          },
+          "altı": {
+            "n": 12,
+            "right": 9,
+            "reject": 0
+          },
+          "yedi": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          },
+          "dört": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          }
+        },
+        "first12": [
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "iki",
+            "chosen": "iki"
+          },
+          {
+            "expected": "iki",
+            "chosen": "iki"
+          },
+          {
+            "expected": "iki",
+            "chosen": "iki"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          }
+        ],
+        "32": {
+          "n": 120,
+          "right": 116,
+          "reject": 0
+        },
+        "centroid": {
+          "n": 120,
+          "right": 110,
+          "reject": 0
+        }
+      },
+      "unseen": {
+        "1": {
+          "n": 60,
+          "right": 42,
+          "reject": 0
+        },
+        "2": {
+          "n": 60,
+          "right": 42,
+          "reject": 0
+        },
+        "4": {
+          "n": 60,
+          "right": 44,
+          "reject": 0
+        },
+        "per_word": {
+          "bir": {
+            "n": 6,
+            "right": 5,
+            "reject": 0
+          },
+          "üç": {
+            "n": 6,
+            "right": 5,
+            "reject": 0
+          },
+          "beş": {
+            "n": 6,
+            "right": 6,
+            "reject": 0
+          },
+          "sekiz": {
+            "n": 6,
+            "right": 6,
+            "reject": 0
+          },
+          "sıfır": {
+            "n": 6,
+            "right": 6,
+            "reject": 0
+          },
+          "dokuz": {
+            "n": 6,
+            "right": 3,
+            "reject": 0
+          },
+          "iki": {
+            "n": 6,
+            "right": 4,
+            "reject": 0
+          },
+          "altı": {
+            "n": 6,
+            "right": 1,
+            "reject": 0
+          },
+          "yedi": {
+            "n": 6,
+            "right": 5,
+            "reject": 0
+          },
+          "dört": {
+            "n": 6,
+            "right": 3,
+            "reject": 0
+          }
+        },
+        "first12": [
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "bir",
+            "chosen": "dört"
+          },
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "iki",
+            "chosen": "dokuz"
+          },
+          {
+            "expected": "iki",
+            "chosen": "iki"
+          },
+          {
+            "expected": "iki",
+            "chosen": "iki"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          }
+        ],
+        "32": {
+          "n": 60,
+          "right": 45,
+          "reject": 0
+        },
+        "centroid": {
+          "n": 60,
+          "right": 46,
+          "reject": 0
+        }
+      }
+    },
+    "model_bytes": 69715,
+    "triple": {
+      "image": {
+        "1": {
+          "n": 547,
+          "right": 178,
+          "reject": 0
+        },
+        "2": {
+          "n": 547,
+          "right": 267,
+          "reject": 0
+        },
+        "4": {
+          "n": 547,
+          "right": 381,
+          "reject": 0
+        },
+        "per_word": {
+          "bir": {
+            "n": 55,
+            "right": 30,
+            "reject": 0
+          },
+          "üç": {
+            "n": 54,
+            "right": 38,
+            "reject": 0
+          },
+          "beş": {
+            "n": 56,
+            "right": 36,
+            "reject": 0
+          },
+          "sekiz": {
+            "n": 53,
+            "right": 30,
+            "reject": 0
+          },
+          "sıfır": {
+            "n": 53,
+            "right": 46,
+            "reject": 0
+          },
+          "dokuz": {
+            "n": 55,
+            "right": 34,
+            "reject": 0
+          },
+          "iki": {
+            "n": 53,
+            "right": 47,
+            "reject": 0
+          },
+          "altı": {
+            "n": 55,
+            "right": 39,
+            "reject": 0
+          },
+          "yedi": {
+            "n": 55,
+            "right": 42,
+            "reject": 0
+          },
+          "dört": {
+            "n": 58,
+            "right": 39,
+            "reject": 0
+          }
+        },
+        "first12": [
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "yedi",
+            "chosen": "dokuz"
+          },
+          {
+            "expected": "altı",
+            "chosen": "altı"
+          },
+          {
+            "expected": "sekiz",
+            "chosen": "üç"
+          },
+          {
+            "expected": "dört",
+            "chosen": "dört"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "bir",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "dört",
+            "chosen": "dört"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "beş",
+            "chosen": "beş"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "altı",
+            "chosen": "altı"
+          }
+        ],
+        "32": {
+          "n": 547,
+          "right": 382,
+          "reject": 0
+        },
+        "centroid": {
+          "n": 547,
+          "right": 457,
+          "reject": 0
+        }
+      },
+      "known": {
+        "1": {
+          "n": 120,
+          "right": 46,
+          "reject": 0
+        },
+        "2": {
+          "n": 120,
+          "right": 65,
+          "reject": 0
+        },
+        "4": {
+          "n": 120,
+          "right": 102,
+          "reject": 0
+        },
+        "per_word": {
+          "bir": {
+            "n": 12,
+            "right": 10,
+            "reject": 0
+          },
+          "üç": {
+            "n": 12,
+            "right": 10,
+            "reject": 0
+          },
+          "beş": {
+            "n": 12,
+            "right": 11,
+            "reject": 0
+          },
+          "sekiz": {
+            "n": 12,
+            "right": 11,
+            "reject": 0
+          },
+          "sıfır": {
+            "n": 12,
+            "right": 10,
+            "reject": 0
+          },
+          "dokuz": {
+            "n": 12,
+            "right": 9,
+            "reject": 0
+          },
+          "iki": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          },
+          "altı": {
+            "n": 12,
+            "right": 9,
+            "reject": 0
+          },
+          "yedi": {
+            "n": 12,
+            "right": 8,
+            "reject": 0
+          },
+          "dört": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          }
+        },
+        "first12": [
+          {
+            "expected": "sıfır",
+            "chosen": "bir"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "bir",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "bir",
+            "chosen": "dokuz"
+          },
+          {
+            "expected": "iki",
+            "chosen": "iki"
+          },
+          {
+            "expected": "iki",
+            "chosen": "iki"
+          },
+          {
+            "expected": "iki",
+            "chosen": "iki"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "üç",
+            "chosen": "beş"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          }
+        ],
+        "32": {
+          "n": 120,
+          "right": 103,
+          "reject": 0
+        },
+        "centroid": {
+          "n": 120,
+          "right": 107,
+          "reject": 0
+        }
+      },
+      "unseen": {
+        "1": {
+          "n": 60,
+          "right": 17,
+          "reject": 0
+        },
+        "2": {
+          "n": 60,
+          "right": 20,
+          "reject": 0
+        },
+        "4": {
+          "n": 60,
+          "right": 22,
+          "reject": 0
+        },
+        "per_word": {
+          "bir": {
+            "n": 6,
+            "right": 2,
+            "reject": 0
+          },
+          "üç": {
+            "n": 6,
+            "right": 2,
+            "reject": 0
+          },
+          "beş": {
+            "n": 6,
+            "right": 3,
+            "reject": 0
+          },
+          "sekiz": {
+            "n": 6,
+            "right": 6,
+            "reject": 0
+          },
+          "sıfır": {
+            "n": 6,
+            "right": 3,
+            "reject": 0
+          },
+          "dokuz": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          },
+          "iki": {
+            "n": 6,
+            "right": 1,
+            "reject": 0
+          },
+          "altı": {
+            "n": 6,
+            "right": 1,
+            "reject": 0
+          },
+          "yedi": {
+            "n": 6,
+            "right": 3,
+            "reject": 0
+          },
+          "dört": {
+            "n": 6,
+            "right": 1,
+            "reject": 0
+          }
+        },
+        "first12": [
+          {
+            "expected": "sıfır",
+            "chosen": "beş"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "yedi"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "bir"
+          },
+          {
+            "expected": "bir",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "bir",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "bir",
+            "chosen": "dört"
+          },
+          {
+            "expected": "iki",
+            "chosen": "üç"
+          },
+          {
+            "expected": "iki",
+            "chosen": "üç"
+          },
+          {
+            "expected": "iki",
+            "chosen": "üç"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "üç",
+            "chosen": "yedi"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          }
+        ],
+        "32": {
+          "n": 60,
+          "right": 23,
+          "reject": 0
+        },
+        "centroid": {
+          "n": 60,
+          "right": 45,
+          "reject": 0
+        }
+      }
+    },
+    "shuffled": {
+      "image": {
+        "1": {
+          "n": 547,
+          "right": 43,
+          "reject": 0
+        },
+        "2": {
+          "n": 547,
+          "right": 47,
+          "reject": 0
+        },
+        "4": {
+          "n": 547,
+          "right": 46,
+          "reject": 0
+        },
+        "per_word": {
+          "bir": {
+            "n": 55,
+            "right": 10,
+            "reject": 0
+          },
+          "üç": {
+            "n": 54,
+            "right": 2,
+            "reject": 0
+          },
+          "beş": {
+            "n": 56,
+            "right": 5,
+            "reject": 0
+          },
+          "sekiz": {
+            "n": 53,
+            "right": 11,
+            "reject": 0
+          },
+          "sıfır": {
+            "n": 53,
+            "right": 5,
+            "reject": 0
+          },
+          "dokuz": {
+            "n": 55,
+            "right": 3,
+            "reject": 0
+          },
+          "iki": {
+            "n": 53,
+            "right": 5,
+            "reject": 0
+          },
+          "altı": {
+            "n": 55,
+            "right": 3,
+            "reject": 0
+          },
+          "yedi": {
+            "n": 55,
+            "right": 2,
+            "reject": 0
+          },
+          "dört": {
+            "n": 58,
+            "right": 0,
+            "reject": 0
+          }
+        },
+        "first12": [
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "yedi",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "altı",
+            "chosen": "dört"
+          },
+          {
+            "expected": "sekiz",
+            "chosen": "dört"
+          },
+          {
+            "expected": "dört",
+            "chosen": "üç"
+          },
+          {
+            "expected": "üç",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "dört",
+            "chosen": "üç"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "altı"
+          },
+          {
+            "expected": "beş",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "üç",
+            "chosen": "beş"
+          },
+          {
+            "expected": "altı",
+            "chosen": "iki"
+          }
+        ],
+        "32": {
+          "n": 547,
+          "right": 46,
+          "reject": 0
+        },
+        "centroid": {
+          "n": 547,
+          "right": 53,
+          "reject": 0
+        }
+      },
+      "known": {
+        "1": {
+          "n": 120,
+          "right": 26,
+          "reject": 0
+        },
+        "2": {
+          "n": 120,
+          "right": 22,
+          "reject": 0
+        },
+        "4": {
+          "n": 120,
+          "right": 14,
+          "reject": 0
+        },
+        "per_word": {
+          "bir": {
+            "n": 12,
+            "right": 3,
+            "reject": 0
+          },
+          "üç": {
+            "n": 12,
+            "right": 2,
+            "reject": 0
+          },
+          "beş": {
+            "n": 12,
+            "right": 1,
+            "reject": 0
+          },
+          "sekiz": {
+            "n": 12,
+            "right": 1,
+            "reject": 0
+          },
+          "sıfır": {
+            "n": 12,
+            "right": 3,
+            "reject": 0
+          },
+          "dokuz": {
+            "n": 12,
+            "right": 2,
+            "reject": 0
+          },
+          "iki": {
+            "n": 12,
+            "right": 1,
+            "reject": 0
+          },
+          "altı": {
+            "n": 12,
+            "right": 1,
+            "reject": 0
+          },
+          "yedi": {
+            "n": 12,
+            "right": 0,
+            "reject": 0
+          },
+          "dört": {
+            "n": 12,
+            "right": 0,
+            "reject": 0
+          }
+        },
+        "first12": [
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "bir",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "bir",
+            "chosen": "yedi"
+          },
+          {
+            "expected": "iki",
+            "chosen": "altı"
+          },
+          {
+            "expected": "iki",
+            "chosen": "iki"
+          },
+          {
+            "expected": "iki",
+            "chosen": "beş"
+          },
+          {
+            "expected": "üç",
+            "chosen": "beş"
+          },
+          {
+            "expected": "üç",
+            "chosen": "dokuz"
+          },
+          {
+            "expected": "üç",
+            "chosen": "iki"
+          }
+        ],
+        "32": {
+          "n": 120,
+          "right": 16,
+          "reject": 0
+        },
+        "centroid": {
+          "n": 120,
+          "right": 9,
+          "reject": 0
+        }
+      },
+      "unseen": {
+        "1": {
+          "n": 60,
+          "right": 3,
+          "reject": 0
+        },
+        "2": {
+          "n": 60,
+          "right": 6,
+          "reject": 0
+        },
+        "4": {
+          "n": 60,
+          "right": 6,
+          "reject": 0
+        },
+        "per_word": {
+          "bir": {
+            "n": 6,
+            "right": 2,
+            "reject": 0
+          },
+          "üç": {
+            "n": 6,
+            "right": 4,
+            "reject": 0
+          },
+          "beş": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          },
+          "sekiz": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          },
+          "sıfır": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          },
+          "dokuz": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          },
+          "iki": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          },
+          "altı": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          },
+          "yedi": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          },
+          "dört": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          }
+        },
+        "first12": [
+          {
+            "expected": "sıfır",
+            "chosen": "bir"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "bir"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "bir"
+          },
+          {
+            "expected": "bir",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "bir",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "bir",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "iki",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "iki",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "iki",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          }
+        ],
+        "32": {
+          "n": 60,
+          "right": 9,
+          "reject": 0
+        },
+        "centroid": {
+          "n": 60,
+          "right": 6,
+          "reject": 0
+        }
+      }
+    }
+  },
+  {
+    "seed": 3102,
+    "single": {
+      "image": {
+        "1": {
+          "n": 547,
+          "right": 498,
+          "reject": 0
+        },
+        "2": {
+          "n": 547,
+          "right": 499,
+          "reject": 0
+        },
+        "4": {
+          "n": 547,
+          "right": 497,
+          "reject": 0
+        },
+        "per_word": {
+          "sıfır": {
+            "n": 53,
+            "right": 51,
+            "reject": 0
+          },
+          "bir": {
+            "n": 55,
+            "right": 45,
+            "reject": 0
+          },
+          "üç": {
+            "n": 54,
+            "right": 44,
+            "reject": 0
+          },
+          "dört": {
+            "n": 58,
+            "right": 53,
+            "reject": 0
+          },
+          "dokuz": {
+            "n": 55,
+            "right": 49,
+            "reject": 0
+          },
+          "beş": {
+            "n": 56,
+            "right": 54,
+            "reject": 0
+          },
+          "iki": {
+            "n": 53,
+            "right": 49,
+            "reject": 0
+          },
+          "yedi": {
+            "n": 55,
+            "right": 51,
+            "reject": 0
+          },
+          "altı": {
+            "n": 55,
+            "right": 54,
+            "reject": 0
+          },
+          "sekiz": {
+            "n": 53,
+            "right": 47,
+            "reject": 0
+          }
+        },
+        "first12": [
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "yedi",
+            "chosen": "yedi"
+          },
+          {
+            "expected": "altı",
+            "chosen": "altı"
+          },
+          {
+            "expected": "sekiz",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "dört",
+            "chosen": "dört"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "bir",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "dört",
+            "chosen": "dört"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "beş",
+            "chosen": "beş"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "altı",
+            "chosen": "altı"
+          }
+        ],
+        "32": {
+          "n": 547,
+          "right": 496,
+          "reject": 0
+        },
+        "centroid": {
+          "n": 547,
+          "right": 469,
+          "reject": 0
+        }
+      },
+      "known": {
+        "1": {
+          "n": 120,
+          "right": 116,
+          "reject": 0
+        },
+        "2": {
+          "n": 120,
+          "right": 116,
+          "reject": 0
+        },
+        "4": {
+          "n": 120,
+          "right": 116,
+          "reject": 0
+        },
+        "per_word": {
+          "sıfır": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          },
+          "bir": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          },
+          "üç": {
+            "n": 12,
+            "right": 11,
+            "reject": 0
+          },
+          "dört": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          },
+          "dokuz": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          },
+          "beş": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          },
+          "iki": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          },
+          "yedi": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          },
+          "altı": {
+            "n": 12,
+            "right": 9,
+            "reject": 0
+          },
+          "sekiz": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          }
+        },
+        "first12": [
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "iki",
+            "chosen": "iki"
+          },
+          {
+            "expected": "iki",
+            "chosen": "iki"
+          },
+          {
+            "expected": "iki",
+            "chosen": "iki"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          }
+        ],
+        "32": {
+          "n": 120,
+          "right": 116,
+          "reject": 0
+        },
+        "centroid": {
+          "n": 120,
+          "right": 110,
+          "reject": 0
+        }
+      },
+      "unseen": {
+        "1": {
+          "n": 60,
+          "right": 41,
+          "reject": 0
+        },
+        "2": {
+          "n": 60,
+          "right": 45,
+          "reject": 0
+        },
+        "4": {
+          "n": 60,
+          "right": 45,
+          "reject": 0
+        },
+        "per_word": {
+          "sıfır": {
+            "n": 6,
+            "right": 6,
+            "reject": 0
+          },
+          "bir": {
+            "n": 6,
+            "right": 5,
+            "reject": 0
+          },
+          "üç": {
+            "n": 6,
+            "right": 4,
+            "reject": 0
+          },
+          "dört": {
+            "n": 6,
+            "right": 6,
+            "reject": 0
+          },
+          "dokuz": {
+            "n": 6,
+            "right": 1,
+            "reject": 0
+          },
+          "beş": {
+            "n": 6,
+            "right": 6,
+            "reject": 0
+          },
+          "iki": {
+            "n": 6,
+            "right": 3,
+            "reject": 0
+          },
+          "yedi": {
+            "n": 6,
+            "right": 6,
+            "reject": 0
+          },
+          "altı": {
+            "n": 6,
+            "right": 2,
+            "reject": 0
+          },
+          "sekiz": {
+            "n": 6,
+            "right": 6,
+            "reject": 0
+          }
+        },
+        "first12": [
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "bir",
+            "chosen": "dört"
+          },
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "iki",
+            "chosen": "dokuz"
+          },
+          {
+            "expected": "iki",
+            "chosen": "yedi"
+          },
+          {
+            "expected": "iki",
+            "chosen": "iki"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "üç",
+            "chosen": "dokuz"
+          }
+        ],
+        "32": {
+          "n": 60,
+          "right": 45,
+          "reject": 0
+        },
+        "centroid": {
+          "n": 60,
+          "right": 46,
+          "reject": 0
+        }
+      }
+    },
+    "model_bytes": 69715,
+    "triple": {
+      "image": {
+        "1": {
+          "n": 547,
+          "right": 238,
+          "reject": 0
+        },
+        "2": {
+          "n": 547,
+          "right": 322,
+          "reject": 0
+        },
+        "4": {
+          "n": 547,
+          "right": 432,
+          "reject": 0
+        },
+        "per_word": {
+          "sıfır": {
+            "n": 53,
+            "right": 51,
+            "reject": 0
+          },
+          "bir": {
+            "n": 55,
+            "right": 29,
+            "reject": 0
+          },
+          "üç": {
+            "n": 54,
+            "right": 37,
+            "reject": 0
+          },
+          "dört": {
+            "n": 58,
+            "right": 49,
+            "reject": 0
+          },
+          "dokuz": {
+            "n": 55,
+            "right": 39,
+            "reject": 0
+          },
+          "beş": {
+            "n": 56,
+            "right": 48,
+            "reject": 0
+          },
+          "iki": {
+            "n": 53,
+            "right": 47,
+            "reject": 0
+          },
+          "yedi": {
+            "n": 55,
+            "right": 47,
+            "reject": 0
+          },
+          "altı": {
+            "n": 55,
+            "right": 47,
+            "reject": 0
+          },
+          "sekiz": {
+            "n": 53,
+            "right": 38,
+            "reject": 0
+          }
+        },
+        "first12": [
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "yedi",
+            "chosen": "iki"
+          },
+          {
+            "expected": "altı",
+            "chosen": "altı"
+          },
+          {
+            "expected": "sekiz",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "dört",
+            "chosen": "dört"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "bir",
+            "chosen": "dokuz"
+          },
+          {
+            "expected": "dört",
+            "chosen": "dört"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "beş",
+            "chosen": "beş"
+          },
+          {
+            "expected": "üç",
+            "chosen": "iki"
+          },
+          {
+            "expected": "altı",
+            "chosen": "altı"
+          }
+        ],
+        "32": {
+          "n": 547,
+          "right": 441,
+          "reject": 0
+        },
+        "centroid": {
+          "n": 547,
+          "right": 463,
+          "reject": 0
+        }
+      },
+      "known": {
+        "1": {
+          "n": 120,
+          "right": 66,
+          "reject": 0
+        },
+        "2": {
+          "n": 120,
+          "right": 75,
+          "reject": 0
+        },
+        "4": {
+          "n": 120,
+          "right": 106,
+          "reject": 0
+        },
+        "per_word": {
+          "sıfır": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          },
+          "bir": {
+            "n": 12,
+            "right": 11,
+            "reject": 0
+          },
+          "üç": {
+            "n": 12,
+            "right": 10,
+            "reject": 0
+          },
+          "dört": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          },
+          "dokuz": {
+            "n": 12,
+            "right": 9,
+            "reject": 0
+          },
+          "beş": {
+            "n": 12,
+            "right": 10,
+            "reject": 0
+          },
+          "iki": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          },
+          "yedi": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          },
+          "altı": {
+            "n": 12,
+            "right": 9,
+            "reject": 0
+          },
+          "sekiz": {
+            "n": 12,
+            "right": 9,
+            "reject": 0
+          }
+        },
+        "first12": [
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "iki",
+            "chosen": "iki"
+          },
+          {
+            "expected": "iki",
+            "chosen": "iki"
+          },
+          {
+            "expected": "iki",
+            "chosen": "iki"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "üç",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          }
+        ],
+        "32": {
+          "n": 120,
+          "right": 106,
+          "reject": 0
+        },
+        "centroid": {
+          "n": 120,
+          "right": 108,
+          "reject": 0
+        }
+      },
+      "unseen": {
+        "1": {
+          "n": 60,
+          "right": 16,
+          "reject": 0
+        },
+        "2": {
+          "n": 60,
+          "right": 15,
+          "reject": 0
+        },
+        "4": {
+          "n": 60,
+          "right": 24,
+          "reject": 0
+        },
+        "per_word": {
+          "sıfır": {
+            "n": 6,
+            "right": 4,
+            "reject": 0
+          },
+          "bir": {
+            "n": 6,
+            "right": 4,
+            "reject": 0
+          },
+          "üç": {
+            "n": 6,
+            "right": 3,
+            "reject": 0
+          },
+          "dört": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          },
+          "dokuz": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          },
+          "beş": {
+            "n": 6,
+            "right": 3,
+            "reject": 0
+          },
+          "iki": {
+            "n": 6,
+            "right": 3,
+            "reject": 0
+          },
+          "yedi": {
+            "n": 6,
+            "right": 3,
+            "reject": 0
+          },
+          "altı": {
+            "n": 6,
+            "right": 1,
+            "reject": 0
+          },
+          "sekiz": {
+            "n": 6,
+            "right": 3,
+            "reject": 0
+          }
+        },
+        "first12": [
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "bir",
+            "chosen": "dört"
+          },
+          {
+            "expected": "bir",
+            "chosen": "dört"
+          },
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "iki",
+            "chosen": "dört"
+          },
+          {
+            "expected": "iki",
+            "chosen": "dört"
+          },
+          {
+            "expected": "iki",
+            "chosen": "beş"
+          },
+          {
+            "expected": "üç",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "üç",
+            "chosen": "bir"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          }
+        ],
+        "32": {
+          "n": 60,
+          "right": 26,
+          "reject": 0
+        },
+        "centroid": {
+          "n": 60,
+          "right": 45,
+          "reject": 0
+        }
+      }
+    },
+    "shuffled": {
+      "image": {
+        "1": {
+          "n": 547,
+          "right": 55,
+          "reject": 0
+        },
+        "2": {
+          "n": 547,
+          "right": 61,
+          "reject": 0
+        },
+        "4": {
+          "n": 547,
+          "right": 63,
+          "reject": 0
+        },
+        "per_word": {
+          "sıfır": {
+            "n": 53,
+            "right": 18,
+            "reject": 0
+          },
+          "bir": {
+            "n": 55,
+            "right": 3,
+            "reject": 0
+          },
+          "üç": {
+            "n": 54,
+            "right": 2,
+            "reject": 0
+          },
+          "dört": {
+            "n": 58,
+            "right": 7,
+            "reject": 0
+          },
+          "dokuz": {
+            "n": 55,
+            "right": 1,
+            "reject": 0
+          },
+          "beş": {
+            "n": 56,
+            "right": 6,
+            "reject": 0
+          },
+          "iki": {
+            "n": 53,
+            "right": 0,
+            "reject": 0
+          },
+          "yedi": {
+            "n": 55,
+            "right": 3,
+            "reject": 0
+          },
+          "altı": {
+            "n": 55,
+            "right": 17,
+            "reject": 0
+          },
+          "sekiz": {
+            "n": 53,
+            "right": 6,
+            "reject": 0
+          }
+        },
+        "first12": [
+          {
+            "expected": "bir",
+            "chosen": "iki"
+          },
+          {
+            "expected": "yedi",
+            "chosen": "bir"
+          },
+          {
+            "expected": "altı",
+            "chosen": "iki"
+          },
+          {
+            "expected": "sekiz",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "dört",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "üç",
+            "chosen": "bir"
+          },
+          {
+            "expected": "bir",
+            "chosen": "üç"
+          },
+          {
+            "expected": "dört",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "beş"
+          },
+          {
+            "expected": "beş",
+            "chosen": "dokuz"
+          },
+          {
+            "expected": "üç",
+            "chosen": "dokuz"
+          },
+          {
+            "expected": "altı",
+            "chosen": "dokuz"
+          }
+        ],
+        "32": {
+          "n": 547,
+          "right": 62,
+          "reject": 0
+        },
+        "centroid": {
+          "n": 547,
+          "right": 85,
+          "reject": 0
+        }
+      },
+      "known": {
+        "1": {
+          "n": 120,
+          "right": 21,
+          "reject": 0
+        },
+        "2": {
+          "n": 120,
+          "right": 17,
+          "reject": 0
+        },
+        "4": {
+          "n": 120,
+          "right": 11,
+          "reject": 0
+        },
+        "per_word": {
+          "sıfır": {
+            "n": 12,
+            "right": 0,
+            "reject": 0
+          },
+          "bir": {
+            "n": 12,
+            "right": 1,
+            "reject": 0
+          },
+          "üç": {
+            "n": 12,
+            "right": 3,
+            "reject": 0
+          },
+          "dört": {
+            "n": 12,
+            "right": 2,
+            "reject": 0
+          },
+          "dokuz": {
+            "n": 12,
+            "right": 0,
+            "reject": 0
+          },
+          "beş": {
+            "n": 12,
+            "right": 1,
+            "reject": 0
+          },
+          "iki": {
+            "n": 12,
+            "right": 0,
+            "reject": 0
+          },
+          "yedi": {
+            "n": 12,
+            "right": 1,
+            "reject": 0
+          },
+          "altı": {
+            "n": 12,
+            "right": 3,
+            "reject": 0
+          },
+          "sekiz": {
+            "n": 12,
+            "right": 0,
+            "reject": 0
+          }
+        },
+        "first12": [
+          {
+            "expected": "sıfır",
+            "chosen": "altı"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "dört"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "altı"
+          },
+          {
+            "expected": "bir",
+            "chosen": "dört"
+          },
+          {
+            "expected": "bir",
+            "chosen": "dokuz"
+          },
+          {
+            "expected": "bir",
+            "chosen": "altı"
+          },
+          {
+            "expected": "iki",
+            "chosen": "beş"
+          },
+          {
+            "expected": "iki",
+            "chosen": "altı"
+          },
+          {
+            "expected": "iki",
+            "chosen": "altı"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "üç",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          }
+        ],
+        "32": {
+          "n": 120,
+          "right": 8,
+          "reject": 0
+        },
+        "centroid": {
+          "n": 120,
+          "right": 11,
+          "reject": 0
+        }
+      },
+      "unseen": {
+        "1": {
+          "n": 60,
+          "right": 7,
+          "reject": 0
+        },
+        "2": {
+          "n": 60,
+          "right": 4,
+          "reject": 0
+        },
+        "4": {
+          "n": 60,
+          "right": 6,
+          "reject": 0
+        },
+        "per_word": {
+          "sıfır": {
+            "n": 6,
+            "right": 1,
+            "reject": 0
+          },
+          "bir": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          },
+          "üç": {
+            "n": 6,
+            "right": 1,
+            "reject": 0
+          },
+          "dört": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          },
+          "dokuz": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          },
+          "beş": {
+            "n": 6,
+            "right": 1,
+            "reject": 0
+          },
+          "iki": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          },
+          "yedi": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          },
+          "altı": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          },
+          "sekiz": {
+            "n": 6,
+            "right": 3,
+            "reject": 0
+          }
+        },
+        "first12": [
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "altı"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "altı"
+          },
+          {
+            "expected": "bir",
+            "chosen": "yedi"
+          },
+          {
+            "expected": "bir",
+            "chosen": "yedi"
+          },
+          {
+            "expected": "bir",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "iki",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "iki",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "iki",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "üç",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "üç",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "üç",
+            "chosen": "sekiz"
+          }
+        ],
+        "32": {
+          "n": 60,
+          "right": 4,
+          "reject": 0
+        },
+        "centroid": {
+          "n": 60,
+          "right": 9,
+          "reject": 0
+        }
+      }
+    }
+  },
+  {
+    "seed": 3103,
+    "single": {
+      "image": {
+        "1": {
+          "n": 547,
+          "right": 488,
+          "reject": 0
+        },
+        "2": {
+          "n": 547,
+          "right": 494,
+          "reject": 0
+        },
+        "4": {
+          "n": 547,
+          "right": 499,
+          "reject": 0
+        },
+        "per_word": {
+          "altı": {
+            "n": 55,
+            "right": 54,
+            "reject": 0
+          },
+          "dokuz": {
+            "n": 55,
+            "right": 49,
+            "reject": 0
+          },
+          "iki": {
+            "n": 53,
+            "right": 49,
+            "reject": 0
+          },
+          "yedi": {
+            "n": 55,
+            "right": 49,
+            "reject": 0
+          },
+          "sekiz": {
+            "n": 53,
+            "right": 45,
+            "reject": 0
+          },
+          "bir": {
+            "n": 55,
+            "right": 47,
+            "reject": 0
+          },
+          "sıfır": {
+            "n": 53,
+            "right": 51,
+            "reject": 0
+          },
+          "beş": {
+            "n": 56,
+            "right": 55,
+            "reject": 0
+          },
+          "üç": {
+            "n": 54,
+            "right": 45,
+            "reject": 0
+          },
+          "dört": {
+            "n": 58,
+            "right": 55,
+            "reject": 0
+          }
+        },
+        "first12": [
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "yedi",
+            "chosen": "yedi"
+          },
+          {
+            "expected": "altı",
+            "chosen": "altı"
+          },
+          {
+            "expected": "sekiz",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "dört",
+            "chosen": "dört"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "dört",
+            "chosen": "dört"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "beş",
+            "chosen": "beş"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "altı",
+            "chosen": "altı"
+          }
+        ],
+        "32": {
+          "n": 547,
+          "right": 497,
+          "reject": 0
+        },
+        "centroid": {
+          "n": 547,
+          "right": 471,
+          "reject": 0
+        }
+      },
+      "known": {
+        "1": {
+          "n": 120,
+          "right": 112,
+          "reject": 0
+        },
+        "2": {
+          "n": 120,
+          "right": 114,
+          "reject": 0
+        },
+        "4": {
+          "n": 120,
+          "right": 115,
+          "reject": 0
+        },
+        "per_word": {
+          "altı": {
+            "n": 12,
+            "right": 9,
+            "reject": 0
+          },
+          "dokuz": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          },
+          "iki": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          },
+          "yedi": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          },
+          "sekiz": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          },
+          "bir": {
+            "n": 12,
+            "right": 11,
+            "reject": 0
+          },
+          "sıfır": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          },
+          "beş": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          },
+          "üç": {
+            "n": 12,
+            "right": 11,
+            "reject": 0
+          },
+          "dört": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          }
+        },
+        "first12": [
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "iki",
+            "chosen": "iki"
+          },
+          {
+            "expected": "iki",
+            "chosen": "iki"
+          },
+          {
+            "expected": "iki",
+            "chosen": "iki"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          }
+        ],
+        "32": {
+          "n": 120,
+          "right": 115,
+          "reject": 0
+        },
+        "centroid": {
+          "n": 120,
+          "right": 110,
+          "reject": 0
+        }
+      },
+      "unseen": {
+        "1": {
+          "n": 60,
+          "right": 39,
+          "reject": 0
+        },
+        "2": {
+          "n": 60,
+          "right": 37,
+          "reject": 0
+        },
+        "4": {
+          "n": 60,
+          "right": 42,
+          "reject": 0
+        },
+        "per_word": {
+          "altı": {
+            "n": 6,
+            "right": 1,
+            "reject": 0
+          },
+          "dokuz": {
+            "n": 6,
+            "right": 3,
+            "reject": 0
+          },
+          "iki": {
+            "n": 6,
+            "right": 4,
+            "reject": 0
+          },
+          "yedi": {
+            "n": 6,
+            "right": 4,
+            "reject": 0
+          },
+          "sekiz": {
+            "n": 6,
+            "right": 6,
+            "reject": 0
+          },
+          "bir": {
+            "n": 6,
+            "right": 5,
+            "reject": 0
+          },
+          "sıfır": {
+            "n": 6,
+            "right": 6,
+            "reject": 0
+          },
+          "beş": {
+            "n": 6,
+            "right": 5,
+            "reject": 0
+          },
+          "üç": {
+            "n": 6,
+            "right": 4,
+            "reject": 0
+          },
+          "dört": {
+            "n": 6,
+            "right": 4,
+            "reject": 0
+          }
+        },
+        "first12": [
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "bir",
+            "chosen": "dört"
+          },
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "iki",
+            "chosen": "dokuz"
+          },
+          {
+            "expected": "iki",
+            "chosen": "iki"
+          },
+          {
+            "expected": "iki",
+            "chosen": "iki"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          }
+        ],
+        "32": {
+          "n": 60,
+          "right": 44,
+          "reject": 0
+        },
+        "centroid": {
+          "n": 60,
+          "right": 46,
+          "reject": 0
+        }
+      }
+    },
+    "model_bytes": 69715,
+    "triple": {
+      "image": {
+        "1": {
+          "n": 547,
+          "right": 227,
+          "reject": 0
+        },
+        "2": {
+          "n": 547,
+          "right": 263,
+          "reject": 0
+        },
+        "4": {
+          "n": 547,
+          "right": 397,
+          "reject": 0
+        },
+        "per_word": {
+          "altı": {
+            "n": 55,
+            "right": 50,
+            "reject": 0
+          },
+          "dokuz": {
+            "n": 55,
+            "right": 41,
+            "reject": 0
+          },
+          "iki": {
+            "n": 53,
+            "right": 39,
+            "reject": 0
+          },
+          "yedi": {
+            "n": 55,
+            "right": 35,
+            "reject": 0
+          },
+          "sekiz": {
+            "n": 53,
+            "right": 30,
+            "reject": 0
+          },
+          "bir": {
+            "n": 55,
+            "right": 31,
+            "reject": 0
+          },
+          "sıfır": {
+            "n": 53,
+            "right": 53,
+            "reject": 0
+          },
+          "beş": {
+            "n": 56,
+            "right": 35,
+            "reject": 0
+          },
+          "üç": {
+            "n": 54,
+            "right": 35,
+            "reject": 0
+          },
+          "dört": {
+            "n": 58,
+            "right": 48,
+            "reject": 0
+          }
+        },
+        "first12": [
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "yedi",
+            "chosen": "iki"
+          },
+          {
+            "expected": "altı",
+            "chosen": "altı"
+          },
+          {
+            "expected": "sekiz",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "dört",
+            "chosen": "dört"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "bir",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "dört",
+            "chosen": "dört"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "beş",
+            "chosen": "beş"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "altı",
+            "chosen": "altı"
+          }
+        ],
+        "32": {
+          "n": 547,
+          "right": 403,
+          "reject": 0
+        },
+        "centroid": {
+          "n": 547,
+          "right": 465,
+          "reject": 0
+        }
+      },
+      "known": {
+        "1": {
+          "n": 120,
+          "right": 67,
+          "reject": 0
+        },
+        "2": {
+          "n": 120,
+          "right": 74,
+          "reject": 0
+        },
+        "4": {
+          "n": 120,
+          "right": 103,
+          "reject": 0
+        },
+        "per_word": {
+          "altı": {
+            "n": 12,
+            "right": 9,
+            "reject": 0
+          },
+          "dokuz": {
+            "n": 12,
+            "right": 8,
+            "reject": 0
+          },
+          "iki": {
+            "n": 12,
+            "right": 11,
+            "reject": 0
+          },
+          "yedi": {
+            "n": 12,
+            "right": 11,
+            "reject": 0
+          },
+          "sekiz": {
+            "n": 12,
+            "right": 11,
+            "reject": 0
+          },
+          "bir": {
+            "n": 12,
+            "right": 10,
+            "reject": 0
+          },
+          "sıfır": {
+            "n": 12,
+            "right": 11,
+            "reject": 0
+          },
+          "beş": {
+            "n": 12,
+            "right": 11,
+            "reject": 0
+          },
+          "üç": {
+            "n": 12,
+            "right": 9,
+            "reject": 0
+          },
+          "dört": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          }
+        },
+        "first12": [
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "iki",
+            "chosen": "yedi"
+          },
+          {
+            "expected": "iki",
+            "chosen": "iki"
+          },
+          {
+            "expected": "iki",
+            "chosen": "iki"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          }
+        ],
+        "32": {
+          "n": 120,
+          "right": 103,
+          "reject": 0
+        },
+        "centroid": {
+          "n": 120,
+          "right": 102,
+          "reject": 0
+        }
+      },
+      "unseen": {
+        "1": {
+          "n": 60,
+          "right": 14,
+          "reject": 0
+        },
+        "2": {
+          "n": 60,
+          "right": 17,
+          "reject": 0
+        },
+        "4": {
+          "n": 60,
+          "right": 30,
+          "reject": 0
+        },
+        "per_word": {
+          "altı": {
+            "n": 6,
+            "right": 2,
+            "reject": 0
+          },
+          "dokuz": {
+            "n": 6,
+            "right": 1,
+            "reject": 0
+          },
+          "iki": {
+            "n": 6,
+            "right": 3,
+            "reject": 0
+          },
+          "yedi": {
+            "n": 6,
+            "right": 4,
+            "reject": 0
+          },
+          "sekiz": {
+            "n": 6,
+            "right": 6,
+            "reject": 0
+          },
+          "bir": {
+            "n": 6,
+            "right": 2,
+            "reject": 0
+          },
+          "sıfır": {
+            "n": 6,
+            "right": 3,
+            "reject": 0
+          },
+          "beş": {
+            "n": 6,
+            "right": 3,
+            "reject": 0
+          },
+          "üç": {
+            "n": 6,
+            "right": 2,
+            "reject": 0
+          },
+          "dört": {
+            "n": 6,
+            "right": 4,
+            "reject": 0
+          }
+        },
+        "first12": [
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "yedi"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "dokuz"
+          },
+          {
+            "expected": "bir",
+            "chosen": "dört"
+          },
+          {
+            "expected": "bir",
+            "chosen": "altı"
+          },
+          {
+            "expected": "bir",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "iki",
+            "chosen": "iki"
+          },
+          {
+            "expected": "iki",
+            "chosen": "yedi"
+          },
+          {
+            "expected": "iki",
+            "chosen": "iki"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "üç",
+            "chosen": "yedi"
+          },
+          {
+            "expected": "üç",
+            "chosen": "yedi"
+          }
+        ],
+        "32": {
+          "n": 60,
+          "right": 33,
+          "reject": 0
+        },
+        "centroid": {
+          "n": 60,
+          "right": 46,
+          "reject": 0
+        }
+      }
+    },
+    "shuffled": {
+      "image": {
+        "1": {
+          "n": 547,
+          "right": 54,
+          "reject": 0
+        },
+        "2": {
+          "n": 547,
+          "right": 56,
+          "reject": 0
+        },
+        "4": {
+          "n": 547,
+          "right": 60,
+          "reject": 0
+        },
+        "per_word": {
+          "altı": {
+            "n": 55,
+            "right": 3,
+            "reject": 0
+          },
+          "dokuz": {
+            "n": 55,
+            "right": 0,
+            "reject": 0
+          },
+          "iki": {
+            "n": 53,
+            "right": 9,
+            "reject": 0
+          },
+          "yedi": {
+            "n": 55,
+            "right": 9,
+            "reject": 0
+          },
+          "sekiz": {
+            "n": 53,
+            "right": 2,
+            "reject": 0
+          },
+          "bir": {
+            "n": 55,
+            "right": 22,
+            "reject": 0
+          },
+          "sıfır": {
+            "n": 53,
+            "right": 1,
+            "reject": 0
+          },
+          "beş": {
+            "n": 56,
+            "right": 2,
+            "reject": 0
+          },
+          "üç": {
+            "n": 54,
+            "right": 6,
+            "reject": 0
+          },
+          "dört": {
+            "n": 58,
+            "right": 6,
+            "reject": 0
+          }
+        },
+        "first12": [
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "yedi",
+            "chosen": "dokuz"
+          },
+          {
+            "expected": "altı",
+            "chosen": "beş"
+          },
+          {
+            "expected": "sekiz",
+            "chosen": "iki"
+          },
+          {
+            "expected": "dört",
+            "chosen": "iki"
+          },
+          {
+            "expected": "üç",
+            "chosen": "altı"
+          },
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "dört",
+            "chosen": "iki"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "yedi"
+          },
+          {
+            "expected": "beş",
+            "chosen": "dokuz"
+          },
+          {
+            "expected": "üç",
+            "chosen": "dokuz"
+          },
+          {
+            "expected": "altı",
+            "chosen": "beş"
+          }
+        ],
+        "32": {
+          "n": 547,
+          "right": 53,
+          "reject": 0
+        },
+        "centroid": {
+          "n": 547,
+          "right": 17,
+          "reject": 0
+        }
+      },
+      "known": {
+        "1": {
+          "n": 120,
+          "right": 12,
+          "reject": 0
+        },
+        "2": {
+          "n": 120,
+          "right": 9,
+          "reject": 0
+        },
+        "4": {
+          "n": 120,
+          "right": 10,
+          "reject": 0
+        },
+        "per_word": {
+          "altı": {
+            "n": 12,
+            "right": 1,
+            "reject": 0
+          },
+          "dokuz": {
+            "n": 12,
+            "right": 1,
+            "reject": 0
+          },
+          "iki": {
+            "n": 12,
+            "right": 1,
+            "reject": 0
+          },
+          "yedi": {
+            "n": 12,
+            "right": 1,
+            "reject": 0
+          },
+          "sekiz": {
+            "n": 12,
+            "right": 2,
+            "reject": 0
+          },
+          "bir": {
+            "n": 12,
+            "right": 0,
+            "reject": 0
+          },
+          "sıfır": {
+            "n": 12,
+            "right": 0,
+            "reject": 0
+          },
+          "beş": {
+            "n": 12,
+            "right": 3,
+            "reject": 0
+          },
+          "üç": {
+            "n": 12,
+            "right": 0,
+            "reject": 0
+          },
+          "dört": {
+            "n": 12,
+            "right": 1,
+            "reject": 0
+          }
+        },
+        "first12": [
+          {
+            "expected": "sıfır",
+            "chosen": "dört"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "bir"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "bir"
+          },
+          {
+            "expected": "bir",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "bir",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "bir",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "iki",
+            "chosen": "dokuz"
+          },
+          {
+            "expected": "iki",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "iki",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "üç",
+            "chosen": "dört"
+          },
+          {
+            "expected": "üç",
+            "chosen": "bir"
+          },
+          {
+            "expected": "üç",
+            "chosen": "dört"
+          }
+        ],
+        "32": {
+          "n": 120,
+          "right": 12,
+          "reject": 0
+        },
+        "centroid": {
+          "n": 120,
+          "right": 17,
+          "reject": 0
+        }
+      },
+      "unseen": {
+        "1": {
+          "n": 60,
+          "right": 3,
+          "reject": 0
+        },
+        "2": {
+          "n": 60,
+          "right": 3,
+          "reject": 0
+        },
+        "4": {
+          "n": 60,
+          "right": 7,
+          "reject": 0
+        },
+        "per_word": {
+          "altı": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          },
+          "dokuz": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          },
+          "iki": {
+            "n": 6,
+            "right": 2,
+            "reject": 0
+          },
+          "yedi": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          },
+          "sekiz": {
+            "n": 6,
+            "right": 5,
+            "reject": 0
+          },
+          "bir": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          },
+          "sıfır": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          },
+          "beş": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          },
+          "üç": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          },
+          "dört": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          }
+        },
+        "first12": [
+          {
+            "expected": "sıfır",
+            "chosen": "dört"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "dört"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "dört"
+          },
+          {
+            "expected": "bir",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "bir",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "bir",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "iki",
+            "chosen": "dört"
+          },
+          {
+            "expected": "iki",
+            "chosen": "iki"
+          },
+          {
+            "expected": "iki",
+            "chosen": "iki"
+          },
+          {
+            "expected": "üç",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "üç",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "üç",
+            "chosen": "sekiz"
+          }
+        ],
+        "32": {
+          "n": 60,
+          "right": 5,
+          "reject": 0
+        },
+        "centroid": {
+          "n": 60,
+          "right": 8,
+          "reject": 0
+        }
+      }
+    }
+  },
+  {
+    "seed": 3104,
+    "single": {
+      "image": {
+        "1": {
+          "n": 547,
+          "right": 493,
+          "reject": 0
+        },
+        "2": {
+          "n": 547,
+          "right": 498,
+          "reject": 0
+        },
+        "4": {
+          "n": 547,
+          "right": 499,
+          "reject": 0
+        },
+        "per_word": {
+          "dört": {
+            "n": 58,
+            "right": 55,
+            "reject": 0
+          },
+          "dokuz": {
+            "n": 55,
+            "right": 49,
+            "reject": 0
+          },
+          "sekiz": {
+            "n": 53,
+            "right": 46,
+            "reject": 0
+          },
+          "altı": {
+            "n": 55,
+            "right": 54,
+            "reject": 0
+          },
+          "yedi": {
+            "n": 55,
+            "right": 51,
+            "reject": 0
+          },
+          "beş": {
+            "n": 56,
+            "right": 55,
+            "reject": 0
+          },
+          "bir": {
+            "n": 55,
+            "right": 46,
+            "reject": 0
+          },
+          "sıfır": {
+            "n": 53,
+            "right": 51,
+            "reject": 0
+          },
+          "üç": {
+            "n": 54,
+            "right": 43,
+            "reject": 0
+          },
+          "iki": {
+            "n": 53,
+            "right": 49,
+            "reject": 0
+          }
+        },
+        "first12": [
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "yedi",
+            "chosen": "yedi"
+          },
+          {
+            "expected": "altı",
+            "chosen": "altı"
+          },
+          {
+            "expected": "sekiz",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "dört",
+            "chosen": "dört"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "bir",
+            "chosen": "altı"
+          },
+          {
+            "expected": "dört",
+            "chosen": "dört"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "beş",
+            "chosen": "beş"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "altı",
+            "chosen": "altı"
+          }
+        ],
+        "32": {
+          "n": 547,
+          "right": 502,
+          "reject": 0
+        },
+        "centroid": {
+          "n": 547,
+          "right": 471,
+          "reject": 0
+        }
+      },
+      "known": {
+        "1": {
+          "n": 120,
+          "right": 116,
+          "reject": 0
+        },
+        "2": {
+          "n": 120,
+          "right": 116,
+          "reject": 0
+        },
+        "4": {
+          "n": 120,
+          "right": 115,
+          "reject": 0
+        },
+        "per_word": {
+          "dört": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          },
+          "dokuz": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          },
+          "sekiz": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          },
+          "altı": {
+            "n": 12,
+            "right": 9,
+            "reject": 0
+          },
+          "yedi": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          },
+          "beş": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          },
+          "bir": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          },
+          "sıfır": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          },
+          "üç": {
+            "n": 12,
+            "right": 11,
+            "reject": 0
+          },
+          "iki": {
+            "n": 12,
+            "right": 11,
+            "reject": 0
+          }
+        },
+        "first12": [
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "iki",
+            "chosen": "iki"
+          },
+          {
+            "expected": "iki",
+            "chosen": "iki"
+          },
+          {
+            "expected": "iki",
+            "chosen": "iki"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          }
+        ],
+        "32": {
+          "n": 120,
+          "right": 115,
+          "reject": 0
+        },
+        "centroid": {
+          "n": 120,
+          "right": 110,
+          "reject": 0
+        }
+      },
+      "unseen": {
+        "1": {
+          "n": 60,
+          "right": 38,
+          "reject": 0
+        },
+        "2": {
+          "n": 60,
+          "right": 41,
+          "reject": 0
+        },
+        "4": {
+          "n": 60,
+          "right": 44,
+          "reject": 0
+        },
+        "per_word": {
+          "dört": {
+            "n": 6,
+            "right": 4,
+            "reject": 0
+          },
+          "dokuz": {
+            "n": 6,
+            "right": 3,
+            "reject": 0
+          },
+          "sekiz": {
+            "n": 6,
+            "right": 6,
+            "reject": 0
+          },
+          "altı": {
+            "n": 6,
+            "right": 2,
+            "reject": 0
+          },
+          "yedi": {
+            "n": 6,
+            "right": 6,
+            "reject": 0
+          },
+          "beş": {
+            "n": 6,
+            "right": 6,
+            "reject": 0
+          },
+          "bir": {
+            "n": 6,
+            "right": 3,
+            "reject": 0
+          },
+          "sıfır": {
+            "n": 6,
+            "right": 6,
+            "reject": 0
+          },
+          "üç": {
+            "n": 6,
+            "right": 4,
+            "reject": 0
+          },
+          "iki": {
+            "n": 6,
+            "right": 4,
+            "reject": 0
+          }
+        },
+        "first12": [
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "bir",
+            "chosen": "dört"
+          },
+          {
+            "expected": "bir",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "bir",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "iki",
+            "chosen": "dokuz"
+          },
+          {
+            "expected": "iki",
+            "chosen": "iki"
+          },
+          {
+            "expected": "iki",
+            "chosen": "iki"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          }
+        ],
+        "32": {
+          "n": 60,
+          "right": 44,
+          "reject": 0
+        },
+        "centroid": {
+          "n": 60,
+          "right": 46,
+          "reject": 0
+        }
+      }
+    },
+    "model_bytes": 69715,
+    "triple": {
+      "image": {
+        "1": {
+          "n": 547,
+          "right": 237,
+          "reject": 0
+        },
+        "2": {
+          "n": 547,
+          "right": 276,
+          "reject": 0
+        },
+        "4": {
+          "n": 547,
+          "right": 383,
+          "reject": 0
+        },
+        "per_word": {
+          "dört": {
+            "n": 58,
+            "right": 46,
+            "reject": 0
+          },
+          "dokuz": {
+            "n": 55,
+            "right": 39,
+            "reject": 0
+          },
+          "sekiz": {
+            "n": 53,
+            "right": 28,
+            "reject": 0
+          },
+          "altı": {
+            "n": 55,
+            "right": 50,
+            "reject": 0
+          },
+          "yedi": {
+            "n": 55,
+            "right": 27,
+            "reject": 0
+          },
+          "beş": {
+            "n": 56,
+            "right": 37,
+            "reject": 0
+          },
+          "bir": {
+            "n": 55,
+            "right": 30,
+            "reject": 0
+          },
+          "sıfır": {
+            "n": 53,
+            "right": 45,
+            "reject": 0
+          },
+          "üç": {
+            "n": 54,
+            "right": 43,
+            "reject": 0
+          },
+          "iki": {
+            "n": 53,
+            "right": 38,
+            "reject": 0
+          }
+        },
+        "first12": [
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "yedi",
+            "chosen": "iki"
+          },
+          {
+            "expected": "altı",
+            "chosen": "altı"
+          },
+          {
+            "expected": "sekiz",
+            "chosen": "üç"
+          },
+          {
+            "expected": "dört",
+            "chosen": "dört"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "bir",
+            "chosen": "altı"
+          },
+          {
+            "expected": "dört",
+            "chosen": "dört"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "altı"
+          },
+          {
+            "expected": "beş",
+            "chosen": "beş"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "altı",
+            "chosen": "altı"
+          }
+        ],
+        "32": {
+          "n": 547,
+          "right": 395,
+          "reject": 0
+        },
+        "centroid": {
+          "n": 547,
+          "right": 460,
+          "reject": 0
+        }
+      },
+      "known": {
+        "1": {
+          "n": 120,
+          "right": 58,
+          "reject": 0
+        },
+        "2": {
+          "n": 120,
+          "right": 62,
+          "reject": 0
+        },
+        "4": {
+          "n": 120,
+          "right": 107,
+          "reject": 0
+        },
+        "per_word": {
+          "dört": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          },
+          "dokuz": {
+            "n": 12,
+            "right": 10,
+            "reject": 0
+          },
+          "sekiz": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          },
+          "altı": {
+            "n": 12,
+            "right": 8,
+            "reject": 0
+          },
+          "yedi": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          },
+          "beş": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          },
+          "bir": {
+            "n": 12,
+            "right": 11,
+            "reject": 0
+          },
+          "sıfır": {
+            "n": 12,
+            "right": 11,
+            "reject": 0
+          },
+          "üç": {
+            "n": 12,
+            "right": 10,
+            "reject": 0
+          },
+          "iki": {
+            "n": 12,
+            "right": 9,
+            "reject": 0
+          }
+        },
+        "first12": [
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "iki",
+            "chosen": "dokuz"
+          },
+          {
+            "expected": "iki",
+            "chosen": "iki"
+          },
+          {
+            "expected": "iki",
+            "chosen": "iki"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "üç",
+            "chosen": "iki"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          }
+        ],
+        "32": {
+          "n": 120,
+          "right": 106,
+          "reject": 0
+        },
+        "centroid": {
+          "n": 120,
+          "right": 107,
+          "reject": 0
+        }
+      },
+      "unseen": {
+        "1": {
+          "n": 60,
+          "right": 14,
+          "reject": 0
+        },
+        "2": {
+          "n": 60,
+          "right": 12,
+          "reject": 0
+        },
+        "4": {
+          "n": 60,
+          "right": 18,
+          "reject": 0
+        },
+        "per_word": {
+          "dört": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          },
+          "dokuz": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          },
+          "sekiz": {
+            "n": 6,
+            "right": 3,
+            "reject": 0
+          },
+          "altı": {
+            "n": 6,
+            "right": 1,
+            "reject": 0
+          },
+          "yedi": {
+            "n": 6,
+            "right": 2,
+            "reject": 0
+          },
+          "beş": {
+            "n": 6,
+            "right": 4,
+            "reject": 0
+          },
+          "bir": {
+            "n": 6,
+            "right": 5,
+            "reject": 0
+          },
+          "sıfır": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          },
+          "üç": {
+            "n": 6,
+            "right": 2,
+            "reject": 0
+          },
+          "iki": {
+            "n": 6,
+            "right": 1,
+            "reject": 0
+          }
+        },
+        "first12": [
+          {
+            "expected": "sıfır",
+            "chosen": "beş"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "beş"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "beş"
+          },
+          {
+            "expected": "bir",
+            "chosen": "beş"
+          },
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "iki",
+            "chosen": "dokuz"
+          },
+          {
+            "expected": "iki",
+            "chosen": "dokuz"
+          },
+          {
+            "expected": "iki",
+            "chosen": "dokuz"
+          },
+          {
+            "expected": "üç",
+            "chosen": "beş"
+          },
+          {
+            "expected": "üç",
+            "chosen": "beş"
+          },
+          {
+            "expected": "üç",
+            "chosen": "beş"
+          }
+        ],
+        "32": {
+          "n": 60,
+          "right": 18,
+          "reject": 0
+        },
+        "centroid": {
+          "n": 60,
+          "right": 44,
+          "reject": 0
+        }
+      }
+    },
+    "shuffled": {
+      "image": {
+        "1": {
+          "n": 547,
+          "right": 39,
+          "reject": 0
+        },
+        "2": {
+          "n": 547,
+          "right": 53,
+          "reject": 0
+        },
+        "4": {
+          "n": 547,
+          "right": 62,
+          "reject": 0
+        },
+        "per_word": {
+          "dört": {
+            "n": 58,
+            "right": 7,
+            "reject": 0
+          },
+          "dokuz": {
+            "n": 55,
+            "right": 1,
+            "reject": 0
+          },
+          "sekiz": {
+            "n": 53,
+            "right": 3,
+            "reject": 0
+          },
+          "altı": {
+            "n": 55,
+            "right": 3,
+            "reject": 0
+          },
+          "yedi": {
+            "n": 55,
+            "right": 2,
+            "reject": 0
+          },
+          "beş": {
+            "n": 56,
+            "right": 3,
+            "reject": 0
+          },
+          "bir": {
+            "n": 55,
+            "right": 12,
+            "reject": 0
+          },
+          "sıfır": {
+            "n": 53,
+            "right": 8,
+            "reject": 0
+          },
+          "üç": {
+            "n": 54,
+            "right": 13,
+            "reject": 0
+          },
+          "iki": {
+            "n": 53,
+            "right": 10,
+            "reject": 0
+          }
+        },
+        "first12": [
+          {
+            "expected": "bir",
+            "chosen": "altı"
+          },
+          {
+            "expected": "yedi",
+            "chosen": "beş"
+          },
+          {
+            "expected": "altı",
+            "chosen": "üç"
+          },
+          {
+            "expected": "sekiz",
+            "chosen": "üç"
+          },
+          {
+            "expected": "dört",
+            "chosen": "dokuz"
+          },
+          {
+            "expected": "üç",
+            "chosen": "dört"
+          },
+          {
+            "expected": "bir",
+            "chosen": "iki"
+          },
+          {
+            "expected": "dört",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "altı"
+          },
+          {
+            "expected": "beş",
+            "chosen": "dokuz"
+          },
+          {
+            "expected": "üç",
+            "chosen": "dokuz"
+          },
+          {
+            "expected": "altı",
+            "chosen": "üç"
+          }
+        ],
+        "32": {
+          "n": 547,
+          "right": 61,
+          "reject": 0
+        },
+        "centroid": {
+          "n": 547,
+          "right": 37,
+          "reject": 0
+        }
+      },
+      "known": {
+        "1": {
+          "n": 120,
+          "right": 15,
+          "reject": 0
+        },
+        "2": {
+          "n": 120,
+          "right": 11,
+          "reject": 0
+        },
+        "4": {
+          "n": 120,
+          "right": 7,
+          "reject": 0
+        },
+        "per_word": {
+          "dört": {
+            "n": 12,
+            "right": 0,
+            "reject": 0
+          },
+          "dokuz": {
+            "n": 12,
+            "right": 1,
+            "reject": 0
+          },
+          "sekiz": {
+            "n": 12,
+            "right": 0,
+            "reject": 0
+          },
+          "altı": {
+            "n": 12,
+            "right": 2,
+            "reject": 0
+          },
+          "yedi": {
+            "n": 12,
+            "right": 1,
+            "reject": 0
+          },
+          "beş": {
+            "n": 12,
+            "right": 1,
+            "reject": 0
+          },
+          "bir": {
+            "n": 12,
+            "right": 2,
+            "reject": 0
+          },
+          "sıfır": {
+            "n": 12,
+            "right": 0,
+            "reject": 0
+          },
+          "üç": {
+            "n": 12,
+            "right": 0,
+            "reject": 0
+          },
+          "iki": {
+            "n": 12,
+            "right": 0,
+            "reject": 0
+          }
+        },
+        "first12": [
+          {
+            "expected": "sıfır",
+            "chosen": "beş"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "bir"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "dört"
+          },
+          {
+            "expected": "bir",
+            "chosen": "altı"
+          },
+          {
+            "expected": "bir",
+            "chosen": "iki"
+          },
+          {
+            "expected": "bir",
+            "chosen": "altı"
+          },
+          {
+            "expected": "iki",
+            "chosen": "bir"
+          },
+          {
+            "expected": "iki",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "iki",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "üç",
+            "chosen": "bir"
+          },
+          {
+            "expected": "üç",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "üç",
+            "chosen": "sıfır"
+          }
+        ],
+        "32": {
+          "n": 120,
+          "right": 7,
+          "reject": 0
+        },
+        "centroid": {
+          "n": 120,
+          "right": 17,
+          "reject": 0
+        }
+      },
+      "unseen": {
+        "1": {
+          "n": 60,
+          "right": 13,
+          "reject": 0
+        },
+        "2": {
+          "n": 60,
+          "right": 5,
+          "reject": 0
+        },
+        "4": {
+          "n": 60,
+          "right": 3,
+          "reject": 0
+        },
+        "per_word": {
+          "dört": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          },
+          "dokuz": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          },
+          "sekiz": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          },
+          "altı": {
+            "n": 6,
+            "right": 1,
+            "reject": 0
+          },
+          "yedi": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          },
+          "beş": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          },
+          "bir": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          },
+          "sıfır": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          },
+          "üç": {
+            "n": 6,
+            "right": 2,
+            "reject": 0
+          },
+          "iki": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          }
+        },
+        "first12": [
+          {
+            "expected": "sıfır",
+            "chosen": "beş"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "iki"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "iki"
+          },
+          {
+            "expected": "bir",
+            "chosen": "altı"
+          },
+          {
+            "expected": "bir",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "bir",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "iki",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "iki",
+            "chosen": "üç"
+          },
+          {
+            "expected": "iki",
+            "chosen": "dört"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "üç",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "üç",
+            "chosen": "sekiz"
+          }
+        ],
+        "32": {
+          "n": 60,
+          "right": 2,
+          "reject": 0
+        },
+        "centroid": {
+          "n": 60,
+          "right": 4,
+          "reject": 0
+        }
+      }
+    }
+  },
+  {
+    "seed": 3105,
+    "single": {
+      "image": {
+        "1": {
+          "n": 547,
+          "right": 492,
+          "reject": 0
+        },
+        "2": {
+          "n": 547,
+          "right": 497,
+          "reject": 0
+        },
+        "4": {
+          "n": 547,
+          "right": 500,
+          "reject": 0
+        },
+        "per_word": {
+          "sekiz": {
+            "n": 53,
+            "right": 47,
+            "reject": 0
+          },
+          "yedi": {
+            "n": 55,
+            "right": 51,
+            "reject": 0
+          },
+          "dört": {
+            "n": 58,
+            "right": 55,
+            "reject": 0
+          },
+          "altı": {
+            "n": 55,
+            "right": 54,
+            "reject": 0
+          },
+          "sıfır": {
+            "n": 53,
+            "right": 51,
+            "reject": 0
+          },
+          "bir": {
+            "n": 55,
+            "right": 46,
+            "reject": 0
+          },
+          "iki": {
+            "n": 53,
+            "right": 50,
+            "reject": 0
+          },
+          "beş": {
+            "n": 56,
+            "right": 54,
+            "reject": 0
+          },
+          "üç": {
+            "n": 54,
+            "right": 45,
+            "reject": 0
+          },
+          "dokuz": {
+            "n": 55,
+            "right": 47,
+            "reject": 0
+          }
+        },
+        "first12": [
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "yedi",
+            "chosen": "yedi"
+          },
+          {
+            "expected": "altı",
+            "chosen": "altı"
+          },
+          {
+            "expected": "sekiz",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "dört",
+            "chosen": "dört"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "bir",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "dört",
+            "chosen": "dört"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "beş",
+            "chosen": "beş"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "altı",
+            "chosen": "altı"
+          }
+        ],
+        "32": {
+          "n": 547,
+          "right": 500,
+          "reject": 0
+        },
+        "centroid": {
+          "n": 547,
+          "right": 473,
+          "reject": 0
+        }
+      },
+      "known": {
+        "1": {
+          "n": 120,
+          "right": 115,
+          "reject": 0
+        },
+        "2": {
+          "n": 120,
+          "right": 115,
+          "reject": 0
+        },
+        "4": {
+          "n": 120,
+          "right": 116,
+          "reject": 0
+        },
+        "per_word": {
+          "sekiz": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          },
+          "yedi": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          },
+          "dört": {
+            "n": 12,
+            "right": 11,
+            "reject": 0
+          },
+          "altı": {
+            "n": 12,
+            "right": 10,
+            "reject": 0
+          },
+          "sıfır": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          },
+          "bir": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          },
+          "iki": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          },
+          "beş": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          },
+          "üç": {
+            "n": 12,
+            "right": 11,
+            "reject": 0
+          },
+          "dokuz": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          }
+        },
+        "first12": [
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "iki",
+            "chosen": "iki"
+          },
+          {
+            "expected": "iki",
+            "chosen": "iki"
+          },
+          {
+            "expected": "iki",
+            "chosen": "iki"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          }
+        ],
+        "32": {
+          "n": 120,
+          "right": 116,
+          "reject": 0
+        },
+        "centroid": {
+          "n": 120,
+          "right": 110,
+          "reject": 0
+        }
+      },
+      "unseen": {
+        "1": {
+          "n": 60,
+          "right": 35,
+          "reject": 0
+        },
+        "2": {
+          "n": 60,
+          "right": 37,
+          "reject": 0
+        },
+        "4": {
+          "n": 60,
+          "right": 39,
+          "reject": 0
+        },
+        "per_word": {
+          "sekiz": {
+            "n": 6,
+            "right": 6,
+            "reject": 0
+          },
+          "yedi": {
+            "n": 6,
+            "right": 5,
+            "reject": 0
+          },
+          "dört": {
+            "n": 6,
+            "right": 4,
+            "reject": 0
+          },
+          "altı": {
+            "n": 6,
+            "right": 2,
+            "reject": 0
+          },
+          "sıfır": {
+            "n": 6,
+            "right": 5,
+            "reject": 0
+          },
+          "bir": {
+            "n": 6,
+            "right": 5,
+            "reject": 0
+          },
+          "iki": {
+            "n": 6,
+            "right": 3,
+            "reject": 0
+          },
+          "beş": {
+            "n": 6,
+            "right": 5,
+            "reject": 0
+          },
+          "üç": {
+            "n": 6,
+            "right": 4,
+            "reject": 0
+          },
+          "dokuz": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          }
+        },
+        "first12": [
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "dokuz"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "bir",
+            "chosen": "dört"
+          },
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "iki",
+            "chosen": "dokuz"
+          },
+          {
+            "expected": "iki",
+            "chosen": "dokuz"
+          },
+          {
+            "expected": "iki",
+            "chosen": "iki"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "üç",
+            "chosen": "dokuz"
+          }
+        ],
+        "32": {
+          "n": 60,
+          "right": 39,
+          "reject": 0
+        },
+        "centroid": {
+          "n": 60,
+          "right": 46,
+          "reject": 0
+        }
+      }
+    },
+    "model_bytes": 69715,
+    "triple": {
+      "image": {
+        "1": {
+          "n": 547,
+          "right": 237,
+          "reject": 0
+        },
+        "2": {
+          "n": 547,
+          "right": 276,
+          "reject": 0
+        },
+        "4": {
+          "n": 547,
+          "right": 404,
+          "reject": 0
+        },
+        "per_word": {
+          "sekiz": {
+            "n": 53,
+            "right": 36,
+            "reject": 0
+          },
+          "yedi": {
+            "n": 55,
+            "right": 48,
+            "reject": 0
+          },
+          "dört": {
+            "n": 58,
+            "right": 38,
+            "reject": 0
+          },
+          "altı": {
+            "n": 55,
+            "right": 51,
+            "reject": 0
+          },
+          "sıfır": {
+            "n": 53,
+            "right": 46,
+            "reject": 0
+          },
+          "bir": {
+            "n": 55,
+            "right": 32,
+            "reject": 0
+          },
+          "iki": {
+            "n": 53,
+            "right": 32,
+            "reject": 0
+          },
+          "beş": {
+            "n": 56,
+            "right": 46,
+            "reject": 0
+          },
+          "üç": {
+            "n": 54,
+            "right": 39,
+            "reject": 0
+          },
+          "dokuz": {
+            "n": 55,
+            "right": 36,
+            "reject": 0
+          }
+        },
+        "first12": [
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "yedi",
+            "chosen": "yedi"
+          },
+          {
+            "expected": "altı",
+            "chosen": "altı"
+          },
+          {
+            "expected": "sekiz",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "dört",
+            "chosen": "dört"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "bir",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "dört",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "beş",
+            "chosen": "beş"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          },
+          {
+            "expected": "altı",
+            "chosen": "altı"
+          }
+        ],
+        "32": {
+          "n": 547,
+          "right": 401,
+          "reject": 0
+        },
+        "centroid": {
+          "n": 547,
+          "right": 464,
+          "reject": 0
+        }
+      },
+      "known": {
+        "1": {
+          "n": 120,
+          "right": 42,
+          "reject": 0
+        },
+        "2": {
+          "n": 120,
+          "right": 60,
+          "reject": 0
+        },
+        "4": {
+          "n": 120,
+          "right": 100,
+          "reject": 0
+        },
+        "per_word": {
+          "sekiz": {
+            "n": 12,
+            "right": 9,
+            "reject": 0
+          },
+          "yedi": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          },
+          "dört": {
+            "n": 12,
+            "right": 11,
+            "reject": 0
+          },
+          "altı": {
+            "n": 12,
+            "right": 8,
+            "reject": 0
+          },
+          "sıfır": {
+            "n": 12,
+            "right": 11,
+            "reject": 0
+          },
+          "bir": {
+            "n": 12,
+            "right": 10,
+            "reject": 0
+          },
+          "iki": {
+            "n": 12,
+            "right": 10,
+            "reject": 0
+          },
+          "beş": {
+            "n": 12,
+            "right": 12,
+            "reject": 0
+          },
+          "üç": {
+            "n": 12,
+            "right": 9,
+            "reject": 0
+          },
+          "dokuz": {
+            "n": 12,
+            "right": 8,
+            "reject": 0
+          }
+        },
+        "first12": [
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "dört"
+          },
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "bir",
+            "chosen": "yedi"
+          },
+          {
+            "expected": "iki",
+            "chosen": "üç"
+          },
+          {
+            "expected": "iki",
+            "chosen": "iki"
+          },
+          {
+            "expected": "iki",
+            "chosen": "iki"
+          },
+          {
+            "expected": "üç",
+            "chosen": "iki"
+          },
+          {
+            "expected": "üç",
+            "chosen": "iki"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          }
+        ],
+        "32": {
+          "n": 120,
+          "right": 101,
+          "reject": 0
+        },
+        "centroid": {
+          "n": 120,
+          "right": 109,
+          "reject": 0
+        }
+      },
+      "unseen": {
+        "1": {
+          "n": 60,
+          "right": 20,
+          "reject": 0
+        },
+        "2": {
+          "n": 60,
+          "right": 18,
+          "reject": 0
+        },
+        "4": {
+          "n": 60,
+          "right": 17,
+          "reject": 0
+        },
+        "per_word": {
+          "sekiz": {
+            "n": 6,
+            "right": 2,
+            "reject": 0
+          },
+          "yedi": {
+            "n": 6,
+            "right": 3,
+            "reject": 0
+          },
+          "dört": {
+            "n": 6,
+            "right": 1,
+            "reject": 0
+          },
+          "altı": {
+            "n": 6,
+            "right": 2,
+            "reject": 0
+          },
+          "sıfır": {
+            "n": 6,
+            "right": 1,
+            "reject": 0
+          },
+          "bir": {
+            "n": 6,
+            "right": 4,
+            "reject": 0
+          },
+          "iki": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          },
+          "beş": {
+            "n": 6,
+            "right": 2,
+            "reject": 0
+          },
+          "üç": {
+            "n": 6,
+            "right": 2,
+            "reject": 0
+          },
+          "dokuz": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          }
+        },
+        "first12": [
+          {
+            "expected": "sıfır",
+            "chosen": "dört"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "bir"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "bir"
+          },
+          {
+            "expected": "bir",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "bir",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "bir",
+            "chosen": "bir"
+          },
+          {
+            "expected": "iki",
+            "chosen": "üç"
+          },
+          {
+            "expected": "iki",
+            "chosen": "dokuz"
+          },
+          {
+            "expected": "iki",
+            "chosen": "beş"
+          },
+          {
+            "expected": "üç",
+            "chosen": "bir"
+          },
+          {
+            "expected": "üç",
+            "chosen": "bir"
+          },
+          {
+            "expected": "üç",
+            "chosen": "üç"
+          }
+        ],
+        "32": {
+          "n": 60,
+          "right": 15,
+          "reject": 0
+        },
+        "centroid": {
+          "n": 60,
+          "right": 42,
+          "reject": 0
+        }
+      }
+    },
+    "shuffled": {
+      "image": {
+        "1": {
+          "n": 547,
+          "right": 57,
+          "reject": 0
+        },
+        "2": {
+          "n": 547,
+          "right": 55,
+          "reject": 0
+        },
+        "4": {
+          "n": 547,
+          "right": 39,
+          "reject": 0
+        },
+        "per_word": {
+          "sekiz": {
+            "n": 53,
+            "right": 5,
+            "reject": 0
+          },
+          "yedi": {
+            "n": 55,
+            "right": 7,
+            "reject": 0
+          },
+          "dört": {
+            "n": 58,
+            "right": 6,
+            "reject": 0
+          },
+          "altı": {
+            "n": 55,
+            "right": 5,
+            "reject": 0
+          },
+          "sıfır": {
+            "n": 53,
+            "right": 1,
+            "reject": 0
+          },
+          "bir": {
+            "n": 55,
+            "right": 3,
+            "reject": 0
+          },
+          "iki": {
+            "n": 53,
+            "right": 5,
+            "reject": 0
+          },
+          "beş": {
+            "n": 56,
+            "right": 3,
+            "reject": 0
+          },
+          "üç": {
+            "n": 54,
+            "right": 0,
+            "reject": 0
+          },
+          "dokuz": {
+            "n": 55,
+            "right": 4,
+            "reject": 0
+          }
+        },
+        "first12": [
+          {
+            "expected": "bir",
+            "chosen": "dört"
+          },
+          {
+            "expected": "yedi",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "altı",
+            "chosen": "üç"
+          },
+          {
+            "expected": "sekiz",
+            "chosen": "beş"
+          },
+          {
+            "expected": "dört",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "üç",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "bir",
+            "chosen": "dört"
+          },
+          {
+            "expected": "dört",
+            "chosen": "dokuz"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "üç"
+          },
+          {
+            "expected": "beş",
+            "chosen": "iki"
+          },
+          {
+            "expected": "üç",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "altı",
+            "chosen": "sekiz"
+          }
+        ],
+        "32": {
+          "n": 547,
+          "right": 36,
+          "reject": 0
+        },
+        "centroid": {
+          "n": 547,
+          "right": 76,
+          "reject": 0
+        }
+      },
+      "known": {
+        "1": {
+          "n": 120,
+          "right": 9,
+          "reject": 0
+        },
+        "2": {
+          "n": 120,
+          "right": 6,
+          "reject": 0
+        },
+        "4": {
+          "n": 120,
+          "right": 8,
+          "reject": 0
+        },
+        "per_word": {
+          "sekiz": {
+            "n": 12,
+            "right": 1,
+            "reject": 0
+          },
+          "yedi": {
+            "n": 12,
+            "right": 0,
+            "reject": 0
+          },
+          "dört": {
+            "n": 12,
+            "right": 0,
+            "reject": 0
+          },
+          "altı": {
+            "n": 12,
+            "right": 0,
+            "reject": 0
+          },
+          "sıfır": {
+            "n": 12,
+            "right": 4,
+            "reject": 0
+          },
+          "bir": {
+            "n": 12,
+            "right": 0,
+            "reject": 0
+          },
+          "iki": {
+            "n": 12,
+            "right": 2,
+            "reject": 0
+          },
+          "beş": {
+            "n": 12,
+            "right": 1,
+            "reject": 0
+          },
+          "üç": {
+            "n": 12,
+            "right": 0,
+            "reject": 0
+          },
+          "dokuz": {
+            "n": 12,
+            "right": 0,
+            "reject": 0
+          }
+        },
+        "first12": [
+          {
+            "expected": "sıfır",
+            "chosen": "sekiz"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "üç"
+          },
+          {
+            "expected": "bir",
+            "chosen": "üç"
+          },
+          {
+            "expected": "bir",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "bir",
+            "chosen": "üç"
+          },
+          {
+            "expected": "iki",
+            "chosen": "iki"
+          },
+          {
+            "expected": "iki",
+            "chosen": "altı"
+          },
+          {
+            "expected": "iki",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "üç",
+            "chosen": "bir"
+          },
+          {
+            "expected": "üç",
+            "chosen": "bir"
+          },
+          {
+            "expected": "üç",
+            "chosen": "bir"
+          }
+        ],
+        "32": {
+          "n": 120,
+          "right": 7,
+          "reject": 0
+        },
+        "centroid": {
+          "n": 120,
+          "right": 11,
+          "reject": 0
+        }
+      },
+      "unseen": {
+        "1": {
+          "n": 60,
+          "right": 5,
+          "reject": 0
+        },
+        "2": {
+          "n": 60,
+          "right": 6,
+          "reject": 0
+        },
+        "4": {
+          "n": 60,
+          "right": 7,
+          "reject": 0
+        },
+        "per_word": {
+          "sekiz": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          },
+          "yedi": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          },
+          "dört": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          },
+          "altı": {
+            "n": 6,
+            "right": 2,
+            "reject": 0
+          },
+          "sıfır": {
+            "n": 6,
+            "right": 3,
+            "reject": 0
+          },
+          "bir": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          },
+          "iki": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          },
+          "beş": {
+            "n": 6,
+            "right": 2,
+            "reject": 0
+          },
+          "üç": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          },
+          "dokuz": {
+            "n": 6,
+            "right": 0,
+            "reject": 0
+          }
+        },
+        "first12": [
+          {
+            "expected": "sıfır",
+            "chosen": "yedi"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "üç"
+          },
+          {
+            "expected": "sıfır",
+            "chosen": "yedi"
+          },
+          {
+            "expected": "bir",
+            "chosen": "yedi"
+          },
+          {
+            "expected": "bir",
+            "chosen": "dokuz"
+          },
+          {
+            "expected": "bir",
+            "chosen": "beş"
+          },
+          {
+            "expected": "iki",
+            "chosen": "dokuz"
+          },
+          {
+            "expected": "iki",
+            "chosen": "dokuz"
+          },
+          {
+            "expected": "iki",
+            "chosen": "dokuz"
+          },
+          {
+            "expected": "üç",
+            "chosen": "sıfır"
+          },
+          {
+            "expected": "üç",
+            "chosen": "yedi"
+          },
+          {
+            "expected": "üç",
+            "chosen": "yedi"
+          }
+        ],
+        "32": {
+          "n": 60,
+          "right": 5,
+          "reject": 0
+        },
+        "centroid": {
+          "n": 60,
+          "right": 6,
+          "reject": 0
+        }
+      }
+    }
+  }
+]
