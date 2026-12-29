@@ -1,0 +1,16 @@
+{
+  "onceki/kaynak/aktarim/ek.npz": "748916654ea9cceebf36924c7b4c058c075fc64e959f5aa1a6fbd86fa4a63253",
+  "onceki/kaynak/frekans/olcum.npz": "3b4255ab1bc525cd12023f05aa38cfb8652dec98c7d0418d7277cebf63c69269",
+  "onceki/kaynak/karar/enerji.npz": "30c04f125285238d4d476be7a857f33053ecc781c7ab9ad97c19254c83aa7799",
+  "veri/grup0.npz": "0a23aded188de9dd7db7e7ccfe631d635bce203046b8649819b5d4a3aa7b5c0a",
+  "veri/grup1.npz": "ef30da79c8e42065b5fb6aa373fce01b000bbfa3a63f00d133b7cb1398bf49fc",
+  "veri/grup2.npz": "0e42b1bf03bf2c9e1ffe0c4cd8f0b6713b02111ef6bc2c2f0cf7faacf3e80727",
+  "veri/grup3.npz": "31f1c086e816d9443b13c201714c3c3c9d14defeb9bb0532b378d260573ce7fe",
+  "veri/grup4.npz": "9da455adddf2ee4de6f2e4b01536ce35e701439acbb30d00d0b06484d7eb7b60",
+  "veri/hiz.npz": "6778477c54648859e7bdb9b6fb02e03786cb93b6e2e64a3984730200f3d5da61",
+  "veri/tepe0.npz": "3c4d4d5c4c384ca1c6cf6cae96821a2db8c3675cbe0ceb1def41f28d268d1a6d",
+  "veri/tepe1.npz": "3c175bfb8015943270107ffaa40c14fdf1a851c1698f7fe766629b07cb582221",
+  "veri/tepe2.npz": "cc21de34daccabe1993434dcc25d22e480b39e380b4fe47a8e278025ea09acb0",
+  "veri/tepe3.npz": "1f0192c16136e821b6365d12367c829124e4bdaa5a37054ceef47cb79f207ec6",
+  "veri/tepe4.npz": "0174051a5d1dfd51cf2f06026a468b90b01e376dacdbfcde229e9a9567b62be0"
+}

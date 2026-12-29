@@ -1,0 +1,48 @@
+{
+  "id": "BAG-0008",
+  "revizyon": 1,
+  "tarih": "2026-12-29",
+  "baslik": "Değişen ses düzeyinde doğru anıyı bulmak",
+  "hat": "Ses ve olay belleği",
+  "oturumlar": [
+    "DK8-T01",
+    "DK8-T02",
+    "DK8-T03",
+    "DK8-T04",
+    "DK8-T05",
+    "DK8-T06",
+    "DK8-T07",
+    "DK8-T08",
+    "DK8-T09",
+    "DK8-T10"
+  ],
+  "durum": "Deneysel",
+  "onceki": [
+    "BAG-0007"
+  ],
+  "dayanak": [
+    "BAG-0007 deneyleri",
+    "FSDD v1.0.10"
+  ],
+  "etiketler": [
+    "16 bant",
+    "güven",
+    "adresleme",
+    "tekrar",
+    "CPU"
+  ],
+  "tekrar": "python3 -B tekrarla.py",
+  "kanit": [
+    "tepe/sonuc.json",
+    "tepe/hiz.json",
+    "tepe/dar.json",
+    "tepe/ayar.json",
+    "ortak/ayar.json",
+    "ortak/sonuc.json",
+    "akis/sonuc.json",
+    "akis/denetim.json",
+    "seviye/sonuc.json",
+    "bellek/sonuc.json"
+  ],
+  "sinir": "Dalgayı %1 uzatıp perdesini de değiştirince doğru eski kabulü 1/240’a indi. Ek arama bunu 179’a çıkardı, ancak 18 yeni sorguyu eski sandı."
+}

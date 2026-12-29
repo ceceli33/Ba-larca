@@ -1,0 +1,283 @@
+{
+  "cal": {
+    "addresses_checked": 640,
+    "clean": {
+      "false": 0,
+      "first": 80,
+      "new": 80,
+      "old": 80,
+      "reject": 0,
+      "right": 80,
+      "total": 160,
+      "wrong": 0
+    },
+    "ends": {
+      "false": 0,
+      "first": 80,
+      "new": 80,
+      "old": 80,
+      "reject": 0,
+      "right": 80,
+      "total": 160,
+      "wrong": 0
+    },
+    "gallery_sha256": "68420b8ca418c788729be9f29bc9ae8ec63fdcf24a0f93a4e7a6e5151bd148ef",
+    "middle": {
+      "false": 0,
+      "first": 80,
+      "new": 80,
+      "old": 80,
+      "reject": 0,
+      "right": 80,
+      "total": 160,
+      "wrong": 0
+    },
+    "noise": {
+      "false": 12,
+      "first": 240,
+      "new": 240,
+      "old": 240,
+      "reject": 0,
+      "right": 240,
+      "total": 468,
+      "wrong": 0
+    },
+    "white": {
+      "false": 12,
+      "first": 80,
+      "new": 80,
+      "old": 80,
+      "reject": 0,
+      "right": 80,
+      "total": 148,
+      "wrong": 0
+    }
+  },
+  "cut": 0.0759589917552,
+  "main": {
+    "addresses_checked": 640,
+    "clean": {
+      "false": 2,
+      "first": 80,
+      "new": 80,
+      "old": 80,
+      "reject": 0,
+      "right": 80,
+      "total": 158,
+      "wrong": 0
+    },
+    "doubt": {
+      "by_kind": [
+        3,
+        16,
+        101
+      ],
+      "delta": -3,
+      "false": 18,
+      "first": 239,
+      "fixed": 3,
+      "fresh": 120,
+      "new": 240,
+      "old": 240,
+      "reject": 0,
+      "right": 239,
+      "spoiled": 6,
+      "total": 461,
+      "wrong": 1
+    },
+    "ends": {
+      "false": 2,
+      "first": 80,
+      "new": 80,
+      "old": 80,
+      "reject": 0,
+      "right": 80,
+      "total": 158,
+      "wrong": 0
+    },
+    "gallery_sha256": "9dae8a7a7f3125f2cf5ffd9075615683268298dcdecf5b437f9bd2f71f8d94b9",
+    "middle": {
+      "false": 1,
+      "first": 80,
+      "new": 80,
+      "old": 80,
+      "reject": 0,
+      "right": 80,
+      "total": 159,
+      "wrong": 0
+    },
+    "noise": {
+      "false": 14,
+      "first": 238,
+      "new": 240,
+      "old": 240,
+      "reject": 0,
+      "right": 238,
+      "total": 464,
+      "wrong": 2
+    },
+    "white": {
+      "false": 11,
+      "first": 78,
+      "new": 80,
+      "old": 80,
+      "reject": 0,
+      "right": 78,
+      "total": 147,
+      "wrong": 2
+    }
+  },
+  "reverse": {
+    "addresses_checked": 640,
+    "clean": {
+      "false": 1,
+      "first": 80,
+      "new": 80,
+      "old": 80,
+      "reject": 0,
+      "right": 80,
+      "total": 159,
+      "wrong": 0
+    },
+    "doubt": {
+      "by_kind": [
+        4,
+        16,
+        100
+      ],
+      "delta": 1,
+      "false": 18,
+      "first": 240,
+      "fixed": 4,
+      "fresh": 120,
+      "new": 240,
+      "old": 240,
+      "reject": 0,
+      "right": 240,
+      "spoiled": 3,
+      "total": 462,
+      "wrong": 0
+    },
+    "ends": {
+      "false": 2,
+      "first": 80,
+      "new": 80,
+      "old": 80,
+      "reject": 0,
+      "right": 80,
+      "total": 158,
+      "wrong": 0
+    },
+    "gallery_sha256": "f55029d5dd621501c63615e6048c234d2b8e531a704746a57bf99f783e91b345",
+    "middle": {
+      "false": 2,
+      "first": 80,
+      "new": 80,
+      "old": 80,
+      "reject": 0,
+      "right": 80,
+      "total": 158,
+      "wrong": 0
+    },
+    "noise": {
+      "false": 17,
+      "first": 240,
+      "new": 240,
+      "old": 240,
+      "reject": 2,
+      "right": 238,
+      "total": 461,
+      "wrong": 0
+    },
+    "white": {
+      "false": 13,
+      "first": 80,
+      "new": 80,
+      "old": 80,
+      "reject": 2,
+      "right": 78,
+      "total": 145,
+      "wrong": 0
+    }
+  },
+  "shift": {
+    "addresses_checked": 640,
+    "clean": {
+      "false": 0,
+      "first": 78,
+      "new": 80,
+      "old": 80,
+      "reject": 60,
+      "right": 20,
+      "total": 100,
+      "wrong": 0
+    },
+    "doubt": {
+      "by_kind": [
+        12,
+        28,
+        80
+      ],
+      "delta": 0,
+      "false": 13,
+      "first": 222,
+      "fixed": 6,
+      "fresh": 120,
+      "new": 240,
+      "old": 240,
+      "reject": 119,
+      "right": 111,
+      "spoiled": 6,
+      "total": 338,
+      "wrong": 10
+    },
+    "ends": {
+      "false": 0,
+      "first": 74,
+      "new": 80,
+      "old": 80,
+      "reject": 65,
+      "right": 14,
+      "total": 94,
+      "wrong": 1
+    },
+    "gallery_sha256": "9dae8a7a7f3125f2cf5ffd9075615683268298dcdecf5b437f9bd2f71f8d94b9",
+    "middle": {
+      "false": 1,
+      "first": 78,
+      "new": 80,
+      "old": 80,
+      "reject": 48,
+      "right": 32,
+      "total": 111,
+      "wrong": 0
+    },
+    "noise": {
+      "false": 12,
+      "first": 222,
+      "new": 240,
+      "old": 240,
+      "reject": 122,
+      "right": 110,
+      "total": 338,
+      "wrong": 8
+    },
+    "white": {
+      "false": 11,
+      "first": 70,
+      "new": 80,
+      "old": 80,
+      "reject": 9,
+      "right": 64,
+      "total": 133,
+      "wrong": 7
+    }
+  },
+  "train_groups_only": [
+    0,
+    1
+  ],
+  "unique_pcm": 640,
+  "verified": true,
+  "weights": "4359b0fc41b59b141ee41fb68ecee5e7ed9974008a4163abf01843e6c8e5c916"
+}

@@ -55,3 +55,11 @@ Ek deneyde ağ bir sesi kabul etme, reddetme veya yeniden dinleme seçeneklerine
 Ses düzeyi 2 dB yükseldiğinde doğru eski kabulü 236’dan 51’e düştü. Bu nedenle sonuç girdi düzeyine duyarlı.
 
 [Plan](kayitlar/0001-0100/BAG-0007/PLAN.md) · [Yöntem](kayitlar/0001-0100/BAG-0007/ortak/RAPOR.md) · [Sayımlar](kayitlar/0001-0100/BAG-0007/ortak/dinle.json) · [Deney paketi](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0007-r01)
+
+### [BAG-0008 · Kısa bir izden aynı söyleyiş bulunabilir mi?](kayitlar/0001-0100/BAG-0008/)
+
+Alt frekansları daha dar aralıklara ayıran 16 bantlı iz, ayrılan gruptaki 240 eski sorgunun 203’ünü doğru kabul etti. 240 yeni sorgudan üçü eski sanıldı. Toplam 440/480 doğru karar elde edildi. Galeri ile yeni söyleyişler yer değiştirince 445/480 doğru çıktı.
+
+Dalgayı %1 uzatıp perdesini de değiştirince doğru eski kabulü 1/240’a indi. Ek arama bunu 179’a çıkardı, ancak 18 yeni sorguyu eski sandı.
+
+[Plan](kayitlar/0001-0100/BAG-0008/PLAN.md) · [Yöntem](kayitlar/0001-0100/BAG-0008/tepe/RAPOR.md) · [Sayımlar](kayitlar/0001-0100/BAG-0008/tepe/sonuc.json) · [Deney paketi](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0008-r01)
