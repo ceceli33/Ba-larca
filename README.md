@@ -1,4 +1,28 @@
-# Bağlarca
+# Bağlarca 0.001
+
+**Geliştirme aşamasında** · 30 Aralık 2026
+
+| Geliştirici | YZ adı | Geliştirilen model | Mimari |
+|---|---|---|---|
+| AkbasCore AI | [Dibekgoz](https://github.com/ceceli33/Dibekgoz) | [AVUL 0.001](https://github.com/ceceli33/Dibekgoz/tree/main/avul/0.001) | Ba-larca (Bağlarca) 0.001 |
+
+**Bir kareyi farklı çizsem, ardından hangi şeklin geldiğini hatırlar mısın?** Bağlarca, bir gözlemi 28 baytlık bir sayılar dizisiyle anlatır. AVUL bu dizilerden öğrendiği benzerlikleri kullanarak ipucu ile karşılığı bir araya getirir.
+
+**[Adım adım görsel anlatım](surumler/0.001/)** · [Döndürülebilen 3B dosya](surumler/0.001/Baglarca_3B.html) · [Yöntem ve akademik sonuçlar](surumler/0.001/AKADEMIK.md) · [Deneyi Colab'da çalıştır](https://colab.research.google.com/github/ceceli33/Dibekgoz/blob/main/avul/0.001/AVUL_0001.ipynb)
+
+![512 kartın üç boyutlu izdüşümü. 311 numaralı kareden 82 numaralı üçgene giden seçilmiş eşleşme.](surumler/0.001/kume.png)
+
+Her nokta bir kart. Konumlar, 01B REV10 sınavındaki ilk öğrencinin ürettiği 32 sayının üç boyuta indirilmesiyle hesaplandı. Ok, ilk bölümde seçilen gerçek bir eşleşmeyi gösteriyor. Yeşil zeminli kareden sonra kırmızı zeminli üçgen geldi. [Aynı soru dört bölüm sonra nasıl yanıtlandı?](surumler/0.001/README.md)
+
+Çizgiler gözlemleri temsil ediyor. Dört bölümde aynı 7.776 baytlık ortak bellek güncellendi. Gözlem başına **28 bayt**, modelin bütün ağırlıklarını kapsamaz. [Açık kod ve iki sınavın kayıtları Dibekgoz'da](https://github.com/ceceli33/Dibekgoz/tree/main/avul/0.001). [Sıradaki tek hedef](https://github.com/ceceli33/Dibekgoz/blob/main/avul/HEDEF.md) gerçek değişimi geçici algı hatasından ayırmak.
+
+---
+
+## Önceki Bağlarca deneyleri
+
+Eski deneylerin numaraları ve kayıtları aşağıda korunuyor. Yeni mimari sürümünün başlangıcı [Bağlarca 0.001](surumler/0.001/).
+
+<!-- ARSIV -->
 
 **Derin Kod Araştırma Hattı** · Görüntü, ses, Türkçe ve küçük bellekler üzerine tekrarlanabilir CPU deneyleri
 
