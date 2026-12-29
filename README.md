@@ -8,6 +8,8 @@ Bir rakamı tanımak ile aynı rakamın daha önce gördüğümüz yazısını b
 
 **11 deney · 110 oturum** · [Son kayıt](kayitlar/0001-0100/BAG-0011/) · [Tek deneylik ZIP ve SHA-256](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0011-r01)
 
+**AVUL ile ortak çalışma** · [T101–T140 kitap bölümü](KITAP.md#avul) · [Son sınama ve tekrar komutları](https://github.com/ceceli33/Dibekgoz_0.1_-AVUL-/blob/main/deneyler/seriler/T131-T140/SONUC.md)
+
 ## BAG-0011 · Yanlış anıyı yeni deneyimle düzeltmek
 
 [Deney defteri](kayitlar/0001-0100/BAG-0011/) · [Sürüm notları](kayitlar/0001-0100/BAG-0011/SURUM.md) · [R01 paketleri](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0011-r01)

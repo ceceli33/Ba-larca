@@ -90,6 +90,23 @@ Ana grupta 55 yanlış eylem beklentisi ve üç hatalı içerik düzeldi. Sistem
 
 [Plan](kayitlar/0001-0100/BAG-0011/PLAN.md) · [Yöntem](kayitlar/0001-0100/BAG-0011/hata.md) · [Sayımlar](kayitlar/0001-0100/BAG-0011/out/ek.json) · [Deney paketi](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0011-r01)
 
+<a name="avul"></a>
+
+## Ortak çalışma · Bağlarca ve AVUL
+
+BAG-0011’de ağın yanlış bir anıyı yeni deneyimle düzeltmesini araştırdık. Burada aynı soruyu bir adım ileri taşıyoruz. **Ağın seçtiği deneme de hatalı gözlemi onaylıyorsa sağlam anıya ne olur?** Bu bölümdeki dört serinin kayıt numaraları AVUL’a aittir. Bağlarca’nın 11 deneylik sırası korunuyor.
+
+| AVUL kaydı | Soru ve bulgu |
+|---|---|
+| [T101–T110 · Duyuları bağlamak](https://github.com/ceceli33/Dibekgoz_0.1_-AVUL-/blob/main/deneyler/seriler/T101-T110/SONUC.md) | Ses ve görüntü iki yönde bağlandı. 32 örnek zaman kayması 8.192 sorguda doğru sayısını 7.774’ten 7.054’e düşürdü. |
+| [T111–T120 · İlk ses ve piksel](https://github.com/ceceli33/Dibekgoz_0.1_-AVUL-/blob/main/deneyler/seriler/T111-T120/SONUC.md) | Ses, el yazısı, web simgesi, metin ve kamera izleri aynı on anlama bağlandı. Tanıdık 2.000 sunumda 1.997 doğru sözcük elde edildi. Yeni konuşmacıda 35/80 doğru bulundu. |
+| [T121–T130 · Hatayı sınamak](https://github.com/ceceli33/Dibekgoz_0.1_-AVUL-/blob/main/deneyler/seriler/T121-T130/SONUC.md) | Ağın tahminlerinden yararlanan bir seçim kuralıyla ek eylem denendi. Etkin deneme beş ortamın ikisinde hedefleri karşıladı. |
+| [T131–T140 · Anıya itiraz etmek](https://github.com/ceceli33/Dibekgoz_0.1_-AVUL-/blob/main/deneyler/seriler/T131-T140/SONUC.md) | Yeni düzende beş ortamın dördü geçti. 80 sabit kayıtta bağımsız eylem sonucu varken hasar görülmedi. Aynı yanlış geri bildirime de taşındığında 69 kayıt en az bir kez bozuldu. |
+
+Son iki seri farklı koşullarda yapıldı. Geçilen koşul sayıları doğrudan bir ilerleme yüzdesi vermez. Deneyler benzetim ve kaydedilmiş duyusal izlerle yürütüldü.
+
+[AVUL deney dizini](https://github.com/ceceli33/Dibekgoz_0.1_-AVUL-/blob/main/arsiv/README.md) · [T140 sayımları](https://github.com/ceceli33/Dibekgoz_0.1_-AVUL-/blob/main/deneyler/seriler/T131-T140/sonuclar/T140.json) · [Açık tekrar kodu](https://github.com/ceceli33/Dibekgoz_0.1_-AVUL-/blob/main/deneyler/seriler/T131-T140/tekrar.sh)
+
 ## Açık soru
 
-İki ayrı gözlem aynı hatayı tekrarladığında sistem değişikliğin gerçek olup olmadığını nasıl anlayabilir? Bir sonraki sınama için farklı kaynaktan kanıt istemek, değişikliği ertelemek ve önceki yazımı geri almak birlikte karşılaştırılabilir. Bu öneri tamamlanmış deneylere dahil değildir.
+Bağımsız bir sınama bulunmadığında ağ, yeni adayı ne kadar süre geçici tutmalı? T140 sonrasındaki ek denemede en az dokuz ziyarete yayılan destek beklemek sekiz tur süren yanıltmada 64 hasarı sıfıra indirdi. Yanıltma 12 tur sürünce 80 kaydın 77’si bozuldu. Gerçek değişimin geç öğrenilmesi de ayrıca ölçülmeli.
