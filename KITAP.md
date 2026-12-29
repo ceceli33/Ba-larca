@@ -39,3 +39,11 @@ Aynı 160 uyarı hakkıyla önceki güven puanı 232 hatanın 103’ünü, öğr
 Bir duyudan üretilen tahmini bağımsız bir gözlem gibi yazmak gerçek düzeltmeyi geciktirdi. Dört deneyin her biri ayrı bir mekanizmayı sınadı.
 
 [Plan](kayitlar/0001-0100/BAG-0005/PLAN.md) · [Yöntem](kayitlar/0001-0100/BAG-0005/merkez/RAPOR.md) · [Sayımlar](kayitlar/0001-0100/BAG-0005/merkez/secim.json) · [Deney paketi](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0005-r01)
+
+### [BAG-0006 · Alt ve üst frekans sınırları ne zaman işe yarıyor?](kayitlar/0001-0100/BAG-0006/)
+
+Uç frekanslarda parazit varken 180–3.000 Hz aralığını korumak, 80 eski ses içinde doğru ilk aday sayısını 58’den 80’e çıkardı. Ağ bu doğru adayların yalnızca 47’sine yeterince güvendi. İkinci konuşmacı grubunda ilk aday 42’den 80’e, doğru kabul 0’dan 71’e çıktı.
+
+Beyaz gürültüde ve rakip konuşmada aynı filtre yetersiz kaldı. Sınırların dışında kalan yararlı ses ayrıntıları da kaybolabiliyor.
+
+[Plan](kayitlar/0001-0100/BAG-0006/PLAN.md) · [Yöntem](kayitlar/0001-0100/BAG-0006/frekans/RAPOR.md) · [Sayımlar](kayitlar/0001-0100/BAG-0006/frekans/sonuc.json) · [Deney paketi](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0006-r01)

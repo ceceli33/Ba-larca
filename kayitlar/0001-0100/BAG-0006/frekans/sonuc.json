@@ -1,0 +1,4924 @@
+{
+  "exploratory": {
+    "both": {
+      "main": {
+        "cift": {
+          "counts": {
+            "alt_0": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 1,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "alt_10": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 1,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "beyaz_0": {
+              "by_speaker": [
+                26,
+                20
+              ],
+              "dev_new_false": 0,
+              "first": 46,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "beyaz_10": {
+              "by_speaker": [
+                33,
+                24
+              ],
+              "dev_new_false": 0,
+              "first": 57,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "iki_uc_0": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 1,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "iki_uc_10": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 1,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "konusma_0": {
+              "by_speaker": [
+                9,
+                17
+              ],
+              "dev_new_false": 0,
+              "first": 26,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "konusma_10": {
+              "by_speaker": [
+                28,
+                34
+              ],
+              "dev_new_false": 0,
+              "first": 62,
+              "new_false": 0,
+              "rejected": 77,
+              "ties": 0,
+              "used": 3,
+              "wrong": 0
+            },
+            "orta_0": {
+              "by_speaker": [
+                30,
+                31
+              ],
+              "dev_new_false": 0,
+              "first": 61,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "orta_10": {
+              "by_speaker": [
+                35,
+                35
+              ],
+              "dev_new_false": 0,
+              "first": 70,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "temiz": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 1,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "ust_0": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 1,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "ust_10": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 1,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            }
+          },
+          "threshold": 0.968248346
+        },
+        "ham": {
+          "counts": {
+            "alt_0": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 3,
+              "first": 80,
+              "new_false": 0,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "alt_10": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 0,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "beyaz_0": {
+              "by_speaker": [
+                24,
+                18
+              ],
+              "dev_new_false": 0,
+              "first": 42,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "beyaz_10": {
+              "by_speaker": [
+                33,
+                27
+              ],
+              "dev_new_false": 0,
+              "first": 60,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "iki_uc_0": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 0,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "iki_uc_10": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 0,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "konusma_0": {
+              "by_speaker": [
+                8,
+                17
+              ],
+              "dev_new_false": 0,
+              "first": 25,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "konusma_10": {
+              "by_speaker": [
+                28,
+                34
+              ],
+              "dev_new_false": 0,
+              "first": 62,
+              "new_false": 0,
+              "rejected": 77,
+              "ties": 0,
+              "used": 3,
+              "wrong": 0
+            },
+            "orta_0": {
+              "by_speaker": [
+                31,
+                32
+              ],
+              "dev_new_false": 0,
+              "first": 63,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "orta_10": {
+              "by_speaker": [
+                35,
+                36
+              ],
+              "dev_new_false": 0,
+              "first": 71,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "temiz": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 0,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "ust_0": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 0,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "ust_10": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 0,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            }
+          },
+          "threshold": 0.972557468
+        }
+      },
+      "reversed": {
+        "cift": {
+          "counts": {
+            "alt_0": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 1,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "alt_10": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 1,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "beyaz_0": {
+              "by_speaker": [
+                15,
+                12
+              ],
+              "dev_new_false": 0,
+              "first": 27,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "beyaz_10": {
+              "by_speaker": [
+                28,
+                33
+              ],
+              "dev_new_false": 0,
+              "first": 61,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "iki_uc_0": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 1,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "iki_uc_10": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 1,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "konusma_0": {
+              "by_speaker": [
+                13,
+                13
+              ],
+              "dev_new_false": 0,
+              "first": 26,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "konusma_10": {
+              "by_speaker": [
+                29,
+                33
+              ],
+              "dev_new_false": 0,
+              "first": 62,
+              "new_false": 0,
+              "rejected": 75,
+              "ties": 0,
+              "used": 5,
+              "wrong": 0
+            },
+            "orta_0": {
+              "by_speaker": [
+                28,
+                28
+              ],
+              "dev_new_false": 0,
+              "first": 56,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "orta_10": {
+              "by_speaker": [
+                36,
+                39
+              ],
+              "dev_new_false": 0,
+              "first": 75,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "temiz": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 1,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "ust_0": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 1,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "ust_10": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 1,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            }
+          },
+          "threshold": 0.968475941
+        },
+        "ham": {
+          "counts": {
+            "alt_0": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 1,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "alt_10": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 1,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "beyaz_0": {
+              "by_speaker": [
+                16,
+                13
+              ],
+              "dev_new_false": 0,
+              "first": 29,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "beyaz_10": {
+              "by_speaker": [
+                29,
+                33
+              ],
+              "dev_new_false": 0,
+              "first": 62,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "iki_uc_0": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 1,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "iki_uc_10": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 1,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "konusma_0": {
+              "by_speaker": [
+                13,
+                14
+              ],
+              "dev_new_false": 0,
+              "first": 27,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "konusma_10": {
+              "by_speaker": [
+                30,
+                34
+              ],
+              "dev_new_false": 0,
+              "first": 64,
+              "new_false": 0,
+              "rejected": 75,
+              "ties": 0,
+              "used": 5,
+              "wrong": 0
+            },
+            "orta_0": {
+              "by_speaker": [
+                27,
+                28
+              ],
+              "dev_new_false": 0,
+              "first": 55,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "orta_10": {
+              "by_speaker": [
+                36,
+                39
+              ],
+              "dev_new_false": 0,
+              "first": 75,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "temiz": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 1,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "ust_0": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 1,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "ust_10": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 1,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            }
+          },
+          "threshold": 0.969003783
+        }
+      }
+    },
+    "inner": {
+      "main": {
+        "cift": {
+          "counts": {
+            "alt_0": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 2,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "alt_10": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 2,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "beyaz_0": {
+              "by_speaker": [
+                21,
+                23
+              ],
+              "dev_new_false": 0,
+              "first": 44,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "beyaz_10": {
+              "by_speaker": [
+                35,
+                34
+              ],
+              "dev_new_false": 0,
+              "first": 69,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "iki_uc_0": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 2,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "iki_uc_10": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 2,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "konusma_0": {
+              "by_speaker": [
+                2,
+                22
+              ],
+              "dev_new_false": 0,
+              "first": 24,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "konusma_10": {
+              "by_speaker": [
+                24,
+                37
+              ],
+              "dev_new_false": 0,
+              "first": 61,
+              "new_false": 0,
+              "rejected": 77,
+              "ties": 0,
+              "used": 3,
+              "wrong": 0
+            },
+            "orta_0": {
+              "by_speaker": [
+                4,
+                5
+              ],
+              "dev_new_false": 0,
+              "first": 9,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "orta_10": {
+              "by_speaker": [
+                20,
+                30
+              ],
+              "dev_new_false": 0,
+              "first": 50,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "temiz": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 2,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "ust_0": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 2,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "ust_10": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 2,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            }
+          },
+          "threshold": 0.968160872
+        },
+        "ham": {
+          "counts": {
+            "alt_0": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 2,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "alt_10": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 2,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "beyaz_0": {
+              "by_speaker": [
+                23,
+                19
+              ],
+              "dev_new_false": 0,
+              "first": 42,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "beyaz_10": {
+              "by_speaker": [
+                35,
+                36
+              ],
+              "dev_new_false": 0,
+              "first": 71,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "iki_uc_0": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 1,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "iki_uc_10": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 2,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "konusma_0": {
+              "by_speaker": [
+                2,
+                23
+              ],
+              "dev_new_false": 0,
+              "first": 25,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "konusma_10": {
+              "by_speaker": [
+                24,
+                37
+              ],
+              "dev_new_false": 0,
+              "first": 61,
+              "new_false": 0,
+              "rejected": 77,
+              "ties": 0,
+              "used": 3,
+              "wrong": 0
+            },
+            "orta_0": {
+              "by_speaker": [
+                4,
+                5
+              ],
+              "dev_new_false": 0,
+              "first": 9,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "orta_10": {
+              "by_speaker": [
+                19,
+                29
+              ],
+              "dev_new_false": 0,
+              "first": 48,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "temiz": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 2,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "ust_0": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 2,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "ust_10": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 2,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            }
+          },
+          "threshold": 0.96946793
+        }
+      },
+      "reversed": {
+        "cift": {
+          "counts": {
+            "alt_0": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 1,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "alt_10": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 1,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "beyaz_0": {
+              "by_speaker": [
+                21,
+                23
+              ],
+              "dev_new_false": 0,
+              "first": 44,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "beyaz_10": {
+              "by_speaker": [
+                36,
+                33
+              ],
+              "dev_new_false": 0,
+              "first": 69,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "iki_uc_0": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 1,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "iki_uc_10": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 1,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "konusma_0": {
+              "by_speaker": [
+                5,
+                17
+              ],
+              "dev_new_false": 0,
+              "first": 22,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "konusma_10": {
+              "by_speaker": [
+                27,
+                36
+              ],
+              "dev_new_false": 0,
+              "first": 63,
+              "new_false": 0,
+              "rejected": 76,
+              "ties": 0,
+              "used": 4,
+              "wrong": 0
+            },
+            "orta_0": {
+              "by_speaker": [
+                4,
+                11
+              ],
+              "dev_new_false": 0,
+              "first": 15,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "orta_10": {
+              "by_speaker": [
+                26,
+                36
+              ],
+              "dev_new_false": 0,
+              "first": 62,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "temiz": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 1,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "ust_0": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 1,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "ust_10": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 1,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            }
+          },
+          "threshold": 0.97157719
+        },
+        "ham": {
+          "counts": {
+            "alt_0": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 1,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "alt_10": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 2,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "beyaz_0": {
+              "by_speaker": [
+                20,
+                23
+              ],
+              "dev_new_false": 0,
+              "first": 43,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "beyaz_10": {
+              "by_speaker": [
+                36,
+                34
+              ],
+              "dev_new_false": 0,
+              "first": 70,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "iki_uc_0": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 1,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "iki_uc_10": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 2,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "konusma_0": {
+              "by_speaker": [
+                5,
+                17
+              ],
+              "dev_new_false": 0,
+              "first": 22,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "konusma_10": {
+              "by_speaker": [
+                27,
+                37
+              ],
+              "dev_new_false": 0,
+              "first": 64,
+              "new_false": 0,
+              "rejected": 76,
+              "ties": 0,
+              "used": 4,
+              "wrong": 0
+            },
+            "orta_0": {
+              "by_speaker": [
+                5,
+                11
+              ],
+              "dev_new_false": 0,
+              "first": 16,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "orta_10": {
+              "by_speaker": [
+                26,
+                36
+              ],
+              "dev_new_false": 0,
+              "first": 62,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "temiz": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 1,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "ust_0": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 1,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "ust_10": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 1,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            }
+          },
+          "threshold": 0.972238275
+        }
+      }
+    },
+    "temporal": {
+      "main": {
+        "cift": {
+          "counts": {
+            "alt_0": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 1,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "alt_10": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 2,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "beyaz_0": {
+              "by_speaker": [
+                24,
+                21
+              ],
+              "dev_new_false": 0,
+              "first": 45,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "beyaz_10": {
+              "by_speaker": [
+                31,
+                29
+              ],
+              "dev_new_false": 0,
+              "first": 60,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "iki_uc_0": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 1,
+              "first": 80,
+              "new_false": 0,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "iki_uc_10": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 2,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "konusma_0": {
+              "by_speaker": [
+                10,
+                19
+              ],
+              "dev_new_false": 0,
+              "first": 29,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "konusma_10": {
+              "by_speaker": [
+                29,
+                34
+              ],
+              "dev_new_false": 0,
+              "first": 63,
+              "new_false": 0,
+              "rejected": 76,
+              "ties": 0,
+              "used": 4,
+              "wrong": 0
+            },
+            "orta_0": {
+              "by_speaker": [
+                33,
+                35
+              ],
+              "dev_new_false": 0,
+              "first": 68,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "orta_10": {
+              "by_speaker": [
+                35,
+                38
+              ],
+              "dev_new_false": 0,
+              "first": 73,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "temiz": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 2,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "ust_0": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 2,
+              "first": 80,
+              "new_false": 2,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "ust_10": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 3,
+              "first": 80,
+              "new_false": 2,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            }
+          },
+          "threshold": 0.963607616
+        },
+        "ham": {
+          "counts": {
+            "alt_0": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 0,
+              "first": 80,
+              "new_false": 0,
+              "rejected": 42,
+              "ties": 0,
+              "used": 38,
+              "wrong": 0
+            },
+            "alt_10": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 2,
+              "first": 80,
+              "new_false": 0,
+              "rejected": 16,
+              "ties": 0,
+              "used": 64,
+              "wrong": 0
+            },
+            "beyaz_0": {
+              "by_speaker": [
+                19,
+                18
+              ],
+              "dev_new_false": 0,
+              "first": 37,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "beyaz_10": {
+              "by_speaker": [
+                30,
+                26
+              ],
+              "dev_new_false": 0,
+              "first": 56,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "iki_uc_0": {
+              "by_speaker": [
+                40,
+                39
+              ],
+              "dev_new_false": 0,
+              "first": 79,
+              "new_false": 0,
+              "rejected": 76,
+              "ties": 0,
+              "used": 4,
+              "wrong": 0
+            },
+            "iki_uc_10": {
+              "by_speaker": [
+                40,
+                39
+              ],
+              "dev_new_false": 0,
+              "first": 79,
+              "new_false": 0,
+              "rejected": 73,
+              "ties": 0,
+              "used": 7,
+              "wrong": 0
+            },
+            "konusma_0": {
+              "by_speaker": [
+                9,
+                19
+              ],
+              "dev_new_false": 0,
+              "first": 28,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "konusma_10": {
+              "by_speaker": [
+                33,
+                35
+              ],
+              "dev_new_false": 0,
+              "first": 68,
+              "new_false": 0,
+              "rejected": 74,
+              "ties": 0,
+              "used": 6,
+              "wrong": 0
+            },
+            "orta_0": {
+              "by_speaker": [
+                37,
+                37
+              ],
+              "dev_new_false": 0,
+              "first": 74,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "orta_10": {
+              "by_speaker": [
+                40,
+                38
+              ],
+              "dev_new_false": 0,
+              "first": 78,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "temiz": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 1,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "ust_0": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 0,
+              "first": 80,
+              "new_false": 0,
+              "rejected": 50,
+              "ties": 0,
+              "used": 30,
+              "wrong": 0
+            },
+            "ust_10": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 0,
+              "first": 80,
+              "new_false": 0,
+              "rejected": 45,
+              "ties": 0,
+              "used": 35,
+              "wrong": 0
+            }
+          },
+          "threshold": 0.962062934
+        }
+      },
+      "reversed": {
+        "cift": {
+          "counts": {
+            "alt_0": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 3,
+              "first": 80,
+              "new_false": 0,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "alt_10": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 2,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "beyaz_0": {
+              "by_speaker": [
+                16,
+                15
+              ],
+              "dev_new_false": 0,
+              "first": 31,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "beyaz_10": {
+              "by_speaker": [
+                27,
+                36
+              ],
+              "dev_new_false": 0,
+              "first": 63,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "iki_uc_0": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 1,
+              "first": 80,
+              "new_false": 1,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "iki_uc_10": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 2,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "konusma_0": {
+              "by_speaker": [
+                12,
+                16
+              ],
+              "dev_new_false": 0,
+              "first": 28,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "konusma_10": {
+              "by_speaker": [
+                29,
+                35
+              ],
+              "dev_new_false": 0,
+              "first": 64,
+              "new_false": 0,
+              "rejected": 73,
+              "ties": 0,
+              "used": 7,
+              "wrong": 0
+            },
+            "orta_0": {
+              "by_speaker": [
+                30,
+                35
+              ],
+              "dev_new_false": 0,
+              "first": 65,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "orta_10": {
+              "by_speaker": [
+                36,
+                39
+              ],
+              "dev_new_false": 0,
+              "first": 75,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "temiz": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 2,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "ust_0": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 2,
+              "first": 80,
+              "new_false": 2,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "ust_10": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 3,
+              "first": 80,
+              "new_false": 2,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            }
+          },
+          "threshold": 0.962690841
+        },
+        "ham": {
+          "counts": {
+            "alt_0": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 1,
+              "first": 80,
+              "new_false": 0,
+              "rejected": 41,
+              "ties": 0,
+              "used": 39,
+              "wrong": 0
+            },
+            "alt_10": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 1,
+              "first": 80,
+              "new_false": 0,
+              "rejected": 16,
+              "ties": 0,
+              "used": 64,
+              "wrong": 0
+            },
+            "beyaz_0": {
+              "by_speaker": [
+                14,
+                12
+              ],
+              "dev_new_false": 0,
+              "first": 26,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "beyaz_10": {
+              "by_speaker": [
+                26,
+                32
+              ],
+              "dev_new_false": 0,
+              "first": 58,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "iki_uc_0": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 0,
+              "first": 80,
+              "new_false": 0,
+              "rejected": 77,
+              "ties": 0,
+              "used": 3,
+              "wrong": 0
+            },
+            "iki_uc_10": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 0,
+              "first": 80,
+              "new_false": 0,
+              "rejected": 74,
+              "ties": 0,
+              "used": 6,
+              "wrong": 0
+            },
+            "konusma_0": {
+              "by_speaker": [
+                14,
+                17
+              ],
+              "dev_new_false": 0,
+              "first": 31,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "konusma_10": {
+              "by_speaker": [
+                31,
+                36
+              ],
+              "dev_new_false": 0,
+              "first": 67,
+              "new_false": 0,
+              "rejected": 73,
+              "ties": 0,
+              "used": 7,
+              "wrong": 0
+            },
+            "orta_0": {
+              "by_speaker": [
+                34,
+                35
+              ],
+              "dev_new_false": 0,
+              "first": 69,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "orta_10": {
+              "by_speaker": [
+                37,
+                39
+              ],
+              "dev_new_false": 0,
+              "first": 76,
+              "new_false": 0,
+              "rejected": 80,
+              "ties": 0,
+              "used": 0,
+              "wrong": 0
+            },
+            "temiz": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 4,
+              "first": 80,
+              "new_false": 1,
+              "rejected": 0,
+              "ties": 0,
+              "used": 80,
+              "wrong": 0
+            },
+            "ust_0": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 0,
+              "first": 80,
+              "new_false": 0,
+              "rejected": 48,
+              "ties": 0,
+              "used": 32,
+              "wrong": 0
+            },
+            "ust_10": {
+              "by_speaker": [
+                40,
+                40
+              ],
+              "dev_new_false": 0,
+              "first": 80,
+              "new_false": 0,
+              "rejected": 47,
+              "ties": 0,
+              "used": 33,
+              "wrong": 0
+            }
+          },
+          "threshold": 0.962062934
+        }
+      }
+    }
+  },
+  "main": {
+    "gain": 22,
+    "methods": {
+      "alt": {
+        "counts": {
+          "alt_0": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 4,
+            "first": 80,
+            "new_false": 1,
+            "rejected": 0,
+            "ties": 0,
+            "used": 80,
+            "wrong": 0
+          },
+          "alt_10": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 4,
+            "first": 80,
+            "new_false": 1,
+            "rejected": 0,
+            "ties": 0,
+            "used": 80,
+            "wrong": 0
+          },
+          "beyaz_0": {
+            "by_speaker": [
+              26,
+              23
+            ],
+            "dev_new_false": 0,
+            "first": 49,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "beyaz_10": {
+            "by_speaker": [
+              30,
+              33
+            ],
+            "dev_new_false": 0,
+            "first": 63,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "iki_uc_0": {
+            "by_speaker": [
+              23,
+              33
+            ],
+            "dev_new_false": 0,
+            "first": 56,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "iki_uc_10": {
+            "by_speaker": [
+              33,
+              37
+            ],
+            "dev_new_false": 0,
+            "first": 70,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "konusma_0": {
+            "by_speaker": [
+              5,
+              24
+            ],
+            "dev_new_false": 0,
+            "first": 29,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "konusma_10": {
+            "by_speaker": [
+              27,
+              36
+            ],
+            "dev_new_false": 0,
+            "first": 63,
+            "new_false": 0,
+            "rejected": 75,
+            "ties": 0,
+            "used": 5,
+            "wrong": 0
+          },
+          "orta_0": {
+            "by_speaker": [
+              9,
+              8
+            ],
+            "dev_new_false": 0,
+            "first": 17,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "orta_10": {
+            "by_speaker": [
+              24,
+              31
+            ],
+            "dev_new_false": 0,
+            "first": 55,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "temiz": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 4,
+            "first": 80,
+            "new_false": 3,
+            "rejected": 0,
+            "ties": 0,
+            "used": 80,
+            "wrong": 0
+          },
+          "ust_0": {
+            "by_speaker": [
+              23,
+              30
+            ],
+            "dev_new_false": 0,
+            "first": 53,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "ust_10": {
+            "by_speaker": [
+              30,
+              36
+            ],
+            "dev_new_false": 0,
+            "first": 66,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          }
+        },
+        "threshold": 0.967094005
+      },
+      "cift": {
+        "counts": {
+          "alt_0": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 4,
+            "first": 80,
+            "new_false": 2,
+            "rejected": 1,
+            "ties": 0,
+            "used": 79,
+            "wrong": 0
+          },
+          "alt_10": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 4,
+            "first": 80,
+            "new_false": 3,
+            "rejected": 0,
+            "ties": 0,
+            "used": 80,
+            "wrong": 0
+          },
+          "beyaz_0": {
+            "by_speaker": [
+              0,
+              5
+            ],
+            "dev_new_false": 0,
+            "first": 5,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "beyaz_10": {
+            "by_speaker": [
+              5,
+              11
+            ],
+            "dev_new_false": 0,
+            "first": 16,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "iki_uc_0": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 0,
+            "first": 80,
+            "new_false": 0,
+            "rejected": 33,
+            "ties": 0,
+            "used": 47,
+            "wrong": 0
+          },
+          "iki_uc_10": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 3,
+            "first": 80,
+            "new_false": 2,
+            "rejected": 0,
+            "ties": 0,
+            "used": 80,
+            "wrong": 0
+          },
+          "konusma_0": {
+            "by_speaker": [
+              3,
+              22
+            ],
+            "dev_new_false": 0,
+            "first": 25,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "konusma_10": {
+            "by_speaker": [
+              17,
+              36
+            ],
+            "dev_new_false": 0,
+            "first": 53,
+            "new_false": 0,
+            "rejected": 75,
+            "ties": 0,
+            "used": 5,
+            "wrong": 0
+          },
+          "orta_0": {
+            "by_speaker": [
+              8,
+              13
+            ],
+            "dev_new_false": 0,
+            "first": 21,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "orta_10": {
+            "by_speaker": [
+              13,
+              25
+            ],
+            "dev_new_false": 0,
+            "first": 38,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "temiz": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 4,
+            "first": 80,
+            "new_false": 3,
+            "rejected": 0,
+            "ties": 0,
+            "used": 80,
+            "wrong": 0
+          },
+          "ust_0": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 0,
+            "first": 80,
+            "new_false": 0,
+            "rejected": 76,
+            "ties": 0,
+            "used": 4,
+            "wrong": 0
+          },
+          "ust_10": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 1,
+            "first": 80,
+            "new_false": 1,
+            "rejected": 0,
+            "ties": 0,
+            "used": 80,
+            "wrong": 0
+          }
+        },
+        "threshold": 0.978512677
+      },
+      "dar": {
+        "counts": {
+          "alt_0": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 4,
+            "first": 80,
+            "new_false": 2,
+            "rejected": 0,
+            "ties": 0,
+            "used": 80,
+            "wrong": 0
+          },
+          "alt_10": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 4,
+            "first": 80,
+            "new_false": 2,
+            "rejected": 0,
+            "ties": 0,
+            "used": 80,
+            "wrong": 0
+          },
+          "beyaz_0": {
+            "by_speaker": [
+              0,
+              1
+            ],
+            "dev_new_false": 0,
+            "first": 1,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "beyaz_10": {
+            "by_speaker": [
+              3,
+              8
+            ],
+            "dev_new_false": 0,
+            "first": 11,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "iki_uc_0": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 4,
+            "first": 80,
+            "new_false": 2,
+            "rejected": 0,
+            "ties": 0,
+            "used": 80,
+            "wrong": 0
+          },
+          "iki_uc_10": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 4,
+            "first": 80,
+            "new_false": 2,
+            "rejected": 0,
+            "ties": 0,
+            "used": 80,
+            "wrong": 0
+          },
+          "konusma_0": {
+            "by_speaker": [
+              3,
+              18
+            ],
+            "dev_new_false": 0,
+            "first": 21,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "konusma_10": {
+            "by_speaker": [
+              10,
+              35
+            ],
+            "dev_new_false": 0,
+            "first": 45,
+            "new_false": 0,
+            "rejected": 73,
+            "ties": 0,
+            "used": 7,
+            "wrong": 0
+          },
+          "orta_0": {
+            "by_speaker": [
+              1,
+              1
+            ],
+            "dev_new_false": 0,
+            "first": 2,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "orta_10": {
+            "by_speaker": [
+              3,
+              9
+            ],
+            "dev_new_false": 0,
+            "first": 12,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "temiz": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 4,
+            "first": 80,
+            "new_false": 2,
+            "rejected": 0,
+            "ties": 0,
+            "used": 80,
+            "wrong": 0
+          },
+          "ust_0": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 4,
+            "first": 80,
+            "new_false": 2,
+            "rejected": 0,
+            "ties": 0,
+            "used": 80,
+            "wrong": 0
+          },
+          "ust_10": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 4,
+            "first": 80,
+            "new_false": 2,
+            "rejected": 0,
+            "ties": 0,
+            "used": 80,
+            "wrong": 0
+          }
+        },
+        "threshold": 0.988826316
+      },
+      "ham": {
+        "counts": {
+          "alt_0": {
+            "by_speaker": [
+              39,
+              39
+            ],
+            "dev_new_false": 0,
+            "first": 78,
+            "new_false": 1,
+            "rejected": 56,
+            "ties": 0,
+            "used": 24,
+            "wrong": 0
+          },
+          "alt_10": {
+            "by_speaker": [
+              40,
+              39
+            ],
+            "dev_new_false": 2,
+            "first": 79,
+            "new_false": 1,
+            "rejected": 33,
+            "ties": 0,
+            "used": 47,
+            "wrong": 0
+          },
+          "beyaz_0": {
+            "by_speaker": [
+              23,
+              23
+            ],
+            "dev_new_false": 0,
+            "first": 46,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "beyaz_10": {
+            "by_speaker": [
+              37,
+              34
+            ],
+            "dev_new_false": 0,
+            "first": 71,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "iki_uc_0": {
+            "by_speaker": [
+              26,
+              32
+            ],
+            "dev_new_false": 0,
+            "first": 58,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "iki_uc_10": {
+            "by_speaker": [
+              33,
+              38
+            ],
+            "dev_new_false": 0,
+            "first": 71,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "konusma_0": {
+            "by_speaker": [
+              5,
+              22
+            ],
+            "dev_new_false": 0,
+            "first": 27,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "konusma_10": {
+            "by_speaker": [
+              27,
+              37
+            ],
+            "dev_new_false": 0,
+            "first": 64,
+            "new_false": 0,
+            "rejected": 75,
+            "ties": 0,
+            "used": 5,
+            "wrong": 0
+          },
+          "orta_0": {
+            "by_speaker": [
+              9,
+              7
+            ],
+            "dev_new_false": 0,
+            "first": 16,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "orta_10": {
+            "by_speaker": [
+              23,
+              31
+            ],
+            "dev_new_false": 0,
+            "first": 54,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "temiz": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 4,
+            "first": 80,
+            "new_false": 2,
+            "rejected": 0,
+            "ties": 0,
+            "used": 80,
+            "wrong": 0
+          },
+          "ust_0": {
+            "by_speaker": [
+              23,
+              31
+            ],
+            "dev_new_false": 0,
+            "first": 54,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "ust_10": {
+            "by_speaker": [
+              32,
+              37
+            ],
+            "dev_new_false": 0,
+            "first": 69,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          }
+        },
+        "threshold": 0.968622407
+      },
+      "ust": {
+        "counts": {
+          "alt_0": {
+            "by_speaker": [
+              37,
+              39
+            ],
+            "dev_new_false": 0,
+            "first": 76,
+            "new_false": 1,
+            "rejected": 62,
+            "ties": 0,
+            "used": 18,
+            "wrong": 0
+          },
+          "alt_10": {
+            "by_speaker": [
+              39,
+              39
+            ],
+            "dev_new_false": 1,
+            "first": 78,
+            "new_false": 2,
+            "rejected": 43,
+            "ties": 0,
+            "used": 37,
+            "wrong": 0
+          },
+          "beyaz_0": {
+            "by_speaker": [
+              0,
+              5
+            ],
+            "dev_new_false": 0,
+            "first": 5,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "beyaz_10": {
+            "by_speaker": [
+              3,
+              10
+            ],
+            "dev_new_false": 0,
+            "first": 13,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "iki_uc_0": {
+            "by_speaker": [
+              39,
+              39
+            ],
+            "dev_new_false": 0,
+            "first": 78,
+            "new_false": 0,
+            "rejected": 79,
+            "ties": 0,
+            "used": 1,
+            "wrong": 0
+          },
+          "iki_uc_10": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 1,
+            "first": 80,
+            "new_false": 1,
+            "rejected": 38,
+            "ties": 0,
+            "used": 42,
+            "wrong": 0
+          },
+          "konusma_0": {
+            "by_speaker": [
+              3,
+              19
+            ],
+            "dev_new_false": 0,
+            "first": 22,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "konusma_10": {
+            "by_speaker": [
+              16,
+              36
+            ],
+            "dev_new_false": 0,
+            "first": 52,
+            "new_false": 0,
+            "rejected": 74,
+            "ties": 0,
+            "used": 6,
+            "wrong": 0
+          },
+          "orta_0": {
+            "by_speaker": [
+              7,
+              13
+            ],
+            "dev_new_false": 0,
+            "first": 20,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "orta_10": {
+            "by_speaker": [
+              12,
+              25
+            ],
+            "dev_new_false": 0,
+            "first": 37,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "temiz": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 4,
+            "first": 80,
+            "new_false": 3,
+            "rejected": 0,
+            "ties": 0,
+            "used": 80,
+            "wrong": 0
+          },
+          "ust_0": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 0,
+            "first": 80,
+            "new_false": 0,
+            "rejected": 75,
+            "ties": 0,
+            "used": 5,
+            "wrong": 0
+          },
+          "ust_10": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 1,
+            "first": 80,
+            "new_false": 1,
+            "rejected": 0,
+            "ties": 0,
+            "used": 80,
+            "wrong": 0
+          }
+        },
+        "threshold": 0.980128517
+      }
+    },
+    "paired_gained_lost": {
+      "alt_0": [
+        2,
+        0
+      ],
+      "alt_10": [
+        1,
+        0
+      ],
+      "beyaz_0": [
+        0,
+        41
+      ],
+      "beyaz_10": [
+        3,
+        58
+      ],
+      "iki_uc_0": [
+        22,
+        0
+      ],
+      "iki_uc_10": [
+        9,
+        0
+      ],
+      "konusma_0": [
+        7,
+        9
+      ],
+      "konusma_10": [
+        0,
+        11
+      ],
+      "orta_0": [
+        7,
+        2
+      ],
+      "orta_10": [
+        1,
+        17
+      ],
+      "temiz": [
+        0,
+        0
+      ],
+      "ust_0": [
+        26,
+        0
+      ],
+      "ust_10": [
+        11,
+        0
+      ]
+    },
+    "target": true
+  },
+  "margin_control": {
+    "direct": {
+      "main": {
+        "counts": {
+          "alt_0": {
+            "by_speaker": [
+              39,
+              39
+            ],
+            "dev_new_false": 1,
+            "first": 78,
+            "new_false": 3,
+            "rejected": 59,
+            "ties": 0,
+            "used": 21,
+            "wrong": 0
+          },
+          "alt_10": {
+            "by_speaker": [
+              40,
+              39
+            ],
+            "dev_new_false": 1,
+            "first": 79,
+            "new_false": 3,
+            "rejected": 48,
+            "ties": 0,
+            "used": 32,
+            "wrong": 0
+          },
+          "beyaz_0": {
+            "by_speaker": [
+              23,
+              23
+            ],
+            "dev_new_false": 0,
+            "first": 46,
+            "new_false": 3,
+            "rejected": 77,
+            "ties": 0,
+            "used": 3,
+            "wrong": 0
+          },
+          "beyaz_10": {
+            "by_speaker": [
+              37,
+              34
+            ],
+            "dev_new_false": 2,
+            "first": 71,
+            "new_false": 2,
+            "rejected": 64,
+            "ties": 0,
+            "used": 16,
+            "wrong": 0
+          },
+          "iki_uc_0": {
+            "by_speaker": [
+              26,
+              32
+            ],
+            "dev_new_false": 3,
+            "first": 58,
+            "new_false": 2,
+            "rejected": 67,
+            "ties": 0,
+            "used": 13,
+            "wrong": 0
+          },
+          "iki_uc_10": {
+            "by_speaker": [
+              33,
+              38
+            ],
+            "dev_new_false": 3,
+            "first": 71,
+            "new_false": 3,
+            "rejected": 59,
+            "ties": 0,
+            "used": 21,
+            "wrong": 0
+          },
+          "konusma_0": {
+            "by_speaker": [
+              5,
+              22
+            ],
+            "dev_new_false": 1,
+            "first": 27,
+            "new_false": 2,
+            "rejected": 79,
+            "ties": 0,
+            "used": 1,
+            "wrong": 0
+          },
+          "konusma_10": {
+            "by_speaker": [
+              27,
+              37
+            ],
+            "dev_new_false": 3,
+            "first": 64,
+            "new_false": 1,
+            "rejected": 64,
+            "ties": 0,
+            "used": 16,
+            "wrong": 0
+          },
+          "orta_0": {
+            "by_speaker": [
+              9,
+              7
+            ],
+            "dev_new_false": 0,
+            "first": 16,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "orta_10": {
+            "by_speaker": [
+              23,
+              31
+            ],
+            "dev_new_false": 3,
+            "first": 54,
+            "new_false": 0,
+            "rejected": 73,
+            "ties": 0,
+            "used": 7,
+            "wrong": 0
+          },
+          "temiz": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 3,
+            "first": 80,
+            "new_false": 3,
+            "rejected": 42,
+            "ties": 0,
+            "used": 38,
+            "wrong": 0
+          },
+          "ust_0": {
+            "by_speaker": [
+              23,
+              31
+            ],
+            "dev_new_false": 4,
+            "first": 54,
+            "new_false": 1,
+            "rejected": 63,
+            "ties": 0,
+            "used": 17,
+            "wrong": 0
+          },
+          "ust_10": {
+            "by_speaker": [
+              32,
+              37
+            ],
+            "dev_new_false": 4,
+            "first": 69,
+            "new_false": 2,
+            "rejected": 61,
+            "ties": 0,
+            "used": 19,
+            "wrong": 0
+          }
+        },
+        "threshold": 0.083170721
+      },
+      "reversed": {
+        "counts": {
+          "alt_0": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 2,
+            "first": 80,
+            "new_false": 2,
+            "rejected": 58,
+            "ties": 0,
+            "used": 22,
+            "wrong": 0
+          },
+          "alt_10": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 2,
+            "first": 80,
+            "new_false": 2,
+            "rejected": 50,
+            "ties": 0,
+            "used": 30,
+            "wrong": 0
+          },
+          "beyaz_0": {
+            "by_speaker": [
+              19,
+              20
+            ],
+            "dev_new_false": 0,
+            "first": 39,
+            "new_false": 1,
+            "rejected": 77,
+            "ties": 0,
+            "used": 3,
+            "wrong": 0
+          },
+          "beyaz_10": {
+            "by_speaker": [
+              30,
+              32
+            ],
+            "dev_new_false": 0,
+            "first": 62,
+            "new_false": 2,
+            "rejected": 74,
+            "ties": 0,
+            "used": 6,
+            "wrong": 0
+          },
+          "iki_uc_0": {
+            "by_speaker": [
+              24,
+              28
+            ],
+            "dev_new_false": 0,
+            "first": 52,
+            "new_false": 1,
+            "rejected": 70,
+            "ties": 0,
+            "used": 10,
+            "wrong": 0
+          },
+          "iki_uc_10": {
+            "by_speaker": [
+              39,
+              36
+            ],
+            "dev_new_false": 0,
+            "first": 75,
+            "new_false": 2,
+            "rejected": 64,
+            "ties": 0,
+            "used": 16,
+            "wrong": 0
+          },
+          "konusma_0": {
+            "by_speaker": [
+              6,
+              24
+            ],
+            "dev_new_false": 1,
+            "first": 30,
+            "new_false": 0,
+            "rejected": 78,
+            "ties": 0,
+            "used": 2,
+            "wrong": 0
+          },
+          "konusma_10": {
+            "by_speaker": [
+              27,
+              37
+            ],
+            "dev_new_false": 2,
+            "first": 64,
+            "new_false": 2,
+            "rejected": 69,
+            "ties": 0,
+            "used": 11,
+            "wrong": 0
+          },
+          "orta_0": {
+            "by_speaker": [
+              18,
+              13
+            ],
+            "dev_new_false": 1,
+            "first": 31,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "orta_10": {
+            "by_speaker": [
+              33,
+              36
+            ],
+            "dev_new_false": 0,
+            "first": 69,
+            "new_false": 0,
+            "rejected": 77,
+            "ties": 0,
+            "used": 3,
+            "wrong": 0
+          },
+          "temiz": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 2,
+            "first": 80,
+            "new_false": 2,
+            "rejected": 42,
+            "ties": 0,
+            "used": 38,
+            "wrong": 0
+          },
+          "ust_0": {
+            "by_speaker": [
+              20,
+              27
+            ],
+            "dev_new_false": 4,
+            "first": 47,
+            "new_false": 1,
+            "rejected": 66,
+            "ties": 0,
+            "used": 14,
+            "wrong": 0
+          },
+          "ust_10": {
+            "by_speaker": [
+              34,
+              33
+            ],
+            "dev_new_false": 2,
+            "first": 67,
+            "new_false": 2,
+            "rejected": 60,
+            "ties": 0,
+            "used": 20,
+            "wrong": 0
+          }
+        },
+        "threshold": 0.103769536
+      }
+    },
+    "temporal": {
+      "main": {
+        "counts": {
+          "alt_0": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 2,
+            "first": 80,
+            "new_false": 3,
+            "rejected": 37,
+            "ties": 0,
+            "used": 43,
+            "wrong": 0
+          },
+          "alt_10": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 2,
+            "first": 80,
+            "new_false": 3,
+            "rejected": 35,
+            "ties": 0,
+            "used": 45,
+            "wrong": 0
+          },
+          "beyaz_0": {
+            "by_speaker": [
+              19,
+              18
+            ],
+            "dev_new_false": 1,
+            "first": 37,
+            "new_false": 2,
+            "rejected": 77,
+            "ties": 0,
+            "used": 3,
+            "wrong": 0
+          },
+          "beyaz_10": {
+            "by_speaker": [
+              30,
+              26
+            ],
+            "dev_new_false": 0,
+            "first": 56,
+            "new_false": 1,
+            "rejected": 68,
+            "ties": 0,
+            "used": 12,
+            "wrong": 0
+          },
+          "iki_uc_0": {
+            "by_speaker": [
+              40,
+              39
+            ],
+            "dev_new_false": 0,
+            "first": 79,
+            "new_false": 0,
+            "rejected": 44,
+            "ties": 0,
+            "used": 36,
+            "wrong": 0
+          },
+          "iki_uc_10": {
+            "by_speaker": [
+              40,
+              39
+            ],
+            "dev_new_false": 0,
+            "first": 79,
+            "new_false": 1,
+            "rejected": 40,
+            "ties": 0,
+            "used": 40,
+            "wrong": 0
+          },
+          "konusma_0": {
+            "by_speaker": [
+              9,
+              19
+            ],
+            "dev_new_false": 4,
+            "first": 28,
+            "new_false": 2,
+            "rejected": 76,
+            "ties": 0,
+            "used": 4,
+            "wrong": 0
+          },
+          "konusma_10": {
+            "by_speaker": [
+              33,
+              35
+            ],
+            "dev_new_false": 2,
+            "first": 68,
+            "new_false": 3,
+            "rejected": 55,
+            "ties": 0,
+            "used": 25,
+            "wrong": 0
+          },
+          "orta_0": {
+            "by_speaker": [
+              37,
+              37
+            ],
+            "dev_new_false": 2,
+            "first": 74,
+            "new_false": 0,
+            "rejected": 61,
+            "ties": 0,
+            "used": 19,
+            "wrong": 0
+          },
+          "orta_10": {
+            "by_speaker": [
+              40,
+              38
+            ],
+            "dev_new_false": 3,
+            "first": 78,
+            "new_false": 1,
+            "rejected": 51,
+            "ties": 0,
+            "used": 29,
+            "wrong": 0
+          },
+          "temiz": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 2,
+            "first": 80,
+            "new_false": 3,
+            "rejected": 35,
+            "ties": 0,
+            "used": 45,
+            "wrong": 0
+          },
+          "ust_0": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 1,
+            "first": 80,
+            "new_false": 1,
+            "rejected": 42,
+            "ties": 0,
+            "used": 38,
+            "wrong": 0
+          },
+          "ust_10": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 1,
+            "first": 80,
+            "new_false": 0,
+            "rejected": 41,
+            "ties": 0,
+            "used": 39,
+            "wrong": 0
+          }
+        },
+        "threshold": 0.101589614
+      },
+      "reversed": {
+        "counts": {
+          "alt_0": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 0,
+            "first": 80,
+            "new_false": 7,
+            "rejected": 31,
+            "ties": 0,
+            "used": 49,
+            "wrong": 0
+          },
+          "alt_10": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 0,
+            "first": 80,
+            "new_false": 8,
+            "rejected": 29,
+            "ties": 0,
+            "used": 51,
+            "wrong": 0
+          },
+          "beyaz_0": {
+            "by_speaker": [
+              14,
+              12
+            ],
+            "dev_new_false": 1,
+            "first": 26,
+            "new_false": 4,
+            "rejected": 74,
+            "ties": 0,
+            "used": 4,
+            "wrong": 2
+          },
+          "beyaz_10": {
+            "by_speaker": [
+              26,
+              32
+            ],
+            "dev_new_false": 0,
+            "first": 58,
+            "new_false": 2,
+            "rejected": 70,
+            "ties": 0,
+            "used": 10,
+            "wrong": 0
+          },
+          "iki_uc_0": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 2,
+            "first": 80,
+            "new_false": 7,
+            "rejected": 41,
+            "ties": 0,
+            "used": 39,
+            "wrong": 0
+          },
+          "iki_uc_10": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 2,
+            "first": 80,
+            "new_false": 7,
+            "rejected": 38,
+            "ties": 0,
+            "used": 42,
+            "wrong": 0
+          },
+          "konusma_0": {
+            "by_speaker": [
+              14,
+              17
+            ],
+            "dev_new_false": 1,
+            "first": 31,
+            "new_false": 9,
+            "rejected": 66,
+            "ties": 0,
+            "used": 11,
+            "wrong": 3
+          },
+          "konusma_10": {
+            "by_speaker": [
+              31,
+              36
+            ],
+            "dev_new_false": 2,
+            "first": 67,
+            "new_false": 7,
+            "rejected": 53,
+            "ties": 0,
+            "used": 27,
+            "wrong": 0
+          },
+          "orta_0": {
+            "by_speaker": [
+              34,
+              35
+            ],
+            "dev_new_false": 0,
+            "first": 69,
+            "new_false": 1,
+            "rejected": 58,
+            "ties": 0,
+            "used": 22,
+            "wrong": 0
+          },
+          "orta_10": {
+            "by_speaker": [
+              37,
+              39
+            ],
+            "dev_new_false": 1,
+            "first": 76,
+            "new_false": 3,
+            "rejected": 38,
+            "ties": 0,
+            "used": 42,
+            "wrong": 0
+          },
+          "temiz": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 1,
+            "first": 80,
+            "new_false": 6,
+            "rejected": 25,
+            "ties": 0,
+            "used": 55,
+            "wrong": 0
+          },
+          "ust_0": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 4,
+            "first": 80,
+            "new_false": 6,
+            "rejected": 33,
+            "ties": 0,
+            "used": 47,
+            "wrong": 0
+          },
+          "ust_10": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 4,
+            "first": 80,
+            "new_false": 7,
+            "rejected": 32,
+            "ties": 0,
+            "used": 48,
+            "wrong": 0
+          }
+        },
+        "threshold": 0.096037453
+      }
+    }
+  },
+  "markers": {
+    "alt": {
+      "alt": {
+        "floor": 102,
+        "floor_by_bit": [
+          28,
+          74
+        ],
+        "quiet": 85,
+        "tone_db": [
+          -53.0535,
+          -28.1167
+        ]
+      },
+      "orta": {
+        "floor": 157,
+        "floor_by_bit": [
+          80,
+          77
+        ],
+        "quiet": 157,
+        "tone_db": [
+          0.0,
+          0.0
+        ]
+      },
+      "ust": {
+        "floor": 160,
+        "floor_by_bit": [
+          80,
+          80
+        ],
+        "quiet": 160,
+        "tone_db": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "cift": {
+      "alt": {
+        "floor": 104,
+        "floor_by_bit": [
+          30,
+          74
+        ],
+        "quiet": 85,
+        "tone_db": [
+          -53.0535,
+          -28.1167
+        ]
+      },
+      "orta": {
+        "floor": 157,
+        "floor_by_bit": [
+          80,
+          77
+        ],
+        "quiet": 157,
+        "tone_db": [
+          0.0,
+          0.0
+        ]
+      },
+      "ust": {
+        "floor": 86,
+        "floor_by_bit": [
+          49,
+          37
+        ],
+        "quiet": 114,
+        "tone_db": [
+          -38.2263,
+          -74.8525
+        ]
+      }
+    },
+    "dar": {
+      "alt": {
+        "floor": 77,
+        "floor_by_bit": [
+          38,
+          39
+        ],
+        "quiet": 85,
+        "tone_db": [
+          -132.3493,
+          -107.5159
+        ]
+      },
+      "orta": {
+        "floor": 157,
+        "floor_by_bit": [
+          80,
+          77
+        ],
+        "quiet": 157,
+        "tone_db": [
+          -0.0806,
+          -1.3556
+        ]
+      },
+      "ust": {
+        "floor": 83,
+        "floor_by_bit": [
+          46,
+          37
+        ],
+        "quiet": 114,
+        "tone_db": [
+          -100.8073,
+          -137.4335
+        ]
+      }
+    },
+    "ham": {
+      "alt": {
+        "floor": 138,
+        "floor_by_bit": [
+          59,
+          79
+        ],
+        "quiet": 138,
+        "tone_db": [
+          0.0,
+          0.0
+        ]
+      },
+      "orta": {
+        "floor": 157,
+        "floor_by_bit": [
+          80,
+          77
+        ],
+        "quiet": 157,
+        "tone_db": [
+          0.0,
+          0.0
+        ]
+      },
+      "ust": {
+        "floor": 160,
+        "floor_by_bit": [
+          80,
+          80
+        ],
+        "quiet": 160,
+        "tone_db": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "ust": {
+      "alt": {
+        "floor": 138,
+        "floor_by_bit": [
+          59,
+          79
+        ],
+        "quiet": 138,
+        "tone_db": [
+          0.0,
+          0.0
+        ]
+      },
+      "orta": {
+        "floor": 157,
+        "floor_by_bit": [
+          80,
+          77
+        ],
+        "quiet": 157,
+        "tone_db": [
+          0.0,
+          0.0
+        ]
+      },
+      "ust": {
+        "floor": 86,
+        "floor_by_bit": [
+          49,
+          37
+        ],
+        "quiet": 114,
+        "tone_db": [
+          -38.2263,
+          -74.8525
+        ]
+      }
+    }
+  },
+  "median_dB": {
+    "alt": {
+      "signal": -0.5619,
+      "snr": {
+        "alt": 31.8972,
+        "beyaz": -0.3585,
+        "iki_uc": 2.4481,
+        "konusma": -0.1919,
+        "orta": -0.5603,
+        "ust": -0.5618
+      }
+    },
+    "cift": {
+      "signal": -0.5885,
+      "snr": {
+        "alt": 31.9128,
+        "beyaz": 0.9562,
+        "iki_uc": 33.3968,
+        "konusma": -0.1305,
+        "orta": -0.5852,
+        "ust": 36.567
+      }
+    },
+    "dar": {
+      "signal": -13.1519,
+      "snr": {
+        "alt": 32.2298,
+        "beyaz": -6.0462,
+        "iki_uc": 33.3124,
+        "konusma": -1.9001,
+        "orta": -9.8516,
+        "ust": 38.2716
+      }
+    },
+    "ham": {
+      "signal": 0.0,
+      "snr": {
+        "alt": 0.0,
+        "beyaz": 0.0,
+        "iki_uc": 0.0,
+        "konusma": 0.0,
+        "orta": 0.0,
+        "ust": 0.0
+      }
+    },
+    "ust": {
+      "signal": -0.01,
+      "snr": {
+        "alt": -0.0088,
+        "beyaz": 1.2518,
+        "iki_uc": 3.0,
+        "konusma": 0.0106,
+        "orta": -0.0087,
+        "ust": 37.2711
+      }
+    }
+  },
+  "plan_sha256": "3cf59a6c8255b9af8ca136ee7a63a0a75fa31eb489da509135fabd818046b08d",
+  "record_bytes": 64,
+  "reversed": {
+    "gain": 28,
+    "methods": {
+      "alt": {
+        "counts": {
+          "alt_0": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 4,
+            "first": 80,
+            "new_false": 1,
+            "rejected": 0,
+            "ties": 0,
+            "used": 80,
+            "wrong": 0
+          },
+          "alt_10": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 4,
+            "first": 80,
+            "new_false": 1,
+            "rejected": 0,
+            "ties": 0,
+            "used": 80,
+            "wrong": 0
+          },
+          "beyaz_0": {
+            "by_speaker": [
+              20,
+              25
+            ],
+            "dev_new_false": 0,
+            "first": 45,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "beyaz_10": {
+            "by_speaker": [
+              28,
+              34
+            ],
+            "dev_new_false": 0,
+            "first": 62,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "iki_uc_0": {
+            "by_speaker": [
+              26,
+              29
+            ],
+            "dev_new_false": 0,
+            "first": 55,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "iki_uc_10": {
+            "by_speaker": [
+              38,
+              37
+            ],
+            "dev_new_false": 0,
+            "first": 75,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "konusma_0": {
+            "by_speaker": [
+              6,
+              23
+            ],
+            "dev_new_false": 0,
+            "first": 29,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "konusma_10": {
+            "by_speaker": [
+              27,
+              37
+            ],
+            "dev_new_false": 0,
+            "first": 64,
+            "new_false": 0,
+            "rejected": 71,
+            "ties": 0,
+            "used": 9,
+            "wrong": 0
+          },
+          "orta_0": {
+            "by_speaker": [
+              18,
+              16
+            ],
+            "dev_new_false": 0,
+            "first": 34,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "orta_10": {
+            "by_speaker": [
+              34,
+              36
+            ],
+            "dev_new_false": 0,
+            "first": 70,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "temiz": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 4,
+            "first": 80,
+            "new_false": 1,
+            "rejected": 0,
+            "ties": 0,
+            "used": 80,
+            "wrong": 0
+          },
+          "ust_0": {
+            "by_speaker": [
+              23,
+              28
+            ],
+            "dev_new_false": 0,
+            "first": 51,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "ust_10": {
+            "by_speaker": [
+              32,
+              35
+            ],
+            "dev_new_false": 0,
+            "first": 67,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          }
+        },
+        "threshold": 0.968149647
+      },
+      "cift": {
+        "counts": {
+          "alt_0": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 4,
+            "first": 80,
+            "new_false": 3,
+            "rejected": 0,
+            "ties": 0,
+            "used": 80,
+            "wrong": 0
+          },
+          "alt_10": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 3,
+            "first": 80,
+            "new_false": 4,
+            "rejected": 0,
+            "ties": 0,
+            "used": 80,
+            "wrong": 0
+          },
+          "beyaz_0": {
+            "by_speaker": [
+              1,
+              2
+            ],
+            "dev_new_false": 0,
+            "first": 3,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "beyaz_10": {
+            "by_speaker": [
+              4,
+              6
+            ],
+            "dev_new_false": 0,
+            "first": 10,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "iki_uc_0": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 0,
+            "first": 80,
+            "new_false": 0,
+            "rejected": 46,
+            "ties": 0,
+            "used": 34,
+            "wrong": 0
+          },
+          "iki_uc_10": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 1,
+            "first": 80,
+            "new_false": 0,
+            "rejected": 0,
+            "ties": 0,
+            "used": 80,
+            "wrong": 0
+          },
+          "konusma_0": {
+            "by_speaker": [
+              4,
+              23
+            ],
+            "dev_new_false": 0,
+            "first": 27,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "konusma_10": {
+            "by_speaker": [
+              21,
+              36
+            ],
+            "dev_new_false": 0,
+            "first": 57,
+            "new_false": 0,
+            "rejected": 70,
+            "ties": 0,
+            "used": 10,
+            "wrong": 0
+          },
+          "orta_0": {
+            "by_speaker": [
+              4,
+              18
+            ],
+            "dev_new_false": 0,
+            "first": 22,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "orta_10": {
+            "by_speaker": [
+              13,
+              36
+            ],
+            "dev_new_false": 0,
+            "first": 49,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "temiz": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 3,
+            "first": 80,
+            "new_false": 4,
+            "rejected": 0,
+            "ties": 0,
+            "used": 80,
+            "wrong": 0
+          },
+          "ust_0": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 0,
+            "first": 80,
+            "new_false": 0,
+            "rejected": 75,
+            "ties": 0,
+            "used": 5,
+            "wrong": 0
+          },
+          "ust_10": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 0,
+            "first": 80,
+            "new_false": 0,
+            "rejected": 0,
+            "ties": 0,
+            "used": 80,
+            "wrong": 0
+          }
+        },
+        "threshold": 0.979460932
+      },
+      "dar": {
+        "counts": {
+          "alt_0": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 4,
+            "first": 80,
+            "new_false": 2,
+            "rejected": 0,
+            "ties": 0,
+            "used": 80,
+            "wrong": 0
+          },
+          "alt_10": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 4,
+            "first": 80,
+            "new_false": 2,
+            "rejected": 0,
+            "ties": 0,
+            "used": 80,
+            "wrong": 0
+          },
+          "beyaz_0": {
+            "by_speaker": [
+              2,
+              0
+            ],
+            "dev_new_false": 0,
+            "first": 2,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "beyaz_10": {
+            "by_speaker": [
+              2,
+              5
+            ],
+            "dev_new_false": 0,
+            "first": 7,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "iki_uc_0": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 4,
+            "first": 80,
+            "new_false": 2,
+            "rejected": 0,
+            "ties": 0,
+            "used": 80,
+            "wrong": 0
+          },
+          "iki_uc_10": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 4,
+            "first": 80,
+            "new_false": 2,
+            "rejected": 0,
+            "ties": 0,
+            "used": 80,
+            "wrong": 0
+          },
+          "konusma_0": {
+            "by_speaker": [
+              4,
+              17
+            ],
+            "dev_new_false": 0,
+            "first": 21,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "konusma_10": {
+            "by_speaker": [
+              13,
+              33
+            ],
+            "dev_new_false": 0,
+            "first": 46,
+            "new_false": 0,
+            "rejected": 68,
+            "ties": 0,
+            "used": 11,
+            "wrong": 1
+          },
+          "orta_0": {
+            "by_speaker": [
+              1,
+              0
+            ],
+            "dev_new_false": 0,
+            "first": 1,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "orta_10": {
+            "by_speaker": [
+              2,
+              5
+            ],
+            "dev_new_false": 0,
+            "first": 7,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "temiz": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 4,
+            "first": 80,
+            "new_false": 2,
+            "rejected": 0,
+            "ties": 0,
+            "used": 80,
+            "wrong": 0
+          },
+          "ust_0": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 4,
+            "first": 80,
+            "new_false": 2,
+            "rejected": 0,
+            "ties": 0,
+            "used": 80,
+            "wrong": 0
+          },
+          "ust_10": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 4,
+            "first": 80,
+            "new_false": 2,
+            "rejected": 0,
+            "ties": 0,
+            "used": 80,
+            "wrong": 0
+          }
+        },
+        "threshold": 0.988826316
+      },
+      "ham": {
+        "counts": {
+          "alt_0": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 0,
+            "first": 80,
+            "new_false": 2,
+            "rejected": 56,
+            "ties": 0,
+            "used": 24,
+            "wrong": 0
+          },
+          "alt_10": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 2,
+            "first": 80,
+            "new_false": 2,
+            "rejected": 34,
+            "ties": 0,
+            "used": 46,
+            "wrong": 0
+          },
+          "beyaz_0": {
+            "by_speaker": [
+              19,
+              20
+            ],
+            "dev_new_false": 0,
+            "first": 39,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "beyaz_10": {
+            "by_speaker": [
+              30,
+              32
+            ],
+            "dev_new_false": 0,
+            "first": 62,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "iki_uc_0": {
+            "by_speaker": [
+              24,
+              28
+            ],
+            "dev_new_false": 0,
+            "first": 52,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "iki_uc_10": {
+            "by_speaker": [
+              39,
+              36
+            ],
+            "dev_new_false": 0,
+            "first": 75,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "konusma_0": {
+            "by_speaker": [
+              6,
+              24
+            ],
+            "dev_new_false": 0,
+            "first": 30,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "konusma_10": {
+            "by_speaker": [
+              27,
+              37
+            ],
+            "dev_new_false": 0,
+            "first": 64,
+            "new_false": 0,
+            "rejected": 72,
+            "ties": 0,
+            "used": 8,
+            "wrong": 0
+          },
+          "orta_0": {
+            "by_speaker": [
+              18,
+              13
+            ],
+            "dev_new_false": 0,
+            "first": 31,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "orta_10": {
+            "by_speaker": [
+              33,
+              36
+            ],
+            "dev_new_false": 0,
+            "first": 69,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "temiz": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 4,
+            "first": 80,
+            "new_false": 2,
+            "rejected": 0,
+            "ties": 0,
+            "used": 80,
+            "wrong": 0
+          },
+          "ust_0": {
+            "by_speaker": [
+              20,
+              27
+            ],
+            "dev_new_false": 0,
+            "first": 47,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "ust_10": {
+            "by_speaker": [
+              34,
+              33
+            ],
+            "dev_new_false": 0,
+            "first": 67,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          }
+        },
+        "threshold": 0.969793073
+      },
+      "ust": {
+        "counts": {
+          "alt_0": {
+            "by_speaker": [
+              38,
+              40
+            ],
+            "dev_new_false": 0,
+            "first": 78,
+            "new_false": 1,
+            "rejected": 58,
+            "ties": 0,
+            "used": 22,
+            "wrong": 0
+          },
+          "alt_10": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 2,
+            "first": 80,
+            "new_false": 2,
+            "rejected": 38,
+            "ties": 0,
+            "used": 42,
+            "wrong": 0
+          },
+          "beyaz_0": {
+            "by_speaker": [
+              1,
+              2
+            ],
+            "dev_new_false": 0,
+            "first": 3,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "beyaz_10": {
+            "by_speaker": [
+              4,
+              6
+            ],
+            "dev_new_false": 0,
+            "first": 10,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "iki_uc_0": {
+            "by_speaker": [
+              39,
+              40
+            ],
+            "dev_new_false": 0,
+            "first": 79,
+            "new_false": 0,
+            "rejected": 78,
+            "ties": 0,
+            "used": 2,
+            "wrong": 0
+          },
+          "iki_uc_10": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 1,
+            "first": 80,
+            "new_false": 2,
+            "rejected": 35,
+            "ties": 0,
+            "used": 45,
+            "wrong": 0
+          },
+          "konusma_0": {
+            "by_speaker": [
+              5,
+              22
+            ],
+            "dev_new_false": 0,
+            "first": 27,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "konusma_10": {
+            "by_speaker": [
+              23,
+              37
+            ],
+            "dev_new_false": 0,
+            "first": 60,
+            "new_false": 0,
+            "rejected": 71,
+            "ties": 0,
+            "used": 9,
+            "wrong": 0
+          },
+          "orta_0": {
+            "by_speaker": [
+              4,
+              18
+            ],
+            "dev_new_false": 0,
+            "first": 22,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "orta_10": {
+            "by_speaker": [
+              16,
+              32
+            ],
+            "dev_new_false": 0,
+            "first": 48,
+            "new_false": 0,
+            "rejected": 80,
+            "ties": 0,
+            "used": 0,
+            "wrong": 0
+          },
+          "temiz": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 4,
+            "first": 80,
+            "new_false": 3,
+            "rejected": 0,
+            "ties": 0,
+            "used": 80,
+            "wrong": 0
+          },
+          "ust_0": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 0,
+            "first": 80,
+            "new_false": 0,
+            "rejected": 76,
+            "ties": 0,
+            "used": 4,
+            "wrong": 0
+          },
+          "ust_10": {
+            "by_speaker": [
+              40,
+              40
+            ],
+            "dev_new_false": 1,
+            "first": 80,
+            "new_false": 1,
+            "rejected": 0,
+            "ties": 0,
+            "used": 80,
+            "wrong": 0
+          }
+        },
+        "threshold": 0.98104626
+      }
+    },
+    "paired_gained_lost": {
+      "alt_0": [
+        0,
+        0
+      ],
+      "alt_10": [
+        0,
+        0
+      ],
+      "beyaz_0": [
+        0,
+        36
+      ],
+      "beyaz_10": [
+        1,
+        53
+      ],
+      "iki_uc_0": [
+        28,
+        0
+      ],
+      "iki_uc_10": [
+        5,
+        0
+      ],
+      "konusma_0": [
+        1,
+        4
+      ],
+      "konusma_10": [
+        1,
+        8
+      ],
+      "orta_0": [
+        9,
+        18
+      ],
+      "orta_10": [
+        4,
+        24
+      ],
+      "temiz": [
+        0,
+        0
+      ],
+      "ust_0": [
+        33,
+        0
+      ],
+      "ust_10": [
+        13,
+        0
+      ]
+    },
+    "target": true
+  },
+  "source_pcm_count": 480
+}

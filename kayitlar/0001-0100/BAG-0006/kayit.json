@@ -1,0 +1,45 @@
+{
+  "id": "BAG-0006",
+  "revizyon": 1,
+  "tarih": "2026-12-29",
+  "baslik": "Gürültüyü gerçek değişimden ayırma",
+  "hat": "Frekans seçimi ve bellek",
+  "oturumlar": [
+    "DK6-T01",
+    "DK6-T02",
+    "DK6-T03",
+    "DK6-T04",
+    "DK6-T05",
+    "DK6-T06",
+    "DK6-T07",
+    "DK6-T08",
+    "DK6-T09",
+    "DK6-T10"
+  ],
+  "durum": "Deneysel",
+  "onceki": [
+    "BAG-0005"
+  ],
+  "dayanak": [
+    "BAG-0005 deneyleri",
+    "FSDD v1.0.10"
+  ],
+  "etiketler": [
+    "frekans",
+    "gürültü",
+    "işitme",
+    "yeniden ölçme",
+    "CPU"
+  ],
+  "tekrar": "python3 -B tekrarla.py",
+  "kanit": [
+    "frekans/sonuc.json",
+    "degisim/sonuc.json",
+    "gorme/sonuc.json",
+    "karar/sonuc.json",
+    "karar/secim.json",
+    "aktarim/sonuc.json",
+    "aktarim/boyut.json"
+  ],
+  "sinir": "Beyaz gürültüde ve rakip konuşmada aynı filtre yetersiz kaldı. Sınırların dışında kalan yararlı ses ayrıntıları da kaybolabiliyor."
+}
