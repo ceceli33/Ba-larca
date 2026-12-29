@@ -1,0 +1,44 @@
+{
+  "id": "BAG-0011",
+  "revizyon": 1,
+  "tarih": "2026-12-29",
+  "baslik": "Yanlış anıyı yeni deneyimle düzeltmek",
+  "hat": "Güven ve kalıcı bellek",
+  "oturumlar": [
+    "DK11-T01",
+    "DK11-T02",
+    "DK11-T03",
+    "DK11-T04",
+    "DK11-T05",
+    "DK11-T06",
+    "DK11-T07",
+    "DK11-T08",
+    "DK11-T09",
+    "DK11-T10"
+  ],
+  "durum": "Deneysel",
+  "onceki": [
+    "BAG-0010"
+  ],
+  "dayanak": [
+    "BAG-0010 deneyleri",
+    "BAG-0010 bellek benzetimi"
+  ],
+  "etiketler": [
+    "öz denetim",
+    "hata algılama",
+    "anı onarımı",
+    "tekrar bütçesi",
+    "CPU"
+  ],
+  "tekrar": "python3 -B tekrarla.py",
+  "kanit": [
+    "out/ek.json",
+    "out/birlesik.json",
+    "out/hata.json",
+    "out/icerik.json",
+    "out/gecikme.json",
+    "out/t01.json"
+  ],
+  "sinir": "İki ölçüm aynı yönde sistematik hata taşıdığında toplam hata 824’ten 849’a yükseldi. Bu deney aynı olaya yeniden erişilebilen yapay bir ortamda yapıldı."
+}

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 510" width="1100" height="510" role="img" aria-labelledby="t d">
+<title id="t">Bağlarca · BAG-0011 sonuçları</title>
+<desc id="d">12 ek grupta 11.261 kayıt. Seçici doğrulamada 824 hatanın 800'ü düzeldi, 2 sağlam kayıt bozuldu, 26 hata kaldı. Her kayda 16 eylem uygulandığında 10 hata kaldı.</desc>
+<rect width="1100" height="510" rx="21" fill="#102B3B"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#f2fbfb">
+<text x="46" y="50" font-size="17" letter-spacing="2" fill="#7DDECA" font-weight="bold">BAĞLARCA   /   BAG-0011</text>
+<text x="1052" y="50" font-size="18" text-anchor="end" fill="#C7DDE8">12 ek grup   ·   11.261 kayıt   ·   Bellek benzetimi</text>
+<text x="46" y="106" font-size="38" font-weight="bold">Hangi anıyı yeniden sınamalı?</text>
+<text x="46" y="148" font-size="22" fill="#D3E2E9">Seçici yöntemde 824 hatanın 800’ü düzeldi. İki sağlam kayıt bozuldu.</text>
+<path d="M46 176H1054" stroke="#446070"/>
+<g font-size="17" fill="#B3CDD8" font-weight="bold">
+<text x="46" y="214">Deneme yöntemi</text>
+<text x="435" y="214">Kalan hata</text>
+<text x="1053" y="214" text-anchor="end">Eylem sayısı</text>
+</g>
+<g font-size="22" fill="#EAF3F7" font-weight="normal"><text x="46" y="260">Her kayda 8 deneme</text><rect x="435" y="244" rx="4" width="310.4" height="16" fill="#8DB9D5"/><text x="760.4" y="260" font-weight="bold">97</text><text x="1053" y="260" text-anchor="end">90.088</text></g>
+<g font-size="22" fill="#EAF3F7" font-weight="normal"><text x="46" y="311">8 + 8, iki ayrı karar</text><rect x="435" y="295" rx="4" width="326.4" height="16" fill="#8DB9D5"/><text x="776.4" y="311" font-weight="bold">102</text><text x="1053" y="311" text-anchor="end">100.184</text></g>
+<g font-size="22" fill="#74E2C3" font-weight="bold"><text x="46" y="362">Önce 8, şüphede 16</text><rect x="435" y="346" rx="4" width="83.2" height="16" fill="#74E2C3"/><text x="533.2" y="362" font-weight="bold">26</text><text x="1053" y="362" text-anchor="end">100.184</text></g>
+<g font-size="22" fill="#EAF3F7" font-weight="normal"><text x="46" y="413">Her kayda 16 deneme</text><rect x="435" y="397" rx="4" width="32.0" height="16" fill="#8DB9D5"/><text x="482.0" y="413" font-weight="bold">10</text><text x="1053" y="413" text-anchor="end">180.176</text></g>
+<path d="M46 445H1054" stroke="#446070"/>
+<text x="46" y="483" font-size="18" fill="#FFCA9E">Ortak hata sınaması</text>
+<text x="252" y="483" font-size="18" fill="#F7E6DA">İki ölçüm aynı yönde sapınca seçici yöntemde hata 824’ten 849’a yükseldi.</text>
+</g></svg>

@@ -81,3 +81,15 @@ Bellek benzetiminde farklı bir yoldan gelen gecikmeli sonuç, 1.024 yanıltıc�
 Ortak hata gecikmeli kaynağa da ulaştığında 866 yanlış kayıt yazıldı. Olağan ses hızında önceki yöntemin üstün olduğu koşullar sürdü.
 
 [Plan](kayitlar/0001-0100/BAG-0010/PLAN.md) · [Yöntem](kayitlar/0001-0100/BAG-0010/ani/RAPOR.md) · [Sayımlar](kayitlar/0001-0100/BAG-0010/ani/sonuc.json) · [Deney paketi](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0010-r01)
+
+### [BAG-0011 · Ağ kendi yanılgısını nasıl düzeltiyor?](kayitlar/0001-0100/BAG-0011/)
+
+Ana grupta 55 yanlış eylem beklentisi ve üç hatalı içerik düzeldi. Sistem bu sırada altı sağlam kaydı bozdu. Ayrı 12 grupta sekiz eylemden sonra yalnız şüpheli durumlarda 16’ya tamamlamak 824 hatanın 800’ünü düzeltti ve 10.437 sağlam kaydın ikisini bozdu. 11.261 kayıtta 26 hata kaldı. Hiçbir anı silinmedi.
+
+İki ölçüm aynı yönde sistematik hata taşıdığında toplam hata 824’ten 849’a yükseldi. Bu deney aynı olaya yeniden erişilebilen yapay bir ortamda yapıldı.
+
+[Plan](kayitlar/0001-0100/BAG-0011/PLAN.md) · [Yöntem](kayitlar/0001-0100/BAG-0011/hata.md) · [Sayımlar](kayitlar/0001-0100/BAG-0011/out/ek.json) · [Deney paketi](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0011-r01)
+
+## Açık soru
+
+İki ayrı gözlem aynı hatayı tekrarladığında sistem değişikliğin gerçek olup olmadığını nasıl anlayabilir? Bir sonraki sınama için farklı kaynaktan kanıt istemek, değişikliği ertelemek ve önceki yazımı geri almak birlikte karşılaştırılabilir. Bu öneri tamamlanmış deneylere dahil değildir.
