@@ -1,0 +1,6206 @@
+{
+  "aligner_bytes": 6520,
+  "main": {
+    "level": {
+      "fall": {
+        "after": {
+          "bad_rejected": 6,
+          "false": 3,
+          "first": 233,
+          "fixed": 2,
+          "good_rejected": 136,
+          "reject": 142,
+          "right": 97,
+          "spoiled": 2,
+          "total": 334,
+          "wrong": 1
+        },
+        "before": {
+          "bad_rejected": 7,
+          "false": 3,
+          "first": 233,
+          "good_rejected": 136,
+          "reject": 143,
+          "right": 97,
+          "total": 334,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 44,
+            "reject": 44,
+            "right": 36,
+            "total": 116,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 5,
+            "false": 1,
+            "first": 75,
+            "good_rejected": 66,
+            "reject": 71,
+            "right": 9,
+            "total": 88,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 1,
+            "false": 2,
+            "first": 78,
+            "good_rejected": 26,
+            "reject": 27,
+            "right": 52,
+            "total": 130,
+            "wrong": 1
+          }
+        },
+        "clean": {
+          "bad_rejected": 0,
+          "false": 0,
+          "first": 80,
+          "good_rejected": 73,
+          "reject": 73,
+          "right": 7,
+          "total": 87,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 1,
+          "right_address_rejected": 135,
+          "wrong_address": 6
+        },
+        "requests": 120
+      },
+      "gain": {
+        "after": {
+          "bad_rejected": 0,
+          "false": 3,
+          "first": 239,
+          "fixed": 3,
+          "good_rejected": 2,
+          "reject": 2,
+          "right": 237,
+          "spoiled": 1,
+          "total": 474,
+          "wrong": 1
+        },
+        "before": {
+          "bad_rejected": 1,
+          "false": 4,
+          "first": 238,
+          "good_rejected": 2,
+          "reject": 3,
+          "right": 236,
+          "total": 472,
+          "wrong": 1
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 0,
+            "false": 1,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 0,
+            "false": 2,
+            "first": 79,
+            "good_rejected": 2,
+            "reject": 2,
+            "right": 77,
+            "total": 155,
+            "wrong": 1
+          }
+        },
+        "clean": {
+          "bad_rejected": 0,
+          "false": 0,
+          "first": 80,
+          "good_rejected": 0,
+          "reject": 0,
+          "right": 80,
+          "total": 160,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 0,
+          "wrong_address": 0
+        },
+        "requests": 120
+      },
+      "minus2": {
+        "after": {
+          "bad_rejected": 0,
+          "false": 3,
+          "first": 239,
+          "fixed": 3,
+          "good_rejected": 2,
+          "reject": 2,
+          "right": 237,
+          "spoiled": 1,
+          "total": 474,
+          "wrong": 1
+        },
+        "before": {
+          "bad_rejected": 1,
+          "false": 4,
+          "first": 238,
+          "good_rejected": 2,
+          "reject": 3,
+          "right": 236,
+          "total": 472,
+          "wrong": 1
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 0,
+            "false": 1,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 0,
+            "false": 2,
+            "first": 79,
+            "good_rejected": 2,
+            "reject": 2,
+            "right": 77,
+            "total": 155,
+            "wrong": 1
+          }
+        },
+        "clean": {
+          "bad_rejected": 0,
+          "false": 0,
+          "first": 80,
+          "good_rejected": 0,
+          "reject": 0,
+          "right": 80,
+          "total": 160,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 0,
+          "wrong_address": 0
+        },
+        "requests": 120
+      },
+      "minus5": {
+        "after": {
+          "bad_rejected": 0,
+          "false": 3,
+          "first": 239,
+          "fixed": 3,
+          "good_rejected": 2,
+          "reject": 2,
+          "right": 237,
+          "spoiled": 1,
+          "total": 474,
+          "wrong": 1
+        },
+        "before": {
+          "bad_rejected": 1,
+          "false": 4,
+          "first": 238,
+          "good_rejected": 2,
+          "reject": 3,
+          "right": 236,
+          "total": 472,
+          "wrong": 1
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 0,
+            "false": 1,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 0,
+            "false": 2,
+            "first": 79,
+            "good_rejected": 2,
+            "reject": 2,
+            "right": 77,
+            "total": 155,
+            "wrong": 1
+          }
+        },
+        "clean": {
+          "bad_rejected": 0,
+          "false": 0,
+          "first": 80,
+          "good_rejected": 0,
+          "reject": 0,
+          "right": 80,
+          "total": 160,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 0,
+          "wrong_address": 0
+        },
+        "requests": 120
+      },
+      "normal": {
+        "after": {
+          "bad_rejected": 0,
+          "false": 3,
+          "first": 239,
+          "fixed": 3,
+          "good_rejected": 2,
+          "reject": 2,
+          "right": 237,
+          "spoiled": 1,
+          "total": 474,
+          "wrong": 1
+        },
+        "before": {
+          "bad_rejected": 1,
+          "false": 4,
+          "first": 238,
+          "good_rejected": 2,
+          "reject": 3,
+          "right": 236,
+          "total": 472,
+          "wrong": 1
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 0,
+            "false": 1,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 0,
+            "false": 2,
+            "first": 79,
+            "good_rejected": 2,
+            "reject": 2,
+            "right": 77,
+            "total": 155,
+            "wrong": 1
+          }
+        },
+        "clean": {
+          "bad_rejected": 0,
+          "false": 0,
+          "first": 80,
+          "good_rejected": 0,
+          "reject": 0,
+          "right": 80,
+          "total": 160,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 0,
+          "wrong_address": 0
+        },
+        "requests": 120
+      },
+      "other": {
+        "after": {
+          "bad_rejected": 13,
+          "false": 2,
+          "first": 225,
+          "fixed": 5,
+          "good_rejected": 133,
+          "reject": 146,
+          "right": 92,
+          "spoiled": 2,
+          "total": 330,
+          "wrong": 2
+        },
+        "before": {
+          "bad_rejected": 13,
+          "false": 4,
+          "first": 225,
+          "good_rejected": 134,
+          "reject": 147,
+          "right": 91,
+          "total": 327,
+          "wrong": 2
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 6,
+            "false": 0,
+            "first": 74,
+            "good_rejected": 58,
+            "reject": 64,
+            "right": 16,
+            "total": 96,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 1,
+            "false": 0,
+            "first": 79,
+            "good_rejected": 51,
+            "reject": 52,
+            "right": 28,
+            "total": 108,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 6,
+            "false": 2,
+            "first": 72,
+            "good_rejected": 24,
+            "reject": 30,
+            "right": 48,
+            "total": 126,
+            "wrong": 2
+          }
+        },
+        "clean": {
+          "bad_rejected": 1,
+          "false": 0,
+          "first": 79,
+          "good_rejected": 64,
+          "reject": 65,
+          "right": 15,
+          "total": 95,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 1,
+          "right_address_rejected": 131,
+          "wrong_address": 15
+        },
+        "requests": 120
+      },
+      "plus5": {
+        "after": {
+          "bad_rejected": 0,
+          "false": 3,
+          "first": 239,
+          "fixed": 3,
+          "good_rejected": 2,
+          "reject": 2,
+          "right": 237,
+          "spoiled": 1,
+          "total": 474,
+          "wrong": 1
+        },
+        "before": {
+          "bad_rejected": 1,
+          "false": 4,
+          "first": 238,
+          "good_rejected": 2,
+          "reject": 3,
+          "right": 236,
+          "total": 472,
+          "wrong": 1
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 0,
+            "false": 1,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 0,
+            "false": 2,
+            "first": 79,
+            "good_rejected": 2,
+            "reject": 2,
+            "right": 77,
+            "total": 155,
+            "wrong": 1
+          }
+        },
+        "clean": {
+          "bad_rejected": 0,
+          "false": 0,
+          "first": 80,
+          "good_rejected": 0,
+          "reject": 0,
+          "right": 80,
+          "total": 160,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 0,
+          "wrong_address": 0
+        },
+        "requests": 120
+      },
+      "quarter": {
+        "after": {
+          "bad_rejected": 13,
+          "false": 3,
+          "first": 221,
+          "fixed": 1,
+          "good_rejected": 148,
+          "reject": 161,
+          "right": 73,
+          "spoiled": 2,
+          "total": 310,
+          "wrong": 6
+        },
+        "before": {
+          "bad_rejected": 13,
+          "false": 2,
+          "first": 222,
+          "good_rejected": 149,
+          "reject": 162,
+          "right": 73,
+          "total": 311,
+          "wrong": 5
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 6,
+            "false": 0,
+            "first": 74,
+            "good_rejected": 71,
+            "reject": 77,
+            "right": 3,
+            "total": 83,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 2,
+            "false": 0,
+            "first": 78,
+            "good_rejected": 57,
+            "reject": 59,
+            "right": 21,
+            "total": 101,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 5,
+            "false": 3,
+            "first": 69,
+            "good_rejected": 20,
+            "reject": 25,
+            "right": 49,
+            "total": 126,
+            "wrong": 6
+          }
+        },
+        "clean": {
+          "bad_rejected": 2,
+          "false": 0,
+          "first": 78,
+          "good_rejected": 74,
+          "reject": 76,
+          "right": 4,
+          "total": 84,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 1,
+          "right_address_rejected": 147,
+          "wrong_address": 18
+        },
+        "requests": 120
+      },
+      "tilt": {
+        "after": {
+          "bad_rejected": 12,
+          "false": 2,
+          "first": 228,
+          "fixed": 1,
+          "good_rejected": 196,
+          "reject": 208,
+          "right": 32,
+          "spoiled": 3,
+          "total": 270,
+          "wrong": 0
+        },
+        "before": {
+          "bad_rejected": 11,
+          "false": 2,
+          "first": 229,
+          "good_rejected": 195,
+          "reject": 206,
+          "right": 34,
+          "total": 272,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 2,
+            "false": 0,
+            "first": 78,
+            "good_rejected": 72,
+            "reject": 74,
+            "right": 6,
+            "total": 86,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 69,
+            "reject": 69,
+            "right": 11,
+            "total": 91,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 10,
+            "false": 2,
+            "first": 70,
+            "good_rejected": 55,
+            "reject": 65,
+            "right": 15,
+            "total": 93,
+            "wrong": 0
+          }
+        },
+        "clean": {
+          "bad_rejected": 0,
+          "false": 0,
+          "first": 80,
+          "good_rejected": 70,
+          "reject": 70,
+          "right": 10,
+          "total": 90,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 195,
+          "wrong_address": 10
+        },
+        "requests": 81
+      },
+      "vary": {
+        "after": {
+          "bad_rejected": 0,
+          "false": 3,
+          "first": 239,
+          "fixed": 3,
+          "good_rejected": 2,
+          "reject": 2,
+          "right": 237,
+          "spoiled": 1,
+          "total": 474,
+          "wrong": 1
+        },
+        "before": {
+          "bad_rejected": 1,
+          "false": 4,
+          "first": 238,
+          "good_rejected": 2,
+          "reject": 3,
+          "right": 236,
+          "total": 472,
+          "wrong": 1
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 0,
+            "false": 1,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 0,
+            "false": 2,
+            "first": 79,
+            "good_rejected": 2,
+            "reject": 2,
+            "right": 77,
+            "total": 155,
+            "wrong": 1
+          }
+        },
+        "clean": {
+          "bad_rejected": 0,
+          "false": 0,
+          "first": 80,
+          "good_rejected": 0,
+          "reject": 0,
+          "right": 80,
+          "total": 160,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 0,
+          "wrong_address": 0
+        },
+        "requests": 120
+      }
+    },
+    "median": {
+      "fall": {
+        "after": {
+          "bad_rejected": 6,
+          "false": 3,
+          "first": 233,
+          "fixed": 2,
+          "good_rejected": 136,
+          "reject": 142,
+          "right": 97,
+          "spoiled": 2,
+          "total": 334,
+          "wrong": 1
+        },
+        "before": {
+          "bad_rejected": 7,
+          "false": 3,
+          "first": 233,
+          "good_rejected": 136,
+          "reject": 143,
+          "right": 97,
+          "total": 334,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 45,
+            "reject": 45,
+            "right": 35,
+            "total": 115,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 5,
+            "false": 1,
+            "first": 75,
+            "good_rejected": 65,
+            "reject": 70,
+            "right": 10,
+            "total": 89,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 1,
+            "false": 2,
+            "first": 78,
+            "good_rejected": 26,
+            "reject": 27,
+            "right": 52,
+            "total": 130,
+            "wrong": 1
+          }
+        },
+        "clean": {
+          "bad_rejected": 0,
+          "false": 0,
+          "first": 80,
+          "good_rejected": 78,
+          "reject": 78,
+          "right": 2,
+          "total": 82,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 1,
+          "right_address_rejected": 135,
+          "wrong_address": 6
+        },
+        "requests": 120
+      },
+      "gain": {
+        "after": {
+          "bad_rejected": 0,
+          "false": 3,
+          "first": 239,
+          "fixed": 3,
+          "good_rejected": 2,
+          "reject": 2,
+          "right": 237,
+          "spoiled": 1,
+          "total": 474,
+          "wrong": 1
+        },
+        "before": {
+          "bad_rejected": 1,
+          "false": 4,
+          "first": 238,
+          "good_rejected": 2,
+          "reject": 3,
+          "right": 236,
+          "total": 472,
+          "wrong": 1
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 0,
+            "false": 1,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 0,
+            "false": 2,
+            "first": 79,
+            "good_rejected": 2,
+            "reject": 2,
+            "right": 77,
+            "total": 155,
+            "wrong": 1
+          }
+        },
+        "clean": {
+          "bad_rejected": 2,
+          "false": 0,
+          "first": 78,
+          "good_rejected": 78,
+          "reject": 80,
+          "right": 0,
+          "total": 80,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 0,
+          "wrong_address": 0
+        },
+        "requests": 120
+      },
+      "minus2": {
+        "after": {
+          "bad_rejected": 0,
+          "false": 3,
+          "first": 239,
+          "fixed": 3,
+          "good_rejected": 2,
+          "reject": 2,
+          "right": 237,
+          "spoiled": 1,
+          "total": 474,
+          "wrong": 1
+        },
+        "before": {
+          "bad_rejected": 1,
+          "false": 4,
+          "first": 238,
+          "good_rejected": 2,
+          "reject": 3,
+          "right": 236,
+          "total": 472,
+          "wrong": 1
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 0,
+            "false": 1,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 0,
+            "false": 2,
+            "first": 79,
+            "good_rejected": 2,
+            "reject": 2,
+            "right": 77,
+            "total": 155,
+            "wrong": 1
+          }
+        },
+        "clean": {
+          "bad_rejected": 2,
+          "false": 0,
+          "first": 78,
+          "good_rejected": 78,
+          "reject": 80,
+          "right": 0,
+          "total": 80,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 0,
+          "wrong_address": 0
+        },
+        "requests": 120
+      },
+      "minus5": {
+        "after": {
+          "bad_rejected": 0,
+          "false": 3,
+          "first": 239,
+          "fixed": 3,
+          "good_rejected": 2,
+          "reject": 2,
+          "right": 237,
+          "spoiled": 1,
+          "total": 474,
+          "wrong": 1
+        },
+        "before": {
+          "bad_rejected": 1,
+          "false": 4,
+          "first": 238,
+          "good_rejected": 2,
+          "reject": 3,
+          "right": 236,
+          "total": 472,
+          "wrong": 1
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 0,
+            "false": 1,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 0,
+            "false": 2,
+            "first": 79,
+            "good_rejected": 2,
+            "reject": 2,
+            "right": 77,
+            "total": 155,
+            "wrong": 1
+          }
+        },
+        "clean": {
+          "bad_rejected": 2,
+          "false": 0,
+          "first": 78,
+          "good_rejected": 78,
+          "reject": 80,
+          "right": 0,
+          "total": 80,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 0,
+          "wrong_address": 0
+        },
+        "requests": 120
+      },
+      "normal": {
+        "after": {
+          "bad_rejected": 0,
+          "false": 3,
+          "first": 239,
+          "fixed": 3,
+          "good_rejected": 2,
+          "reject": 2,
+          "right": 237,
+          "spoiled": 1,
+          "total": 474,
+          "wrong": 1
+        },
+        "before": {
+          "bad_rejected": 1,
+          "false": 4,
+          "first": 238,
+          "good_rejected": 2,
+          "reject": 3,
+          "right": 236,
+          "total": 472,
+          "wrong": 1
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 0,
+            "false": 1,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 0,
+            "false": 2,
+            "first": 79,
+            "good_rejected": 2,
+            "reject": 2,
+            "right": 77,
+            "total": 155,
+            "wrong": 1
+          }
+        },
+        "clean": {
+          "bad_rejected": 2,
+          "false": 0,
+          "first": 78,
+          "good_rejected": 78,
+          "reject": 80,
+          "right": 0,
+          "total": 80,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 0,
+          "wrong_address": 0
+        },
+        "requests": 120
+      },
+      "other": {
+        "after": {
+          "bad_rejected": 13,
+          "false": 2,
+          "first": 225,
+          "fixed": 3,
+          "good_rejected": 134,
+          "reject": 147,
+          "right": 91,
+          "spoiled": 3,
+          "total": 329,
+          "wrong": 2
+        },
+        "before": {
+          "bad_rejected": 13,
+          "false": 4,
+          "first": 225,
+          "good_rejected": 132,
+          "reject": 145,
+          "right": 93,
+          "total": 329,
+          "wrong": 2
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 6,
+            "false": 0,
+            "first": 74,
+            "good_rejected": 59,
+            "reject": 65,
+            "right": 15,
+            "total": 95,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 1,
+            "false": 0,
+            "first": 79,
+            "good_rejected": 50,
+            "reject": 51,
+            "right": 29,
+            "total": 109,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 6,
+            "false": 2,
+            "first": 72,
+            "good_rejected": 25,
+            "reject": 31,
+            "right": 47,
+            "total": 125,
+            "wrong": 2
+          }
+        },
+        "clean": {
+          "bad_rejected": 11,
+          "false": 0,
+          "first": 69,
+          "good_rejected": 69,
+          "reject": 80,
+          "right": 0,
+          "total": 80,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 1,
+          "right_address_rejected": 132,
+          "wrong_address": 15
+        },
+        "requests": 120
+      },
+      "plus5": {
+        "after": {
+          "bad_rejected": 0,
+          "false": 3,
+          "first": 239,
+          "fixed": 3,
+          "good_rejected": 2,
+          "reject": 2,
+          "right": 237,
+          "spoiled": 1,
+          "total": 474,
+          "wrong": 1
+        },
+        "before": {
+          "bad_rejected": 1,
+          "false": 4,
+          "first": 238,
+          "good_rejected": 2,
+          "reject": 3,
+          "right": 236,
+          "total": 472,
+          "wrong": 1
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 0,
+            "false": 1,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 0,
+            "false": 2,
+            "first": 79,
+            "good_rejected": 2,
+            "reject": 2,
+            "right": 77,
+            "total": 155,
+            "wrong": 1
+          }
+        },
+        "clean": {
+          "bad_rejected": 2,
+          "false": 0,
+          "first": 78,
+          "good_rejected": 78,
+          "reject": 80,
+          "right": 0,
+          "total": 80,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 0,
+          "wrong_address": 0
+        },
+        "requests": 120
+      },
+      "quarter": {
+        "after": {
+          "bad_rejected": 13,
+          "false": 2,
+          "first": 221,
+          "fixed": 1,
+          "good_rejected": 148,
+          "reject": 161,
+          "right": 73,
+          "spoiled": 2,
+          "total": 311,
+          "wrong": 6
+        },
+        "before": {
+          "bad_rejected": 13,
+          "false": 2,
+          "first": 222,
+          "good_rejected": 148,
+          "reject": 161,
+          "right": 74,
+          "total": 312,
+          "wrong": 5
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 6,
+            "false": 0,
+            "first": 74,
+            "good_rejected": 71,
+            "reject": 77,
+            "right": 3,
+            "total": 83,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 2,
+            "false": 0,
+            "first": 78,
+            "good_rejected": 57,
+            "reject": 59,
+            "right": 21,
+            "total": 101,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 5,
+            "false": 2,
+            "first": 69,
+            "good_rejected": 20,
+            "reject": 25,
+            "right": 49,
+            "total": 127,
+            "wrong": 6
+          }
+        },
+        "clean": {
+          "bad_rejected": 16,
+          "false": 0,
+          "first": 64,
+          "good_rejected": 64,
+          "reject": 80,
+          "right": 0,
+          "total": 80,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 1,
+          "right_address_rejected": 147,
+          "wrong_address": 18
+        },
+        "requests": 120
+      },
+      "tilt": {
+        "after": {
+          "bad_rejected": 12,
+          "false": 2,
+          "first": 228,
+          "fixed": 1,
+          "good_rejected": 196,
+          "reject": 208,
+          "right": 32,
+          "spoiled": 3,
+          "total": 270,
+          "wrong": 0
+        },
+        "before": {
+          "bad_rejected": 11,
+          "false": 2,
+          "first": 229,
+          "good_rejected": 195,
+          "reject": 206,
+          "right": 34,
+          "total": 272,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 2,
+            "false": 0,
+            "first": 78,
+            "good_rejected": 72,
+            "reject": 74,
+            "right": 6,
+            "total": 86,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 69,
+            "reject": 69,
+            "right": 11,
+            "total": 91,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 10,
+            "false": 2,
+            "first": 70,
+            "good_rejected": 55,
+            "reject": 65,
+            "right": 15,
+            "total": 93,
+            "wrong": 0
+          }
+        },
+        "clean": {
+          "bad_rejected": 9,
+          "false": 0,
+          "first": 71,
+          "good_rejected": 71,
+          "reject": 80,
+          "right": 0,
+          "total": 80,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 195,
+          "wrong_address": 10
+        },
+        "requests": 80
+      },
+      "vary": {
+        "after": {
+          "bad_rejected": 0,
+          "false": 3,
+          "first": 239,
+          "fixed": 3,
+          "good_rejected": 2,
+          "reject": 2,
+          "right": 237,
+          "spoiled": 1,
+          "total": 474,
+          "wrong": 1
+        },
+        "before": {
+          "bad_rejected": 1,
+          "false": 4,
+          "first": 238,
+          "good_rejected": 2,
+          "reject": 3,
+          "right": 236,
+          "total": 472,
+          "wrong": 1
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 0,
+            "false": 1,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 0,
+            "false": 2,
+            "first": 79,
+            "good_rejected": 2,
+            "reject": 2,
+            "right": 77,
+            "total": 155,
+            "wrong": 1
+          }
+        },
+        "clean": {
+          "bad_rejected": 2,
+          "false": 0,
+          "first": 78,
+          "good_rejected": 78,
+          "reject": 80,
+          "right": 0,
+          "total": 80,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 0,
+          "wrong_address": 0
+        },
+        "requests": 120
+      }
+    },
+    "raw": {
+      "fall": {
+        "after": {
+          "bad_rejected": 16,
+          "false": 1,
+          "first": 224,
+          "fixed": 2,
+          "good_rejected": 187,
+          "reject": 203,
+          "right": 37,
+          "spoiled": 0,
+          "total": 276,
+          "wrong": 0
+        },
+        "before": {
+          "bad_rejected": 17,
+          "false": 2,
+          "first": 223,
+          "good_rejected": 187,
+          "reject": 204,
+          "right": 36,
+          "total": 274,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 1,
+            "false": 0,
+            "first": 79,
+            "good_rejected": 61,
+            "reject": 62,
+            "right": 18,
+            "total": 98,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 10,
+            "false": 0,
+            "first": 70,
+            "good_rejected": 69,
+            "reject": 79,
+            "right": 1,
+            "total": 81,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 5,
+            "false": 1,
+            "first": 75,
+            "good_rejected": 57,
+            "reject": 62,
+            "right": 18,
+            "total": 97,
+            "wrong": 0
+          }
+        },
+        "clean": {
+          "bad_rejected": 0,
+          "false": 0,
+          "first": 80,
+          "good_rejected": 75,
+          "reject": 75,
+          "right": 5,
+          "total": 85,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 1,
+          "right_address_rejected": 185,
+          "wrong_address": 15
+        },
+        "requests": 98
+      },
+      "gain": {
+        "after": {
+          "bad_rejected": 4,
+          "false": 1,
+          "first": 236,
+          "fixed": 3,
+          "good_rejected": 185,
+          "reject": 189,
+          "right": 51,
+          "spoiled": 1,
+          "total": 290,
+          "wrong": 0
+        },
+        "before": {
+          "bad_rejected": 4,
+          "false": 2,
+          "first": 236,
+          "good_rejected": 186,
+          "reject": 190,
+          "right": 50,
+          "total": 288,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 71,
+            "reject": 71,
+            "right": 9,
+            "total": 89,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 68,
+            "reject": 68,
+            "right": 12,
+            "total": 92,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 4,
+            "false": 1,
+            "first": 76,
+            "good_rejected": 46,
+            "reject": 50,
+            "right": 30,
+            "total": 109,
+            "wrong": 0
+          }
+        },
+        "clean": {
+          "bad_rejected": 0,
+          "false": 0,
+          "first": 80,
+          "good_rejected": 74,
+          "reject": 74,
+          "right": 6,
+          "total": 86,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 1,
+          "right_address_rejected": 183,
+          "wrong_address": 3
+        },
+        "requests": 115
+      },
+      "minus2": {
+        "after": {
+          "bad_rejected": 9,
+          "false": 0,
+          "first": 231,
+          "fixed": 1,
+          "good_rejected": 177,
+          "reject": 186,
+          "right": 54,
+          "spoiled": 3,
+          "total": 294,
+          "wrong": 0
+        },
+        "before": {
+          "bad_rejected": 9,
+          "false": 0,
+          "first": 231,
+          "good_rejected": 175,
+          "reject": 184,
+          "right": 56,
+          "total": 296,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 67,
+            "reject": 67,
+            "right": 13,
+            "total": 93,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 2,
+            "false": 0,
+            "first": 78,
+            "good_rejected": 60,
+            "reject": 62,
+            "right": 18,
+            "total": 98,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 7,
+            "false": 0,
+            "first": 73,
+            "good_rejected": 50,
+            "reject": 57,
+            "right": 23,
+            "total": 103,
+            "wrong": 0
+          }
+        },
+        "clean": {
+          "bad_rejected": 0,
+          "false": 0,
+          "first": 80,
+          "good_rejected": 73,
+          "reject": 73,
+          "right": 7,
+          "total": 87,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 176,
+          "wrong_address": 6
+        },
+        "requests": 76
+      },
+      "minus5": {
+        "after": {
+          "bad_rejected": 135,
+          "false": 0,
+          "first": 105,
+          "fixed": 0,
+          "good_rejected": 105,
+          "reject": 240,
+          "right": 0,
+          "spoiled": 0,
+          "total": 240,
+          "wrong": 0
+        },
+        "before": {
+          "bad_rejected": 136,
+          "false": 0,
+          "first": 104,
+          "good_rejected": 104,
+          "reject": 240,
+          "right": 0,
+          "total": 240,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 30,
+            "false": 0,
+            "first": 50,
+            "good_rejected": 50,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 56,
+            "false": 0,
+            "first": 24,
+            "good_rejected": 24,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 49,
+            "false": 0,
+            "first": 31,
+            "good_rejected": 31,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          }
+        },
+        "clean": {
+          "bad_rejected": 37,
+          "false": 0,
+          "first": 43,
+          "good_rejected": 43,
+          "reject": 80,
+          "right": 0,
+          "total": 80,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 104,
+          "wrong_address": 132
+        },
+        "requests": 57
+      },
+      "normal": {
+        "after": {
+          "bad_rejected": 0,
+          "false": 3,
+          "first": 239,
+          "fixed": 3,
+          "good_rejected": 3,
+          "reject": 3,
+          "right": 236,
+          "spoiled": 1,
+          "total": 473,
+          "wrong": 1
+        },
+        "before": {
+          "bad_rejected": 1,
+          "false": 4,
+          "first": 238,
+          "good_rejected": 3,
+          "reject": 4,
+          "right": 235,
+          "total": 471,
+          "wrong": 1
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 0,
+            "false": 1,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 0,
+            "false": 2,
+            "first": 79,
+            "good_rejected": 3,
+            "reject": 3,
+            "right": 76,
+            "total": 154,
+            "wrong": 1
+          }
+        },
+        "clean": {
+          "bad_rejected": 0,
+          "false": 0,
+          "first": 80,
+          "good_rejected": 0,
+          "reject": 0,
+          "right": 80,
+          "total": 160,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 0,
+          "wrong_address": 0
+        },
+        "requests": 120
+      },
+      "other": {
+        "after": {
+          "bad_rejected": 14,
+          "false": 2,
+          "first": 222,
+          "fixed": 2,
+          "good_rejected": 156,
+          "reject": 170,
+          "right": 66,
+          "spoiled": 2,
+          "total": 304,
+          "wrong": 4
+        },
+        "before": {
+          "bad_rejected": 16,
+          "false": 1,
+          "first": 221,
+          "good_rejected": 156,
+          "reject": 172,
+          "right": 65,
+          "total": 304,
+          "wrong": 3
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 7,
+            "false": 0,
+            "first": 73,
+            "good_rejected": 62,
+            "reject": 69,
+            "right": 11,
+            "total": 91,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 2,
+            "false": 0,
+            "first": 78,
+            "good_rejected": 60,
+            "reject": 62,
+            "right": 18,
+            "total": 98,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 5,
+            "false": 2,
+            "first": 71,
+            "good_rejected": 34,
+            "reject": 39,
+            "right": 37,
+            "total": 115,
+            "wrong": 4
+          }
+        },
+        "clean": {
+          "bad_rejected": 3,
+          "false": 0,
+          "first": 77,
+          "good_rejected": 66,
+          "reject": 69,
+          "right": 11,
+          "total": 91,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 152,
+          "wrong_address": 18
+        },
+        "requests": 111
+      },
+      "plus5": {
+        "after": {
+          "bad_rejected": 87,
+          "false": 0,
+          "first": 153,
+          "fixed": 0,
+          "good_rejected": 152,
+          "reject": 239,
+          "right": 1,
+          "spoiled": 0,
+          "total": 241,
+          "wrong": 0
+        },
+        "before": {
+          "bad_rejected": 87,
+          "false": 0,
+          "first": 153,
+          "good_rejected": 152,
+          "reject": 239,
+          "right": 1,
+          "total": 241,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 27,
+            "false": 0,
+            "first": 53,
+            "good_rejected": 53,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 34,
+            "false": 0,
+            "first": 46,
+            "good_rejected": 46,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 26,
+            "false": 0,
+            "first": 54,
+            "good_rejected": 53,
+            "reject": 79,
+            "right": 1,
+            "total": 81,
+            "wrong": 0
+          }
+        },
+        "clean": {
+          "bad_rejected": 21,
+          "false": 0,
+          "first": 59,
+          "good_rejected": 59,
+          "reject": 80,
+          "right": 0,
+          "total": 80,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 150,
+          "wrong_address": 85
+        },
+        "requests": 120
+      },
+      "quarter": {
+        "after": {
+          "bad_rejected": 13,
+          "false": 2,
+          "first": 221,
+          "fixed": 1,
+          "good_rejected": 150,
+          "reject": 163,
+          "right": 71,
+          "spoiled": 1,
+          "total": 309,
+          "wrong": 6
+        },
+        "before": {
+          "bad_rejected": 14,
+          "false": 3,
+          "first": 222,
+          "good_rejected": 150,
+          "reject": 164,
+          "right": 72,
+          "total": 309,
+          "wrong": 4
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 6,
+            "false": 0,
+            "first": 74,
+            "good_rejected": 72,
+            "reject": 78,
+            "right": 2,
+            "total": 82,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 2,
+            "false": 0,
+            "first": 78,
+            "good_rejected": 57,
+            "reject": 59,
+            "right": 21,
+            "total": 101,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 5,
+            "false": 2,
+            "first": 69,
+            "good_rejected": 21,
+            "reject": 26,
+            "right": 48,
+            "total": 126,
+            "wrong": 6
+          }
+        },
+        "clean": {
+          "bad_rejected": 2,
+          "false": 0,
+          "first": 78,
+          "good_rejected": 74,
+          "reject": 76,
+          "right": 4,
+          "total": 84,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 1,
+          "right_address_rejected": 148,
+          "wrong_address": 18
+        },
+        "requests": 115
+      },
+      "tilt": {
+        "after": {
+          "bad_rejected": 20,
+          "false": 1,
+          "first": 220,
+          "fixed": 0,
+          "good_rejected": 182,
+          "reject": 202,
+          "right": 38,
+          "spoiled": 2,
+          "total": 277,
+          "wrong": 0
+        },
+        "before": {
+          "bad_rejected": 20,
+          "false": 1,
+          "first": 220,
+          "good_rejected": 180,
+          "reject": 200,
+          "right": 40,
+          "total": 279,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 1,
+            "false": 0,
+            "first": 79,
+            "good_rejected": 57,
+            "reject": 58,
+            "right": 22,
+            "total": 102,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 6,
+            "false": 0,
+            "first": 74,
+            "good_rejected": 67,
+            "reject": 73,
+            "right": 7,
+            "total": 87,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 13,
+            "false": 1,
+            "first": 67,
+            "good_rejected": 58,
+            "reject": 71,
+            "right": 9,
+            "total": 88,
+            "wrong": 0
+          }
+        },
+        "clean": {
+          "bad_rejected": 0,
+          "false": 0,
+          "first": 80,
+          "good_rejected": 72,
+          "reject": 72,
+          "right": 8,
+          "total": 88,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 181,
+          "wrong_address": 17
+        },
+        "requests": 75
+      },
+      "vary": {
+        "after": {
+          "bad_rejected": 41,
+          "false": 0,
+          "first": 199,
+          "fixed": 1,
+          "good_rejected": 132,
+          "reject": 173,
+          "right": 67,
+          "spoiled": 2,
+          "total": 307,
+          "wrong": 0
+        },
+        "before": {
+          "bad_rejected": 41,
+          "false": 1,
+          "first": 199,
+          "good_rejected": 130,
+          "reject": 171,
+          "right": 69,
+          "total": 308,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 6,
+            "false": 0,
+            "first": 74,
+            "good_rejected": 50,
+            "reject": 56,
+            "right": 24,
+            "total": 104,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 19,
+            "false": 0,
+            "first": 61,
+            "good_rejected": 40,
+            "reject": 59,
+            "right": 21,
+            "total": 101,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 16,
+            "false": 0,
+            "first": 64,
+            "good_rejected": 42,
+            "reject": 58,
+            "right": 22,
+            "total": 102,
+            "wrong": 0
+          }
+        },
+        "clean": {
+          "bad_rejected": 10,
+          "false": 0,
+          "first": 70,
+          "good_rejected": 52,
+          "reject": 62,
+          "right": 18,
+          "total": 98,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 130,
+          "wrong_address": 39
+        },
+        "requests": 120
+      }
+    },
+    "scan": {
+      "fall": {
+        "after": {
+          "bad_rejected": 0,
+          "false": 7,
+          "first": 239,
+          "fixed": 2,
+          "good_rejected": 0,
+          "reject": 0,
+          "right": 239,
+          "spoiled": 0,
+          "total": 472,
+          "wrong": 1
+        },
+        "before": {
+          "bad_rejected": 2,
+          "false": 7,
+          "first": 238,
+          "good_rejected": 1,
+          "reject": 3,
+          "right": 237,
+          "total": 470,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 0,
+            "false": 2,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 158,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 0,
+            "false": 5,
+            "first": 79,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 79,
+            "total": 154,
+            "wrong": 1
+          }
+        },
+        "clean": {
+          "bad_rejected": 0,
+          "false": 0,
+          "first": 80,
+          "good_rejected": 0,
+          "reject": 0,
+          "right": 80,
+          "total": 160,
+          "wrong": 0
+        },
+        "requests": 120
+      },
+      "normal": {
+        "after": {
+          "bad_rejected": 0,
+          "false": 8,
+          "first": 239,
+          "fixed": 1,
+          "good_rejected": 1,
+          "reject": 1,
+          "right": 238,
+          "spoiled": 0,
+          "total": 470,
+          "wrong": 1
+        },
+        "before": {
+          "bad_rejected": 2,
+          "false": 8,
+          "first": 238,
+          "good_rejected": 1,
+          "reject": 3,
+          "right": 237,
+          "total": 469,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 0,
+            "false": 2,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 158,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 0,
+            "false": 6,
+            "first": 79,
+            "good_rejected": 1,
+            "reject": 1,
+            "right": 78,
+            "total": 152,
+            "wrong": 1
+          }
+        },
+        "clean": {
+          "bad_rejected": 0,
+          "false": 0,
+          "first": 80,
+          "good_rejected": 0,
+          "reject": 0,
+          "right": 80,
+          "total": 160,
+          "wrong": 0
+        },
+        "requests": 120
+      },
+      "tilt": {
+        "after": {
+          "bad_rejected": 0,
+          "false": 6,
+          "first": 239,
+          "fixed": 2,
+          "good_rejected": 1,
+          "reject": 1,
+          "right": 238,
+          "spoiled": 0,
+          "total": 472,
+          "wrong": 1
+        },
+        "before": {
+          "bad_rejected": 2,
+          "false": 7,
+          "first": 238,
+          "good_rejected": 1,
+          "reject": 3,
+          "right": 237,
+          "total": 470,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 0,
+            "false": 1,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 0,
+            "false": 5,
+            "first": 79,
+            "good_rejected": 1,
+            "reject": 1,
+            "right": 78,
+            "total": 153,
+            "wrong": 1
+          }
+        },
+        "clean": {
+          "bad_rejected": 0,
+          "false": 0,
+          "first": 80,
+          "good_rejected": 0,
+          "reject": 0,
+          "right": 80,
+          "total": 160,
+          "wrong": 0
+        },
+        "requests": 120
+      }
+    },
+    "slope": {
+      "fall": {
+        "after": {
+          "bad_rejected": 4,
+          "false": 3,
+          "first": 236,
+          "fixed": 1,
+          "good_rejected": 55,
+          "reject": 59,
+          "right": 181,
+          "spoiled": 3,
+          "total": 418,
+          "wrong": 0
+        },
+        "before": {
+          "bad_rejected": 4,
+          "false": 4,
+          "first": 236,
+          "good_rejected": 52,
+          "reject": 56,
+          "right": 184,
+          "total": 420,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 16,
+            "reject": 16,
+            "right": 64,
+            "total": 144,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 3,
+            "false": 0,
+            "first": 77,
+            "good_rejected": 33,
+            "reject": 36,
+            "right": 44,
+            "total": 124,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 1,
+            "false": 3,
+            "first": 79,
+            "good_rejected": 6,
+            "reject": 7,
+            "right": 73,
+            "total": 150,
+            "wrong": 0
+          }
+        },
+        "clean": {
+          "bad_rejected": 4,
+          "false": 0,
+          "first": 76,
+          "good_rejected": 43,
+          "reject": 47,
+          "right": 33,
+          "total": 113,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 0,
+          "wrong_address": 0
+        },
+        "requests": 120
+      },
+      "gain": {
+        "after": {
+          "bad_rejected": 4,
+          "false": 3,
+          "first": 236,
+          "fixed": 1,
+          "good_rejected": 55,
+          "reject": 59,
+          "right": 181,
+          "spoiled": 3,
+          "total": 418,
+          "wrong": 0
+        },
+        "before": {
+          "bad_rejected": 4,
+          "false": 4,
+          "first": 236,
+          "good_rejected": 52,
+          "reject": 56,
+          "right": 184,
+          "total": 420,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 16,
+            "reject": 16,
+            "right": 64,
+            "total": 144,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 3,
+            "false": 0,
+            "first": 77,
+            "good_rejected": 33,
+            "reject": 36,
+            "right": 44,
+            "total": 124,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 1,
+            "false": 3,
+            "first": 79,
+            "good_rejected": 6,
+            "reject": 7,
+            "right": 73,
+            "total": 150,
+            "wrong": 0
+          }
+        },
+        "clean": {
+          "bad_rejected": 4,
+          "false": 0,
+          "first": 76,
+          "good_rejected": 43,
+          "reject": 47,
+          "right": 33,
+          "total": 113,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 0,
+          "wrong_address": 0
+        },
+        "requests": 120
+      },
+      "minus2": {
+        "after": {
+          "bad_rejected": 4,
+          "false": 3,
+          "first": 236,
+          "fixed": 1,
+          "good_rejected": 55,
+          "reject": 59,
+          "right": 181,
+          "spoiled": 3,
+          "total": 418,
+          "wrong": 0
+        },
+        "before": {
+          "bad_rejected": 4,
+          "false": 4,
+          "first": 236,
+          "good_rejected": 52,
+          "reject": 56,
+          "right": 184,
+          "total": 420,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 16,
+            "reject": 16,
+            "right": 64,
+            "total": 144,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 3,
+            "false": 0,
+            "first": 77,
+            "good_rejected": 33,
+            "reject": 36,
+            "right": 44,
+            "total": 124,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 1,
+            "false": 3,
+            "first": 79,
+            "good_rejected": 6,
+            "reject": 7,
+            "right": 73,
+            "total": 150,
+            "wrong": 0
+          }
+        },
+        "clean": {
+          "bad_rejected": 4,
+          "false": 0,
+          "first": 76,
+          "good_rejected": 43,
+          "reject": 47,
+          "right": 33,
+          "total": 113,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 0,
+          "wrong_address": 0
+        },
+        "requests": 120
+      },
+      "minus5": {
+        "after": {
+          "bad_rejected": 4,
+          "false": 3,
+          "first": 236,
+          "fixed": 1,
+          "good_rejected": 55,
+          "reject": 59,
+          "right": 181,
+          "spoiled": 3,
+          "total": 418,
+          "wrong": 0
+        },
+        "before": {
+          "bad_rejected": 4,
+          "false": 4,
+          "first": 236,
+          "good_rejected": 52,
+          "reject": 56,
+          "right": 184,
+          "total": 420,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 16,
+            "reject": 16,
+            "right": 64,
+            "total": 144,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 3,
+            "false": 0,
+            "first": 77,
+            "good_rejected": 33,
+            "reject": 36,
+            "right": 44,
+            "total": 124,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 1,
+            "false": 3,
+            "first": 79,
+            "good_rejected": 6,
+            "reject": 7,
+            "right": 73,
+            "total": 150,
+            "wrong": 0
+          }
+        },
+        "clean": {
+          "bad_rejected": 4,
+          "false": 0,
+          "first": 76,
+          "good_rejected": 43,
+          "reject": 47,
+          "right": 33,
+          "total": 113,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 0,
+          "wrong_address": 0
+        },
+        "requests": 120
+      },
+      "normal": {
+        "after": {
+          "bad_rejected": 4,
+          "false": 3,
+          "first": 236,
+          "fixed": 1,
+          "good_rejected": 55,
+          "reject": 59,
+          "right": 181,
+          "spoiled": 3,
+          "total": 418,
+          "wrong": 0
+        },
+        "before": {
+          "bad_rejected": 4,
+          "false": 4,
+          "first": 236,
+          "good_rejected": 52,
+          "reject": 56,
+          "right": 184,
+          "total": 420,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 16,
+            "reject": 16,
+            "right": 64,
+            "total": 144,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 3,
+            "false": 0,
+            "first": 77,
+            "good_rejected": 33,
+            "reject": 36,
+            "right": 44,
+            "total": 124,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 1,
+            "false": 3,
+            "first": 79,
+            "good_rejected": 6,
+            "reject": 7,
+            "right": 73,
+            "total": 150,
+            "wrong": 0
+          }
+        },
+        "clean": {
+          "bad_rejected": 4,
+          "false": 0,
+          "first": 76,
+          "good_rejected": 43,
+          "reject": 47,
+          "right": 33,
+          "total": 113,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 0,
+          "wrong_address": 0
+        },
+        "requests": 120
+      },
+      "other": {
+        "after": {
+          "bad_rejected": 24,
+          "false": 2,
+          "first": 214,
+          "fixed": 5,
+          "good_rejected": 146,
+          "reject": 170,
+          "right": 68,
+          "spoiled": 2,
+          "total": 306,
+          "wrong": 2
+        },
+        "before": {
+          "bad_rejected": 24,
+          "false": 4,
+          "first": 214,
+          "good_rejected": 147,
+          "reject": 171,
+          "right": 67,
+          "total": 303,
+          "wrong": 2
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 6,
+            "false": 0,
+            "first": 74,
+            "good_rejected": 64,
+            "reject": 70,
+            "right": 10,
+            "total": 90,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 12,
+            "false": 0,
+            "first": 68,
+            "good_rejected": 56,
+            "reject": 68,
+            "right": 12,
+            "total": 92,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 6,
+            "false": 2,
+            "first": 72,
+            "good_rejected": 26,
+            "reject": 32,
+            "right": 46,
+            "total": 124,
+            "wrong": 2
+          }
+        },
+        "clean": {
+          "bad_rejected": 10,
+          "false": 0,
+          "first": 70,
+          "good_rejected": 66,
+          "reject": 76,
+          "right": 4,
+          "total": 84,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 2,
+          "right_address_rejected": 100,
+          "wrong_address": 15
+        },
+        "requests": 119
+      },
+      "plus5": {
+        "after": {
+          "bad_rejected": 4,
+          "false": 3,
+          "first": 236,
+          "fixed": 1,
+          "good_rejected": 55,
+          "reject": 59,
+          "right": 181,
+          "spoiled": 3,
+          "total": 418,
+          "wrong": 0
+        },
+        "before": {
+          "bad_rejected": 4,
+          "false": 4,
+          "first": 236,
+          "good_rejected": 52,
+          "reject": 56,
+          "right": 184,
+          "total": 420,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 16,
+            "reject": 16,
+            "right": 64,
+            "total": 144,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 3,
+            "false": 0,
+            "first": 77,
+            "good_rejected": 33,
+            "reject": 36,
+            "right": 44,
+            "total": 124,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 1,
+            "false": 3,
+            "first": 79,
+            "good_rejected": 6,
+            "reject": 7,
+            "right": 73,
+            "total": 150,
+            "wrong": 0
+          }
+        },
+        "clean": {
+          "bad_rejected": 4,
+          "false": 0,
+          "first": 76,
+          "good_rejected": 43,
+          "reject": 47,
+          "right": 33,
+          "total": 113,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 0,
+          "wrong_address": 0
+        },
+        "requests": 120
+      },
+      "quarter": {
+        "after": {
+          "bad_rejected": 28,
+          "false": 3,
+          "first": 207,
+          "fixed": 0,
+          "good_rejected": 153,
+          "reject": 181,
+          "right": 54,
+          "spoiled": 1,
+          "total": 291,
+          "wrong": 5
+        },
+        "before": {
+          "bad_rejected": 27,
+          "false": 3,
+          "first": 209,
+          "good_rejected": 154,
+          "reject": 181,
+          "right": 55,
+          "total": 292,
+          "wrong": 4
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 12,
+            "false": 0,
+            "first": 68,
+            "good_rejected": 66,
+            "reject": 78,
+            "right": 2,
+            "total": 82,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 10,
+            "false": 0,
+            "first": 70,
+            "good_rejected": 66,
+            "reject": 76,
+            "right": 4,
+            "total": 84,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 6,
+            "false": 3,
+            "first": 69,
+            "good_rejected": 21,
+            "reject": 27,
+            "right": 48,
+            "total": 125,
+            "wrong": 5
+          }
+        },
+        "clean": {
+          "bad_rejected": 13,
+          "false": 0,
+          "first": 67,
+          "good_rejected": 64,
+          "reject": 77,
+          "right": 3,
+          "total": 83,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 1,
+          "right_address_rejected": 110,
+          "wrong_address": 18
+        },
+        "requests": 108
+      },
+      "tilt": {
+        "after": {
+          "bad_rejected": 4,
+          "false": 3,
+          "first": 236,
+          "fixed": 1,
+          "good_rejected": 55,
+          "reject": 59,
+          "right": 181,
+          "spoiled": 3,
+          "total": 418,
+          "wrong": 0
+        },
+        "before": {
+          "bad_rejected": 4,
+          "false": 4,
+          "first": 236,
+          "good_rejected": 52,
+          "reject": 56,
+          "right": 184,
+          "total": 420,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 16,
+            "reject": 16,
+            "right": 64,
+            "total": 144,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 3,
+            "false": 0,
+            "first": 77,
+            "good_rejected": 33,
+            "reject": 36,
+            "right": 44,
+            "total": 124,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 1,
+            "false": 3,
+            "first": 79,
+            "good_rejected": 6,
+            "reject": 7,
+            "right": 73,
+            "total": 150,
+            "wrong": 0
+          }
+        },
+        "clean": {
+          "bad_rejected": 4,
+          "false": 0,
+          "first": 76,
+          "good_rejected": 43,
+          "reject": 47,
+          "right": 33,
+          "total": 113,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 0,
+          "wrong_address": 0
+        },
+        "requests": 120
+      },
+      "vary": {
+        "after": {
+          "bad_rejected": 4,
+          "false": 3,
+          "first": 236,
+          "fixed": 1,
+          "good_rejected": 55,
+          "reject": 59,
+          "right": 181,
+          "spoiled": 3,
+          "total": 418,
+          "wrong": 0
+        },
+        "before": {
+          "bad_rejected": 4,
+          "false": 4,
+          "first": 236,
+          "good_rejected": 52,
+          "reject": 56,
+          "right": 184,
+          "total": 420,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 16,
+            "reject": 16,
+            "right": 64,
+            "total": 144,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 3,
+            "false": 0,
+            "first": 77,
+            "good_rejected": 33,
+            "reject": 36,
+            "right": 44,
+            "total": 124,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 1,
+            "false": 3,
+            "first": 79,
+            "good_rejected": 6,
+            "reject": 7,
+            "right": 73,
+            "total": 150,
+            "wrong": 0
+          }
+        },
+        "clean": {
+          "bad_rejected": 4,
+          "false": 0,
+          "first": 76,
+          "good_rejected": 43,
+          "reject": 47,
+          "right": 33,
+          "total": 113,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 0,
+          "wrong_address": 0
+        },
+        "requests": 120
+      }
+    }
+  },
+  "past_power": [
+    48.8557,
+    51.8727,
+    52.072
+  ],
+  "reverse": {
+    "level": {
+      "fall": {
+        "after": {
+          "bad_rejected": 8,
+          "false": 5,
+          "first": 232,
+          "fixed": 2,
+          "good_rejected": 144,
+          "reject": 152,
+          "right": 88,
+          "spoiled": 1,
+          "total": 323,
+          "wrong": 0
+        },
+        "before": {
+          "bad_rejected": 8,
+          "false": 5,
+          "first": 232,
+          "good_rejected": 145,
+          "reject": 153,
+          "right": 87,
+          "total": 322,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 1,
+            "false": 0,
+            "first": 79,
+            "good_rejected": 56,
+            "reject": 57,
+            "right": 23,
+            "total": 103,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 4,
+            "false": 0,
+            "first": 76,
+            "good_rejected": 66,
+            "reject": 70,
+            "right": 10,
+            "total": 90,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 3,
+            "false": 5,
+            "first": 77,
+            "good_rejected": 22,
+            "reject": 25,
+            "right": 55,
+            "total": 130,
+            "wrong": 0
+          }
+        },
+        "clean": {
+          "bad_rejected": 0,
+          "false": 0,
+          "first": 80,
+          "good_rejected": 75,
+          "reject": 75,
+          "right": 5,
+          "total": 85,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 1,
+          "right_address_rejected": 138,
+          "wrong_address": 7
+        },
+        "requests": 120
+      },
+      "gain": {
+        "after": {
+          "bad_rejected": 0,
+          "false": 5,
+          "first": 240,
+          "fixed": 2,
+          "good_rejected": 8,
+          "reject": 8,
+          "right": 232,
+          "spoiled": 0,
+          "total": 467,
+          "wrong": 0
+        },
+        "before": {
+          "bad_rejected": 0,
+          "false": 5,
+          "first": 240,
+          "good_rejected": 10,
+          "reject": 10,
+          "right": 230,
+          "total": 465,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 1,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 1,
+            "reject": 1,
+            "right": 79,
+            "total": 159,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 0,
+            "false": 4,
+            "first": 80,
+            "good_rejected": 7,
+            "reject": 7,
+            "right": 73,
+            "total": 149,
+            "wrong": 0
+          }
+        },
+        "clean": {
+          "bad_rejected": 0,
+          "false": 0,
+          "first": 80,
+          "good_rejected": 1,
+          "reject": 1,
+          "right": 79,
+          "total": 159,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 0,
+          "wrong_address": 0
+        },
+        "requests": 120
+      },
+      "minus2": {
+        "after": {
+          "bad_rejected": 0,
+          "false": 5,
+          "first": 240,
+          "fixed": 2,
+          "good_rejected": 8,
+          "reject": 8,
+          "right": 232,
+          "spoiled": 0,
+          "total": 467,
+          "wrong": 0
+        },
+        "before": {
+          "bad_rejected": 0,
+          "false": 5,
+          "first": 240,
+          "good_rejected": 10,
+          "reject": 10,
+          "right": 230,
+          "total": 465,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 1,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 1,
+            "reject": 1,
+            "right": 79,
+            "total": 159,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 0,
+            "false": 4,
+            "first": 80,
+            "good_rejected": 7,
+            "reject": 7,
+            "right": 73,
+            "total": 149,
+            "wrong": 0
+          }
+        },
+        "clean": {
+          "bad_rejected": 0,
+          "false": 0,
+          "first": 80,
+          "good_rejected": 1,
+          "reject": 1,
+          "right": 79,
+          "total": 159,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 0,
+          "wrong_address": 0
+        },
+        "requests": 120
+      },
+      "minus5": {
+        "after": {
+          "bad_rejected": 0,
+          "false": 5,
+          "first": 240,
+          "fixed": 2,
+          "good_rejected": 8,
+          "reject": 8,
+          "right": 232,
+          "spoiled": 0,
+          "total": 467,
+          "wrong": 0
+        },
+        "before": {
+          "bad_rejected": 0,
+          "false": 5,
+          "first": 240,
+          "good_rejected": 10,
+          "reject": 10,
+          "right": 230,
+          "total": 465,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 1,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 1,
+            "reject": 1,
+            "right": 79,
+            "total": 159,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 0,
+            "false": 4,
+            "first": 80,
+            "good_rejected": 7,
+            "reject": 7,
+            "right": 73,
+            "total": 149,
+            "wrong": 0
+          }
+        },
+        "clean": {
+          "bad_rejected": 0,
+          "false": 0,
+          "first": 80,
+          "good_rejected": 1,
+          "reject": 1,
+          "right": 79,
+          "total": 159,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 0,
+          "wrong_address": 0
+        },
+        "requests": 120
+      },
+      "normal": {
+        "after": {
+          "bad_rejected": 0,
+          "false": 5,
+          "first": 240,
+          "fixed": 2,
+          "good_rejected": 8,
+          "reject": 8,
+          "right": 232,
+          "spoiled": 0,
+          "total": 467,
+          "wrong": 0
+        },
+        "before": {
+          "bad_rejected": 0,
+          "false": 5,
+          "first": 240,
+          "good_rejected": 10,
+          "reject": 10,
+          "right": 230,
+          "total": 465,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 1,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 1,
+            "reject": 1,
+            "right": 79,
+            "total": 159,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 0,
+            "false": 4,
+            "first": 80,
+            "good_rejected": 7,
+            "reject": 7,
+            "right": 73,
+            "total": 149,
+            "wrong": 0
+          }
+        },
+        "clean": {
+          "bad_rejected": 0,
+          "false": 0,
+          "first": 80,
+          "good_rejected": 1,
+          "reject": 1,
+          "right": 79,
+          "total": 159,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 0,
+          "wrong_address": 0
+        },
+        "requests": 120
+      },
+      "other": {
+        "after": {
+          "bad_rejected": 7,
+          "false": 7,
+          "first": 233,
+          "fixed": 0,
+          "good_rejected": 130,
+          "reject": 137,
+          "right": 103,
+          "spoiled": 2,
+          "total": 336,
+          "wrong": 0
+        },
+        "before": {
+          "bad_rejected": 7,
+          "false": 7,
+          "first": 233,
+          "good_rejected": 128,
+          "reject": 135,
+          "right": 105,
+          "total": 338,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 1,
+            "false": 1,
+            "first": 79,
+            "good_rejected": 60,
+            "reject": 61,
+            "right": 19,
+            "total": 98,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 2,
+            "false": 0,
+            "first": 78,
+            "good_rejected": 45,
+            "reject": 47,
+            "right": 33,
+            "total": 113,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 4,
+            "false": 6,
+            "first": 76,
+            "good_rejected": 25,
+            "reject": 29,
+            "right": 51,
+            "total": 125,
+            "wrong": 0
+          }
+        },
+        "clean": {
+          "bad_rejected": 1,
+          "false": 1,
+          "first": 79,
+          "good_rejected": 59,
+          "reject": 60,
+          "right": 20,
+          "total": 99,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 2,
+          "right_address_rejected": 124,
+          "wrong_address": 7
+        },
+        "requests": 120
+      },
+      "plus5": {
+        "after": {
+          "bad_rejected": 0,
+          "false": 5,
+          "first": 240,
+          "fixed": 2,
+          "good_rejected": 8,
+          "reject": 8,
+          "right": 232,
+          "spoiled": 0,
+          "total": 467,
+          "wrong": 0
+        },
+        "before": {
+          "bad_rejected": 0,
+          "false": 5,
+          "first": 240,
+          "good_rejected": 10,
+          "reject": 10,
+          "right": 230,
+          "total": 465,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 1,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 1,
+            "reject": 1,
+            "right": 79,
+            "total": 159,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 0,
+            "false": 4,
+            "first": 80,
+            "good_rejected": 7,
+            "reject": 7,
+            "right": 73,
+            "total": 149,
+            "wrong": 0
+          }
+        },
+        "clean": {
+          "bad_rejected": 0,
+          "false": 0,
+          "first": 80,
+          "good_rejected": 1,
+          "reject": 1,
+          "right": 79,
+          "total": 159,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 0,
+          "wrong_address": 0
+        },
+        "requests": 120
+      },
+      "quarter": {
+        "after": {
+          "bad_rejected": 17,
+          "false": 6,
+          "first": 222,
+          "fixed": 2,
+          "good_rejected": 148,
+          "reject": 165,
+          "right": 74,
+          "spoiled": 0,
+          "total": 308,
+          "wrong": 1
+        },
+        "before": {
+          "bad_rejected": 16,
+          "false": 6,
+          "first": 223,
+          "good_rejected": 151,
+          "reject": 167,
+          "right": 72,
+          "total": 306,
+          "wrong": 1
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 9,
+            "false": 0,
+            "first": 71,
+            "good_rejected": 66,
+            "reject": 75,
+            "right": 5,
+            "total": 85,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 1,
+            "false": 1,
+            "first": 79,
+            "good_rejected": 55,
+            "reject": 56,
+            "right": 24,
+            "total": 103,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 7,
+            "false": 5,
+            "first": 72,
+            "good_rejected": 27,
+            "reject": 34,
+            "right": 45,
+            "total": 120,
+            "wrong": 1
+          }
+        },
+        "clean": {
+          "bad_rejected": 2,
+          "false": 0,
+          "first": 78,
+          "good_rejected": 73,
+          "reject": 75,
+          "right": 5,
+          "total": 85,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 2,
+          "right_address_rejected": 144,
+          "wrong_address": 16
+        },
+        "requests": 120
+      },
+      "tilt": {
+        "after": {
+          "bad_rejected": 17,
+          "false": 0,
+          "first": 222,
+          "fixed": 3,
+          "good_rejected": 194,
+          "reject": 211,
+          "right": 28,
+          "spoiled": 1,
+          "total": 268,
+          "wrong": 1
+        },
+        "before": {
+          "bad_rejected": 17,
+          "false": 0,
+          "first": 222,
+          "good_rejected": 196,
+          "reject": 213,
+          "right": 26,
+          "total": 266,
+          "wrong": 1
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 1,
+            "false": 0,
+            "first": 79,
+            "good_rejected": 74,
+            "reject": 75,
+            "right": 5,
+            "total": 85,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 6,
+            "false": 0,
+            "first": 74,
+            "good_rejected": 67,
+            "reject": 73,
+            "right": 7,
+            "total": 87,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 10,
+            "false": 0,
+            "first": 69,
+            "good_rejected": 53,
+            "reject": 63,
+            "right": 16,
+            "total": 96,
+            "wrong": 1
+          }
+        },
+        "clean": {
+          "bad_rejected": 0,
+          "false": 0,
+          "first": 80,
+          "good_rejected": 77,
+          "reject": 77,
+          "right": 3,
+          "total": 83,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 189,
+          "wrong_address": 15
+        },
+        "requests": 57
+      },
+      "vary": {
+        "after": {
+          "bad_rejected": 0,
+          "false": 5,
+          "first": 240,
+          "fixed": 2,
+          "good_rejected": 8,
+          "reject": 8,
+          "right": 232,
+          "spoiled": 0,
+          "total": 467,
+          "wrong": 0
+        },
+        "before": {
+          "bad_rejected": 0,
+          "false": 5,
+          "first": 240,
+          "good_rejected": 10,
+          "reject": 10,
+          "right": 230,
+          "total": 465,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 1,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 1,
+            "reject": 1,
+            "right": 79,
+            "total": 159,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 0,
+            "false": 4,
+            "first": 80,
+            "good_rejected": 7,
+            "reject": 7,
+            "right": 73,
+            "total": 149,
+            "wrong": 0
+          }
+        },
+        "clean": {
+          "bad_rejected": 0,
+          "false": 0,
+          "first": 80,
+          "good_rejected": 1,
+          "reject": 1,
+          "right": 79,
+          "total": 159,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 0,
+          "wrong_address": 0
+        },
+        "requests": 120
+      }
+    },
+    "median": {
+      "fall": {
+        "after": {
+          "bad_rejected": 7,
+          "false": 5,
+          "first": 233,
+          "fixed": 1,
+          "good_rejected": 143,
+          "reject": 150,
+          "right": 90,
+          "spoiled": 1,
+          "total": 325,
+          "wrong": 0
+        },
+        "before": {
+          "bad_rejected": 7,
+          "false": 5,
+          "first": 233,
+          "good_rejected": 143,
+          "reject": 150,
+          "right": 90,
+          "total": 325,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 1,
+            "false": 0,
+            "first": 79,
+            "good_rejected": 54,
+            "reject": 55,
+            "right": 25,
+            "total": 105,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 4,
+            "false": 0,
+            "first": 76,
+            "good_rejected": 66,
+            "reject": 70,
+            "right": 10,
+            "total": 90,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 2,
+            "false": 5,
+            "first": 78,
+            "good_rejected": 23,
+            "reject": 25,
+            "right": 55,
+            "total": 130,
+            "wrong": 0
+          }
+        },
+        "clean": {
+          "bad_rejected": 1,
+          "false": 0,
+          "first": 79,
+          "good_rejected": 79,
+          "reject": 80,
+          "right": 0,
+          "total": 80,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 1,
+          "right_address_rejected": 137,
+          "wrong_address": 6
+        },
+        "requests": 120
+      },
+      "gain": {
+        "after": {
+          "bad_rejected": 0,
+          "false": 5,
+          "first": 240,
+          "fixed": 2,
+          "good_rejected": 8,
+          "reject": 8,
+          "right": 232,
+          "spoiled": 1,
+          "total": 467,
+          "wrong": 0
+        },
+        "before": {
+          "bad_rejected": 0,
+          "false": 4,
+          "first": 240,
+          "good_rejected": 10,
+          "reject": 10,
+          "right": 230,
+          "total": 466,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 1,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 1,
+            "reject": 1,
+            "right": 79,
+            "total": 159,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 0,
+            "false": 4,
+            "first": 80,
+            "good_rejected": 7,
+            "reject": 7,
+            "right": 73,
+            "total": 149,
+            "wrong": 0
+          }
+        },
+        "clean": {
+          "bad_rejected": 2,
+          "false": 0,
+          "first": 78,
+          "good_rejected": 77,
+          "reject": 79,
+          "right": 1,
+          "total": 81,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 0,
+          "wrong_address": 0
+        },
+        "requests": 120
+      },
+      "minus2": {
+        "after": {
+          "bad_rejected": 0,
+          "false": 5,
+          "first": 240,
+          "fixed": 2,
+          "good_rejected": 8,
+          "reject": 8,
+          "right": 232,
+          "spoiled": 1,
+          "total": 467,
+          "wrong": 0
+        },
+        "before": {
+          "bad_rejected": 0,
+          "false": 4,
+          "first": 240,
+          "good_rejected": 10,
+          "reject": 10,
+          "right": 230,
+          "total": 466,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 1,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 1,
+            "reject": 1,
+            "right": 79,
+            "total": 159,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 0,
+            "false": 4,
+            "first": 80,
+            "good_rejected": 7,
+            "reject": 7,
+            "right": 73,
+            "total": 149,
+            "wrong": 0
+          }
+        },
+        "clean": {
+          "bad_rejected": 2,
+          "false": 0,
+          "first": 78,
+          "good_rejected": 77,
+          "reject": 79,
+          "right": 1,
+          "total": 81,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 0,
+          "wrong_address": 0
+        },
+        "requests": 120
+      },
+      "minus5": {
+        "after": {
+          "bad_rejected": 0,
+          "false": 5,
+          "first": 240,
+          "fixed": 2,
+          "good_rejected": 8,
+          "reject": 8,
+          "right": 232,
+          "spoiled": 1,
+          "total": 467,
+          "wrong": 0
+        },
+        "before": {
+          "bad_rejected": 0,
+          "false": 4,
+          "first": 240,
+          "good_rejected": 10,
+          "reject": 10,
+          "right": 230,
+          "total": 466,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 1,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 1,
+            "reject": 1,
+            "right": 79,
+            "total": 159,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 0,
+            "false": 4,
+            "first": 80,
+            "good_rejected": 7,
+            "reject": 7,
+            "right": 73,
+            "total": 149,
+            "wrong": 0
+          }
+        },
+        "clean": {
+          "bad_rejected": 2,
+          "false": 0,
+          "first": 78,
+          "good_rejected": 77,
+          "reject": 79,
+          "right": 1,
+          "total": 81,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 0,
+          "wrong_address": 0
+        },
+        "requests": 120
+      },
+      "normal": {
+        "after": {
+          "bad_rejected": 0,
+          "false": 5,
+          "first": 240,
+          "fixed": 2,
+          "good_rejected": 8,
+          "reject": 8,
+          "right": 232,
+          "spoiled": 1,
+          "total": 467,
+          "wrong": 0
+        },
+        "before": {
+          "bad_rejected": 0,
+          "false": 4,
+          "first": 240,
+          "good_rejected": 10,
+          "reject": 10,
+          "right": 230,
+          "total": 466,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 1,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 1,
+            "reject": 1,
+            "right": 79,
+            "total": 159,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 0,
+            "false": 4,
+            "first": 80,
+            "good_rejected": 7,
+            "reject": 7,
+            "right": 73,
+            "total": 149,
+            "wrong": 0
+          }
+        },
+        "clean": {
+          "bad_rejected": 2,
+          "false": 0,
+          "first": 78,
+          "good_rejected": 77,
+          "reject": 79,
+          "right": 1,
+          "total": 81,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 0,
+          "wrong_address": 0
+        },
+        "requests": 120
+      },
+      "other": {
+        "after": {
+          "bad_rejected": 7,
+          "false": 7,
+          "first": 233,
+          "fixed": 0,
+          "good_rejected": 130,
+          "reject": 137,
+          "right": 103,
+          "spoiled": 2,
+          "total": 336,
+          "wrong": 0
+        },
+        "before": {
+          "bad_rejected": 7,
+          "false": 7,
+          "first": 233,
+          "good_rejected": 128,
+          "reject": 135,
+          "right": 105,
+          "total": 338,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 1,
+            "false": 1,
+            "first": 79,
+            "good_rejected": 60,
+            "reject": 61,
+            "right": 19,
+            "total": 98,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 2,
+            "false": 0,
+            "first": 78,
+            "good_rejected": 45,
+            "reject": 47,
+            "right": 33,
+            "total": 113,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 4,
+            "false": 6,
+            "first": 76,
+            "good_rejected": 25,
+            "reject": 29,
+            "right": 51,
+            "total": 125,
+            "wrong": 0
+          }
+        },
+        "clean": {
+          "bad_rejected": 10,
+          "false": 0,
+          "first": 70,
+          "good_rejected": 69,
+          "reject": 79,
+          "right": 1,
+          "total": 81,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 2,
+          "right_address_rejected": 124,
+          "wrong_address": 7
+        },
+        "requests": 120
+      },
+      "plus5": {
+        "after": {
+          "bad_rejected": 0,
+          "false": 5,
+          "first": 240,
+          "fixed": 2,
+          "good_rejected": 8,
+          "reject": 8,
+          "right": 232,
+          "spoiled": 1,
+          "total": 467,
+          "wrong": 0
+        },
+        "before": {
+          "bad_rejected": 0,
+          "false": 4,
+          "first": 240,
+          "good_rejected": 10,
+          "reject": 10,
+          "right": 230,
+          "total": 466,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 1,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 1,
+            "reject": 1,
+            "right": 79,
+            "total": 159,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 0,
+            "false": 4,
+            "first": 80,
+            "good_rejected": 7,
+            "reject": 7,
+            "right": 73,
+            "total": 149,
+            "wrong": 0
+          }
+        },
+        "clean": {
+          "bad_rejected": 2,
+          "false": 0,
+          "first": 78,
+          "good_rejected": 77,
+          "reject": 79,
+          "right": 1,
+          "total": 81,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 0,
+          "wrong_address": 0
+        },
+        "requests": 120
+      },
+      "quarter": {
+        "after": {
+          "bad_rejected": 18,
+          "false": 6,
+          "first": 221,
+          "fixed": 2,
+          "good_rejected": 148,
+          "reject": 166,
+          "right": 73,
+          "spoiled": 0,
+          "total": 307,
+          "wrong": 1
+        },
+        "before": {
+          "bad_rejected": 17,
+          "false": 6,
+          "first": 222,
+          "good_rejected": 151,
+          "reject": 168,
+          "right": 71,
+          "total": 305,
+          "wrong": 1
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 9,
+            "false": 0,
+            "first": 71,
+            "good_rejected": 66,
+            "reject": 75,
+            "right": 5,
+            "total": 85,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 1,
+            "false": 1,
+            "first": 79,
+            "good_rejected": 55,
+            "reject": 56,
+            "right": 24,
+            "total": 103,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 8,
+            "false": 5,
+            "first": 71,
+            "good_rejected": 27,
+            "reject": 35,
+            "right": 44,
+            "total": 119,
+            "wrong": 1
+          }
+        },
+        "clean": {
+          "bad_rejected": 12,
+          "false": 0,
+          "first": 68,
+          "good_rejected": 68,
+          "reject": 80,
+          "right": 0,
+          "total": 80,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 2,
+          "right_address_rejected": 145,
+          "wrong_address": 16
+        },
+        "requests": 120
+      },
+      "tilt": {
+        "after": {
+          "bad_rejected": 17,
+          "false": 0,
+          "first": 222,
+          "fixed": 0,
+          "good_rejected": 196,
+          "reject": 213,
+          "right": 26,
+          "spoiled": 0,
+          "total": 266,
+          "wrong": 1
+        },
+        "before": {
+          "bad_rejected": 17,
+          "false": 0,
+          "first": 222,
+          "good_rejected": 196,
+          "reject": 213,
+          "right": 26,
+          "total": 266,
+          "wrong": 1
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 1,
+            "false": 0,
+            "first": 79,
+            "good_rejected": 74,
+            "reject": 75,
+            "right": 5,
+            "total": 85,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 6,
+            "false": 0,
+            "first": 74,
+            "good_rejected": 68,
+            "reject": 74,
+            "right": 6,
+            "total": 86,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 10,
+            "false": 0,
+            "first": 69,
+            "good_rejected": 54,
+            "reject": 64,
+            "right": 15,
+            "total": 95,
+            "wrong": 1
+          }
+        },
+        "clean": {
+          "bad_rejected": 8,
+          "false": 0,
+          "first": 72,
+          "good_rejected": 72,
+          "reject": 80,
+          "right": 0,
+          "total": 80,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 191,
+          "wrong_address": 15
+        },
+        "requests": 55
+      },
+      "vary": {
+        "after": {
+          "bad_rejected": 0,
+          "false": 5,
+          "first": 240,
+          "fixed": 2,
+          "good_rejected": 8,
+          "reject": 8,
+          "right": 232,
+          "spoiled": 1,
+          "total": 467,
+          "wrong": 0
+        },
+        "before": {
+          "bad_rejected": 0,
+          "false": 4,
+          "first": 240,
+          "good_rejected": 10,
+          "reject": 10,
+          "right": 230,
+          "total": 466,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 1,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 1,
+            "reject": 1,
+            "right": 79,
+            "total": 159,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 0,
+            "false": 4,
+            "first": 80,
+            "good_rejected": 7,
+            "reject": 7,
+            "right": 73,
+            "total": 149,
+            "wrong": 0
+          }
+        },
+        "clean": {
+          "bad_rejected": 2,
+          "false": 0,
+          "first": 78,
+          "good_rejected": 77,
+          "reject": 79,
+          "right": 1,
+          "total": 81,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 0,
+          "wrong_address": 0
+        },
+        "requests": 120
+      }
+    },
+    "raw": {
+      "fall": {
+        "after": {
+          "bad_rejected": 10,
+          "false": 3,
+          "first": 230,
+          "fixed": 1,
+          "good_rejected": 194,
+          "reject": 204,
+          "right": 36,
+          "spoiled": 2,
+          "total": 273,
+          "wrong": 0
+        },
+        "before": {
+          "bad_rejected": 10,
+          "false": 3,
+          "first": 230,
+          "good_rejected": 193,
+          "reject": 203,
+          "right": 37,
+          "total": 274,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 1,
+            "false": 0,
+            "first": 79,
+            "good_rejected": 67,
+            "reject": 68,
+            "right": 12,
+            "total": 92,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 4,
+            "false": 0,
+            "first": 76,
+            "good_rejected": 74,
+            "reject": 78,
+            "right": 2,
+            "total": 82,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 5,
+            "false": 3,
+            "first": 75,
+            "good_rejected": 53,
+            "reject": 58,
+            "right": 22,
+            "total": 99,
+            "wrong": 0
+          }
+        },
+        "clean": {
+          "bad_rejected": 1,
+          "false": 0,
+          "first": 79,
+          "good_rejected": 78,
+          "reject": 79,
+          "right": 1,
+          "total": 81,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 189,
+          "wrong_address": 9
+        },
+        "requests": 91
+      },
+      "gain": {
+        "after": {
+          "bad_rejected": 4,
+          "false": 5,
+          "first": 236,
+          "fixed": 2,
+          "good_rejected": 184,
+          "reject": 188,
+          "right": 52,
+          "spoiled": 0,
+          "total": 287,
+          "wrong": 0
+        },
+        "before": {
+          "bad_rejected": 4,
+          "false": 5,
+          "first": 235,
+          "good_rejected": 185,
+          "reject": 189,
+          "right": 50,
+          "total": 285,
+          "wrong": 1
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 1,
+            "false": 0,
+            "first": 79,
+            "good_rejected": 74,
+            "reject": 75,
+            "right": 5,
+            "total": 85,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 1,
+            "false": 1,
+            "first": 79,
+            "good_rejected": 69,
+            "reject": 70,
+            "right": 10,
+            "total": 89,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 2,
+            "false": 4,
+            "first": 78,
+            "good_rejected": 41,
+            "reject": 43,
+            "right": 37,
+            "total": 113,
+            "wrong": 0
+          }
+        },
+        "clean": {
+          "bad_rejected": 0,
+          "false": 0,
+          "first": 80,
+          "good_rejected": 77,
+          "reject": 77,
+          "right": 3,
+          "total": 83,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 179,
+          "wrong_address": 3
+        },
+        "requests": 114
+      },
+      "minus2": {
+        "after": {
+          "bad_rejected": 10,
+          "false": 0,
+          "first": 229,
+          "fixed": 2,
+          "good_rejected": 191,
+          "reject": 201,
+          "right": 38,
+          "spoiled": 2,
+          "total": 278,
+          "wrong": 1
+        },
+        "before": {
+          "bad_rejected": 10,
+          "false": 0,
+          "first": 229,
+          "good_rejected": 191,
+          "reject": 201,
+          "right": 38,
+          "total": 278,
+          "wrong": 1
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 70,
+            "reject": 70,
+            "right": 10,
+            "total": 90,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 3,
+            "false": 0,
+            "first": 77,
+            "good_rejected": 70,
+            "reject": 73,
+            "right": 7,
+            "total": 87,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 7,
+            "false": 0,
+            "first": 72,
+            "good_rejected": 51,
+            "reject": 58,
+            "right": 21,
+            "total": 101,
+            "wrong": 1
+          }
+        },
+        "clean": {
+          "bad_rejected": 0,
+          "false": 0,
+          "first": 80,
+          "good_rejected": 75,
+          "reject": 75,
+          "right": 5,
+          "total": 85,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 188,
+          "wrong_address": 8
+        },
+        "requests": 58
+      },
+      "minus5": {
+        "after": {
+          "bad_rejected": 155,
+          "false": 0,
+          "first": 85,
+          "fixed": 0,
+          "good_rejected": 85,
+          "reject": 240,
+          "right": 0,
+          "spoiled": 0,
+          "total": 240,
+          "wrong": 0
+        },
+        "before": {
+          "bad_rejected": 154,
+          "false": 0,
+          "first": 86,
+          "good_rejected": 86,
+          "reject": 240,
+          "right": 0,
+          "total": 240,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 38,
+            "false": 0,
+            "first": 42,
+            "good_rejected": 42,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 60,
+            "false": 0,
+            "first": 20,
+            "good_rejected": 20,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 57,
+            "false": 0,
+            "first": 23,
+            "good_rejected": 23,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          }
+        },
+        "clean": {
+          "bad_rejected": 43,
+          "false": 0,
+          "first": 37,
+          "good_rejected": 37,
+          "reject": 80,
+          "right": 0,
+          "total": 80,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 84,
+          "wrong_address": 150
+        },
+        "requests": 54
+      },
+      "normal": {
+        "after": {
+          "bad_rejected": 0,
+          "false": 5,
+          "first": 240,
+          "fixed": 2,
+          "good_rejected": 6,
+          "reject": 6,
+          "right": 234,
+          "spoiled": 0,
+          "total": 469,
+          "wrong": 0
+        },
+        "before": {
+          "bad_rejected": 0,
+          "false": 5,
+          "first": 240,
+          "good_rejected": 8,
+          "reject": 8,
+          "right": 232,
+          "total": 467,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 1,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 0,
+            "false": 4,
+            "first": 80,
+            "good_rejected": 6,
+            "reject": 6,
+            "right": 74,
+            "total": 150,
+            "wrong": 0
+          }
+        },
+        "clean": {
+          "bad_rejected": 0,
+          "false": 0,
+          "first": 80,
+          "good_rejected": 0,
+          "reject": 0,
+          "right": 80,
+          "total": 160,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 0,
+          "wrong_address": 0
+        },
+        "requests": 120
+      },
+      "other": {
+        "after": {
+          "bad_rejected": 5,
+          "false": 8,
+          "first": 234,
+          "fixed": 5,
+          "good_rejected": 148,
+          "reject": 153,
+          "right": 86,
+          "spoiled": 0,
+          "total": 318,
+          "wrong": 1
+        },
+        "before": {
+          "bad_rejected": 5,
+          "false": 8,
+          "first": 233,
+          "good_rejected": 152,
+          "reject": 157,
+          "right": 81,
+          "total": 313,
+          "wrong": 2
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 1,
+            "false": 0,
+            "first": 79,
+            "good_rejected": 60,
+            "reject": 61,
+            "right": 19,
+            "total": 99,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 2,
+            "false": 0,
+            "first": 78,
+            "good_rejected": 54,
+            "reject": 56,
+            "right": 24,
+            "total": 104,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 2,
+            "false": 8,
+            "first": 77,
+            "good_rejected": 34,
+            "reject": 36,
+            "right": 43,
+            "total": 115,
+            "wrong": 1
+          }
+        },
+        "clean": {
+          "bad_rejected": 1,
+          "false": 1,
+          "first": 79,
+          "good_rejected": 60,
+          "reject": 61,
+          "right": 19,
+          "total": 98,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 2,
+          "right_address_rejected": 144,
+          "wrong_address": 6
+        },
+        "requests": 120
+      },
+      "plus5": {
+        "after": {
+          "bad_rejected": 87,
+          "false": 0,
+          "first": 153,
+          "fixed": 0,
+          "good_rejected": 153,
+          "reject": 240,
+          "right": 0,
+          "spoiled": 0,
+          "total": 240,
+          "wrong": 0
+        },
+        "before": {
+          "bad_rejected": 90,
+          "false": 0,
+          "first": 150,
+          "good_rejected": 150,
+          "reject": 240,
+          "right": 0,
+          "total": 240,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 24,
+            "false": 0,
+            "first": 56,
+            "good_rejected": 56,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 34,
+            "false": 0,
+            "first": 46,
+            "good_rejected": 46,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 29,
+            "false": 0,
+            "first": 51,
+            "good_rejected": 51,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          }
+        },
+        "clean": {
+          "bad_rejected": 17,
+          "false": 0,
+          "first": 63,
+          "good_rejected": 63,
+          "reject": 80,
+          "right": 0,
+          "total": 80,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 151,
+          "wrong_address": 83
+        },
+        "requests": 120
+      },
+      "quarter": {
+        "after": {
+          "bad_rejected": 15,
+          "false": 6,
+          "first": 224,
+          "fixed": 1,
+          "good_rejected": 153,
+          "reject": 168,
+          "right": 71,
+          "spoiled": 0,
+          "total": 305,
+          "wrong": 1
+        },
+        "before": {
+          "bad_rejected": 16,
+          "false": 6,
+          "first": 223,
+          "good_rejected": 153,
+          "reject": 169,
+          "right": 70,
+          "total": 304,
+          "wrong": 1
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 8,
+            "false": 0,
+            "first": 72,
+            "good_rejected": 68,
+            "reject": 76,
+            "right": 4,
+            "total": 84,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 1,
+            "false": 1,
+            "first": 79,
+            "good_rejected": 55,
+            "reject": 56,
+            "right": 24,
+            "total": 103,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 6,
+            "false": 5,
+            "first": 73,
+            "good_rejected": 30,
+            "reject": 36,
+            "right": 43,
+            "total": 118,
+            "wrong": 1
+          }
+        },
+        "clean": {
+          "bad_rejected": 2,
+          "false": 0,
+          "first": 78,
+          "good_rejected": 73,
+          "reject": 75,
+          "right": 5,
+          "total": 85,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 149,
+          "wrong_address": 14
+        },
+        "requests": 120
+      },
+      "tilt": {
+        "after": {
+          "bad_rejected": 27,
+          "false": 0,
+          "first": 212,
+          "fixed": 0,
+          "good_rejected": 185,
+          "reject": 212,
+          "right": 27,
+          "spoiled": 0,
+          "total": 267,
+          "wrong": 1
+        },
+        "before": {
+          "bad_rejected": 27,
+          "false": 0,
+          "first": 212,
+          "good_rejected": 185,
+          "reject": 212,
+          "right": 27,
+          "total": 267,
+          "wrong": 1
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 1,
+            "false": 0,
+            "first": 79,
+            "good_rejected": 63,
+            "reject": 64,
+            "right": 16,
+            "total": 96,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 10,
+            "false": 0,
+            "first": 70,
+            "good_rejected": 69,
+            "reject": 79,
+            "right": 1,
+            "total": 81,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 16,
+            "false": 0,
+            "first": 63,
+            "good_rejected": 53,
+            "reject": 69,
+            "right": 10,
+            "total": 90,
+            "wrong": 1
+          }
+        },
+        "clean": {
+          "bad_rejected": 1,
+          "false": 0,
+          "first": 79,
+          "good_rejected": 75,
+          "reject": 76,
+          "right": 4,
+          "total": 84,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 183,
+          "wrong_address": 24
+        },
+        "requests": 48
+      },
+      "vary": {
+        "after": {
+          "bad_rejected": 47,
+          "false": 1,
+          "first": 193,
+          "fixed": 1,
+          "good_rejected": 130,
+          "reject": 177,
+          "right": 63,
+          "spoiled": 1,
+          "total": 302,
+          "wrong": 0
+        },
+        "before": {
+          "bad_rejected": 49,
+          "false": 1,
+          "first": 191,
+          "good_rejected": 128,
+          "reject": 177,
+          "right": 63,
+          "total": 302,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 14,
+            "false": 0,
+            "first": 66,
+            "good_rejected": 50,
+            "reject": 64,
+            "right": 16,
+            "total": 96,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 20,
+            "false": 0,
+            "first": 60,
+            "good_rejected": 42,
+            "reject": 62,
+            "right": 18,
+            "total": 98,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 13,
+            "false": 1,
+            "first": 67,
+            "good_rejected": 38,
+            "reject": 51,
+            "right": 29,
+            "total": 108,
+            "wrong": 0
+          }
+        },
+        "clean": {
+          "bad_rejected": 10,
+          "false": 0,
+          "first": 70,
+          "good_rejected": 49,
+          "reject": 59,
+          "right": 21,
+          "total": 101,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 126,
+          "wrong_address": 45
+        },
+        "requests": 120
+      }
+    },
+    "scan": {
+      "fall": {
+        "after": {
+          "bad_rejected": 1,
+          "false": 11,
+          "first": 239,
+          "fixed": 2,
+          "good_rejected": 6,
+          "reject": 7,
+          "right": 233,
+          "spoiled": 1,
+          "total": 462,
+          "wrong": 0
+        },
+        "before": {
+          "bad_rejected": 1,
+          "false": 10,
+          "first": 239,
+          "good_rejected": 8,
+          "reject": 9,
+          "right": 231,
+          "total": 461,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 1,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 0,
+            "false": 1,
+            "first": 80,
+            "good_rejected": 1,
+            "reject": 1,
+            "right": 79,
+            "total": 158,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 1,
+            "false": 9,
+            "first": 79,
+            "good_rejected": 5,
+            "reject": 6,
+            "right": 74,
+            "total": 145,
+            "wrong": 0
+          }
+        },
+        "clean": {
+          "bad_rejected": 0,
+          "false": 0,
+          "first": 80,
+          "good_rejected": 0,
+          "reject": 0,
+          "right": 80,
+          "total": 160,
+          "wrong": 0
+        },
+        "requests": 120
+      },
+      "normal": {
+        "after": {
+          "bad_rejected": 1,
+          "false": 11,
+          "first": 239,
+          "fixed": 2,
+          "good_rejected": 6,
+          "reject": 7,
+          "right": 233,
+          "spoiled": 1,
+          "total": 462,
+          "wrong": 0
+        },
+        "before": {
+          "bad_rejected": 1,
+          "false": 10,
+          "first": 239,
+          "good_rejected": 8,
+          "reject": 9,
+          "right": 231,
+          "total": 461,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 1,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 0,
+            "false": 1,
+            "first": 80,
+            "good_rejected": 1,
+            "reject": 1,
+            "right": 79,
+            "total": 158,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 1,
+            "false": 9,
+            "first": 79,
+            "good_rejected": 5,
+            "reject": 6,
+            "right": 74,
+            "total": 145,
+            "wrong": 0
+          }
+        },
+        "clean": {
+          "bad_rejected": 0,
+          "false": 0,
+          "first": 80,
+          "good_rejected": 0,
+          "reject": 0,
+          "right": 80,
+          "total": 160,
+          "wrong": 0
+        },
+        "requests": 120
+      },
+      "tilt": {
+        "after": {
+          "bad_rejected": 1,
+          "false": 9,
+          "first": 239,
+          "fixed": 2,
+          "good_rejected": 6,
+          "reject": 7,
+          "right": 233,
+          "spoiled": 0,
+          "total": 464,
+          "wrong": 0
+        },
+        "before": {
+          "bad_rejected": 1,
+          "false": 9,
+          "first": 239,
+          "good_rejected": 8,
+          "reject": 9,
+          "right": 231,
+          "total": 462,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 1,
+            "first": 80,
+            "good_rejected": 0,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 1,
+            "reject": 1,
+            "right": 79,
+            "total": 159,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 1,
+            "false": 8,
+            "first": 79,
+            "good_rejected": 5,
+            "reject": 6,
+            "right": 74,
+            "total": 146,
+            "wrong": 0
+          }
+        },
+        "clean": {
+          "bad_rejected": 0,
+          "false": 0,
+          "first": 80,
+          "good_rejected": 0,
+          "reject": 0,
+          "right": 80,
+          "total": 160,
+          "wrong": 0
+        },
+        "requests": 120
+      }
+    },
+    "slope": {
+      "fall": {
+        "after": {
+          "bad_rejected": 5,
+          "false": 3,
+          "first": 234,
+          "fixed": 2,
+          "good_rejected": 52,
+          "reject": 57,
+          "right": 182,
+          "spoiled": 1,
+          "total": 419,
+          "wrong": 1
+        },
+        "before": {
+          "bad_rejected": 6,
+          "false": 3,
+          "first": 234,
+          "good_rejected": 53,
+          "reject": 59,
+          "right": 181,
+          "total": 418,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 12,
+            "reject": 12,
+            "right": 68,
+            "total": 148,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 5,
+            "false": 0,
+            "first": 75,
+            "good_rejected": 33,
+            "reject": 38,
+            "right": 42,
+            "total": 122,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 0,
+            "false": 3,
+            "first": 79,
+            "good_rejected": 7,
+            "reject": 7,
+            "right": 72,
+            "total": 149,
+            "wrong": 1
+          }
+        },
+        "clean": {
+          "bad_rejected": 2,
+          "false": 0,
+          "first": 78,
+          "good_rejected": 46,
+          "reject": 48,
+          "right": 32,
+          "total": 112,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 0,
+          "wrong_address": 0
+        },
+        "requests": 120
+      },
+      "gain": {
+        "after": {
+          "bad_rejected": 5,
+          "false": 3,
+          "first": 234,
+          "fixed": 2,
+          "good_rejected": 52,
+          "reject": 57,
+          "right": 182,
+          "spoiled": 1,
+          "total": 419,
+          "wrong": 1
+        },
+        "before": {
+          "bad_rejected": 6,
+          "false": 3,
+          "first": 234,
+          "good_rejected": 53,
+          "reject": 59,
+          "right": 181,
+          "total": 418,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 12,
+            "reject": 12,
+            "right": 68,
+            "total": 148,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 5,
+            "false": 0,
+            "first": 75,
+            "good_rejected": 33,
+            "reject": 38,
+            "right": 42,
+            "total": 122,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 0,
+            "false": 3,
+            "first": 79,
+            "good_rejected": 7,
+            "reject": 7,
+            "right": 72,
+            "total": 149,
+            "wrong": 1
+          }
+        },
+        "clean": {
+          "bad_rejected": 2,
+          "false": 0,
+          "first": 78,
+          "good_rejected": 46,
+          "reject": 48,
+          "right": 32,
+          "total": 112,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 0,
+          "wrong_address": 0
+        },
+        "requests": 120
+      },
+      "minus2": {
+        "after": {
+          "bad_rejected": 5,
+          "false": 3,
+          "first": 234,
+          "fixed": 2,
+          "good_rejected": 52,
+          "reject": 57,
+          "right": 182,
+          "spoiled": 1,
+          "total": 419,
+          "wrong": 1
+        },
+        "before": {
+          "bad_rejected": 6,
+          "false": 3,
+          "first": 234,
+          "good_rejected": 53,
+          "reject": 59,
+          "right": 181,
+          "total": 418,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 12,
+            "reject": 12,
+            "right": 68,
+            "total": 148,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 5,
+            "false": 0,
+            "first": 75,
+            "good_rejected": 33,
+            "reject": 38,
+            "right": 42,
+            "total": 122,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 0,
+            "false": 3,
+            "first": 79,
+            "good_rejected": 7,
+            "reject": 7,
+            "right": 72,
+            "total": 149,
+            "wrong": 1
+          }
+        },
+        "clean": {
+          "bad_rejected": 2,
+          "false": 0,
+          "first": 78,
+          "good_rejected": 46,
+          "reject": 48,
+          "right": 32,
+          "total": 112,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 0,
+          "wrong_address": 0
+        },
+        "requests": 120
+      },
+      "minus5": {
+        "after": {
+          "bad_rejected": 5,
+          "false": 3,
+          "first": 234,
+          "fixed": 2,
+          "good_rejected": 52,
+          "reject": 57,
+          "right": 182,
+          "spoiled": 1,
+          "total": 419,
+          "wrong": 1
+        },
+        "before": {
+          "bad_rejected": 6,
+          "false": 3,
+          "first": 234,
+          "good_rejected": 53,
+          "reject": 59,
+          "right": 181,
+          "total": 418,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 12,
+            "reject": 12,
+            "right": 68,
+            "total": 148,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 5,
+            "false": 0,
+            "first": 75,
+            "good_rejected": 33,
+            "reject": 38,
+            "right": 42,
+            "total": 122,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 0,
+            "false": 3,
+            "first": 79,
+            "good_rejected": 7,
+            "reject": 7,
+            "right": 72,
+            "total": 149,
+            "wrong": 1
+          }
+        },
+        "clean": {
+          "bad_rejected": 2,
+          "false": 0,
+          "first": 78,
+          "good_rejected": 46,
+          "reject": 48,
+          "right": 32,
+          "total": 112,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 0,
+          "wrong_address": 0
+        },
+        "requests": 120
+      },
+      "normal": {
+        "after": {
+          "bad_rejected": 5,
+          "false": 3,
+          "first": 234,
+          "fixed": 2,
+          "good_rejected": 52,
+          "reject": 57,
+          "right": 182,
+          "spoiled": 1,
+          "total": 419,
+          "wrong": 1
+        },
+        "before": {
+          "bad_rejected": 6,
+          "false": 3,
+          "first": 234,
+          "good_rejected": 53,
+          "reject": 59,
+          "right": 181,
+          "total": 418,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 12,
+            "reject": 12,
+            "right": 68,
+            "total": 148,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 5,
+            "false": 0,
+            "first": 75,
+            "good_rejected": 33,
+            "reject": 38,
+            "right": 42,
+            "total": 122,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 0,
+            "false": 3,
+            "first": 79,
+            "good_rejected": 7,
+            "reject": 7,
+            "right": 72,
+            "total": 149,
+            "wrong": 1
+          }
+        },
+        "clean": {
+          "bad_rejected": 2,
+          "false": 0,
+          "first": 78,
+          "good_rejected": 46,
+          "reject": 48,
+          "right": 32,
+          "total": 112,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 0,
+          "wrong_address": 0
+        },
+        "requests": 120
+      },
+      "other": {
+        "after": {
+          "bad_rejected": 16,
+          "false": 7,
+          "first": 223,
+          "fixed": 2,
+          "good_rejected": 142,
+          "reject": 158,
+          "right": 81,
+          "spoiled": 1,
+          "total": 314,
+          "wrong": 1
+        },
+        "before": {
+          "bad_rejected": 16,
+          "false": 7,
+          "first": 223,
+          "good_rejected": 143,
+          "reject": 159,
+          "right": 80,
+          "total": 313,
+          "wrong": 1
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 1,
+            "false": 0,
+            "first": 79,
+            "good_rejected": 64,
+            "reject": 65,
+            "right": 15,
+            "total": 95,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 10,
+            "false": 1,
+            "first": 70,
+            "good_rejected": 52,
+            "reject": 62,
+            "right": 18,
+            "total": 97,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 5,
+            "false": 6,
+            "first": 74,
+            "good_rejected": 26,
+            "reject": 31,
+            "right": 48,
+            "total": 122,
+            "wrong": 1
+          }
+        },
+        "clean": {
+          "bad_rejected": 7,
+          "false": 0,
+          "first": 73,
+          "good_rejected": 69,
+          "reject": 76,
+          "right": 4,
+          "total": 84,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 2,
+          "right_address_rejected": 95,
+          "wrong_address": 8
+        },
+        "requests": 112
+      },
+      "plus5": {
+        "after": {
+          "bad_rejected": 5,
+          "false": 3,
+          "first": 234,
+          "fixed": 2,
+          "good_rejected": 52,
+          "reject": 57,
+          "right": 182,
+          "spoiled": 1,
+          "total": 419,
+          "wrong": 1
+        },
+        "before": {
+          "bad_rejected": 6,
+          "false": 3,
+          "first": 234,
+          "good_rejected": 53,
+          "reject": 59,
+          "right": 181,
+          "total": 418,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 12,
+            "reject": 12,
+            "right": 68,
+            "total": 148,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 5,
+            "false": 0,
+            "first": 75,
+            "good_rejected": 33,
+            "reject": 38,
+            "right": 42,
+            "total": 122,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 0,
+            "false": 3,
+            "first": 79,
+            "good_rejected": 7,
+            "reject": 7,
+            "right": 72,
+            "total": 149,
+            "wrong": 1
+          }
+        },
+        "clean": {
+          "bad_rejected": 2,
+          "false": 0,
+          "first": 78,
+          "good_rejected": 46,
+          "reject": 48,
+          "right": 32,
+          "total": 112,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 0,
+          "wrong_address": 0
+        },
+        "requests": 120
+      },
+      "quarter": {
+        "after": {
+          "bad_rejected": 22,
+          "false": 7,
+          "first": 217,
+          "fixed": 4,
+          "good_rejected": 159,
+          "reject": 181,
+          "right": 58,
+          "spoiled": 3,
+          "total": 291,
+          "wrong": 1
+        },
+        "before": {
+          "bad_rejected": 23,
+          "false": 4,
+          "first": 216,
+          "good_rejected": 162,
+          "reject": 185,
+          "right": 54,
+          "total": 290,
+          "wrong": 1
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 7,
+            "false": 0,
+            "first": 73,
+            "good_rejected": 70,
+            "reject": 77,
+            "right": 3,
+            "total": 83,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 6,
+            "false": 1,
+            "first": 74,
+            "good_rejected": 61,
+            "reject": 67,
+            "right": 13,
+            "total": 92,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 9,
+            "false": 6,
+            "first": 70,
+            "good_rejected": 28,
+            "reject": 37,
+            "right": 42,
+            "total": 116,
+            "wrong": 1
+          }
+        },
+        "clean": {
+          "bad_rejected": 7,
+          "false": 0,
+          "first": 73,
+          "good_rejected": 71,
+          "reject": 78,
+          "right": 2,
+          "total": 82,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 5,
+          "right_address_rejected": 116,
+          "wrong_address": 13
+        },
+        "requests": 110
+      },
+      "tilt": {
+        "after": {
+          "bad_rejected": 5,
+          "false": 3,
+          "first": 234,
+          "fixed": 2,
+          "good_rejected": 52,
+          "reject": 57,
+          "right": 182,
+          "spoiled": 1,
+          "total": 419,
+          "wrong": 1
+        },
+        "before": {
+          "bad_rejected": 6,
+          "false": 3,
+          "first": 234,
+          "good_rejected": 53,
+          "reject": 59,
+          "right": 181,
+          "total": 418,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 12,
+            "reject": 12,
+            "right": 68,
+            "total": 148,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 5,
+            "false": 0,
+            "first": 75,
+            "good_rejected": 33,
+            "reject": 38,
+            "right": 42,
+            "total": 122,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 0,
+            "false": 3,
+            "first": 79,
+            "good_rejected": 7,
+            "reject": 7,
+            "right": 72,
+            "total": 149,
+            "wrong": 1
+          }
+        },
+        "clean": {
+          "bad_rejected": 2,
+          "false": 0,
+          "first": 78,
+          "good_rejected": 46,
+          "reject": 48,
+          "right": 32,
+          "total": 112,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 0,
+          "wrong_address": 0
+        },
+        "requests": 120
+      },
+      "vary": {
+        "after": {
+          "bad_rejected": 5,
+          "false": 3,
+          "first": 234,
+          "fixed": 2,
+          "good_rejected": 52,
+          "reject": 57,
+          "right": 182,
+          "spoiled": 1,
+          "total": 419,
+          "wrong": 1
+        },
+        "before": {
+          "bad_rejected": 6,
+          "false": 3,
+          "first": 234,
+          "good_rejected": 53,
+          "reject": 59,
+          "right": 181,
+          "total": 418,
+          "wrong": 0
+        },
+        "by_kind": {
+          "ends": {
+            "bad_rejected": 0,
+            "false": 0,
+            "first": 80,
+            "good_rejected": 12,
+            "reject": 12,
+            "right": 68,
+            "total": 148,
+            "wrong": 0
+          },
+          "middle": {
+            "bad_rejected": 5,
+            "false": 0,
+            "first": 75,
+            "good_rejected": 33,
+            "reject": 38,
+            "right": 42,
+            "total": 122,
+            "wrong": 0
+          },
+          "white": {
+            "bad_rejected": 0,
+            "false": 3,
+            "first": 79,
+            "good_rejected": 7,
+            "reject": 7,
+            "right": 72,
+            "total": 149,
+            "wrong": 1
+          }
+        },
+        "clean": {
+          "bad_rejected": 2,
+          "false": 0,
+          "first": 78,
+          "good_rejected": 46,
+          "reject": 48,
+          "right": 32,
+          "total": 112,
+          "wrong": 0
+        },
+        "old_lost_vs_normal": {
+          "recovered": 0,
+          "right_address_rejected": 0,
+          "wrong_address": 0
+        },
+        "requests": 120
+      }
+    }
+  },
+  "scan_width": 4.885536,
+  "source_hashes": [
+    "caaab1a3c2ced45d66c02e7d43b5c68811e8c671d3ccb99ae88a7ba667881ea5",
+    "fa69c5f097f6ade34fb8cd6b96038f47d2327dd8aff3f2e94d213d6ea7fc1802"
+  ],
+  "wave": {
+    "after_db_range": [
+      1.99997,
+      2.000013
+    ],
+    "before_max_db": 0.0
+  }
+}

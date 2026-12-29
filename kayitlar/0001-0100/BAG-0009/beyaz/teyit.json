@@ -1,0 +1,205 @@
+{
+  "asked": 60,
+  "summary": {
+    "delta": [
+      2,
+      4.3333,
+      8
+    ],
+    "false": [
+      4,
+      5.1667,
+      8
+    ],
+    "net": [
+      -1.0,
+      1.3333,
+      5.0
+    ],
+    "right": [
+      211,
+      212.5,
+      216
+    ],
+    "total": [
+      445,
+      447.3333,
+      451
+    ],
+    "wrong": [
+      2,
+      2.0833,
+      3
+    ]
+  },
+  "trials": [
+    {
+      "delta": 8,
+      "false": 5,
+      "first": 236,
+      "fixed": 9,
+      "net": 5.0,
+      "new": 240,
+      "old": 240,
+      "reject": 22,
+      "right": 216,
+      "spoiled": 1,
+      "total": 451,
+      "wrong": 2
+    },
+    {
+      "delta": 4,
+      "false": 4,
+      "first": 236,
+      "fixed": 4,
+      "net": 1.0,
+      "new": 240,
+      "old": 240,
+      "reject": 27,
+      "right": 211,
+      "spoiled": 0,
+      "total": 447,
+      "wrong": 2
+    },
+    {
+      "delta": 3,
+      "false": 6,
+      "first": 236,
+      "fixed": 5,
+      "net": 0.0,
+      "new": 240,
+      "old": 240,
+      "reject": 26,
+      "right": 212,
+      "spoiled": 2,
+      "total": 446,
+      "wrong": 2
+    },
+    {
+      "delta": 5,
+      "false": 4,
+      "first": 236,
+      "fixed": 5,
+      "net": 2.0,
+      "new": 240,
+      "old": 240,
+      "reject": 26,
+      "right": 212,
+      "spoiled": 0,
+      "total": 448,
+      "wrong": 2
+    },
+    {
+      "delta": 4,
+      "false": 6,
+      "first": 236,
+      "fixed": 6,
+      "net": 1.0,
+      "new": 240,
+      "old": 240,
+      "reject": 25,
+      "right": 213,
+      "spoiled": 2,
+      "total": 447,
+      "wrong": 2
+    },
+    {
+      "delta": 4,
+      "false": 5,
+      "first": 236,
+      "fixed": 5,
+      "net": 1.0,
+      "new": 240,
+      "old": 240,
+      "reject": 26,
+      "right": 212,
+      "spoiled": 1,
+      "total": 447,
+      "wrong": 2
+    },
+    {
+      "delta": 2,
+      "false": 8,
+      "first": 236,
+      "fixed": 6,
+      "net": -1.0,
+      "new": 240,
+      "old": 240,
+      "reject": 25,
+      "right": 213,
+      "spoiled": 4,
+      "total": 445,
+      "wrong": 2
+    },
+    {
+      "delta": 3,
+      "false": 5,
+      "first": 236,
+      "fixed": 4,
+      "net": 0.0,
+      "new": 240,
+      "old": 240,
+      "reject": 27,
+      "right": 211,
+      "spoiled": 1,
+      "total": 446,
+      "wrong": 2
+    },
+    {
+      "delta": 5,
+      "false": 4,
+      "first": 236,
+      "fixed": 5,
+      "net": 2.0,
+      "new": 240,
+      "old": 240,
+      "reject": 26,
+      "right": 212,
+      "spoiled": 0,
+      "total": 448,
+      "wrong": 2
+    },
+    {
+      "delta": 2,
+      "false": 6,
+      "first": 236,
+      "fixed": 4,
+      "net": -1.0,
+      "new": 240,
+      "old": 240,
+      "reject": 27,
+      "right": 211,
+      "spoiled": 2,
+      "total": 445,
+      "wrong": 2
+    },
+    {
+      "delta": 7,
+      "false": 5,
+      "first": 236,
+      "fixed": 8,
+      "net": 4.0,
+      "new": 240,
+      "old": 240,
+      "reject": 23,
+      "right": 215,
+      "spoiled": 1,
+      "total": 450,
+      "wrong": 2
+    },
+    {
+      "delta": 5,
+      "false": 4,
+      "first": 236,
+      "fixed": 5,
+      "net": 2.0,
+      "new": 240,
+      "old": 240,
+      "reject": 25,
+      "right": 212,
+      "spoiled": 0,
+      "total": 448,
+      "wrong": 3
+    }
+  ]
+}

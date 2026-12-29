@@ -1,0 +1,49 @@
+{
+  "id": "BAG-0009",
+  "revizyon": 1,
+  "tarih": "2026-12-29",
+  "baslik": "Seçici ikinci dinleme ve hız değişimi",
+  "hat": "Ses ve olay belleği",
+  "oturumlar": [
+    "DK9-T01",
+    "DK9-T02",
+    "DK9-T03",
+    "DK9-T04",
+    "DK9-T05",
+    "DK9-T06",
+    "DK9-T07",
+    "DK9-T08",
+    "DK9-T09",
+    "DK9-T10"
+  ],
+  "durum": "Deneysel",
+  "onceki": [
+    "BAG-0008"
+  ],
+  "dayanak": [
+    "BAG-0008 deneyleri",
+    "FSDD v1.0.10"
+  ],
+  "etiketler": [
+    "seçici dinleme",
+    "hız",
+    "perde",
+    "ortak hata",
+    "CPU"
+  ],
+  "tekrar": "python3 -B tekrarla.py",
+  "kanit": [
+    "son/main.json",
+    "son/reverse.json",
+    "son/motion.json",
+    "son/motion_reverse.json",
+    "son/past.json",
+    "beyaz/sonuc.json",
+    "beyaz/ek.json",
+    "beyaz/teyit.json",
+    "hiz/sonuc.json",
+    "sinir/sonuc.json",
+    "bellek/sonuc.json"
+  ],
+  "sinir": "Hız değişimi, perde ve ortak ölçüm hatası hâlâ sorunlu. Ek ölçüm aynı sesin başka bir parazitle tekrar gözlenebildiğini varsayıyor."
+}

@@ -12,3 +12,4 @@
 | [BAG-0006](BAG-0006/) | 2026-12-29 | Gürültüyü gerçek değişimden ayırma | Deneysel | [R01](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0006-r01) |
 | [BAG-0007](BAG-0007/) | 2026-12-29 | Ağ ne zaman yeniden dinledi? | Deneysel | [R01](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0007-r01) |
 | [BAG-0008](BAG-0008/) | 2026-12-29 | Değişen ses düzeyinde doğru anıyı bulmak | Deneysel | [R01](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0008-r01) |
+| [BAG-0009](BAG-0009/) | 2026-12-29 | Seçici ikinci dinleme ve hız değişimi | Deneysel | [R01](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0009-r01) |

@@ -1,0 +1,11 @@
+# T02–03 · Seviye sorunu hangi aşamada?
+
+29 Aralık 2026. Yerel plan. BAG-0007'de +2 dB ve zaman kayması toplamları biliniyor. Eski okuyucu, eylem ağı, eşik ve galeriye yazılan temiz kodlar değişmeyecek. Yeni ölçüm ve ağ eğitimi yok.
+
+**T02.** BAG-0007 dinle.py üç eylemini doğrudan çalıştır. İlk ve son adayı, reddedilen doğru adayı, yanlış adresi, kabulü ve yeniye yanlış kabulü ayrı say. İkinci ölçümü yalnız istenenlerde aç. Olağan, ±2 ve ±5 dB, sorgudan sorguya değişen kazanç, alt frekanslardan üstlere doğru doğrusal −3 ila +3 dB eğim ve tersi, %25 geçmiş karışımı, önceki %15 ileri karışım ve +0,8 dB. Her sorgunun iki okumasında aynı kazanç. Temiz sorgular ayrı, ikinci okuma yok. Ana ve ters arşiv. Eşitleme öncesi ve sonrası kazancı ayırmak için yapay dalga ve eski ölçüm koduyla kontrol. Asıl testler önceki log enerji tabloları üzerinde, dalga kaydı yok.
+
+**T03.** Geçmiş iki grupta (15–30) oluşan sorguların toplam gücünü tahmin et. Basit kontrol, geçmişteki bütün log toplamların ortancasına hizalamak. Ana yöntem, yalnız sorgunun mutlak düzeyden bağımsız frekans ve zaman özelliklerini kullanarak yakın geçmiş örneklerinin beklenen düzeyine getirmek. Öğrenme için temiz eş, adres, gürültü adı veya ses sınıfı kullanma. Ayrıca eğimi de bilinmeyen sayan ve profil eğimini yakın geçmişle karşılaştıran kontrol. Tek başına seviye düzeltme eğimi ve zamanı onaramayabilir. Donmuş kararı iki gözlem için de aynı yöntemle çalıştır. Her koşulda 240 eski ve 240 yeni, temizde 80 eski ve 80 yeni. Bunlar 160 dalga kaydının türevleri. İlk testteki +2 dB 51 doğru eski sayımını ve BAG-0007'nin diğer ortak sayımlarını birebir doğrula. Kalibrasyonun ve ek çalışma alanının maliyetini belirt.
+
+## İlk sonuçlardan sonra eklenen kontrol
+
+Salt profille eğim kestirmek olağan sesi fazla bozdu. Ek kontrol olarak geçmişteki eğimlerin standart sapmasıyla aralık genişliğini seçip sorgu başına 11 olası eğimi dene. Her birinde seviye profilini uygula. Donmuş arşivde en yüksek log oranı üreten düzeltmeyi seç. Birinci ve seçilen ikinci gözlemi ayrı ayrı işle. Bu tarama yanlış adaylara yüksek puan verme riskini de artırabilir. Karar eşiğine dokunma. Olağan, artan ve azalan eğimi karşılaştır. Farklı işlemlerin sürelerini eşitleme iddiası yok.

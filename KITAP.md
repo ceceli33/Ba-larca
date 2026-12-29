@@ -63,3 +63,11 @@ Alt frekansları daha dar aralıklara ayıran 16 bantlı iz, ayrılan gruptaki 2
 Dalgayı %1 uzatıp perdesini de değiştirince doğru eski kabulü 1/240’a indi. Ek arama bunu 179’a çıkardı, ancak 18 yeni sorguyu eski sandı.
 
 [Plan](kayitlar/0001-0100/BAG-0008/PLAN.md) · [Yöntem](kayitlar/0001-0100/BAG-0008/tepe/RAPOR.md) · [Sayımlar](kayitlar/0001-0100/BAG-0008/tepe/sonuc.json) · [Deney paketi](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0008-r01)
+
+### [BAG-0009 · Tüm sesleri yeniden ölçmek gerekiyor mu?](kayitlar/0001-0100/BAG-0009/)
+
+160 yeni ses kaydından üretilen 480 sorgunun 60’ında ikinci ölçüm istendi. Doğru karar sayısı 443’ten 449’a çıktı. Öğrenilen bant sınırları beyaz gürültüde beş eski kaydı daha tanırken tüm parazitler birlikte sayıldığında üç net doğru kaybetti.
+
+Hız değişimi, perde ve ortak ölçüm hatası hâlâ sorunlu. Ek ölçüm aynı sesin başka bir parazitle tekrar gözlenebildiğini varsayıyor.
+
+[Plan](kayitlar/0001-0100/BAG-0009/PLAN.md) · [Yöntem](kayitlar/0001-0100/BAG-0009/beyaz/RAPOR.md) · [Sayımlar](kayitlar/0001-0100/BAG-0009/son/main.json) · [Deney paketi](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0009-r01)
