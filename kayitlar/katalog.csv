@@ -8,3 +8,4 @@ BAG-0006,1,2026-12-29,Frekans seçimi ve bellek,Gürültüyü gerçek değişimd
 BAG-0007,1,2026-12-29,Ses ve eylem seçimi,Ağ ne zaman yeniden dinledi?,Deneysel,10,BAG-0006,kayitlar/0001-0100/BAG-0007,https://github.com/ceceli33/Ba-larca/releases/tag/bag-0007-r01
 BAG-0008,1,2026-12-29,Ses ve olay belleği,Değişen ses düzeyinde doğru anıyı bulmak,Deneysel,10,BAG-0007,kayitlar/0001-0100/BAG-0008,https://github.com/ceceli33/Ba-larca/releases/tag/bag-0008-r01
 BAG-0009,1,2026-12-29,Ses ve olay belleği,Seçici ikinci dinleme ve hız değişimi,Deneysel,10,BAG-0008,kayitlar/0001-0100/BAG-0009,https://github.com/ceceli33/Ba-larca/releases/tag/bag-0009-r01
+BAG-0010,1,2026-12-29,Güven ve kalıcı bellek,Güven ve anıların doğrulanması,Deneysel,10,BAG-0009,kayitlar/0001-0100/BAG-0010,https://github.com/ceceli33/Ba-larca/releases/tag/bag-0010-r01

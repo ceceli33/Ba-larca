@@ -71,3 +71,13 @@ Dalgayı %1 uzatıp perdesini de değiştirince doğru eski kabulü 1/240’a in
 Hız değişimi, perde ve ortak ölçüm hatası hâlâ sorunlu. Ek ölçüm aynı sesin başka bir parazitle tekrar gözlenebildiğini varsayıyor.
 
 [Plan](kayitlar/0001-0100/BAG-0009/PLAN.md) · [Yöntem](kayitlar/0001-0100/BAG-0009/beyaz/RAPOR.md) · [Sayımlar](kayitlar/0001-0100/BAG-0009/son/main.json) · [Deney paketi](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0009-r01)
+
+## Güven, denetim ve bellek değişikliği
+
+### [BAG-0010 · İki kaynak aynı yanlışı yaparsa ne olur?](kayitlar/0001-0100/BAG-0010/)
+
+Bellek benzetiminde farklı bir yoldan gelen gecikmeli sonuç, 1.024 yanıltıcı olayda yanlış kalıcı yazmayı 877’den 41’e indirdi. Yararlı olaylardaki doğru yazma da 874’ten 863’e düştü. Ayrı ses deneyinde hız ve perde değişirken iki grubun doğru eski kabulleri 84 ve 79’dan 167 ve 140’a çıktı.
+
+Ortak hata gecikmeli kaynağa da ulaştığında 866 yanlış kayıt yazıldı. Olağan ses hızında önceki yöntemin üstün olduğu koşullar sürdü.
+
+[Plan](kayitlar/0001-0100/BAG-0010/PLAN.md) · [Yöntem](kayitlar/0001-0100/BAG-0010/ani/RAPOR.md) · [Sayımlar](kayitlar/0001-0100/BAG-0010/ani/sonuc.json) · [Deney paketi](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0010-r01)

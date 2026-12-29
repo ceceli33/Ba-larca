@@ -1,0 +1,726 @@
+{
+  "base": {
+    "additional": {
+      "false": 2,
+      "first": 230,
+      "new": 240,
+      "old": 240,
+      "reject": 40,
+      "right": 200,
+      "total": 438,
+      "wrong": 0
+    },
+    "additional_paired": {
+      "delta": -3,
+      "fixed": 5,
+      "spoiled": 8
+    },
+    "by_kind": {
+      "ends": {
+        "false": 0,
+        "first": 80,
+        "new": 80,
+        "old": 80,
+        "reject": 0,
+        "right": 80,
+        "total": 160,
+        "wrong": 0
+      },
+      "middle": {
+        "false": 0,
+        "first": 80,
+        "new": 80,
+        "old": 80,
+        "reject": 0,
+        "right": 80,
+        "total": 160,
+        "wrong": 0
+      },
+      "white": {
+        "false": 4,
+        "first": 69,
+        "new": 80,
+        "old": 80,
+        "reject": 34,
+        "right": 45,
+        "total": 121,
+        "wrong": 1
+      }
+    },
+    "changed": 0,
+    "goal": true,
+    "learned": {
+      "false": 4,
+      "first": 229,
+      "new": 240,
+      "old": 240,
+      "reject": 34,
+      "right": 205,
+      "total": 441,
+      "wrong": 1
+    },
+    "original": {
+      "false": 4,
+      "first": 230,
+      "new": 240,
+      "old": 240,
+      "reject": 34,
+      "right": 205,
+      "total": 441,
+      "wrong": 1
+    },
+    "paired": {
+      "delta": 0,
+      "fixed": 0,
+      "spoiled": 0
+    },
+    "search": {
+      "false": 14,
+      "first": 224,
+      "new": 240,
+      "old": 240,
+      "reject": 34,
+      "right": 205,
+      "total": 431,
+      "wrong": 1
+    },
+    "without_validation": {
+      "false": 4,
+      "first": 230,
+      "new": 240,
+      "old": 240,
+      "reject": 34,
+      "right": 205,
+      "total": 441,
+      "wrong": 1
+    }
+  },
+  "both1": {
+    "additional": {
+      "false": 3,
+      "first": 199,
+      "new": 240,
+      "old": 240,
+      "reject": 109,
+      "right": 131,
+      "total": 368,
+      "wrong": 0
+    },
+    "additional_paired": {
+      "delta": 130,
+      "fixed": 133,
+      "spoiled": 3
+    },
+    "by_kind": {
+      "ends": {
+        "false": 0,
+        "first": 80,
+        "new": 80,
+        "old": 80,
+        "reject": 3,
+        "right": 77,
+        "total": 157,
+        "wrong": 0
+      },
+      "middle": {
+        "false": 0,
+        "first": 75,
+        "new": 80,
+        "old": 80,
+        "reject": 66,
+        "right": 14,
+        "total": 94,
+        "wrong": 0
+      },
+      "white": {
+        "false": 4,
+        "first": 43,
+        "new": 80,
+        "old": 80,
+        "reject": 73,
+        "right": 3,
+        "total": 79,
+        "wrong": 4
+      }
+    },
+    "changed": 92,
+    "goal": false,
+    "learned": {
+      "false": 4,
+      "first": 198,
+      "new": 240,
+      "old": 240,
+      "reject": 142,
+      "right": 94,
+      "total": 330,
+      "wrong": 4
+    },
+    "original": {
+      "false": 4,
+      "first": 46,
+      "new": 240,
+      "old": 240,
+      "reject": 234,
+      "right": 2,
+      "total": 238,
+      "wrong": 4
+    },
+    "paired": {
+      "delta": 92,
+      "fixed": 92,
+      "spoiled": 0
+    },
+    "search": {
+      "false": 13,
+      "first": 198,
+      "new": 240,
+      "old": 240,
+      "reject": 49,
+      "right": 184,
+      "total": 411,
+      "wrong": 7
+    },
+    "without_validation": {
+      "false": 4,
+      "first": 198,
+      "new": 240,
+      "old": 240,
+      "reject": 143,
+      "right": 93,
+      "total": 329,
+      "wrong": 4
+    }
+  },
+  "both2": {
+    "additional": {
+      "false": 3,
+      "first": 192,
+      "new": 240,
+      "old": 240,
+      "reject": 119,
+      "right": 120,
+      "total": 357,
+      "wrong": 1
+    },
+    "additional_paired": {
+      "delta": 120,
+      "fixed": 123,
+      "spoiled": 3
+    },
+    "by_kind": {
+      "ends": {
+        "false": 0,
+        "first": 80,
+        "new": 80,
+        "old": 80,
+        "reject": 11,
+        "right": 69,
+        "total": 149,
+        "wrong": 0
+      },
+      "middle": {
+        "false": 0,
+        "first": 74,
+        "new": 80,
+        "old": 80,
+        "reject": 67,
+        "right": 13,
+        "total": 93,
+        "wrong": 0
+      },
+      "white": {
+        "false": 3,
+        "first": 37,
+        "new": 80,
+        "old": 80,
+        "reject": 78,
+        "right": 0,
+        "total": 77,
+        "wrong": 2
+      }
+    },
+    "changed": 82,
+    "goal": false,
+    "learned": {
+      "false": 3,
+      "first": 191,
+      "new": 240,
+      "old": 240,
+      "reject": 156,
+      "right": 82,
+      "total": 319,
+      "wrong": 2
+    },
+    "original": {
+      "false": 3,
+      "first": 6,
+      "new": 240,
+      "old": 240,
+      "reject": 238,
+      "right": 0,
+      "total": 237,
+      "wrong": 2
+    },
+    "paired": {
+      "delta": 82,
+      "fixed": 82,
+      "spoiled": 0
+    },
+    "search": {
+      "false": 20,
+      "first": 193,
+      "new": 240,
+      "old": 240,
+      "reject": 58,
+      "right": 173,
+      "total": 393,
+      "wrong": 9
+    },
+    "without_validation": {
+      "false": 3,
+      "first": 188,
+      "new": 240,
+      "old": 240,
+      "reject": 157,
+      "right": 81,
+      "total": 318,
+      "wrong": 2
+    }
+  },
+  "clean": {
+    "additional": {
+      "false": 2,
+      "first": 80,
+      "new": 80,
+      "old": 80,
+      "reject": 0,
+      "right": 80,
+      "total": 158,
+      "wrong": 0
+    },
+    "learned": {
+      "false": 0,
+      "first": 80,
+      "new": 80,
+      "old": 80,
+      "reject": 0,
+      "right": 80,
+      "total": 160,
+      "wrong": 0
+    },
+    "original": {
+      "false": 0,
+      "first": 80,
+      "new": 80,
+      "old": 80,
+      "reject": 0,
+      "right": 80,
+      "total": 160,
+      "wrong": 0
+    },
+    "search": {
+      "false": 0,
+      "first": 80,
+      "new": 80,
+      "old": 80,
+      "reject": 0,
+      "right": 80,
+      "total": 160,
+      "wrong": 0
+    },
+    "without_validation": {
+      "false": 0,
+      "first": 80,
+      "new": 80,
+      "old": 80,
+      "reject": 0,
+      "right": 80,
+      "total": 160,
+      "wrong": 0
+    }
+  },
+  "duration": {
+    "additional": {
+      "false": 2,
+      "first": 228,
+      "new": 240,
+      "old": 240,
+      "reject": 40,
+      "right": 200,
+      "total": 438,
+      "wrong": 0
+    },
+    "additional_paired": {
+      "delta": -5,
+      "fixed": 4,
+      "spoiled": 9
+    },
+    "by_kind": {
+      "ends": {
+        "false": 0,
+        "first": 80,
+        "new": 80,
+        "old": 80,
+        "reject": 0,
+        "right": 80,
+        "total": 160,
+        "wrong": 0
+      },
+      "middle": {
+        "false": 0,
+        "first": 80,
+        "new": 80,
+        "old": 80,
+        "reject": 1,
+        "right": 79,
+        "total": 159,
+        "wrong": 0
+      },
+      "white": {
+        "false": 2,
+        "first": 70,
+        "new": 80,
+        "old": 80,
+        "reject": 33,
+        "right": 46,
+        "total": 124,
+        "wrong": 1
+      }
+    },
+    "changed": 0,
+    "goal": true,
+    "learned": {
+      "false": 2,
+      "first": 230,
+      "new": 240,
+      "old": 240,
+      "reject": 34,
+      "right": 205,
+      "total": 443,
+      "wrong": 1
+    },
+    "original": {
+      "false": 2,
+      "first": 230,
+      "new": 240,
+      "old": 240,
+      "reject": 34,
+      "right": 205,
+      "total": 443,
+      "wrong": 1
+    },
+    "paired": {
+      "delta": 0,
+      "fixed": 0,
+      "spoiled": 0
+    },
+    "search": {
+      "false": 16,
+      "first": 221,
+      "new": 240,
+      "old": 240,
+      "reject": 37,
+      "right": 202,
+      "total": 426,
+      "wrong": 1
+    },
+    "without_validation": {
+      "false": 2,
+      "first": 233,
+      "new": 240,
+      "old": 240,
+      "reject": 34,
+      "right": 205,
+      "total": 443,
+      "wrong": 1
+    }
+  },
+  "ordinary": {
+    "additional": {
+      "false": 2,
+      "first": 230,
+      "new": 240,
+      "old": 240,
+      "reject": 37,
+      "right": 203,
+      "total": 441,
+      "wrong": 0
+    },
+    "additional_paired": {
+      "delta": -2,
+      "fixed": 6,
+      "spoiled": 8
+    },
+    "by_kind": {
+      "ends": {
+        "false": 0,
+        "first": 80,
+        "new": 80,
+        "old": 80,
+        "reject": 0,
+        "right": 80,
+        "total": 160,
+        "wrong": 0
+      },
+      "middle": {
+        "false": 0,
+        "first": 80,
+        "new": 80,
+        "old": 80,
+        "reject": 1,
+        "right": 79,
+        "total": 159,
+        "wrong": 0
+      },
+      "white": {
+        "false": 4,
+        "first": 70,
+        "new": 80,
+        "old": 80,
+        "reject": 30,
+        "right": 48,
+        "total": 124,
+        "wrong": 2
+      }
+    },
+    "changed": 0,
+    "goal": true,
+    "learned": {
+      "false": 4,
+      "first": 230,
+      "new": 240,
+      "old": 240,
+      "reject": 31,
+      "right": 207,
+      "total": 443,
+      "wrong": 2
+    },
+    "original": {
+      "false": 4,
+      "first": 236,
+      "new": 240,
+      "old": 240,
+      "reject": 31,
+      "right": 207,
+      "total": 443,
+      "wrong": 2
+    },
+    "paired": {
+      "delta": 0,
+      "fixed": 0,
+      "spoiled": 0
+    },
+    "search": {
+      "false": 20,
+      "first": 231,
+      "new": 240,
+      "old": 240,
+      "reject": 29,
+      "right": 207,
+      "total": 427,
+      "wrong": 4
+    },
+    "without_validation": {
+      "false": 4,
+      "first": 231,
+      "new": 240,
+      "old": 240,
+      "reject": 31,
+      "right": 207,
+      "total": 443,
+      "wrong": 2
+    }
+  },
+  "pitch": {
+    "additional": {
+      "false": 4,
+      "first": 192,
+      "new": 240,
+      "old": 240,
+      "reject": 120,
+      "right": 119,
+      "total": 355,
+      "wrong": 1
+    },
+    "additional_paired": {
+      "delta": 118,
+      "fixed": 121,
+      "spoiled": 3
+    },
+    "by_kind": {
+      "ends": {
+        "false": 0,
+        "first": 80,
+        "new": 80,
+        "old": 80,
+        "reject": 13,
+        "right": 67,
+        "total": 147,
+        "wrong": 0
+      },
+      "middle": {
+        "false": 0,
+        "first": 67,
+        "new": 80,
+        "old": 80,
+        "reject": 70,
+        "right": 10,
+        "total": 90,
+        "wrong": 0
+      },
+      "white": {
+        "false": 3,
+        "first": 44,
+        "new": 80,
+        "old": 80,
+        "reject": 77,
+        "right": 0,
+        "total": 77,
+        "wrong": 3
+      }
+    },
+    "changed": 77,
+    "goal": false,
+    "learned": {
+      "false": 3,
+      "first": 191,
+      "new": 240,
+      "old": 240,
+      "reject": 160,
+      "right": 77,
+      "total": 314,
+      "wrong": 3
+    },
+    "original": {
+      "false": 3,
+      "first": 8,
+      "new": 240,
+      "old": 240,
+      "reject": 237,
+      "right": 0,
+      "total": 237,
+      "wrong": 3
+    },
+    "paired": {
+      "delta": 77,
+      "fixed": 77,
+      "spoiled": 0
+    },
+    "search": {
+      "false": 21,
+      "first": 185,
+      "new": 240,
+      "old": 240,
+      "reject": 59,
+      "right": 171,
+      "total": 390,
+      "wrong": 10
+    },
+    "without_validation": {
+      "false": 3,
+      "first": 182,
+      "new": 240,
+      "old": 240,
+      "reject": 161,
+      "right": 76,
+      "total": 313,
+      "wrong": 3
+    }
+  },
+  "random": {
+    "additional": {
+      "false": 3,
+      "first": 207,
+      "new": 240,
+      "old": 240,
+      "reject": 116,
+      "right": 124,
+      "total": 361,
+      "wrong": 0
+    },
+    "additional_paired": {
+      "delta": 117,
+      "fixed": 122,
+      "spoiled": 5
+    },
+    "by_kind": {
+      "ends": {
+        "false": 0,
+        "first": 80,
+        "new": 80,
+        "old": 80,
+        "reject": 2,
+        "right": 78,
+        "total": 158,
+        "wrong": 0
+      },
+      "middle": {
+        "false": 0,
+        "first": 74,
+        "new": 80,
+        "old": 80,
+        "reject": 68,
+        "right": 12,
+        "total": 92,
+        "wrong": 0
+      },
+      "white": {
+        "false": 1,
+        "first": 53,
+        "new": 80,
+        "old": 80,
+        "reject": 74,
+        "right": 5,
+        "total": 84,
+        "wrong": 1
+      }
+    },
+    "changed": 90,
+    "goal": false,
+    "learned": {
+      "false": 1,
+      "first": 207,
+      "new": 240,
+      "old": 240,
+      "reject": 144,
+      "right": 95,
+      "total": 334,
+      "wrong": 1
+    },
+    "original": {
+      "false": 1,
+      "first": 60,
+      "new": 240,
+      "old": 240,
+      "reject": 234,
+      "right": 5,
+      "total": 244,
+      "wrong": 1
+    },
+    "paired": {
+      "delta": 90,
+      "fixed": 90,
+      "spoiled": 0
+    },
+    "search": {
+      "false": 20,
+      "first": 207,
+      "new": 240,
+      "old": 240,
+      "reject": 52,
+      "right": 185,
+      "total": 405,
+      "wrong": 3
+    },
+    "without_validation": {
+      "false": 1,
+      "first": 208,
+      "new": 240,
+      "old": 240,
+      "reject": 146,
+      "right": 93,
+      "total": 332,
+      "wrong": 1
+    }
+  }
+}

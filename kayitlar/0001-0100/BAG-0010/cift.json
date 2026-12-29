@@ -1,0 +1,40 @@
+{
+  "accept": 0.25,
+  "calibration": [
+    {
+      "asked": 8,
+      "case": "ordinary",
+      "delta_false": 0,
+      "delta_right": 2,
+      "delta_wrong": 1,
+      "reverse": false
+    },
+    {
+      "asked": 8,
+      "case": "speed",
+      "delta_false": 0,
+      "delta_right": 2,
+      "delta_wrong": 0,
+      "reverse": false
+    },
+    {
+      "asked": 3,
+      "case": "ordinary",
+      "delta_false": 0,
+      "delta_right": 0,
+      "delta_wrong": 0,
+      "reverse": true
+    },
+    {
+      "asked": 8,
+      "case": "speed",
+      "delta_false": 1,
+      "delta_right": 2,
+      "delta_wrong": 0,
+      "reverse": true
+    }
+  ],
+  "high": 0.618956081485589,
+  "low": 0.55,
+  "value": 3.65
+}

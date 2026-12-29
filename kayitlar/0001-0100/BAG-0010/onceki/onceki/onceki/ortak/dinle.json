@@ -1,0 +1,92 @@
+{
+  "main": {
+    "bytes": 1280,
+    "changed": 5,
+    "first": {
+      "false": 4,
+      "reject": 4,
+      "right": 235,
+      "total": 471,
+      "wrong": 1
+    },
+    "kinds": {
+      "ends": {
+        "correct_old": 80,
+        "false_new": 0,
+        "reject_old": 0,
+        "requests": 9,
+        "total": 160,
+        "wrong_old": 0
+      },
+      "middle": {
+        "correct_old": 80,
+        "false_new": 1,
+        "reject_old": 0,
+        "requests": 35,
+        "total": 159,
+        "wrong_old": 0
+      },
+      "white": {
+        "correct_old": 76,
+        "false_new": 2,
+        "reject_old": 3,
+        "requests": 76,
+        "total": 154,
+        "wrong_old": 1
+      }
+    },
+    "last": {
+      "false": 3,
+      "reject": 3,
+      "right": 236,
+      "total": 473,
+      "wrong": 1
+    },
+    "requests": 120
+  },
+  "reverse": {
+    "bytes": 1280,
+    "changed": 2,
+    "first": {
+      "false": 5,
+      "reject": 8,
+      "right": 232,
+      "total": 467,
+      "wrong": 0
+    },
+    "kinds": {
+      "ends": {
+        "correct_old": 80,
+        "false_new": 1,
+        "reject_old": 0,
+        "requests": 9,
+        "total": 159,
+        "wrong_old": 0
+      },
+      "middle": {
+        "correct_old": 80,
+        "false_new": 0,
+        "reject_old": 0,
+        "requests": 40,
+        "total": 160,
+        "wrong_old": 0
+      },
+      "white": {
+        "correct_old": 74,
+        "false_new": 4,
+        "reject_old": 6,
+        "requests": 71,
+        "total": 150,
+        "wrong_old": 0
+      }
+    },
+    "last": {
+      "false": 5,
+      "reject": 6,
+      "right": 234,
+      "total": 469,
+      "wrong": 0
+    },
+    "requests": 120
+  }
+}

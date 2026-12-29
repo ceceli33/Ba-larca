@@ -1,0 +1,50 @@
+{
+  "id": "BAG-0010",
+  "revizyon": 1,
+  "tarih": "2026-12-29",
+  "baslik": "Güven ve anıların doğrulanması",
+  "hat": "Güven ve kalıcı bellek",
+  "oturumlar": [
+    "DK10-T01",
+    "DK10-T02",
+    "DK10-T03",
+    "DK10-T04",
+    "DK10-T05",
+    "DK10-T06",
+    "DK10-T07",
+    "DK10-T08",
+    "DK10-T09",
+    "DK10-T10"
+  ],
+  "durum": "Deneysel",
+  "onceki": [
+    "BAG-0009"
+  ],
+  "dayanak": [
+    "BAG-0009 deneyleri",
+    "FSDD v1.0.10"
+  ],
+  "etiketler": [
+    "güven",
+    "gecikmeli sonuç",
+    "duyusal bağımsızlık",
+    "kalıcı kayıt",
+    "CPU"
+  ],
+  "tekrar": "python3 -B tekrarla.py",
+  "kanit": [
+    "ani/sonuc.json",
+    "guven/sonuc.json",
+    "kanit/sonuc.json",
+    "son/6_main.json",
+    "son/6_reverse.json",
+    "son/7_main.json",
+    "son/7_reverse.json",
+    "son/5_main.json",
+    "son/ara.json",
+    "son/past.json",
+    "ayar.json",
+    "cift.json"
+  ],
+  "sinir": "Ortak hata gecikmeli kaynağa da ulaştığında 866 yanlış kayıt yazıldı. Olağan ses hızında önceki yöntemin üstün olduğu koşullar sürdü."
+}

@@ -1,0 +1,6988 @@
+{
+  "absolute": {
+    "bytes": 3312,
+    "results": {
+      "center_odds": {
+        "main": {
+          "chosen": [
+            480,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "clean": {
+            "false": 1,
+            "first": 39,
+            "new": 80,
+            "old": 80,
+            "reject": 73,
+            "right": 7,
+            "total": 86,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 0,
+            "first": 35,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 28,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 0,
+            "first": 38,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 0,
+            "first": 102,
+            "new": 240,
+            "old": 240,
+            "reject": 240,
+            "right": 0,
+            "total": 240,
+            "wrong": 0
+          },
+          "per_speaker": [
+            {
+              "false": 0,
+              "first": 52,
+              "new": 120,
+              "old": 120,
+              "reject": 120,
+              "right": 0,
+              "total": 120,
+              "wrong": 0
+            },
+            {
+              "false": 0,
+              "first": 50,
+              "new": 120,
+              "old": 120,
+              "reject": 120,
+              "right": 0,
+              "total": 120,
+              "wrong": 0
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 12,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 0,
+            "first": 29,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          }
+        },
+        "reverse": {
+          "chosen": [
+            480,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "clean": {
+            "false": 2,
+            "first": 31,
+            "new": 80,
+            "old": 80,
+            "reject": 74,
+            "right": 5,
+            "total": 83,
+            "wrong": 1
+          },
+          "ends": {
+            "false": 0,
+            "first": 29,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 22,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 0,
+            "first": 29,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 0,
+            "first": 85,
+            "new": 240,
+            "old": 240,
+            "reject": 240,
+            "right": 0,
+            "total": 240,
+            "wrong": 0
+          },
+          "per_speaker": [
+            {
+              "false": 0,
+              "first": 35,
+              "new": 120,
+              "old": 120,
+              "reject": 120,
+              "right": 0,
+              "total": 120,
+              "wrong": 0
+            },
+            {
+              "false": 0,
+              "first": 50,
+              "new": 120,
+              "old": 120,
+              "reject": 120,
+              "right": 0,
+              "total": 120,
+              "wrong": 0
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 12,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 0,
+            "first": 27,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          }
+        },
+        "threshold": 61.93205109454695,
+        "tune": {
+          "chosen": [
+            480,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "clean": {
+            "false": 0,
+            "first": 38,
+            "new": 80,
+            "old": 80,
+            "reject": 72,
+            "right": 6,
+            "total": 86,
+            "wrong": 2
+          },
+          "ends": {
+            "false": 0,
+            "first": 35,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 34,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 0,
+            "first": 34,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 0,
+            "first": 104,
+            "new": 240,
+            "old": 240,
+            "reject": 240,
+            "right": 0,
+            "total": 240,
+            "wrong": 0
+          },
+          "per_speaker": [
+            {
+              "false": 0,
+              "first": 73,
+              "new": 120,
+              "old": 120,
+              "reject": 120,
+              "right": 0,
+              "total": 120,
+              "wrong": 0
+            },
+            {
+              "false": 0,
+              "first": 31,
+              "new": 120,
+              "old": 120,
+              "reject": 120,
+              "right": 0,
+              "total": 120,
+              "wrong": 0
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 11,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 0,
+            "first": 35,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          }
+        }
+      },
+      "center_trust": {
+        "main": {
+          "chosen": [
+            480,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "clean": {
+            "false": 7,
+            "first": 39,
+            "new": 80,
+            "old": 80,
+            "reject": 74,
+            "right": 5,
+            "total": 78,
+            "wrong": 1
+          },
+          "ends": {
+            "false": 3,
+            "first": 35,
+            "new": 80,
+            "old": 80,
+            "reject": 76,
+            "right": 4,
+            "total": 81,
+            "wrong": 0
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 28,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 0,
+            "first": 38,
+            "new": 80,
+            "old": 80,
+            "reject": 79,
+            "right": 1,
+            "total": 81,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 3,
+            "first": 102,
+            "new": 240,
+            "old": 240,
+            "reject": 235,
+            "right": 5,
+            "total": 242,
+            "wrong": 0
+          },
+          "per_speaker": [
+            {
+              "false": 3,
+              "first": 52,
+              "new": 120,
+              "old": 120,
+              "reject": 117,
+              "right": 3,
+              "total": 120,
+              "wrong": 0
+            },
+            {
+              "false": 0,
+              "first": 50,
+              "new": 120,
+              "old": 120,
+              "reject": 118,
+              "right": 2,
+              "total": 122,
+              "wrong": 0
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 12,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 0,
+            "first": 29,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          }
+        },
+        "reverse": {
+          "chosen": [
+            480,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "clean": {
+            "false": 1,
+            "first": 31,
+            "new": 80,
+            "old": 80,
+            "reject": 68,
+            "right": 11,
+            "total": 90,
+            "wrong": 1
+          },
+          "ends": {
+            "false": 0,
+            "first": 29,
+            "new": 80,
+            "old": 80,
+            "reject": 71,
+            "right": 8,
+            "total": 88,
+            "wrong": 1
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 22,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 0,
+            "first": 29,
+            "new": 80,
+            "old": 80,
+            "reject": 78,
+            "right": 2,
+            "total": 82,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 0,
+            "first": 85,
+            "new": 240,
+            "old": 240,
+            "reject": 228,
+            "right": 11,
+            "total": 251,
+            "wrong": 1
+          },
+          "per_speaker": [
+            {
+              "false": 0,
+              "first": 35,
+              "new": 120,
+              "old": 120,
+              "reject": 118,
+              "right": 1,
+              "total": 121,
+              "wrong": 1
+            },
+            {
+              "false": 0,
+              "first": 50,
+              "new": 120,
+              "old": 120,
+              "reject": 110,
+              "right": 10,
+              "total": 130,
+              "wrong": 0
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 12,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 0,
+            "first": 27,
+            "new": 80,
+            "old": 80,
+            "reject": 79,
+            "right": 1,
+            "total": 81,
+            "wrong": 0
+          }
+        },
+        "threshold": 0.7671857744141257,
+        "tune": {
+          "chosen": [
+            480,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "clean": {
+            "false": 4,
+            "first": 38,
+            "new": 80,
+            "old": 80,
+            "reject": 69,
+            "right": 10,
+            "total": 86,
+            "wrong": 1
+          },
+          "ends": {
+            "false": 2,
+            "first": 35,
+            "new": 80,
+            "old": 80,
+            "reject": 72,
+            "right": 7,
+            "total": 85,
+            "wrong": 1
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 34,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 0,
+            "first": 34,
+            "new": 80,
+            "old": 80,
+            "reject": 78,
+            "right": 2,
+            "total": 82,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 2,
+            "first": 104,
+            "new": 240,
+            "old": 240,
+            "reject": 230,
+            "right": 9,
+            "total": 247,
+            "wrong": 1
+          },
+          "per_speaker": [
+            {
+              "false": 0,
+              "first": 73,
+              "new": 120,
+              "old": 120,
+              "reject": 112,
+              "right": 8,
+              "total": 128,
+              "wrong": 0
+            },
+            {
+              "false": 2,
+              "first": 31,
+              "new": 120,
+              "old": 120,
+              "reject": 118,
+              "right": 1,
+              "total": 119,
+              "wrong": 1
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 11,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 0,
+            "first": 35,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          }
+        }
+      },
+      "scan_odds": {
+        "main": {
+          "chosen": [
+            15,
+            11,
+            19,
+            30,
+            54,
+            44,
+            72,
+            46,
+            54,
+            39,
+            34,
+            28,
+            34
+          ],
+          "clean": {
+            "false": 1,
+            "first": 51,
+            "new": 80,
+            "old": 80,
+            "reject": 62,
+            "right": 15,
+            "total": 94,
+            "wrong": 3
+          },
+          "ends": {
+            "false": 0,
+            "first": 43,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 27,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 0,
+            "first": 48,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 0,
+            "first": 129,
+            "new": 240,
+            "old": 240,
+            "reject": 240,
+            "right": 0,
+            "total": 240,
+            "wrong": 0
+          },
+          "per_speaker": [
+            {
+              "false": 0,
+              "first": 57,
+              "new": 120,
+              "old": 120,
+              "reject": 120,
+              "right": 0,
+              "total": 120,
+              "wrong": 0
+            },
+            {
+              "false": 0,
+              "first": 72,
+              "new": 120,
+              "old": 120,
+              "reject": 120,
+              "right": 0,
+              "total": 120,
+              "wrong": 0
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 12,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 0,
+            "first": 38,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          }
+        },
+        "reverse": {
+          "chosen": [
+            13,
+            20,
+            35,
+            35,
+            36,
+            52,
+            69,
+            56,
+            36,
+            41,
+            28,
+            24,
+            35
+          ],
+          "clean": {
+            "false": 2,
+            "first": 42,
+            "new": 80,
+            "old": 80,
+            "reject": 62,
+            "right": 13,
+            "total": 91,
+            "wrong": 5
+          },
+          "ends": {
+            "false": 0,
+            "first": 35,
+            "new": 80,
+            "old": 80,
+            "reject": 79,
+            "right": 1,
+            "total": 81,
+            "wrong": 0
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 22,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 0,
+            "first": 35,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 0,
+            "first": 100,
+            "new": 240,
+            "old": 240,
+            "reject": 239,
+            "right": 1,
+            "total": 241,
+            "wrong": 0
+          },
+          "per_speaker": [
+            {
+              "false": 0,
+              "first": 33,
+              "new": 120,
+              "old": 120,
+              "reject": 120,
+              "right": 0,
+              "total": 120,
+              "wrong": 0
+            },
+            {
+              "false": 0,
+              "first": 67,
+              "new": 120,
+              "old": 120,
+              "reject": 119,
+              "right": 1,
+              "total": 121,
+              "wrong": 0
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 10,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 0,
+            "first": 30,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          }
+        },
+        "threshold": 62.676459553932844,
+        "tune": {
+          "chosen": [
+            17,
+            14,
+            36,
+            25,
+            53,
+            56,
+            65,
+            46,
+            41,
+            35,
+            34,
+            16,
+            42
+          ],
+          "clean": {
+            "false": 1,
+            "first": 35,
+            "new": 80,
+            "old": 80,
+            "reject": 60,
+            "right": 15,
+            "total": 94,
+            "wrong": 5
+          },
+          "ends": {
+            "false": 0,
+            "first": 39,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 24,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 0,
+            "first": 37,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 0,
+            "first": 113,
+            "new": 240,
+            "old": 240,
+            "reject": 240,
+            "right": 0,
+            "total": 240,
+            "wrong": 0
+          },
+          "per_speaker": [
+            {
+              "false": 0,
+              "first": 74,
+              "new": 120,
+              "old": 120,
+              "reject": 120,
+              "right": 0,
+              "total": 120,
+              "wrong": 0
+            },
+            {
+              "false": 0,
+              "first": 39,
+              "new": 120,
+              "old": 120,
+              "reject": 120,
+              "right": 0,
+              "total": 120,
+              "wrong": 0
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 7,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 0,
+            "first": 37,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          }
+        }
+      },
+      "scan_trust": {
+        "main": {
+          "chosen": [
+            15,
+            11,
+            19,
+            30,
+            54,
+            44,
+            72,
+            46,
+            54,
+            39,
+            34,
+            28,
+            34
+          ],
+          "clean": {
+            "false": 7,
+            "first": 51,
+            "new": 80,
+            "old": 80,
+            "reject": 51,
+            "right": 26,
+            "total": 99,
+            "wrong": 3
+          },
+          "ends": {
+            "false": 8,
+            "first": 43,
+            "new": 80,
+            "old": 80,
+            "reject": 62,
+            "right": 16,
+            "total": 88,
+            "wrong": 2
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 27,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 0,
+            "first": 48,
+            "new": 80,
+            "old": 80,
+            "reject": 72,
+            "right": 8,
+            "total": 88,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 10,
+            "first": 129,
+            "new": 240,
+            "old": 240,
+            "reject": 210,
+            "right": 27,
+            "total": 257,
+            "wrong": 3
+          },
+          "per_speaker": [
+            {
+              "false": 7,
+              "first": 57,
+              "new": 120,
+              "old": 120,
+              "reject": 107,
+              "right": 11,
+              "total": 124,
+              "wrong": 2
+            },
+            {
+              "false": 3,
+              "first": 72,
+              "new": 120,
+              "old": 120,
+              "reject": 103,
+              "right": 16,
+              "total": 133,
+              "wrong": 1
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 12,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 2,
+            "first": 38,
+            "new": 80,
+            "old": 80,
+            "reject": 76,
+            "right": 3,
+            "total": 81,
+            "wrong": 1
+          }
+        },
+        "reverse": {
+          "chosen": [
+            13,
+            20,
+            35,
+            35,
+            36,
+            52,
+            69,
+            56,
+            36,
+            41,
+            28,
+            24,
+            35
+          ],
+          "clean": {
+            "false": 2,
+            "first": 42,
+            "new": 80,
+            "old": 80,
+            "reject": 58,
+            "right": 19,
+            "total": 97,
+            "wrong": 3
+          },
+          "ends": {
+            "false": 1,
+            "first": 35,
+            "new": 80,
+            "old": 80,
+            "reject": 62,
+            "right": 14,
+            "total": 93,
+            "wrong": 4
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 22,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 1,
+            "first": 35,
+            "new": 80,
+            "old": 80,
+            "reject": 75,
+            "right": 3,
+            "total": 82,
+            "wrong": 2
+          },
+          "noise": {
+            "false": 3,
+            "first": 100,
+            "new": 240,
+            "old": 240,
+            "reject": 213,
+            "right": 20,
+            "total": 257,
+            "wrong": 7
+          },
+          "per_speaker": [
+            {
+              "false": 2,
+              "first": 33,
+              "new": 120,
+              "old": 120,
+              "reject": 107,
+              "right": 7,
+              "total": 125,
+              "wrong": 6
+            },
+            {
+              "false": 1,
+              "first": 67,
+              "new": 120,
+              "old": 120,
+              "reject": 106,
+              "right": 13,
+              "total": 132,
+              "wrong": 1
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 10,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 1,
+            "first": 30,
+            "new": 80,
+            "old": 80,
+            "reject": 76,
+            "right": 3,
+            "total": 82,
+            "wrong": 1
+          }
+        },
+        "threshold": 0.688194450797857,
+        "tune": {
+          "chosen": [
+            17,
+            14,
+            36,
+            25,
+            53,
+            56,
+            65,
+            46,
+            41,
+            35,
+            34,
+            16,
+            42
+          ],
+          "clean": {
+            "false": 4,
+            "first": 35,
+            "new": 80,
+            "old": 80,
+            "reject": 57,
+            "right": 22,
+            "total": 98,
+            "wrong": 1
+          },
+          "ends": {
+            "false": 2,
+            "first": 39,
+            "new": 80,
+            "old": 80,
+            "reject": 62,
+            "right": 16,
+            "total": 94,
+            "wrong": 2
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 24,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 2,
+            "first": 37,
+            "new": 80,
+            "old": 80,
+            "reject": 73,
+            "right": 7,
+            "total": 85,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 4,
+            "first": 113,
+            "new": 240,
+            "old": 240,
+            "reject": 214,
+            "right": 23,
+            "total": 259,
+            "wrong": 3
+          },
+          "per_speaker": [
+            {
+              "false": 2,
+              "first": 74,
+              "new": 120,
+              "old": 120,
+              "reject": 102,
+              "right": 17,
+              "total": 135,
+              "wrong": 1
+            },
+            {
+              "false": 2,
+              "first": 39,
+              "new": 120,
+              "old": 120,
+              "reject": 112,
+              "right": 6,
+              "total": 124,
+              "wrong": 2
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 7,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 0,
+            "first": 37,
+            "new": 80,
+            "old": 80,
+            "reject": 79,
+            "right": 0,
+            "total": 80,
+            "wrong": 1
+          }
+        }
+      }
+    },
+    "sha256": "391b65d500f2518ea7a29bbdbabd4f0f6cab61c4e43661fcdf9bbe6caf92c53d"
+  },
+  "pairs": {
+    "main": {
+      "absolute": {
+        "delta": 122,
+        "fixed": 152,
+        "spoiled": 30
+      },
+      "center": {
+        "delta": 90,
+        "fixed": 117,
+        "spoiled": 27
+      },
+      "odds": {
+        "delta": 131,
+        "fixed": 162,
+        "spoiled": 31
+      }
+    },
+    "reverse": {
+      "absolute": {
+        "delta": 134,
+        "fixed": 155,
+        "spoiled": 21
+      },
+      "center": {
+        "delta": 99,
+        "fixed": 116,
+        "spoiled": 17
+      },
+      "odds": {
+        "delta": 134,
+        "fixed": 153,
+        "spoiled": 19
+      }
+    }
+  },
+  "previous": {
+    "cal": {
+      "fixed": {
+        "clean": {
+          "bad_rejected": 51,
+          "false": 0,
+          "first": 29,
+          "good_rejected": 25,
+          "reject": 76,
+          "right": 4,
+          "total": 84,
+          "wrong": 0
+        },
+        "hard_white": {
+          "bad_rejected": 59,
+          "false": 0,
+          "first": 19,
+          "good_rejected": 18,
+          "reject": 77,
+          "right": 1,
+          "total": 81,
+          "wrong": 2
+        },
+        "noise": {
+          "bad_rejected": 166,
+          "false": 3,
+          "first": 72,
+          "good_rejected": 60,
+          "reject": 226,
+          "right": 12,
+          "total": 249,
+          "wrong": 2
+        },
+        "voice": {
+          "bad_rejected": 67,
+          "false": 0,
+          "first": 13,
+          "good_rejected": 13,
+          "reject": 80,
+          "right": 0,
+          "total": 80,
+          "wrong": 0
+        }
+      },
+      "profile": {
+        "clean": {
+          "bad_rejected": 16,
+          "false": 0,
+          "first": 64,
+          "good_rejected": 36,
+          "reject": 52,
+          "right": 28,
+          "total": 108,
+          "wrong": 0
+        },
+        "hard_white": {
+          "bad_rejected": 57,
+          "false": 0,
+          "first": 23,
+          "good_rejected": 22,
+          "reject": 79,
+          "right": 1,
+          "total": 81,
+          "wrong": 0
+        },
+        "noise": {
+          "bad_rejected": 86,
+          "false": 2,
+          "first": 150,
+          "good_rejected": 83,
+          "reject": 169,
+          "right": 67,
+          "total": 305,
+          "wrong": 4
+        },
+        "voice": {
+          "bad_rejected": 49,
+          "false": 0,
+          "first": 31,
+          "good_rejected": 31,
+          "reject": 80,
+          "right": 0,
+          "total": 80,
+          "wrong": 0
+        }
+      }
+    },
+    "main": {
+      "fixed": {
+        "clean": {
+          "bad_rejected": 51,
+          "false": 0,
+          "first": 29,
+          "good_rejected": 24,
+          "reject": 75,
+          "right": 5,
+          "total": 85,
+          "wrong": 0
+        },
+        "hard_white": {
+          "bad_rejected": 54,
+          "false": 3,
+          "first": 22,
+          "good_rejected": 18,
+          "reject": 72,
+          "right": 4,
+          "total": 81,
+          "wrong": 4
+        },
+        "noise": {
+          "bad_rejected": 154,
+          "false": 10,
+          "first": 81,
+          "good_rejected": 63,
+          "reject": 217,
+          "right": 18,
+          "total": 248,
+          "wrong": 5
+        },
+        "voice": {
+          "bad_rejected": 60,
+          "false": 0,
+          "first": 20,
+          "good_rejected": 20,
+          "reject": 80,
+          "right": 0,
+          "total": 80,
+          "wrong": 0
+        }
+      },
+      "profile": {
+        "clean": {
+          "bad_rejected": 19,
+          "false": 0,
+          "first": 60,
+          "good_rejected": 41,
+          "reject": 60,
+          "right": 19,
+          "total": 99,
+          "wrong": 1
+        },
+        "hard_white": {
+          "bad_rejected": 57,
+          "false": 1,
+          "first": 23,
+          "good_rejected": 22,
+          "reject": 79,
+          "right": 1,
+          "total": 80,
+          "wrong": 0
+        },
+        "noise": {
+          "bad_rejected": 59,
+          "false": 11,
+          "first": 172,
+          "good_rejected": 91,
+          "reject": 150,
+          "right": 81,
+          "total": 310,
+          "wrong": 9
+        },
+        "voice": {
+          "bad_rejected": 48,
+          "false": 0,
+          "first": 32,
+          "good_rejected": 32,
+          "reject": 80,
+          "right": 0,
+          "total": 80,
+          "wrong": 0
+        }
+      }
+    },
+    "reverse": {
+      "fixed": {
+        "clean": {
+          "bad_rejected": 54,
+          "false": 0,
+          "first": 26,
+          "good_rejected": 22,
+          "reject": 76,
+          "right": 4,
+          "total": 84,
+          "wrong": 0
+        },
+        "hard_white": {
+          "bad_rejected": 66,
+          "false": 3,
+          "first": 13,
+          "good_rejected": 13,
+          "reject": 79,
+          "right": 0,
+          "total": 77,
+          "wrong": 1
+        },
+        "noise": {
+          "bad_rejected": 162,
+          "false": 8,
+          "first": 72,
+          "good_rejected": 61,
+          "reject": 223,
+          "right": 11,
+          "total": 243,
+          "wrong": 6
+        },
+        "voice": {
+          "bad_rejected": 64,
+          "false": 0,
+          "first": 16,
+          "good_rejected": 16,
+          "reject": 80,
+          "right": 0,
+          "total": 80,
+          "wrong": 0
+        }
+      },
+      "profile": {
+        "clean": {
+          "bad_rejected": 21,
+          "false": 0,
+          "first": 58,
+          "good_rejected": 32,
+          "reject": 53,
+          "right": 26,
+          "total": 106,
+          "wrong": 1
+        },
+        "hard_white": {
+          "bad_rejected": 55,
+          "false": 0,
+          "first": 25,
+          "good_rejected": 25,
+          "reject": 80,
+          "right": 0,
+          "total": 80,
+          "wrong": 0
+        },
+        "noise": {
+          "bad_rejected": 68,
+          "false": 12,
+          "first": 164,
+          "good_rejected": 78,
+          "reject": 146,
+          "right": 86,
+          "total": 314,
+          "wrong": 8
+        },
+        "voice": {
+          "bad_rejected": 49,
+          "false": 0,
+          "first": 31,
+          "good_rejected": 31,
+          "reject": 80,
+          "right": 0,
+          "total": 80,
+          "wrong": 0
+        }
+      }
+    }
+  },
+  "relative": {
+    "bytes": 3312,
+    "results": {
+      "center_odds": {
+        "main": {
+          "chosen": [
+            480,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "clean": {
+            "false": 11,
+            "first": 59,
+            "new": 80,
+            "old": 80,
+            "reject": 31,
+            "right": 41,
+            "total": 110,
+            "wrong": 8
+          },
+          "ends": {
+            "false": 2,
+            "first": 57,
+            "new": 80,
+            "old": 80,
+            "reject": 48,
+            "right": 26,
+            "total": 104,
+            "wrong": 6
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 23,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 0,
+            "first": 55,
+            "new": 80,
+            "old": 80,
+            "reject": 79,
+            "right": 1,
+            "total": 81,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 2,
+            "first": 163,
+            "new": 240,
+            "old": 240,
+            "reject": 207,
+            "right": 27,
+            "total": 265,
+            "wrong": 6
+          },
+          "per_speaker": [
+            {
+              "false": 1,
+              "first": 81,
+              "new": 120,
+              "old": 120,
+              "reject": 93,
+              "right": 21,
+              "total": 140,
+              "wrong": 6
+            },
+            {
+              "false": 1,
+              "first": 82,
+              "new": 120,
+              "old": 120,
+              "reject": 114,
+              "right": 6,
+              "total": 125,
+              "wrong": 0
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 37,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 0,
+            "first": 51,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          }
+        },
+        "reverse": {
+          "chosen": [
+            480,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "clean": {
+            "false": 17,
+            "first": 54,
+            "new": 80,
+            "old": 80,
+            "reject": 29,
+            "right": 41,
+            "total": 104,
+            "wrong": 10
+          },
+          "ends": {
+            "false": 3,
+            "first": 57,
+            "new": 80,
+            "old": 80,
+            "reject": 50,
+            "right": 28,
+            "total": 105,
+            "wrong": 2
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 25,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 0,
+            "first": 56,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 3,
+            "first": 163,
+            "new": 240,
+            "old": 240,
+            "reject": 210,
+            "right": 28,
+            "total": 265,
+            "wrong": 2
+          },
+          "per_speaker": [
+            {
+              "false": 3,
+              "first": 89,
+              "new": 120,
+              "old": 120,
+              "reject": 101,
+              "right": 17,
+              "total": 134,
+              "wrong": 2
+            },
+            {
+              "false": 0,
+              "first": 74,
+              "new": 120,
+              "old": 120,
+              "reject": 109,
+              "right": 11,
+              "total": 131,
+              "wrong": 0
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 30,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 0,
+            "first": 50,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          }
+        },
+        "threshold": 48.74477855551782,
+        "tune": {
+          "chosen": [
+            480,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "clean": {
+            "false": 3,
+            "first": 65,
+            "new": 80,
+            "old": 80,
+            "reject": 34,
+            "right": 45,
+            "total": 122,
+            "wrong": 1
+          },
+          "ends": {
+            "false": 2,
+            "first": 63,
+            "new": 80,
+            "old": 80,
+            "reject": 58,
+            "right": 21,
+            "total": 99,
+            "wrong": 1
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 36,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 0,
+            "first": 57,
+            "new": 80,
+            "old": 80,
+            "reject": 74,
+            "right": 5,
+            "total": 85,
+            "wrong": 1
+          },
+          "noise": {
+            "false": 2,
+            "first": 182,
+            "new": 240,
+            "old": 240,
+            "reject": 212,
+            "right": 26,
+            "total": 264,
+            "wrong": 2
+          },
+          "per_speaker": [
+            {
+              "false": 1,
+              "first": 101,
+              "new": 120,
+              "old": 120,
+              "reject": 101,
+              "right": 18,
+              "total": 137,
+              "wrong": 1
+            },
+            {
+              "false": 1,
+              "first": 81,
+              "new": 120,
+              "old": 120,
+              "reject": 111,
+              "right": 8,
+              "total": 127,
+              "wrong": 1
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 32,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 0,
+            "first": 62,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          }
+        }
+      },
+      "center_trust": {
+        "main": {
+          "chosen": [
+            480,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "clean": {
+            "false": 4,
+            "first": 59,
+            "new": 80,
+            "old": 80,
+            "reject": 43,
+            "right": 36,
+            "total": 112,
+            "wrong": 1
+          },
+          "ends": {
+            "false": 3,
+            "first": 57,
+            "new": 80,
+            "old": 80,
+            "reject": 41,
+            "right": 36,
+            "total": 113,
+            "wrong": 3
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 1,
+            "first": 23,
+            "new": 80,
+            "old": 80,
+            "reject": 79,
+            "right": 1,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 5,
+            "first": 55,
+            "new": 80,
+            "old": 80,
+            "reject": 63,
+            "right": 16,
+            "total": 91,
+            "wrong": 1
+          },
+          "noise": {
+            "false": 10,
+            "first": 163,
+            "new": 240,
+            "old": 240,
+            "reject": 177,
+            "right": 59,
+            "total": 289,
+            "wrong": 4
+          },
+          "per_speaker": [
+            {
+              "false": 4,
+              "first": 81,
+              "new": 120,
+              "old": 120,
+              "reject": 82,
+              "right": 35,
+              "total": 151,
+              "wrong": 3
+            },
+            {
+              "false": 6,
+              "first": 82,
+              "new": 120,
+              "old": 120,
+              "reject": 95,
+              "right": 24,
+              "total": 138,
+              "wrong": 1
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 37,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 2,
+            "first": 51,
+            "new": 80,
+            "old": 80,
+            "reject": 73,
+            "right": 7,
+            "total": 85,
+            "wrong": 0
+          }
+        },
+        "reverse": {
+          "chosen": [
+            480,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "clean": {
+            "false": 3,
+            "first": 54,
+            "new": 80,
+            "old": 80,
+            "reject": 47,
+            "right": 28,
+            "total": 105,
+            "wrong": 5
+          },
+          "ends": {
+            "false": 2,
+            "first": 57,
+            "new": 80,
+            "old": 80,
+            "reject": 45,
+            "right": 32,
+            "total": 110,
+            "wrong": 3
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 25,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 4,
+            "first": 56,
+            "new": 80,
+            "old": 80,
+            "reject": 57,
+            "right": 20,
+            "total": 96,
+            "wrong": 3
+          },
+          "noise": {
+            "false": 8,
+            "first": 163,
+            "new": 240,
+            "old": 240,
+            "reject": 173,
+            "right": 60,
+            "total": 292,
+            "wrong": 7
+          },
+          "per_speaker": [
+            {
+              "false": 6,
+              "first": 89,
+              "new": 120,
+              "old": 120,
+              "reject": 91,
+              "right": 27,
+              "total": 141,
+              "wrong": 2
+            },
+            {
+              "false": 2,
+              "first": 74,
+              "new": 120,
+              "old": 120,
+              "reject": 82,
+              "right": 33,
+              "total": 151,
+              "wrong": 5
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 30,
+            "new": 80,
+            "old": 80,
+            "reject": 79,
+            "right": 0,
+            "total": 80,
+            "wrong": 1
+          },
+          "white": {
+            "false": 2,
+            "first": 50,
+            "new": 80,
+            "old": 80,
+            "reject": 71,
+            "right": 8,
+            "total": 86,
+            "wrong": 1
+          }
+        },
+        "threshold": 0.744478318424372,
+        "tune": {
+          "chosen": [
+            480,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "clean": {
+            "false": 4,
+            "first": 65,
+            "new": 80,
+            "old": 80,
+            "reject": 43,
+            "right": 37,
+            "total": 113,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 4,
+            "first": 63,
+            "new": 80,
+            "old": 80,
+            "reject": 48,
+            "right": 32,
+            "total": 108,
+            "wrong": 0
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 36,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 2,
+            "first": 57,
+            "new": 80,
+            "old": 80,
+            "reject": 58,
+            "right": 21,
+            "total": 99,
+            "wrong": 1
+          },
+          "noise": {
+            "false": 6,
+            "first": 182,
+            "new": 240,
+            "old": 240,
+            "reject": 172,
+            "right": 66,
+            "total": 300,
+            "wrong": 2
+          },
+          "per_speaker": [
+            {
+              "false": 4,
+              "first": 101,
+              "new": 120,
+              "old": 120,
+              "reject": 71,
+              "right": 49,
+              "total": 165,
+              "wrong": 0
+            },
+            {
+              "false": 2,
+              "first": 81,
+              "new": 120,
+              "old": 120,
+              "reject": 101,
+              "right": 17,
+              "total": 135,
+              "wrong": 2
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 32,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 0,
+            "first": 62,
+            "new": 80,
+            "old": 80,
+            "reject": 66,
+            "right": 13,
+            "total": 93,
+            "wrong": 1
+          }
+        }
+      },
+      "scan_odds": {
+        "main": {
+          "chosen": [
+            28,
+            20,
+            20,
+            40,
+            46,
+            62,
+            60,
+            58,
+            43,
+            34,
+            34,
+            20,
+            15
+          ],
+          "clean": {
+            "false": 12,
+            "first": 77,
+            "new": 80,
+            "old": 80,
+            "reject": 9,
+            "right": 69,
+            "total": 137,
+            "wrong": 2
+          },
+          "ends": {
+            "false": 0,
+            "first": 74,
+            "new": 80,
+            "old": 80,
+            "reject": 71,
+            "right": 8,
+            "total": 88,
+            "wrong": 1
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 16,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 0,
+            "first": 75,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 0,
+            "first": 215,
+            "new": 240,
+            "old": 240,
+            "reject": 231,
+            "right": 8,
+            "total": 248,
+            "wrong": 1
+          },
+          "per_speaker": [
+            {
+              "false": 0,
+              "first": 99,
+              "new": 120,
+              "old": 120,
+              "reject": 115,
+              "right": 4,
+              "total": 124,
+              "wrong": 1
+            },
+            {
+              "false": 0,
+              "first": 116,
+              "new": 120,
+              "old": 120,
+              "reject": 116,
+              "right": 4,
+              "total": 124,
+              "wrong": 0
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 34,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 0,
+            "first": 66,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          }
+        },
+        "reverse": {
+          "chosen": [
+            16,
+            26,
+            20,
+            26,
+            43,
+            71,
+            75,
+            55,
+            41,
+            34,
+            30,
+            20,
+            23
+          ],
+          "clean": {
+            "false": 13,
+            "first": 72,
+            "new": 80,
+            "old": 80,
+            "reject": 7,
+            "right": 66,
+            "total": 133,
+            "wrong": 7
+          },
+          "ends": {
+            "false": 0,
+            "first": 79,
+            "new": 80,
+            "old": 80,
+            "reject": 63,
+            "right": 17,
+            "total": 97,
+            "wrong": 0
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 21,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 0,
+            "first": 70,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 0,
+            "first": 218,
+            "new": 240,
+            "old": 240,
+            "reject": 223,
+            "right": 17,
+            "total": 257,
+            "wrong": 0
+          },
+          "per_speaker": [
+            {
+              "false": 0,
+              "first": 112,
+              "new": 120,
+              "old": 120,
+              "reject": 115,
+              "right": 5,
+              "total": 125,
+              "wrong": 0
+            },
+            {
+              "false": 0,
+              "first": 106,
+              "new": 120,
+              "old": 120,
+              "reject": 108,
+              "right": 12,
+              "total": 132,
+              "wrong": 0
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 36,
+            "new": 80,
+            "old": 80,
+            "reject": 79,
+            "right": 1,
+            "total": 81,
+            "wrong": 0
+          },
+          "white": {
+            "false": 0,
+            "first": 69,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          }
+        },
+        "threshold": 59.251791607513496,
+        "tune": {
+          "chosen": [
+            7,
+            16,
+            31,
+            29,
+            45,
+            72,
+            62,
+            62,
+            39,
+            31,
+            39,
+            24,
+            23
+          ],
+          "clean": {
+            "false": 4,
+            "first": 75,
+            "new": 80,
+            "old": 80,
+            "reject": 24,
+            "right": 54,
+            "total": 130,
+            "wrong": 2
+          },
+          "ends": {
+            "false": 2,
+            "first": 76,
+            "new": 80,
+            "old": 80,
+            "reject": 74,
+            "right": 6,
+            "total": 84,
+            "wrong": 0
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 31,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 0,
+            "first": 63,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 2,
+            "first": 206,
+            "new": 240,
+            "old": 240,
+            "reject": 234,
+            "right": 6,
+            "total": 244,
+            "wrong": 0
+          },
+          "per_speaker": [
+            {
+              "false": 1,
+              "first": 118,
+              "new": 120,
+              "old": 120,
+              "reject": 115,
+              "right": 5,
+              "total": 124,
+              "wrong": 0
+            },
+            {
+              "false": 1,
+              "first": 88,
+              "new": 120,
+              "old": 120,
+              "reject": 119,
+              "right": 1,
+              "total": 120,
+              "wrong": 0
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 24,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 0,
+            "first": 67,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          }
+        }
+      },
+      "scan_trust": {
+        "main": {
+          "chosen": [
+            28,
+            20,
+            20,
+            40,
+            46,
+            62,
+            60,
+            58,
+            43,
+            34,
+            34,
+            20,
+            15
+          ],
+          "clean": {
+            "false": 4,
+            "first": 77,
+            "new": 80,
+            "old": 80,
+            "reject": 10,
+            "right": 68,
+            "total": 144,
+            "wrong": 2
+          },
+          "ends": {
+            "false": 6,
+            "first": 74,
+            "new": 80,
+            "old": 80,
+            "reject": 6,
+            "right": 69,
+            "total": 143,
+            "wrong": 5
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 2,
+            "first": 16,
+            "new": 80,
+            "old": 80,
+            "reject": 78,
+            "right": 2,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 9,
+            "first": 75,
+            "new": 80,
+            "old": 80,
+            "reject": 18,
+            "right": 59,
+            "total": 130,
+            "wrong": 3
+          },
+          "noise": {
+            "false": 31,
+            "first": 215,
+            "new": 240,
+            "old": 240,
+            "reject": 56,
+            "right": 170,
+            "total": 379,
+            "wrong": 14
+          },
+          "per_speaker": [
+            {
+              "false": 25,
+              "first": 99,
+              "new": 120,
+              "old": 120,
+              "reject": 27,
+              "right": 81,
+              "total": 176,
+              "wrong": 12
+            },
+            {
+              "false": 6,
+              "first": 116,
+              "new": 120,
+              "old": 120,
+              "reject": 29,
+              "right": 89,
+              "total": 203,
+              "wrong": 2
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 34,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 16,
+            "first": 66,
+            "new": 80,
+            "old": 80,
+            "reject": 32,
+            "right": 42,
+            "total": 106,
+            "wrong": 6
+          }
+        },
+        "reverse": {
+          "chosen": [
+            16,
+            26,
+            20,
+            26,
+            43,
+            71,
+            75,
+            55,
+            41,
+            34,
+            30,
+            20,
+            23
+          ],
+          "clean": {
+            "false": 2,
+            "first": 72,
+            "new": 80,
+            "old": 80,
+            "reject": 18,
+            "right": 61,
+            "total": 139,
+            "wrong": 1
+          },
+          "ends": {
+            "false": 8,
+            "first": 79,
+            "new": 80,
+            "old": 80,
+            "reject": 8,
+            "right": 72,
+            "total": 144,
+            "wrong": 0
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 21,
+            "new": 80,
+            "old": 80,
+            "reject": 79,
+            "right": 1,
+            "total": 81,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 4,
+            "first": 70,
+            "new": 80,
+            "old": 80,
+            "reject": 21,
+            "right": 54,
+            "total": 130,
+            "wrong": 5
+          },
+          "noise": {
+            "false": 19,
+            "first": 218,
+            "new": 240,
+            "old": 240,
+            "reject": 60,
+            "right": 170,
+            "total": 391,
+            "wrong": 10
+          },
+          "per_speaker": [
+            {
+              "false": 17,
+              "first": 112,
+              "new": 120,
+              "old": 120,
+              "reject": 28,
+              "right": 87,
+              "total": 190,
+              "wrong": 5
+            },
+            {
+              "false": 2,
+              "first": 106,
+              "new": 120,
+              "old": 120,
+              "reject": 32,
+              "right": 83,
+              "total": 201,
+              "wrong": 5
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 36,
+            "new": 80,
+            "old": 80,
+            "reject": 79,
+            "right": 1,
+            "total": 81,
+            "wrong": 0
+          },
+          "white": {
+            "false": 7,
+            "first": 69,
+            "new": 80,
+            "old": 80,
+            "reject": 31,
+            "right": 44,
+            "total": 117,
+            "wrong": 5
+          }
+        },
+        "threshold": 0.5675411250000332,
+        "tune": {
+          "chosen": [
+            7,
+            16,
+            31,
+            29,
+            45,
+            72,
+            62,
+            62,
+            39,
+            31,
+            39,
+            24,
+            23
+          ],
+          "clean": {
+            "false": 1,
+            "first": 75,
+            "new": 80,
+            "old": 80,
+            "reject": 14,
+            "right": 64,
+            "total": 143,
+            "wrong": 2
+          },
+          "ends": {
+            "false": 6,
+            "first": 76,
+            "new": 80,
+            "old": 80,
+            "reject": 17,
+            "right": 62,
+            "total": 136,
+            "wrong": 1
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 1,
+            "first": 31,
+            "new": 80,
+            "old": 80,
+            "reject": 79,
+            "right": 0,
+            "total": 79,
+            "wrong": 1
+          },
+          "middle": {
+            "false": 3,
+            "first": 63,
+            "new": 80,
+            "old": 80,
+            "reject": 37,
+            "right": 39,
+            "total": 116,
+            "wrong": 4
+          },
+          "noise": {
+            "false": 12,
+            "first": 206,
+            "new": 240,
+            "old": 240,
+            "reject": 93,
+            "right": 140,
+            "total": 368,
+            "wrong": 7
+          },
+          "per_speaker": [
+            {
+              "false": 6,
+              "first": 118,
+              "new": 120,
+              "old": 120,
+              "reject": 27,
+              "right": 92,
+              "total": 206,
+              "wrong": 1
+            },
+            {
+              "false": 6,
+              "first": 88,
+              "new": 120,
+              "old": 120,
+              "reject": 66,
+              "right": 48,
+              "total": 162,
+              "wrong": 6
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 24,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 3,
+            "first": 67,
+            "new": 80,
+            "old": 80,
+            "reject": 39,
+            "right": 39,
+            "total": 116,
+            "wrong": 2
+          }
+        }
+      }
+    },
+    "sha256": "fe2d83bf23f6eea160b80c9a0c9892a3a1be3a71702634235d04742dc66defa0"
+  },
+  "seed8009": {
+    "bytes": 3312,
+    "results": {
+      "center_odds": {
+        "main": {
+          "chosen": [
+            480,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "clean": {
+            "false": 11,
+            "first": 59,
+            "new": 80,
+            "old": 80,
+            "reject": 30,
+            "right": 42,
+            "total": 111,
+            "wrong": 8
+          },
+          "ends": {
+            "false": 5,
+            "first": 58,
+            "new": 80,
+            "old": 80,
+            "reject": 37,
+            "right": 37,
+            "total": 112,
+            "wrong": 6
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 21,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 1,
+            "first": 55,
+            "new": 80,
+            "old": 80,
+            "reject": 78,
+            "right": 2,
+            "total": 81,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 6,
+            "first": 165,
+            "new": 240,
+            "old": 240,
+            "reject": 195,
+            "right": 39,
+            "total": 273,
+            "wrong": 6
+          },
+          "per_speaker": [
+            {
+              "false": 5,
+              "first": 81,
+              "new": 120,
+              "old": 120,
+              "reject": 87,
+              "right": 27,
+              "total": 142,
+              "wrong": 6
+            },
+            {
+              "false": 1,
+              "first": 84,
+              "new": 120,
+              "old": 120,
+              "reject": 108,
+              "right": 12,
+              "total": 131,
+              "wrong": 0
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 36,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 0,
+            "first": 52,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          }
+        },
+        "reverse": {
+          "chosen": [
+            480,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "clean": {
+            "false": 16,
+            "first": 54,
+            "new": 80,
+            "old": 80,
+            "reject": 28,
+            "right": 43,
+            "total": 107,
+            "wrong": 9
+          },
+          "ends": {
+            "false": 6,
+            "first": 57,
+            "new": 80,
+            "old": 80,
+            "reject": 40,
+            "right": 36,
+            "total": 110,
+            "wrong": 4
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 21,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 0,
+            "first": 55,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 6,
+            "first": 163,
+            "new": 240,
+            "old": 240,
+            "reject": 200,
+            "right": 36,
+            "total": 270,
+            "wrong": 4
+          },
+          "per_speaker": [
+            {
+              "false": 5,
+              "first": 90,
+              "new": 120,
+              "old": 120,
+              "reject": 96,
+              "right": 21,
+              "total": 136,
+              "wrong": 3
+            },
+            {
+              "false": 1,
+              "first": 73,
+              "new": 120,
+              "old": 120,
+              "reject": 104,
+              "right": 15,
+              "total": 134,
+              "wrong": 1
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 32,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 0,
+            "first": 51,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          }
+        },
+        "threshold": 46.32350450323325,
+        "tune": {
+          "chosen": [
+            480,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "clean": {
+            "false": 4,
+            "first": 64,
+            "new": 80,
+            "old": 80,
+            "reject": 34,
+            "right": 45,
+            "total": 121,
+            "wrong": 1
+          },
+          "ends": {
+            "false": 4,
+            "first": 63,
+            "new": 80,
+            "old": 80,
+            "reject": 40,
+            "right": 39,
+            "total": 115,
+            "wrong": 1
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 34,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 0,
+            "first": 58,
+            "new": 80,
+            "old": 80,
+            "reject": 74,
+            "right": 5,
+            "total": 85,
+            "wrong": 1
+          },
+          "noise": {
+            "false": 4,
+            "first": 182,
+            "new": 240,
+            "old": 240,
+            "reject": 194,
+            "right": 44,
+            "total": 280,
+            "wrong": 2
+          },
+          "per_speaker": [
+            {
+              "false": 2,
+              "first": 99,
+              "new": 120,
+              "old": 120,
+              "reject": 94,
+              "right": 25,
+              "total": 143,
+              "wrong": 1
+            },
+            {
+              "false": 2,
+              "first": 83,
+              "new": 120,
+              "old": 120,
+              "reject": 100,
+              "right": 19,
+              "total": 137,
+              "wrong": 1
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 36,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 0,
+            "first": 61,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          }
+        }
+      },
+      "center_trust": {
+        "main": {
+          "chosen": [
+            480,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "clean": {
+            "false": 6,
+            "first": 59,
+            "new": 80,
+            "old": 80,
+            "reject": 37,
+            "right": 39,
+            "total": 113,
+            "wrong": 4
+          },
+          "ends": {
+            "false": 7,
+            "first": 58,
+            "new": 80,
+            "old": 80,
+            "reject": 36,
+            "right": 40,
+            "total": 113,
+            "wrong": 4
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 1,
+            "first": 21,
+            "new": 80,
+            "old": 80,
+            "reject": 79,
+            "right": 1,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 8,
+            "first": 55,
+            "new": 80,
+            "old": 80,
+            "reject": 53,
+            "right": 24,
+            "total": 96,
+            "wrong": 3
+          },
+          "noise": {
+            "false": 20,
+            "first": 165,
+            "new": 240,
+            "old": 240,
+            "reject": 154,
+            "right": 77,
+            "total": 297,
+            "wrong": 9
+          },
+          "per_speaker": [
+            {
+              "false": 15,
+              "first": 81,
+              "new": 120,
+              "old": 120,
+              "reject": 66,
+              "right": 47,
+              "total": 152,
+              "wrong": 7
+            },
+            {
+              "false": 5,
+              "first": 84,
+              "new": 120,
+              "old": 120,
+              "reject": 88,
+              "right": 30,
+              "total": 145,
+              "wrong": 2
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 36,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 5,
+            "first": 52,
+            "new": 80,
+            "old": 80,
+            "reject": 65,
+            "right": 13,
+            "total": 88,
+            "wrong": 2
+          }
+        },
+        "reverse": {
+          "chosen": [
+            480,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "clean": {
+            "false": 2,
+            "first": 54,
+            "new": 80,
+            "old": 80,
+            "reject": 29,
+            "right": 43,
+            "total": 121,
+            "wrong": 8
+          },
+          "ends": {
+            "false": 8,
+            "first": 57,
+            "new": 80,
+            "old": 80,
+            "reject": 36,
+            "right": 40,
+            "total": 112,
+            "wrong": 4
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 21,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 8,
+            "first": 55,
+            "new": 80,
+            "old": 80,
+            "reject": 44,
+            "right": 30,
+            "total": 102,
+            "wrong": 6
+          },
+          "noise": {
+            "false": 19,
+            "first": 163,
+            "new": 240,
+            "old": 240,
+            "reject": 139,
+            "right": 86,
+            "total": 307,
+            "wrong": 15
+          },
+          "per_speaker": [
+            {
+              "false": 13,
+              "first": 90,
+              "new": 120,
+              "old": 120,
+              "reject": 66,
+              "right": 45,
+              "total": 152,
+              "wrong": 9
+            },
+            {
+              "false": 6,
+              "first": 73,
+              "new": 120,
+              "old": 120,
+              "reject": 73,
+              "right": 41,
+              "total": 155,
+              "wrong": 6
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 32,
+            "new": 80,
+            "old": 80,
+            "reject": 79,
+            "right": 0,
+            "total": 80,
+            "wrong": 1
+          },
+          "white": {
+            "false": 3,
+            "first": 51,
+            "new": 80,
+            "old": 80,
+            "reject": 59,
+            "right": 16,
+            "total": 93,
+            "wrong": 5
+          }
+        },
+        "threshold": 0.67548681590158,
+        "tune": {
+          "chosen": [
+            480,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "clean": {
+            "false": 3,
+            "first": 64,
+            "new": 80,
+            "old": 80,
+            "reject": 34,
+            "right": 46,
+            "total": 123,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 6,
+            "first": 63,
+            "new": 80,
+            "old": 80,
+            "reject": 40,
+            "right": 38,
+            "total": 112,
+            "wrong": 2
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 34,
+            "new": 80,
+            "old": 80,
+            "reject": 79,
+            "right": 1,
+            "total": 81,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 2,
+            "first": 58,
+            "new": 80,
+            "old": 80,
+            "reject": 46,
+            "right": 32,
+            "total": 110,
+            "wrong": 2
+          },
+          "noise": {
+            "false": 9,
+            "first": 182,
+            "new": 240,
+            "old": 240,
+            "reject": 140,
+            "right": 95,
+            "total": 326,
+            "wrong": 5
+          },
+          "per_speaker": [
+            {
+              "false": 3,
+              "first": 99,
+              "new": 120,
+              "old": 120,
+              "reject": 59,
+              "right": 60,
+              "total": 177,
+              "wrong": 1
+            },
+            {
+              "false": 6,
+              "first": 83,
+              "new": 120,
+              "old": 120,
+              "reject": 81,
+              "right": 35,
+              "total": 149,
+              "wrong": 4
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 36,
+            "new": 80,
+            "old": 80,
+            "reject": 79,
+            "right": 1,
+            "total": 81,
+            "wrong": 0
+          },
+          "white": {
+            "false": 1,
+            "first": 61,
+            "new": 80,
+            "old": 80,
+            "reject": 54,
+            "right": 25,
+            "total": 104,
+            "wrong": 1
+          }
+        }
+      },
+      "scan_odds": {
+        "main": {
+          "chosen": [
+            23,
+            26,
+            15,
+            39,
+            50,
+            61,
+            56,
+            58,
+            42,
+            36,
+            33,
+            22,
+            19
+          ],
+          "clean": {
+            "false": 8,
+            "first": 76,
+            "new": 80,
+            "old": 80,
+            "reject": 13,
+            "right": 64,
+            "total": 136,
+            "wrong": 3
+          },
+          "ends": {
+            "false": 0,
+            "first": 73,
+            "new": 80,
+            "old": 80,
+            "reject": 75,
+            "right": 4,
+            "total": 84,
+            "wrong": 1
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 17,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 0,
+            "first": 76,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 0,
+            "first": 214,
+            "new": 240,
+            "old": 240,
+            "reject": 235,
+            "right": 4,
+            "total": 244,
+            "wrong": 1
+          },
+          "per_speaker": [
+            {
+              "false": 0,
+              "first": 99,
+              "new": 120,
+              "old": 120,
+              "reject": 117,
+              "right": 2,
+              "total": 122,
+              "wrong": 1
+            },
+            {
+              "false": 0,
+              "first": 115,
+              "new": 120,
+              "old": 120,
+              "reject": 118,
+              "right": 2,
+              "total": 122,
+              "wrong": 0
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 32,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 0,
+            "first": 65,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          }
+        },
+        "reverse": {
+          "chosen": [
+            14,
+            30,
+            21,
+            27,
+            43,
+            73,
+            71,
+            56,
+            42,
+            29,
+            33,
+            19,
+            22
+          ],
+          "clean": {
+            "false": 4,
+            "first": 74,
+            "new": 80,
+            "old": 80,
+            "reject": 10,
+            "right": 66,
+            "total": 142,
+            "wrong": 4
+          },
+          "ends": {
+            "false": 0,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 72,
+            "right": 8,
+            "total": 88,
+            "wrong": 0
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 19,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 0,
+            "first": 70,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 0,
+            "first": 219,
+            "new": 240,
+            "old": 240,
+            "reject": 232,
+            "right": 8,
+            "total": 248,
+            "wrong": 0
+          },
+          "per_speaker": [
+            {
+              "false": 0,
+              "first": 112,
+              "new": 120,
+              "old": 120,
+              "reject": 118,
+              "right": 2,
+              "total": 122,
+              "wrong": 0
+            },
+            {
+              "false": 0,
+              "first": 107,
+              "new": 120,
+              "old": 120,
+              "reject": 114,
+              "right": 6,
+              "total": 126,
+              "wrong": 0
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 39,
+            "new": 80,
+            "old": 80,
+            "reject": 79,
+            "right": 1,
+            "total": 81,
+            "wrong": 0
+          },
+          "white": {
+            "false": 0,
+            "first": 69,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          }
+        },
+        "threshold": 61.806206782106344,
+        "tune": {
+          "chosen": [
+            7,
+            15,
+            32,
+            30,
+            43,
+            70,
+            68,
+            57,
+            39,
+            37,
+            37,
+            21,
+            24
+          ],
+          "clean": {
+            "false": 4,
+            "first": 76,
+            "new": 80,
+            "old": 80,
+            "reject": 33,
+            "right": 45,
+            "total": 121,
+            "wrong": 2
+          },
+          "ends": {
+            "false": 1,
+            "first": 79,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 79,
+            "wrong": 0
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 32,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 0,
+            "first": 62,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 1,
+            "first": 211,
+            "new": 240,
+            "old": 240,
+            "reject": 240,
+            "right": 0,
+            "total": 239,
+            "wrong": 0
+          },
+          "per_speaker": [
+            {
+              "false": 1,
+              "first": 118,
+              "new": 120,
+              "old": 120,
+              "reject": 120,
+              "right": 0,
+              "total": 119,
+              "wrong": 0
+            },
+            {
+              "false": 0,
+              "first": 93,
+              "new": 120,
+              "old": 120,
+              "reject": 120,
+              "right": 0,
+              "total": 120,
+              "wrong": 0
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 32,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 0,
+            "first": 70,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          }
+        }
+      },
+      "scan_trust": {
+        "main": {
+          "chosen": [
+            23,
+            26,
+            15,
+            39,
+            50,
+            61,
+            56,
+            58,
+            42,
+            36,
+            33,
+            22,
+            19
+          ],
+          "clean": {
+            "false": 2,
+            "first": 76,
+            "new": 80,
+            "old": 80,
+            "reject": 4,
+            "right": 73,
+            "total": 151,
+            "wrong": 3
+          },
+          "ends": {
+            "false": 6,
+            "first": 73,
+            "new": 80,
+            "old": 80,
+            "reject": 4,
+            "right": 72,
+            "total": 146,
+            "wrong": 4
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 1,
+            "first": 17,
+            "new": 80,
+            "old": 80,
+            "reject": 79,
+            "right": 1,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 8,
+            "first": 76,
+            "new": 80,
+            "old": 80,
+            "reject": 26,
+            "right": 52,
+            "total": 124,
+            "wrong": 2
+          },
+          "noise": {
+            "false": 25,
+            "first": 214,
+            "new": 240,
+            "old": 240,
+            "reject": 68,
+            "right": 161,
+            "total": 376,
+            "wrong": 11
+          },
+          "per_speaker": [
+            {
+              "false": 20,
+              "first": 99,
+              "new": 120,
+              "old": 120,
+              "reject": 35,
+              "right": 75,
+              "total": 175,
+              "wrong": 10
+            },
+            {
+              "false": 5,
+              "first": 115,
+              "new": 120,
+              "old": 120,
+              "reject": 33,
+              "right": 86,
+              "total": 201,
+              "wrong": 1
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 32,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 11,
+            "first": 65,
+            "new": 80,
+            "old": 80,
+            "reject": 38,
+            "right": 37,
+            "total": 106,
+            "wrong": 5
+          }
+        },
+        "reverse": {
+          "chosen": [
+            14,
+            30,
+            21,
+            27,
+            43,
+            73,
+            71,
+            56,
+            42,
+            29,
+            33,
+            19,
+            22
+          ],
+          "clean": {
+            "false": 2,
+            "first": 74,
+            "new": 80,
+            "old": 80,
+            "reject": 9,
+            "right": 68,
+            "total": 146,
+            "wrong": 3
+          },
+          "ends": {
+            "false": 7,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 2,
+            "right": 78,
+            "total": 151,
+            "wrong": 0
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 19,
+            "new": 80,
+            "old": 80,
+            "reject": 79,
+            "right": 0,
+            "total": 80,
+            "wrong": 1
+          },
+          "middle": {
+            "false": 2,
+            "first": 70,
+            "new": 80,
+            "old": 80,
+            "reject": 27,
+            "right": 49,
+            "total": 127,
+            "wrong": 4
+          },
+          "noise": {
+            "false": 14,
+            "first": 219,
+            "new": 240,
+            "old": 240,
+            "reject": 68,
+            "right": 163,
+            "total": 389,
+            "wrong": 9
+          },
+          "per_speaker": [
+            {
+              "false": 12,
+              "first": 112,
+              "new": 120,
+              "old": 120,
+              "reject": 33,
+              "right": 83,
+              "total": 191,
+              "wrong": 4
+            },
+            {
+              "false": 2,
+              "first": 107,
+              "new": 120,
+              "old": 120,
+              "reject": 35,
+              "right": 80,
+              "total": 198,
+              "wrong": 5
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 39,
+            "new": 80,
+            "old": 80,
+            "reject": 79,
+            "right": 1,
+            "total": 81,
+            "wrong": 0
+          },
+          "white": {
+            "false": 5,
+            "first": 69,
+            "new": 80,
+            "old": 80,
+            "reject": 39,
+            "right": 36,
+            "total": 111,
+            "wrong": 5
+          }
+        },
+        "threshold": 0.7018947041378895,
+        "tune": {
+          "chosen": [
+            7,
+            15,
+            32,
+            30,
+            43,
+            70,
+            68,
+            57,
+            39,
+            37,
+            37,
+            21,
+            24
+          ],
+          "clean": {
+            "false": 4,
+            "first": 76,
+            "new": 80,
+            "old": 80,
+            "reject": 9,
+            "right": 69,
+            "total": 145,
+            "wrong": 2
+          },
+          "ends": {
+            "false": 7,
+            "first": 79,
+            "new": 80,
+            "old": 80,
+            "reject": 10,
+            "right": 69,
+            "total": 142,
+            "wrong": 1
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 32,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 4,
+            "first": 62,
+            "new": 80,
+            "old": 80,
+            "reject": 34,
+            "right": 43,
+            "total": 119,
+            "wrong": 3
+          },
+          "noise": {
+            "false": 12,
+            "first": 211,
+            "new": 240,
+            "old": 240,
+            "reject": 89,
+            "right": 146,
+            "total": 374,
+            "wrong": 5
+          },
+          "per_speaker": [
+            {
+              "false": 6,
+              "first": 118,
+              "new": 120,
+              "old": 120,
+              "reject": 30,
+              "right": 90,
+              "total": 204,
+              "wrong": 0
+            },
+            {
+              "false": 6,
+              "first": 93,
+              "new": 120,
+              "old": 120,
+              "reject": 59,
+              "right": 56,
+              "total": 170,
+              "wrong": 5
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 32,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 1,
+            "first": 70,
+            "new": 80,
+            "old": 80,
+            "reject": 45,
+            "right": 34,
+            "total": 113,
+            "wrong": 1
+          }
+        }
+      }
+    },
+    "sha256": "dbc65a8912fb5dd20db7e52ff548a51e044512812a23da9da06bc7ad77a48aeb"
+  },
+  "seed8010": {
+    "bytes": 3312,
+    "results": {
+      "center_odds": {
+        "main": {
+          "chosen": [
+            480,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "clean": {
+            "false": 14,
+            "first": 58,
+            "new": 80,
+            "old": 80,
+            "reject": 30,
+            "right": 42,
+            "total": 108,
+            "wrong": 8
+          },
+          "ends": {
+            "false": 6,
+            "first": 55,
+            "new": 80,
+            "old": 80,
+            "reject": 37,
+            "right": 35,
+            "total": 109,
+            "wrong": 8
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 22,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 1,
+            "first": 54,
+            "new": 80,
+            "old": 80,
+            "reject": 79,
+            "right": 1,
+            "total": 80,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 7,
+            "first": 160,
+            "new": 240,
+            "old": 240,
+            "reject": 196,
+            "right": 36,
+            "total": 269,
+            "wrong": 8
+          },
+          "per_speaker": [
+            {
+              "false": 6,
+              "first": 80,
+              "new": 120,
+              "old": 120,
+              "reject": 88,
+              "right": 24,
+              "total": 138,
+              "wrong": 8
+            },
+            {
+              "false": 1,
+              "first": 80,
+              "new": 120,
+              "old": 120,
+              "reject": 108,
+              "right": 12,
+              "total": 131,
+              "wrong": 0
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 37,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 0,
+            "first": 51,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          }
+        },
+        "reverse": {
+          "chosen": [
+            480,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "clean": {
+            "false": 15,
+            "first": 54,
+            "new": 80,
+            "old": 80,
+            "reject": 27,
+            "right": 44,
+            "total": 109,
+            "wrong": 9
+          },
+          "ends": {
+            "false": 6,
+            "first": 56,
+            "new": 80,
+            "old": 80,
+            "reject": 42,
+            "right": 33,
+            "total": 107,
+            "wrong": 5
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 17,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 0,
+            "first": 54,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 6,
+            "first": 160,
+            "new": 240,
+            "old": 240,
+            "reject": 202,
+            "right": 33,
+            "total": 267,
+            "wrong": 5
+          },
+          "per_speaker": [
+            {
+              "false": 5,
+              "first": 88,
+              "new": 120,
+              "old": 120,
+              "reject": 96,
+              "right": 20,
+              "total": 135,
+              "wrong": 4
+            },
+            {
+              "false": 1,
+              "first": 72,
+              "new": 120,
+              "old": 120,
+              "reject": 106,
+              "right": 13,
+              "total": 132,
+              "wrong": 1
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 32,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 0,
+            "first": 50,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          }
+        },
+        "threshold": 46.09852038073967,
+        "tune": {
+          "chosen": [
+            480,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "clean": {
+            "false": 4,
+            "first": 65,
+            "new": 80,
+            "old": 80,
+            "reject": 36,
+            "right": 43,
+            "total": 119,
+            "wrong": 1
+          },
+          "ends": {
+            "false": 3,
+            "first": 62,
+            "new": 80,
+            "old": 80,
+            "reject": 49,
+            "right": 30,
+            "total": 107,
+            "wrong": 1
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 32,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 0,
+            "first": 59,
+            "new": 80,
+            "old": 80,
+            "reject": 75,
+            "right": 5,
+            "total": 85,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 3,
+            "first": 185,
+            "new": 240,
+            "old": 240,
+            "reject": 204,
+            "right": 35,
+            "total": 272,
+            "wrong": 1
+          },
+          "per_speaker": [
+            {
+              "false": 2,
+              "first": 101,
+              "new": 120,
+              "old": 120,
+              "reject": 95,
+              "right": 25,
+              "total": 143,
+              "wrong": 0
+            },
+            {
+              "false": 1,
+              "first": 84,
+              "new": 120,
+              "old": 120,
+              "reject": 109,
+              "right": 10,
+              "total": 129,
+              "wrong": 1
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 35,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 0,
+            "first": 64,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          }
+        }
+      },
+      "center_trust": {
+        "main": {
+          "chosen": [
+            480,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "clean": {
+            "false": 7,
+            "first": 58,
+            "new": 80,
+            "old": 80,
+            "reject": 33,
+            "right": 42,
+            "total": 115,
+            "wrong": 5
+          },
+          "ends": {
+            "false": 9,
+            "first": 55,
+            "new": 80,
+            "old": 80,
+            "reject": 34,
+            "right": 40,
+            "total": 111,
+            "wrong": 6
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 1,
+            "first": 22,
+            "new": 80,
+            "old": 80,
+            "reject": 79,
+            "right": 1,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 8,
+            "first": 54,
+            "new": 80,
+            "old": 80,
+            "reject": 53,
+            "right": 25,
+            "total": 97,
+            "wrong": 2
+          },
+          "noise": {
+            "false": 25,
+            "first": 160,
+            "new": 240,
+            "old": 240,
+            "reject": 148,
+            "right": 82,
+            "total": 297,
+            "wrong": 10
+          },
+          "per_speaker": [
+            {
+              "false": 20,
+              "first": 80,
+              "new": 120,
+              "old": 120,
+              "reject": 65,
+              "right": 48,
+              "total": 148,
+              "wrong": 7
+            },
+            {
+              "false": 5,
+              "first": 80,
+              "new": 120,
+              "old": 120,
+              "reject": 83,
+              "right": 34,
+              "total": 149,
+              "wrong": 3
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 37,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 8,
+            "first": 51,
+            "new": 80,
+            "old": 80,
+            "reject": 61,
+            "right": 17,
+            "total": 89,
+            "wrong": 2
+          }
+        },
+        "reverse": {
+          "chosen": [
+            480,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "clean": {
+            "false": 7,
+            "first": 54,
+            "new": 80,
+            "old": 80,
+            "reject": 30,
+            "right": 44,
+            "total": 117,
+            "wrong": 6
+          },
+          "ends": {
+            "false": 7,
+            "first": 56,
+            "new": 80,
+            "old": 80,
+            "reject": 37,
+            "right": 39,
+            "total": 112,
+            "wrong": 4
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 17,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 8,
+            "first": 54,
+            "new": 80,
+            "old": 80,
+            "reject": 45,
+            "right": 30,
+            "total": 102,
+            "wrong": 5
+          },
+          "noise": {
+            "false": 19,
+            "first": 160,
+            "new": 240,
+            "old": 240,
+            "reject": 142,
+            "right": 84,
+            "total": 305,
+            "wrong": 14
+          },
+          "per_speaker": [
+            {
+              "false": 14,
+              "first": 88,
+              "new": 120,
+              "old": 120,
+              "reject": 66,
+              "right": 45,
+              "total": 151,
+              "wrong": 9
+            },
+            {
+              "false": 5,
+              "first": 72,
+              "new": 120,
+              "old": 120,
+              "reject": 76,
+              "right": 39,
+              "total": 154,
+              "wrong": 5
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 32,
+            "new": 80,
+            "old": 80,
+            "reject": 78,
+            "right": 1,
+            "total": 81,
+            "wrong": 1
+          },
+          "white": {
+            "false": 4,
+            "first": 50,
+            "new": 80,
+            "old": 80,
+            "reject": 60,
+            "right": 15,
+            "total": 91,
+            "wrong": 5
+          }
+        },
+        "threshold": 0.6555586604045993,
+        "tune": {
+          "chosen": [
+            480,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "clean": {
+            "false": 4,
+            "first": 65,
+            "new": 80,
+            "old": 80,
+            "reject": 30,
+            "right": 50,
+            "total": 126,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 5,
+            "first": 62,
+            "new": 80,
+            "old": 80,
+            "reject": 43,
+            "right": 35,
+            "total": 110,
+            "wrong": 2
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 32,
+            "new": 80,
+            "old": 80,
+            "reject": 78,
+            "right": 2,
+            "total": 82,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 2,
+            "first": 59,
+            "new": 80,
+            "old": 80,
+            "reject": 51,
+            "right": 27,
+            "total": 105,
+            "wrong": 2
+          },
+          "noise": {
+            "false": 8,
+            "first": 185,
+            "new": 240,
+            "old": 240,
+            "reject": 149,
+            "right": 85,
+            "total": 317,
+            "wrong": 6
+          },
+          "per_speaker": [
+            {
+              "false": 6,
+              "first": 101,
+              "new": 120,
+              "old": 120,
+              "reject": 61,
+              "right": 57,
+              "total": 171,
+              "wrong": 2
+            },
+            {
+              "false": 2,
+              "first": 84,
+              "new": 120,
+              "old": 120,
+              "reject": 88,
+              "right": 28,
+              "total": 146,
+              "wrong": 4
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 35,
+            "new": 80,
+            "old": 80,
+            "reject": 79,
+            "right": 1,
+            "total": 81,
+            "wrong": 0
+          },
+          "white": {
+            "false": 1,
+            "first": 64,
+            "new": 80,
+            "old": 80,
+            "reject": 55,
+            "right": 23,
+            "total": 102,
+            "wrong": 2
+          }
+        }
+      },
+      "scan_odds": {
+        "main": {
+          "chosen": [
+            21,
+            23,
+            19,
+            38,
+            55,
+            64,
+            57,
+            61,
+            43,
+            34,
+            23,
+            21,
+            21
+          ],
+          "clean": {
+            "false": 8,
+            "first": 76,
+            "new": 80,
+            "old": 80,
+            "reject": 15,
+            "right": 62,
+            "total": 134,
+            "wrong": 3
+          },
+          "ends": {
+            "false": 0,
+            "first": 73,
+            "new": 80,
+            "old": 80,
+            "reject": 77,
+            "right": 2,
+            "total": 82,
+            "wrong": 1
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 18,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 0,
+            "first": 70,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 0,
+            "first": 206,
+            "new": 240,
+            "old": 240,
+            "reject": 237,
+            "right": 2,
+            "total": 242,
+            "wrong": 1
+          },
+          "per_speaker": [
+            {
+              "false": 0,
+              "first": 92,
+              "new": 120,
+              "old": 120,
+              "reject": 118,
+              "right": 1,
+              "total": 121,
+              "wrong": 1
+            },
+            {
+              "false": 0,
+              "first": 114,
+              "new": 120,
+              "old": 120,
+              "reject": 119,
+              "right": 1,
+              "total": 121,
+              "wrong": 0
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 31,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 0,
+            "first": 63,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          }
+        },
+        "reverse": {
+          "chosen": [
+            17,
+            24,
+            21,
+            26,
+            43,
+            72,
+            76,
+            52,
+            43,
+            31,
+            34,
+            21,
+            20
+          ],
+          "clean": {
+            "false": 4,
+            "first": 74,
+            "new": 80,
+            "old": 80,
+            "reject": 12,
+            "right": 64,
+            "total": 140,
+            "wrong": 4
+          },
+          "ends": {
+            "false": 0,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 75,
+            "right": 5,
+            "total": 85,
+            "wrong": 0
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 14,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 0,
+            "first": 69,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 0,
+            "first": 216,
+            "new": 240,
+            "old": 240,
+            "reject": 235,
+            "right": 5,
+            "total": 245,
+            "wrong": 0
+          },
+          "per_speaker": [
+            {
+              "false": 0,
+              "first": 109,
+              "new": 120,
+              "old": 120,
+              "reject": 119,
+              "right": 1,
+              "total": 121,
+              "wrong": 0
+            },
+            {
+              "false": 0,
+              "first": 107,
+              "new": 120,
+              "old": 120,
+              "reject": 116,
+              "right": 4,
+              "total": 124,
+              "wrong": 0
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 38,
+            "new": 80,
+            "old": 80,
+            "reject": 79,
+            "right": 1,
+            "total": 81,
+            "wrong": 0
+          },
+          "white": {
+            "false": 0,
+            "first": 67,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          }
+        },
+        "threshold": 61.91776335459015,
+        "tune": {
+          "chosen": [
+            7,
+            16,
+            35,
+            26,
+            51,
+            66,
+            60,
+            57,
+            38,
+            35,
+            45,
+            20,
+            24
+          ],
+          "clean": {
+            "false": 4,
+            "first": 73,
+            "new": 80,
+            "old": 80,
+            "reject": 37,
+            "right": 42,
+            "total": 118,
+            "wrong": 1
+          },
+          "ends": {
+            "false": 1,
+            "first": 74,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 79,
+            "wrong": 0
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 29,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 0,
+            "first": 63,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 1,
+            "first": 204,
+            "new": 240,
+            "old": 240,
+            "reject": 240,
+            "right": 0,
+            "total": 239,
+            "wrong": 0
+          },
+          "per_speaker": [
+            {
+              "false": 1,
+              "first": 119,
+              "new": 120,
+              "old": 120,
+              "reject": 120,
+              "right": 0,
+              "total": 119,
+              "wrong": 0
+            },
+            {
+              "false": 0,
+              "first": 85,
+              "new": 120,
+              "old": 120,
+              "reject": 120,
+              "right": 0,
+              "total": 120,
+              "wrong": 0
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 26,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 0,
+            "first": 67,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          }
+        }
+      },
+      "scan_trust": {
+        "main": {
+          "chosen": [
+            21,
+            23,
+            19,
+            38,
+            55,
+            64,
+            57,
+            61,
+            43,
+            34,
+            23,
+            21,
+            21
+          ],
+          "clean": {
+            "false": 6,
+            "first": 76,
+            "new": 80,
+            "old": 80,
+            "reject": 6,
+            "right": 71,
+            "total": 145,
+            "wrong": 3
+          },
+          "ends": {
+            "false": 6,
+            "first": 73,
+            "new": 80,
+            "old": 80,
+            "reject": 5,
+            "right": 71,
+            "total": 145,
+            "wrong": 4
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 2,
+            "first": 18,
+            "new": 80,
+            "old": 80,
+            "reject": 78,
+            "right": 2,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 8,
+            "first": 70,
+            "new": 80,
+            "old": 80,
+            "reject": 28,
+            "right": 47,
+            "total": 119,
+            "wrong": 5
+          },
+          "noise": {
+            "false": 27,
+            "first": 206,
+            "new": 240,
+            "old": 240,
+            "reject": 73,
+            "right": 153,
+            "total": 366,
+            "wrong": 14
+          },
+          "per_speaker": [
+            {
+              "false": 21,
+              "first": 92,
+              "new": 120,
+              "old": 120,
+              "reject": 37,
+              "right": 70,
+              "total": 169,
+              "wrong": 13
+            },
+            {
+              "false": 6,
+              "first": 114,
+              "new": 120,
+              "old": 120,
+              "reject": 36,
+              "right": 83,
+              "total": 197,
+              "wrong": 1
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 31,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 13,
+            "first": 63,
+            "new": 80,
+            "old": 80,
+            "reject": 40,
+            "right": 35,
+            "total": 102,
+            "wrong": 5
+          }
+        },
+        "reverse": {
+          "chosen": [
+            17,
+            24,
+            21,
+            26,
+            43,
+            72,
+            76,
+            52,
+            43,
+            31,
+            34,
+            21,
+            20
+          ],
+          "clean": {
+            "false": 6,
+            "first": 74,
+            "new": 80,
+            "old": 80,
+            "reject": 9,
+            "right": 69,
+            "total": 143,
+            "wrong": 2
+          },
+          "ends": {
+            "false": 7,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 6,
+            "right": 74,
+            "total": 147,
+            "wrong": 0
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 14,
+            "new": 80,
+            "old": 80,
+            "reject": 79,
+            "right": 0,
+            "total": 80,
+            "wrong": 1
+          },
+          "middle": {
+            "false": 6,
+            "first": 69,
+            "new": 80,
+            "old": 80,
+            "reject": 25,
+            "right": 51,
+            "total": 125,
+            "wrong": 4
+          },
+          "noise": {
+            "false": 18,
+            "first": 216,
+            "new": 240,
+            "old": 240,
+            "reject": 81,
+            "right": 151,
+            "total": 373,
+            "wrong": 8
+          },
+          "per_speaker": [
+            {
+              "false": 16,
+              "first": 109,
+              "new": 120,
+              "old": 120,
+              "reject": 35,
+              "right": 80,
+              "total": 184,
+              "wrong": 5
+            },
+            {
+              "false": 2,
+              "first": 107,
+              "new": 120,
+              "old": 120,
+              "reject": 46,
+              "right": 71,
+              "total": 189,
+              "wrong": 3
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 38,
+            "new": 80,
+            "old": 80,
+            "reject": 79,
+            "right": 1,
+            "total": 81,
+            "wrong": 0
+          },
+          "white": {
+            "false": 5,
+            "first": 67,
+            "new": 80,
+            "old": 80,
+            "reject": 50,
+            "right": 26,
+            "total": 101,
+            "wrong": 4
+          }
+        },
+        "threshold": 0.6300400121539411,
+        "tune": {
+          "chosen": [
+            7,
+            16,
+            35,
+            26,
+            51,
+            66,
+            60,
+            57,
+            38,
+            35,
+            45,
+            20,
+            24
+          ],
+          "clean": {
+            "false": 2,
+            "first": 73,
+            "new": 80,
+            "old": 80,
+            "reject": 16,
+            "right": 62,
+            "total": 140,
+            "wrong": 2
+          },
+          "ends": {
+            "false": 5,
+            "first": 74,
+            "new": 80,
+            "old": 80,
+            "reject": 14,
+            "right": 64,
+            "total": 139,
+            "wrong": 2
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 29,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 3,
+            "first": 63,
+            "new": 80,
+            "old": 80,
+            "reject": 36,
+            "right": 41,
+            "total": 118,
+            "wrong": 3
+          },
+          "noise": {
+            "false": 10,
+            "first": 204,
+            "new": 240,
+            "old": 240,
+            "reject": 94,
+            "right": 140,
+            "total": 370,
+            "wrong": 6
+          },
+          "per_speaker": [
+            {
+              "false": 4,
+              "first": 119,
+              "new": 120,
+              "old": 120,
+              "reject": 27,
+              "right": 93,
+              "total": 209,
+              "wrong": 0
+            },
+            {
+              "false": 6,
+              "first": 85,
+              "new": 120,
+              "old": 120,
+              "reject": 67,
+              "right": 47,
+              "total": 161,
+              "wrong": 6
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 26,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 2,
+            "first": 67,
+            "new": 80,
+            "old": 80,
+            "reject": 44,
+            "right": 35,
+            "total": 113,
+            "wrong": 1
+          }
+        }
+      }
+    },
+    "sha256": "87fce134b4e6ae07cb00c0bb15d09e557814aa8b26f9d19e9c91afdafa7017a2"
+  },
+  "shuffled": {
+    "bytes": 3312,
+    "results": {
+      "center_odds": {
+        "main": {
+          "chosen": [
+            480,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "clean": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 0,
+            "first": 0,
+            "new": 240,
+            "old": 240,
+            "reject": 240,
+            "right": 0,
+            "total": 240,
+            "wrong": 0
+          },
+          "per_speaker": [
+            {
+              "false": 0,
+              "first": 0,
+              "new": 120,
+              "old": 120,
+              "reject": 120,
+              "right": 0,
+              "total": 120,
+              "wrong": 0
+            },
+            {
+              "false": 0,
+              "first": 0,
+              "new": 120,
+              "old": 120,
+              "reject": 120,
+              "right": 0,
+              "total": 120,
+              "wrong": 0
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          }
+        },
+        "reverse": {
+          "chosen": [
+            480,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "clean": {
+            "false": 0,
+            "first": 1,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 0,
+            "first": 0,
+            "new": 240,
+            "old": 240,
+            "reject": 240,
+            "right": 0,
+            "total": 240,
+            "wrong": 0
+          },
+          "per_speaker": [
+            {
+              "false": 0,
+              "first": 0,
+              "new": 120,
+              "old": 120,
+              "reject": 120,
+              "right": 0,
+              "total": 120,
+              "wrong": 0
+            },
+            {
+              "false": 0,
+              "first": 0,
+              "new": 120,
+              "old": 120,
+              "reject": 120,
+              "right": 0,
+              "total": 120,
+              "wrong": 0
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          }
+        },
+        "threshold": 4.235156699922637,
+        "tune": {
+          "chosen": [
+            480,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "clean": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 0,
+            "first": 0,
+            "new": 240,
+            "old": 240,
+            "reject": 240,
+            "right": 0,
+            "total": 240,
+            "wrong": 0
+          },
+          "per_speaker": [
+            {
+              "false": 0,
+              "first": 0,
+              "new": 120,
+              "old": 120,
+              "reject": 120,
+              "right": 0,
+              "total": 120,
+              "wrong": 0
+            },
+            {
+              "false": 0,
+              "first": 0,
+              "new": 120,
+              "old": 120,
+              "reject": 120,
+              "right": 0,
+              "total": 120,
+              "wrong": 0
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          }
+        }
+      },
+      "center_trust": {
+        "main": {
+          "chosen": [
+            480,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "clean": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 0,
+            "first": 0,
+            "new": 240,
+            "old": 240,
+            "reject": 240,
+            "right": 0,
+            "total": 240,
+            "wrong": 0
+          },
+          "per_speaker": [
+            {
+              "false": 0,
+              "first": 0,
+              "new": 120,
+              "old": 120,
+              "reject": 120,
+              "right": 0,
+              "total": 120,
+              "wrong": 0
+            },
+            {
+              "false": 0,
+              "first": 0,
+              "new": 120,
+              "old": 120,
+              "reject": 120,
+              "right": 0,
+              "total": 120,
+              "wrong": 0
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          }
+        },
+        "reverse": {
+          "chosen": [
+            480,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "clean": {
+            "false": 0,
+            "first": 1,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 0,
+            "first": 0,
+            "new": 240,
+            "old": 240,
+            "reject": 240,
+            "right": 0,
+            "total": 240,
+            "wrong": 0
+          },
+          "per_speaker": [
+            {
+              "false": 0,
+              "first": 0,
+              "new": 120,
+              "old": 120,
+              "reject": 120,
+              "right": 0,
+              "total": 120,
+              "wrong": 0
+            },
+            {
+              "false": 0,
+              "first": 0,
+              "new": 120,
+              "old": 120,
+              "reject": 120,
+              "right": 0,
+              "total": 120,
+              "wrong": 0
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          }
+        },
+        "threshold": 0.013550463925961938,
+        "tune": {
+          "chosen": [
+            480,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "clean": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 0,
+            "first": 0,
+            "new": 240,
+            "old": 240,
+            "reject": 240,
+            "right": 0,
+            "total": 240,
+            "wrong": 0
+          },
+          "per_speaker": [
+            {
+              "false": 0,
+              "first": 0,
+              "new": 120,
+              "old": 120,
+              "reject": 120,
+              "right": 0,
+              "total": 120,
+              "wrong": 0
+            },
+            {
+              "false": 0,
+              "first": 0,
+              "new": 120,
+              "old": 120,
+              "reject": 120,
+              "right": 0,
+              "total": 120,
+              "wrong": 0
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          }
+        }
+      },
+      "scan_odds": {
+        "main": {
+          "chosen": [
+            142,
+            37,
+            24,
+            17,
+            13,
+            16,
+            12,
+            9,
+            17,
+            10,
+            18,
+            28,
+            137
+          ],
+          "clean": {
+            "false": 0,
+            "first": 2,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 0,
+            "first": 1,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 0,
+            "first": 2,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 0,
+            "first": 3,
+            "new": 240,
+            "old": 240,
+            "reject": 240,
+            "right": 0,
+            "total": 240,
+            "wrong": 0
+          },
+          "per_speaker": [
+            {
+              "false": 0,
+              "first": 1,
+              "new": 120,
+              "old": 120,
+              "reject": 120,
+              "right": 0,
+              "total": 120,
+              "wrong": 0
+            },
+            {
+              "false": 0,
+              "first": 2,
+              "new": 120,
+              "old": 120,
+              "reject": 120,
+              "right": 0,
+              "total": 120,
+              "wrong": 0
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 1,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          }
+        },
+        "reverse": {
+          "chosen": [
+            92,
+            27,
+            17,
+            7,
+            17,
+            17,
+            11,
+            18,
+            17,
+            18,
+            33,
+            42,
+            164
+          ],
+          "clean": {
+            "false": 0,
+            "first": 3,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 0,
+            "first": 1,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 0,
+            "first": 1,
+            "new": 240,
+            "old": 240,
+            "reject": 240,
+            "right": 0,
+            "total": 240,
+            "wrong": 0
+          },
+          "per_speaker": [
+            {
+              "false": 0,
+              "first": 1,
+              "new": 120,
+              "old": 120,
+              "reject": 120,
+              "right": 0,
+              "total": 120,
+              "wrong": 0
+            },
+            {
+              "false": 0,
+              "first": 0,
+              "new": 120,
+              "old": 120,
+              "reject": 120,
+              "right": 0,
+              "total": 120,
+              "wrong": 0
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 1,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          }
+        },
+        "threshold": 7.278858884647379,
+        "tune": {
+          "chosen": [
+            99,
+            38,
+            29,
+            25,
+            22,
+            22,
+            11,
+            9,
+            12,
+            15,
+            25,
+            40,
+            133
+          ],
+          "clean": {
+            "false": 0,
+            "first": 1,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 0,
+            "first": 0,
+            "new": 240,
+            "old": 240,
+            "reject": 240,
+            "right": 0,
+            "total": 240,
+            "wrong": 0
+          },
+          "per_speaker": [
+            {
+              "false": 0,
+              "first": 0,
+              "new": 120,
+              "old": 120,
+              "reject": 120,
+              "right": 0,
+              "total": 120,
+              "wrong": 0
+            },
+            {
+              "false": 0,
+              "first": 0,
+              "new": 120,
+              "old": 120,
+              "reject": 120,
+              "right": 0,
+              "total": 120,
+              "wrong": 0
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          }
+        }
+      },
+      "scan_trust": {
+        "main": {
+          "chosen": [
+            142,
+            37,
+            24,
+            17,
+            13,
+            16,
+            12,
+            9,
+            17,
+            10,
+            18,
+            28,
+            137
+          ],
+          "clean": {
+            "false": 0,
+            "first": 2,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 0,
+            "first": 1,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 0,
+            "first": 2,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 0,
+            "first": 3,
+            "new": 240,
+            "old": 240,
+            "reject": 240,
+            "right": 0,
+            "total": 240,
+            "wrong": 0
+          },
+          "per_speaker": [
+            {
+              "false": 0,
+              "first": 1,
+              "new": 120,
+              "old": 120,
+              "reject": 120,
+              "right": 0,
+              "total": 120,
+              "wrong": 0
+            },
+            {
+              "false": 0,
+              "first": 2,
+              "new": 120,
+              "old": 120,
+              "reject": 120,
+              "right": 0,
+              "total": 120,
+              "wrong": 0
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 1,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          }
+        },
+        "reverse": {
+          "chosen": [
+            92,
+            27,
+            17,
+            7,
+            17,
+            17,
+            11,
+            18,
+            17,
+            18,
+            33,
+            42,
+            164
+          ],
+          "clean": {
+            "false": 0,
+            "first": 3,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 0,
+            "first": 1,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 0,
+            "first": 1,
+            "new": 240,
+            "old": 240,
+            "reject": 240,
+            "right": 0,
+            "total": 240,
+            "wrong": 0
+          },
+          "per_speaker": [
+            {
+              "false": 0,
+              "first": 1,
+              "new": 120,
+              "old": 120,
+              "reject": 120,
+              "right": 0,
+              "total": 120,
+              "wrong": 0
+            },
+            {
+              "false": 0,
+              "first": 0,
+              "new": 120,
+              "old": 120,
+              "reject": 120,
+              "right": 0,
+              "total": 120,
+              "wrong": 0
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 1,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          }
+        },
+        "threshold": 0.23613199318651035,
+        "tune": {
+          "chosen": [
+            99,
+            38,
+            29,
+            25,
+            22,
+            22,
+            11,
+            9,
+            12,
+            15,
+            25,
+            40,
+            133
+          ],
+          "clean": {
+            "false": 0,
+            "first": 1,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "goal": false,
+          "hard_white": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "middle": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 0,
+            "first": 0,
+            "new": 240,
+            "old": 240,
+            "reject": 240,
+            "right": 0,
+            "total": 240,
+            "wrong": 0
+          },
+          "per_speaker": [
+            {
+              "false": 0,
+              "first": 0,
+              "new": 120,
+              "old": 120,
+              "reject": 120,
+              "right": 0,
+              "total": 120,
+              "wrong": 0
+            },
+            {
+              "false": 0,
+              "first": 0,
+              "new": 120,
+              "old": 120,
+              "reject": 120,
+              "right": 0,
+              "total": 120,
+              "wrong": 0
+            }
+          ],
+          "voice": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          },
+          "white": {
+            "false": 0,
+            "first": 0,
+            "new": 80,
+            "old": 80,
+            "reject": 80,
+            "right": 0,
+            "total": 80,
+            "wrong": 0
+          }
+        }
+      }
+    },
+    "sha256": "54a90668f5e6ef7ec34f38a28a2c69d0c7b505c6605ae2173acfea679286bcaa"
+  }
+}
