@@ -3,3 +3,4 @@ BAG-0001,1,2026-12-28,Duyusal bellek,Görüntü ve ses için 32 baytlık olay be
 BAG-0002,1,2026-12-28,Ortak temsil,"Görüntü, konuşma ve yazı için ortak temsil",Deneysel,10,BAG-0001,kayitlar/0001-0100/BAG-0002,https://github.com/ceceli33/Ba-larca/releases/tag/bag-0002-r01
 BAG-0003,1,2026-12-28,Ortak dil ve olay belleği,"Ortak kavram, tekil olay ve gerektiğinde hatırlama",Deneysel,10,BAG-0002,kayitlar/0001-0100/BAG-0003,https://github.com/ceceli33/Ba-larca/releases/tag/bag-0003-r01
 BAG-0004,1,2026-12-28,Ortak dil ve olay belleği,16 baytta aynı kavramın farklı anılarını ayırmak,Deneysel,10,BAG-0003,kayitlar/0001-0100/BAG-0004,https://github.com/ceceli33/Ba-larca/releases/tag/bag-0004-r01
+BAG-0005,1,2026-12-28,Çok duyulu bellek,"Hata, eksik duyular ve seçici bellek",Deneysel,10,BAG-0004,kayitlar/0001-0100/BAG-0005,https://github.com/ceceli33/Ba-larca/releases/tag/bag-0005-r01

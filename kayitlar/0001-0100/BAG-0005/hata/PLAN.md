@@ -1,0 +1,13 @@
+# DK5-T02–T03 · Ön karar ve ölçüm
+
+28 Aralık 2026. BAG-0004 raporu ve okuyucusu incelendikten sonra, bu deneyin kodu yazılmadan ve sayıları görülmeden oluşturulmuş yerel plan. Bağımsız zaman damgalı ön kayıt yok.
+
+**Soru.** Ana tahmini değiştirmeden, dışarıdan doğru sonuç gelmeden önce hata riski tahmin edilebilir mi? Birincil kıyas, aynı sayıda cevabın tutulduğu durumda yanlışları ve tüm örneklerde Brier hatasını azaltmak. İki ölçüden yalnız biri iyi ise ayrı raporlanacak. Öğrenen başlığın yararı ham puanı, geçmiş hatalara göre kalibre edilen güveni ve aynı ipuçlarına erişen doğrusal kontrolü birlikte geçmesine bağlı. Sonuçlar bir biyolojik hata farkındalığı ölçüsü sayılmayacak.
+
+## Sabit düzen
+
+- scikit-learn el yazıları, yükleme sırası korunarak ilk 900 ana ağ eğitimi, sonraki 450 hata geçmişi, sonraki 180 kabul eşiği, son 267 sınama. Önceki seriler aynı veri kümesini kullandı. Burada ana ağı yeniden kuruyoruz. Yazar bağımsızlığı iddia edilmeyecek.
+- Her örneğin pikseli 0–16. Geçmiş, eşik ve ana sınamada üç ayrı yapay normal gürültü düzeyi 0,5, 2 ve 4. Yeni bağlam, orta gürültüyle yatay bir piksel sağa veya sola kayma. Sahte güven, ana sorguların sınıf sırasını koruyup puanlarını softmax öncesi dört kat büyütme. Test etiketleri kararlarla riskler kilitlendikten sonra yalnız sayımda kullanılacak. Başlangıçlar 5201–5205, birincil 5201. Yeni başlangıç yeni yazar sayılmayacak.
+- T02, BAG-0004 görme koluna benzeyen 64 tanh birimli onlu sınıflandırıcı, 32 geçiş. İki duyunun ortalaması yerine yalnız görüntü için eski 0,65 üst güven eşiği incelenecek. Güven, sınıf merkezine uzaklık ve yeniden ortalanmış görüntüyle uyuşmazlık ayrı basit denetimler. Geçmişteki hata sıklığı sabit kontrol.
+- T03, ana ağı dondurup yalnız geçmiş yanlışlarını binary hedef alan 8 tanh birimli hata başlığı. Ana ve yeniden ortalanmış görüşlerin uyuşması, olasılık dağılımı, eğitimdeki merkezlerle uzaklık ve görüntü istatistikleri kullanılabilir. Ek kontroller, yalnız güvene göre kalibrasyon, aynı girdilerle lojistik regresyon, karıştırılmış hata hedefleri. Hata riski için doğru etiket, test sırası, bozma türü, düzeyi veya örnek kimliği girdi olamaz.
+- Her yönteme tüm örneklerde Brier, %80 sabit kapsama ve eşik grubundan gelen %80 kapsama hedefli sabit eşik. %80'lik sıralama gerçek sonuçları kullanmaz, tüm puanları topladıktan sonra yapılan karşılaştırmadır. Eşitlikler sonuçtan bağımsız sabit rastgele sırayla bozulacak. Ayrıca 0,35 hata riski eşiği ve %50 ile %95 kapsama. Tutulan doğru ve yanlış, yakalanan hata, kaçırılan hata, boşuna alarm, kapsama ve tüm sorgularda ilk başarı açıkça sayılacak.

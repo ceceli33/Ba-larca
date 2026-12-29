@@ -8,3 +8,4 @@
 | [BAG-0002](BAG-0002/) | 2026-12-28 | Görüntü, konuşma ve yazı için ortak temsil | Deneysel | [R01](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0002-r01) |
 | [BAG-0003](BAG-0003/) | 2026-12-28 | Ortak kavram, tekil olay ve gerektiğinde hatırlama | Deneysel | [R01](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0003-r01) |
 | [BAG-0004](BAG-0004/) | 2026-12-28 | 16 baytta aynı kavramın farklı anılarını ayırmak | Deneysel | [R01](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0004-r01) |
+| [BAG-0005](BAG-0005/) | 2026-12-28 | Hata, eksik duyular ve seçici bellek | Deneysel | [R01](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0005-r01) |

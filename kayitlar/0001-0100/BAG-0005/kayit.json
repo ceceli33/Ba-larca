@@ -1,0 +1,45 @@
+{
+  "id": "BAG-0005",
+  "revizyon": 1,
+  "tarih": "2026-12-28",
+  "baslik": "Hata, eksik duyular ve seçici bellek",
+  "hat": "Çok duyulu bellek",
+  "oturumlar": [
+    "DK5-T01",
+    "DK5-T02",
+    "DK5-T03",
+    "DK5-T04",
+    "DK5-T05",
+    "DK5-T06",
+    "DK5-T07",
+    "DK5-T08",
+    "DK5-T09",
+    "DK5-T10"
+  ],
+  "durum": "Deneysel",
+  "onceki": [
+    "BAG-0004"
+  ],
+  "dayanak": [
+    "BAG-0004 deneyleri",
+    "FSDD v1.0.10",
+    "UCI el yazısı rakamları"
+  ],
+  "etiketler": [
+    "hata algılama",
+    "ek gözlem",
+    "el yazısı",
+    "duyusal tamamlama",
+    "CPU"
+  ],
+  "tekrar": "python3 -B tekrarla.py",
+  "kanit": [
+    "merkez/secim.json",
+    "hata/sonuc.json",
+    "duyu/sonuc.json",
+    "dikkat/sonuc.json",
+    "merkez/sonuc.json",
+    "merkez/denetim.json"
+  ],
+  "sinir": "Bir duyudan üretilen tahmini bağımsız bir gözlem gibi yazmak gerçek düzeltmeyi geciktirdi. Dört deneyin her biri ayrı bir mekanizmayı sınadı."
+}

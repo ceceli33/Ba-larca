@@ -1,0 +1,337 @@
+{
+  "T08": {
+    "hard": {
+      "methods": {
+        "concept": {
+          "brier": 0.15643573,
+          "false": {
+            "a_new": 9,
+            "new": 6,
+            "swap": 12,
+            "v_new": 10
+          },
+          "joint": 12,
+          "passed": false,
+          "reject": 307,
+          "right": 13,
+          "total_correct": 1256,
+          "wrong": 0
+        },
+        "linear": {
+          "brier": 0.11787488,
+          "false": {
+            "a_new": 7,
+            "new": 2,
+            "swap": 0,
+            "v_new": 1
+          },
+          "joint": 38,
+          "passed": false,
+          "reject": 277,
+          "right": 43,
+          "total_correct": 1313,
+          "wrong": 0
+        },
+        "local": {
+          "brier": 0.15208109,
+          "false": {
+            "a_new": 0,
+            "new": 0,
+            "swap": 0,
+            "v_new": 0
+          },
+          "joint": 0,
+          "passed": false,
+          "reject": 320,
+          "right": 0,
+          "total_correct": 1280,
+          "wrong": 0
+        },
+        "process": {
+          "brier": 0.11922766,
+          "false": {
+            "a_new": 3,
+            "new": 0,
+            "swap": 0,
+            "v_new": 1
+          },
+          "joint": 18,
+          "passed": false,
+          "reject": 298,
+          "right": 22,
+          "total_correct": 1298,
+          "wrong": 0
+        },
+        "shuffled": {
+          "brier": 0.15605634,
+          "false": {
+            "a_new": 3,
+            "new": 3,
+            "swap": 3,
+            "v_new": 1
+          },
+          "joint": 11,
+          "passed": false,
+          "reject": 309,
+          "right": 11,
+          "total_correct": 1281,
+          "wrong": 0
+        }
+      },
+      "process_rejected_right": 288,
+      "process_rejected_wrong": 10,
+      "raw_right": 310,
+      "raw_wrong": 10
+    },
+    "normal": {
+      "methods": {
+        "concept": {
+          "brier": 0.16050524,
+          "false": {
+            "a_new": 18,
+            "new": 19,
+            "swap": 9,
+            "v_new": 14
+          },
+          "joint": 11,
+          "passed": false,
+          "reject": 309,
+          "right": 11,
+          "total_correct": 1231,
+          "wrong": 0
+        },
+        "linear": {
+          "brier": 0.048812,
+          "false": {
+            "a_new": 21,
+            "new": 2,
+            "swap": 1,
+            "v_new": 8
+          },
+          "joint": 198,
+          "passed": false,
+          "reject": 117,
+          "right": 203,
+          "total_correct": 1451,
+          "wrong": 0
+        },
+        "local": {
+          "brier": 0.12993174,
+          "false": {
+            "a_new": 1,
+            "new": 0,
+            "swap": 25,
+            "v_new": 0
+          },
+          "joint": 17,
+          "passed": false,
+          "reject": 299,
+          "right": 21,
+          "total_correct": 1275,
+          "wrong": 0
+        },
+        "process": {
+          "brier": 0.03519216,
+          "false": {
+            "a_new": 21,
+            "new": 0,
+            "swap": 3,
+            "v_new": 9
+          },
+          "joint": 263,
+          "passed": false,
+          "reject": 45,
+          "right": 275,
+          "total_correct": 1522,
+          "wrong": 0
+        },
+        "shuffled": {
+          "brier": 0.155801,
+          "false": {
+            "a_new": 10,
+            "new": 5,
+            "swap": 4,
+            "v_new": 12
+          },
+          "joint": 21,
+          "passed": false,
+          "reject": 298,
+          "right": 22,
+          "total_correct": 1271,
+          "wrong": 0
+        }
+      },
+      "process_rejected_right": 45,
+      "process_rejected_wrong": 0,
+      "raw_right": 320,
+      "raw_wrong": 0
+    }
+  },
+  "T10": {
+    "hard": {
+      "policies": {
+        "all": {
+          "fixed": 23,
+          "new_accepted": 0,
+          "old_correct": 22,
+          "old_wrong": 0,
+          "requests": 640,
+          "spoiled": 2,
+          "total": 342
+        },
+        "learned": {
+          "fixed": 17,
+          "new_accepted": 2,
+          "old_correct": 18,
+          "old_wrong": 0,
+          "requests": 160,
+          "spoiled": 2,
+          "total": 336
+        },
+        "none": {
+          "fixed": 0,
+          "new_accepted": 8,
+          "old_correct": 9,
+          "old_wrong": 0,
+          "requests": 0,
+          "spoiled": 0,
+          "total": 321
+        },
+        "small_gap": {
+          "fixed": 1,
+          "new_accepted": 8,
+          "old_correct": 10,
+          "old_wrong": 0,
+          "requests": 160,
+          "spoiled": 0,
+          "total": 322
+        }
+      },
+      "scored_images_per_round": {
+        "all": [
+          160,
+          160,
+          160,
+          160
+        ],
+        "learned": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "none": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "small_gap": [
+          40,
+          40,
+          40,
+          40
+        ]
+      }
+    },
+    "normal": {
+      "policies": {
+        "all": {
+          "fixed": 93,
+          "new_accepted": 0,
+          "old_correct": 275,
+          "old_wrong": 0,
+          "requests": 640,
+          "spoiled": 3,
+          "total": 595
+        },
+        "learned": {
+          "fixed": 49,
+          "new_accepted": 15,
+          "old_correct": 249,
+          "old_wrong": 0,
+          "requests": 160,
+          "spoiled": 0,
+          "total": 554
+        },
+        "none": {
+          "fixed": 0,
+          "new_accepted": 36,
+          "old_correct": 221,
+          "old_wrong": 0,
+          "requests": 0,
+          "spoiled": 0,
+          "total": 505
+        },
+        "small_gap": {
+          "fixed": 15,
+          "new_accepted": 36,
+          "old_correct": 236,
+          "old_wrong": 0,
+          "requests": 160,
+          "spoiled": 0,
+          "total": 520
+        }
+      },
+      "scored_images_per_round": {
+        "all": [
+          160,
+          160,
+          160,
+          160
+        ],
+        "learned": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "none": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "small_gap": [
+          40,
+          40,
+          40,
+          40
+        ]
+      }
+    }
+  },
+  "matched": true,
+  "tuning_false": {
+    "concept": {
+      "a_new": 11,
+      "new": 15,
+      "swap": 10,
+      "v_new": 16
+    },
+    "linear": {
+      "a_new": 16,
+      "new": 0,
+      "swap": 0,
+      "v_new": 9
+    },
+    "local": {
+      "a_new": 0,
+      "new": 0,
+      "swap": 16,
+      "v_new": 1
+    },
+    "process": {
+      "a_new": 16,
+      "new": 0,
+      "swap": 0,
+      "v_new": 6
+    },
+    "shuffled": {
+      "a_new": 9,
+      "new": 6,
+      "swap": 16,
+      "v_new": 16
+    }
+  }
+}

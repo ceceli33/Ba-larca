@@ -4,7 +4,19 @@
 
 Bir rakamı tanımak ile aynı rakamın daha önce gördüğümüz yazısını bulmak arasında nasıl bir fark var? Bağlarca, telefon veya sıradan bir bilgisayar için küçük belleklerde hangi bilgilerin korunması gerektiğini araştırıyor.
 
-[Deney dizini](kayitlar/) · [Kayıtları tabloda ara](kayitlar/katalog.csv) · [Sürümler](https://github.com/ceceli33/Ba-larca/releases) · [Dosyalama düzeni](ARSIV.md) · [Lisans](LICENSE.md)
+[Deney kitabı](KITAP.md) · [Deney dizini](kayitlar/) · [Kayıtları tabloda ara](kayitlar/katalog.csv) · [Sürümler](https://github.com/ceceli33/Ba-larca/releases) · [Dosyalama düzeni](ARSIV.md) · [Lisans](LICENSE.md)
+
+**5 deney · 50 oturum** · [Son kayıt](kayitlar/0001-0100/BAG-0005/) · [Tek deneylik ZIP ve SHA-256](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0005-r01)
+
+## BAG-0005 · Hata, eksik duyular ve seçici bellek
+
+[Deney defteri](kayitlar/0001-0100/BAG-0005/) · [Sürüm notları](kayitlar/0001-0100/BAG-0005/SURUM.md) · [R01 paketleri](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0005-r01)
+
+Aynı 160 uyarı hakkıyla önceki güven puanı 232 hatanın 103’ünü, öğrenilen hata tahmini 149’unu yakaladı. Ayrı bir sınamada yalnız sesle 640 kararın 505’i doğruydu. 160 ek görüntüyü beklenen kazanca göre seçince 554, sonradan denenen belirsizlik kuralıyla 568 doğru karar elde edildi.
+
+Bir duyudan üretilen tahmini bağımsız bir gözlem gibi yazmak gerçek düzeltmeyi geciktirdi. Dört deneyin her biri ayrı bir mekanizmayı sınadı.
+
+[Yöntem](kayitlar/0001-0100/BAG-0005/merkez/RAPOR.md) · [Sayımlar](kayitlar/0001-0100/BAG-0005/merkez/secim.json) · [On oturumun planı](kayitlar/0001-0100/BAG-0005/PLAN.md)
 
 ## BAG-0004 · 16 baytta aynı kavramın farklı anılarını ayırmak
 
@@ -43,19 +55,19 @@ Son ölçümde sekiz belleğin her birine 125 olay kaydedildi. Her duyu için 1.
 
 ## Son kaydı çalıştırma
 
-Depo kökünden Linux ve Python 3.12 ile çalıştırın. Sürüm ZIP’inde doğrudan `BAG-0004` klasörüne geçin. Her kaydın kendi bağımlılık listesi vardır.
+Depo kökünden Linux ve Python 3.12 ile çalıştırın. Sürüm ZIP’inde doğrudan `BAG-0005` klasörüne geçin. İlk çalıştırmada FSDD v1.0.10 arşivi GitHub’dan alınır. Yerel kayıtlarınız varsa **FSDD_RECORDINGS** değişkenini recordings klasörüne ayarlayarak çevrimdışı çalışabilirsiniz. Betik yalnızca sabit revizyondaki dosyaları doğrular. Yeni ölçüm tabloları ve ağlar yerelde üretilir.
 
 ```sh
-cd kayitlar/0001-0100/BAG-0004
+cd kayitlar/0001-0100/BAG-0005
 sha256sum -c SHA256SUMS
 python3 -m pip install -r requirements.txt
 python3 -B tekrarla.py
 ```
 
-İlk kayıt için `python3 -B tekrarla.py --parallel` komutu kullanılabilir. Gerekli modeller tekrar sırasında yerel olarak eğitilir. FSDD’den türetilen ölçüm tabloları CC BY-SA 4.0, UCI el yazısı verisi CC BY 4.0 kapsamındadır. Her kayıttaki veri notları kaynağı ve uygulanan dönüşümleri açıklar.
+İlk kayıt için `python3 -B tekrarla.py --parallel` kullanılabilir. FSDD’den türetilen ölçümler CC BY-SA 4.0, UCI el yazısı verisi CC BY 4.0 kapsamındadır. Her kayıtta bu veriler kullanıldığında kaynak ve dönüşüm bilgileri yer alır.
 
 ## Diğer çalışmalarla ilişkisi
 
-Bağlarca bağımsız numaralandırılır. BAG-0001 ile BAG-0004 arasında her kayıtta on araştırma oturumu var. İlk kayıtta [AVUL](https://github.com/ceceli33/Dibekgoz_0.1_-AVUL-) T100 ile bağlantı [iki duyusal üreteç ve önceki pilotun karşılaştırma kodlarıyla](kayitlar/0001-0100/BAG-0001/KAYNAKLAR.md) sınırlıdır. BAG-0004, QHM ve AVUL’un kodlarını da inceler. Tekrar için başka depo, hesap veya hazır model gerekmez.
+Bağlarca bağımsız numaralandırılır. BAG-0001 ile BAG-0005 arasında her kayıtta on araştırma oturumu var. İlk kayıtta [AVUL](https://github.com/ceceli33/Dibekgoz_0.1_-AVUL-) T100 ile bağlantı [iki duyusal üreteç ve önceki pilotun karşılaştırma kodlarıyla](kayitlar/0001-0100/BAG-0001/KAYNAKLAR.md) sınırlıdır. BAG-0004, QHM ve AVUL’un kodlarını da inceler. Tekrar için başka depo, hesap veya hazır model gerekmez.
 
 Bağlarca, AVUL, [Dibekgöz](https://github.com/ceceli33/Dibekgoz) ve [Qwen-H3-Memory](https://github.com/ceceli33/Qwen-H3-Memory-) ile aynı AkbasCore Araştırma Yazılımı Lisansı koşullarını kullanır. Araştırma ve bağımsız tekrar serbesttir. Lisansın tanımladığı konsolide yıllık brüt geliri 50.000.000 ABD dolarına ulaşan veya bu eşiği aşan kuruluşların ticari kullanım için ayrı lisans alması gerekir. [Tam metin](LICENSE.md)

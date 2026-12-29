@@ -44,3 +44,7 @@ Ana dalda `YAYIN` değişince [yayın iş akışı](.github/workflows/yayin.yml)
 ## Veri ve yerel model dosyaları
 
 BAG-0002 ile başlayan bazı kayıtlar, açık veri kümelerinden hesaplanan ölçüm tablolarını içerir. Her kayıttaki `VERI.md` kaynakları, dönüşümleri ve veri lisanslarını belirtir. Bağlarca lisansının üçüncü taraf verileriyle ilgili maddesi geçerlidir. Özel depolama bağlantıları, ham sesler ve eğitimli model dosyaları yayımlanmaz. Tekrar komutları gereken ağırlıkları yerel olarak üretir.
+
+## Açık ses verilerinin yerel hazırlanması
+
+BAG-0005 ile başlayan ses deneylerinde ilk çalıştırma için açık [FSDD v1.0.10](https://github.com/Jakobovski/free-spoken-digit-dataset/tree/d6938f9bf1545aa66d8489fc9f1385a7abd64282) kayıtları kullanılır. Yeni sayısal ölçümler yerelde oluşturulur. Her ses deneyinin `fsdd_kaynak.csv` listesi, kullanacağı kaynak dosyalarının adlarını ve Git nesne özetlerini içerir. `fsdd.py` proje dışındaki yerel önbelleği kullanır. Kendi kopyanızı kullanmak için `FSDD_RECORDINGS` değerini `recordings` dizinine ayarlayın. Kapalı erişim veya kimlik bilgisi gerekmez. Sadece sentetik verilerle yürüyen deneyler için bu adım yoktur.
