@@ -1,0 +1,3734 @@
+{
+  "bytes": 3216,
+  "seeds": {
+    "7007": {
+      "odds": {
+        "cal": {
+          "clean": {
+            "false": 0,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 0,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "goal": true,
+          "middle": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 7,
+            "first": 240,
+            "new": 240,
+            "old": 240,
+            "reject": 3,
+            "right": 237,
+            "total": 470,
+            "wrong": 0
+          },
+          "white": {
+            "false": 6,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 3,
+            "right": 77,
+            "total": 151,
+            "wrong": 0
+          }
+        },
+        "cut": 24.86167332656121,
+        "main": {
+          "agree": {
+            "agree": 113,
+            "delta": 2,
+            "false": 8,
+            "first": 238,
+            "fixed": 5,
+            "new": 240,
+            "old": 240,
+            "reject": 4,
+            "right": 235,
+            "spoiled": 3,
+            "total": 467,
+            "wrong": 1
+          },
+          "both": {
+            "agree": 113,
+            "delta": 2,
+            "false": 7,
+            "first": 238,
+            "fixed": 4,
+            "new": 240,
+            "old": 240,
+            "reject": 6,
+            "right": 234,
+            "spoiled": 2,
+            "total": 467,
+            "wrong": 0
+          },
+          "clean": {
+            "false": 2,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 158,
+            "wrong": 0
+          },
+          "copy": {
+            "agree": 120,
+            "delta": 0,
+            "false": 11,
+            "first": 238,
+            "fixed": 0,
+            "new": 240,
+            "old": 240,
+            "reject": 3,
+            "right": 236,
+            "spoiled": 0,
+            "total": 465,
+            "wrong": 1
+          },
+          "ends": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "goal": true,
+          "middle": {
+            "false": 2,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 158,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 11,
+            "first": 238,
+            "new": 240,
+            "old": 240,
+            "reject": 3,
+            "right": 236,
+            "total": 465,
+            "wrong": 1
+          },
+          "pool": {
+            "agree": 113,
+            "delta": 3,
+            "false": 10,
+            "first": 239,
+            "fixed": 5,
+            "new": 240,
+            "old": 240,
+            "reject": 1,
+            "right": 238,
+            "spoiled": 2,
+            "total": 468,
+            "wrong": 1
+          },
+          "white": {
+            "false": 8,
+            "first": 78,
+            "new": 80,
+            "old": 80,
+            "reject": 3,
+            "right": 76,
+            "total": 148,
+            "wrong": 1
+          }
+        },
+        "reverse": {
+          "agree": {
+            "agree": 116,
+            "delta": 3,
+            "false": 12,
+            "first": 240,
+            "fixed": 6,
+            "new": 240,
+            "old": 240,
+            "reject": 4,
+            "right": 236,
+            "spoiled": 3,
+            "total": 464,
+            "wrong": 0
+          },
+          "both": {
+            "agree": 116,
+            "delta": 0,
+            "false": 9,
+            "first": 240,
+            "fixed": 3,
+            "new": 240,
+            "old": 240,
+            "reject": 10,
+            "right": 230,
+            "spoiled": 3,
+            "total": 461,
+            "wrong": 0
+          },
+          "clean": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "copy": {
+            "agree": 120,
+            "delta": 0,
+            "false": 12,
+            "first": 240,
+            "fixed": 0,
+            "new": 240,
+            "old": 240,
+            "reject": 7,
+            "right": 233,
+            "spoiled": 0,
+            "total": 461,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 2,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 158,
+            "wrong": 0
+          },
+          "goal": true,
+          "middle": {
+            "false": 2,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 158,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 12,
+            "first": 240,
+            "new": 240,
+            "old": 240,
+            "reject": 7,
+            "right": 233,
+            "total": 461,
+            "wrong": 0
+          },
+          "pool": {
+            "agree": 116,
+            "delta": 6,
+            "false": 13,
+            "first": 240,
+            "fixed": 8,
+            "new": 240,
+            "old": 240,
+            "reject": 0,
+            "right": 240,
+            "spoiled": 2,
+            "total": 467,
+            "wrong": 0
+          },
+          "white": {
+            "false": 8,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 7,
+            "right": 73,
+            "total": 145,
+            "wrong": 0
+          }
+        }
+      },
+      "trust": {
+        "cal": {
+          "clean": {
+            "false": 0,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 0,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "goal": true,
+          "middle": {
+            "false": 0,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 8,
+            "first": 240,
+            "new": 240,
+            "old": 240,
+            "reject": 2,
+            "right": 238,
+            "total": 470,
+            "wrong": 0
+          },
+          "white": {
+            "false": 8,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 2,
+            "right": 78,
+            "total": 150,
+            "wrong": 0
+          }
+        },
+        "cut": 0.31712803783767674,
+        "main": {
+          "agree": {
+            "agree": 98,
+            "delta": 1,
+            "false": 8,
+            "first": 238,
+            "fixed": 3,
+            "new": 240,
+            "old": 240,
+            "reject": 0,
+            "right": 238,
+            "spoiled": 2,
+            "total": 470,
+            "wrong": 2
+          },
+          "both": {
+            "agree": 98,
+            "delta": 2,
+            "false": 6,
+            "first": 238,
+            "fixed": 2,
+            "new": 240,
+            "old": 240,
+            "reject": 1,
+            "right": 237,
+            "spoiled": 0,
+            "total": 471,
+            "wrong": 2
+          },
+          "clean": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "copy": {
+            "agree": 120,
+            "delta": 0,
+            "false": 8,
+            "first": 238,
+            "fixed": 0,
+            "new": 240,
+            "old": 240,
+            "reject": 1,
+            "right": 237,
+            "spoiled": 0,
+            "total": 469,
+            "wrong": 2
+          },
+          "ends": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "goal": true,
+          "middle": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 8,
+            "first": 238,
+            "new": 240,
+            "old": 240,
+            "reject": 1,
+            "right": 237,
+            "total": 469,
+            "wrong": 2
+          },
+          "pool": {
+            "agree": 98,
+            "delta": 0,
+            "false": 9,
+            "first": 238,
+            "fixed": 2,
+            "new": 240,
+            "old": 240,
+            "reject": 0,
+            "right": 238,
+            "spoiled": 2,
+            "total": 469,
+            "wrong": 2
+          },
+          "white": {
+            "false": 6,
+            "first": 78,
+            "new": 80,
+            "old": 80,
+            "reject": 1,
+            "right": 77,
+            "total": 151,
+            "wrong": 2
+          }
+        },
+        "reverse": {
+          "agree": {
+            "agree": 107,
+            "delta": 1,
+            "false": 10,
+            "first": 240,
+            "fixed": 5,
+            "new": 240,
+            "old": 240,
+            "reject": 2,
+            "right": 238,
+            "spoiled": 4,
+            "total": 468,
+            "wrong": 0
+          },
+          "both": {
+            "agree": 107,
+            "delta": 0,
+            "false": 7,
+            "first": 240,
+            "fixed": 2,
+            "new": 240,
+            "old": 240,
+            "reject": 6,
+            "right": 234,
+            "spoiled": 2,
+            "total": 467,
+            "wrong": 0
+          },
+          "clean": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "copy": {
+            "agree": 120,
+            "delta": 0,
+            "false": 9,
+            "first": 240,
+            "fixed": 0,
+            "new": 240,
+            "old": 240,
+            "reject": 4,
+            "right": 236,
+            "spoiled": 0,
+            "total": 467,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 2,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 158,
+            "wrong": 0
+          },
+          "goal": true,
+          "middle": {
+            "false": 0,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 9,
+            "first": 240,
+            "new": 240,
+            "old": 240,
+            "reject": 4,
+            "right": 236,
+            "total": 467,
+            "wrong": 0
+          },
+          "pool": {
+            "agree": 107,
+            "delta": 0,
+            "false": 13,
+            "first": 240,
+            "fixed": 5,
+            "new": 240,
+            "old": 240,
+            "reject": 0,
+            "right": 240,
+            "spoiled": 5,
+            "total": 467,
+            "wrong": 0
+          },
+          "white": {
+            "false": 7,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 4,
+            "right": 76,
+            "total": 149,
+            "wrong": 0
+          }
+        }
+      }
+    },
+    "7008": {
+      "odds": {
+        "cal": {
+          "clean": {
+            "false": 0,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 0,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "goal": true,
+          "middle": {
+            "false": 2,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 1,
+            "right": 79,
+            "total": 157,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 11,
+            "first": 239,
+            "new": 240,
+            "old": 240,
+            "reject": 6,
+            "right": 233,
+            "total": 462,
+            "wrong": 1
+          },
+          "white": {
+            "false": 9,
+            "first": 79,
+            "new": 80,
+            "old": 80,
+            "reject": 5,
+            "right": 74,
+            "total": 145,
+            "wrong": 1
+          }
+        },
+        "cut": 24.23440737830624,
+        "main": {
+          "agree": {
+            "agree": 114,
+            "delta": 2,
+            "false": 9,
+            "first": 238,
+            "fixed": 5,
+            "new": 240,
+            "old": 240,
+            "reject": 5,
+            "right": 234,
+            "spoiled": 3,
+            "total": 465,
+            "wrong": 1
+          },
+          "both": {
+            "agree": 114,
+            "delta": 2,
+            "false": 7,
+            "first": 238,
+            "fixed": 3,
+            "new": 240,
+            "old": 240,
+            "reject": 8,
+            "right": 232,
+            "spoiled": 1,
+            "total": 465,
+            "wrong": 0
+          },
+          "clean": {
+            "false": 2,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 158,
+            "wrong": 0
+          },
+          "copy": {
+            "agree": 120,
+            "delta": 0,
+            "false": 10,
+            "first": 238,
+            "fixed": 0,
+            "new": 240,
+            "old": 240,
+            "reject": 6,
+            "right": 233,
+            "spoiled": 0,
+            "total": 463,
+            "wrong": 1
+          },
+          "ends": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "goal": true,
+          "middle": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 10,
+            "first": 238,
+            "new": 240,
+            "old": 240,
+            "reject": 6,
+            "right": 233,
+            "total": 463,
+            "wrong": 1
+          },
+          "pool": {
+            "agree": 114,
+            "delta": 2,
+            "false": 11,
+            "first": 239,
+            "fixed": 6,
+            "new": 240,
+            "old": 240,
+            "reject": 3,
+            "right": 236,
+            "spoiled": 4,
+            "total": 465,
+            "wrong": 1
+          },
+          "white": {
+            "false": 8,
+            "first": 78,
+            "new": 80,
+            "old": 80,
+            "reject": 6,
+            "right": 73,
+            "total": 145,
+            "wrong": 1
+          }
+        },
+        "reverse": {
+          "agree": {
+            "agree": 116,
+            "delta": 7,
+            "false": 9,
+            "first": 240,
+            "fixed": 10,
+            "new": 240,
+            "old": 240,
+            "reject": 4,
+            "right": 236,
+            "spoiled": 3,
+            "total": 467,
+            "wrong": 0
+          },
+          "both": {
+            "agree": 116,
+            "delta": 0,
+            "false": 8,
+            "first": 240,
+            "fixed": 4,
+            "new": 240,
+            "old": 240,
+            "reject": 12,
+            "right": 228,
+            "spoiled": 4,
+            "total": 460,
+            "wrong": 0
+          },
+          "clean": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "copy": {
+            "agree": 120,
+            "delta": 0,
+            "false": 12,
+            "first": 240,
+            "fixed": 0,
+            "new": 240,
+            "old": 240,
+            "reject": 8,
+            "right": 232,
+            "spoiled": 0,
+            "total": 460,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 2,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 158,
+            "wrong": 0
+          },
+          "goal": true,
+          "middle": {
+            "false": 2,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 158,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 12,
+            "first": 240,
+            "new": 240,
+            "old": 240,
+            "reject": 8,
+            "right": 232,
+            "total": 460,
+            "wrong": 0
+          },
+          "pool": {
+            "agree": 116,
+            "delta": 6,
+            "false": 14,
+            "first": 240,
+            "fixed": 10,
+            "new": 240,
+            "old": 240,
+            "reject": 0,
+            "right": 240,
+            "spoiled": 4,
+            "total": 466,
+            "wrong": 0
+          },
+          "white": {
+            "false": 8,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 8,
+            "right": 72,
+            "total": 144,
+            "wrong": 0
+          }
+        }
+      },
+      "trust": {
+        "cal": {
+          "clean": {
+            "false": 0,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 0,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "goal": true,
+          "middle": {
+            "false": 0,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 9,
+            "first": 239,
+            "new": 240,
+            "old": 240,
+            "reject": 4,
+            "right": 236,
+            "total": 467,
+            "wrong": 0
+          },
+          "white": {
+            "false": 9,
+            "first": 79,
+            "new": 80,
+            "old": 80,
+            "reject": 4,
+            "right": 76,
+            "total": 147,
+            "wrong": 0
+          }
+        },
+        "cut": 0.2862187100421534,
+        "main": {
+          "agree": {
+            "agree": 102,
+            "delta": -3,
+            "false": 11,
+            "first": 238,
+            "fixed": 2,
+            "new": 240,
+            "old": 240,
+            "reject": 1,
+            "right": 237,
+            "spoiled": 5,
+            "total": 466,
+            "wrong": 2
+          },
+          "both": {
+            "agree": 102,
+            "delta": 0,
+            "false": 7,
+            "first": 238,
+            "fixed": 1,
+            "new": 240,
+            "old": 240,
+            "reject": 2,
+            "right": 236,
+            "spoiled": 1,
+            "total": 469,
+            "wrong": 2
+          },
+          "clean": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "copy": {
+            "agree": 120,
+            "delta": 0,
+            "false": 8,
+            "first": 238,
+            "fixed": 0,
+            "new": 240,
+            "old": 240,
+            "reject": 1,
+            "right": 237,
+            "spoiled": 0,
+            "total": 469,
+            "wrong": 2
+          },
+          "ends": {
+            "false": 2,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 158,
+            "wrong": 0
+          },
+          "goal": true,
+          "middle": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 8,
+            "first": 238,
+            "new": 240,
+            "old": 240,
+            "reject": 1,
+            "right": 237,
+            "total": 469,
+            "wrong": 2
+          },
+          "pool": {
+            "agree": 102,
+            "delta": -4,
+            "false": 12,
+            "first": 238,
+            "fixed": 2,
+            "new": 240,
+            "old": 240,
+            "reject": 1,
+            "right": 237,
+            "spoiled": 6,
+            "total": 465,
+            "wrong": 2
+          },
+          "white": {
+            "false": 5,
+            "first": 78,
+            "new": 80,
+            "old": 80,
+            "reject": 1,
+            "right": 77,
+            "total": 152,
+            "wrong": 2
+          }
+        },
+        "reverse": {
+          "agree": {
+            "agree": 104,
+            "delta": 0,
+            "false": 10,
+            "first": 240,
+            "fixed": 3,
+            "new": 240,
+            "old": 240,
+            "reject": 2,
+            "right": 238,
+            "spoiled": 3,
+            "total": 468,
+            "wrong": 0
+          },
+          "both": {
+            "agree": 104,
+            "delta": 0,
+            "false": 8,
+            "first": 240,
+            "fixed": 1,
+            "new": 240,
+            "old": 240,
+            "reject": 4,
+            "right": 236,
+            "spoiled": 1,
+            "total": 468,
+            "wrong": 0
+          },
+          "clean": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "copy": {
+            "agree": 120,
+            "delta": 0,
+            "false": 9,
+            "first": 240,
+            "fixed": 0,
+            "new": 240,
+            "old": 240,
+            "reject": 3,
+            "right": 237,
+            "spoiled": 0,
+            "total": 468,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 2,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 158,
+            "wrong": 0
+          },
+          "goal": true,
+          "middle": {
+            "false": 0,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 9,
+            "first": 240,
+            "new": 240,
+            "old": 240,
+            "reject": 3,
+            "right": 237,
+            "total": 468,
+            "wrong": 0
+          },
+          "pool": {
+            "agree": 104,
+            "delta": 0,
+            "false": 12,
+            "first": 240,
+            "fixed": 4,
+            "new": 240,
+            "old": 240,
+            "reject": 0,
+            "right": 240,
+            "spoiled": 4,
+            "total": 468,
+            "wrong": 0
+          },
+          "white": {
+            "false": 7,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 3,
+            "right": 77,
+            "total": 150,
+            "wrong": 0
+          }
+        }
+      }
+    },
+    "7009": {
+      "odds": {
+        "cal": {
+          "clean": {
+            "false": 0,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 0,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "goal": true,
+          "middle": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 7,
+            "first": 240,
+            "new": 240,
+            "old": 240,
+            "reject": 6,
+            "right": 234,
+            "total": 467,
+            "wrong": 0
+          },
+          "white": {
+            "false": 6,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 6,
+            "right": 74,
+            "total": 148,
+            "wrong": 0
+          }
+        },
+        "cut": 26.330062994982555,
+        "main": {
+          "agree": {
+            "agree": 115,
+            "delta": -2,
+            "false": 10,
+            "first": 238,
+            "fixed": 3,
+            "new": 240,
+            "old": 240,
+            "reject": 5,
+            "right": 234,
+            "spoiled": 5,
+            "total": 464,
+            "wrong": 1
+          },
+          "both": {
+            "agree": 115,
+            "delta": 0,
+            "false": 5,
+            "first": 238,
+            "fixed": 3,
+            "new": 240,
+            "old": 240,
+            "reject": 9,
+            "right": 231,
+            "spoiled": 3,
+            "total": 466,
+            "wrong": 0
+          },
+          "clean": {
+            "false": 2,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 158,
+            "wrong": 0
+          },
+          "copy": {
+            "agree": 120,
+            "delta": 0,
+            "false": 8,
+            "first": 238,
+            "fixed": 0,
+            "new": 240,
+            "old": 240,
+            "reject": 5,
+            "right": 234,
+            "spoiled": 0,
+            "total": 466,
+            "wrong": 1
+          },
+          "ends": {
+            "false": 2,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 158,
+            "wrong": 0
+          },
+          "goal": true,
+          "middle": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 8,
+            "first": 238,
+            "new": 240,
+            "old": 240,
+            "reject": 5,
+            "right": 234,
+            "total": 466,
+            "wrong": 1
+          },
+          "pool": {
+            "agree": 115,
+            "delta": 1,
+            "false": 11,
+            "first": 239,
+            "fixed": 7,
+            "new": 240,
+            "old": 240,
+            "reject": 1,
+            "right": 238,
+            "spoiled": 6,
+            "total": 467,
+            "wrong": 1
+          },
+          "white": {
+            "false": 5,
+            "first": 78,
+            "new": 80,
+            "old": 80,
+            "reject": 5,
+            "right": 74,
+            "total": 149,
+            "wrong": 1
+          }
+        },
+        "reverse": {
+          "agree": {
+            "agree": 117,
+            "delta": 6,
+            "false": 10,
+            "first": 240,
+            "fixed": 8,
+            "new": 240,
+            "old": 240,
+            "reject": 5,
+            "right": 235,
+            "spoiled": 2,
+            "total": 465,
+            "wrong": 0
+          },
+          "both": {
+            "agree": 117,
+            "delta": -3,
+            "false": 10,
+            "first": 240,
+            "fixed": 1,
+            "new": 240,
+            "old": 240,
+            "reject": 14,
+            "right": 226,
+            "spoiled": 4,
+            "total": 456,
+            "wrong": 0
+          },
+          "clean": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "copy": {
+            "agree": 120,
+            "delta": 0,
+            "false": 11,
+            "first": 240,
+            "fixed": 0,
+            "new": 240,
+            "old": 240,
+            "reject": 10,
+            "right": 230,
+            "spoiled": 0,
+            "total": 459,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 2,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 158,
+            "wrong": 0
+          },
+          "goal": true,
+          "middle": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 11,
+            "first": 240,
+            "new": 240,
+            "old": 240,
+            "reject": 10,
+            "right": 230,
+            "total": 459,
+            "wrong": 0
+          },
+          "pool": {
+            "agree": 117,
+            "delta": 7,
+            "false": 13,
+            "first": 240,
+            "fixed": 10,
+            "new": 240,
+            "old": 240,
+            "reject": 1,
+            "right": 239,
+            "spoiled": 3,
+            "total": 466,
+            "wrong": 0
+          },
+          "white": {
+            "false": 8,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 10,
+            "right": 70,
+            "total": 142,
+            "wrong": 0
+          }
+        }
+      },
+      "trust": {
+        "cal": {
+          "clean": {
+            "false": 0,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 0,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "goal": true,
+          "middle": {
+            "false": 0,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 4,
+            "first": 240,
+            "new": 240,
+            "old": 240,
+            "reject": 8,
+            "right": 232,
+            "total": 468,
+            "wrong": 0
+          },
+          "white": {
+            "false": 4,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 8,
+            "right": 72,
+            "total": 148,
+            "wrong": 0
+          }
+        },
+        "cut": 0.7792088064114814,
+        "main": {
+          "agree": {
+            "agree": 119,
+            "delta": 1,
+            "false": 5,
+            "first": 238,
+            "fixed": 4,
+            "new": 240,
+            "old": 240,
+            "reject": 5,
+            "right": 234,
+            "spoiled": 3,
+            "total": 469,
+            "wrong": 1
+          },
+          "both": {
+            "agree": 119,
+            "delta": 0,
+            "false": 3,
+            "first": 238,
+            "fixed": 4,
+            "new": 240,
+            "old": 240,
+            "reject": 9,
+            "right": 231,
+            "spoiled": 4,
+            "total": 468,
+            "wrong": 0
+          },
+          "clean": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "copy": {
+            "agree": 120,
+            "delta": 0,
+            "false": 7,
+            "first": 238,
+            "fixed": 0,
+            "new": 240,
+            "old": 240,
+            "reject": 4,
+            "right": 235,
+            "spoiled": 0,
+            "total": 468,
+            "wrong": 1
+          },
+          "ends": {
+            "false": 2,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 158,
+            "wrong": 0
+          },
+          "goal": true,
+          "middle": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 7,
+            "first": 238,
+            "new": 240,
+            "old": 240,
+            "reject": 4,
+            "right": 235,
+            "total": 468,
+            "wrong": 1
+          },
+          "pool": {
+            "agree": 119,
+            "delta": 1,
+            "false": 8,
+            "first": 239,
+            "fixed": 2,
+            "new": 240,
+            "old": 240,
+            "reject": 2,
+            "right": 237,
+            "spoiled": 1,
+            "total": 469,
+            "wrong": 1
+          },
+          "white": {
+            "false": 4,
+            "first": 78,
+            "new": 80,
+            "old": 80,
+            "reject": 4,
+            "right": 75,
+            "total": 151,
+            "wrong": 1
+          }
+        },
+        "reverse": {
+          "agree": {
+            "agree": 119,
+            "delta": 0,
+            "false": 4,
+            "first": 240,
+            "fixed": 3,
+            "new": 240,
+            "old": 240,
+            "reject": 9,
+            "right": 231,
+            "spoiled": 3,
+            "total": 467,
+            "wrong": 0
+          },
+          "both": {
+            "agree": 119,
+            "delta": -2,
+            "false": 4,
+            "first": 240,
+            "fixed": 1,
+            "new": 240,
+            "old": 240,
+            "reject": 11,
+            "right": 229,
+            "spoiled": 3,
+            "total": 465,
+            "wrong": 0
+          },
+          "clean": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "copy": {
+            "agree": 120,
+            "delta": 0,
+            "false": 5,
+            "first": 240,
+            "fixed": 0,
+            "new": 240,
+            "old": 240,
+            "reject": 8,
+            "right": 232,
+            "spoiled": 0,
+            "total": 467,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 2,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 158,
+            "wrong": 0
+          },
+          "goal": true,
+          "middle": {
+            "false": 0,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 5,
+            "first": 240,
+            "new": 240,
+            "old": 240,
+            "reject": 8,
+            "right": 232,
+            "total": 467,
+            "wrong": 0
+          },
+          "pool": {
+            "agree": 119,
+            "delta": 0,
+            "false": 7,
+            "first": 240,
+            "fixed": 3,
+            "new": 240,
+            "old": 240,
+            "reject": 6,
+            "right": 234,
+            "spoiled": 3,
+            "total": 467,
+            "wrong": 0
+          },
+          "white": {
+            "false": 3,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 8,
+            "right": 72,
+            "total": 149,
+            "wrong": 0
+          }
+        }
+      }
+    },
+    "7010": {
+      "odds": {
+        "cal": {
+          "clean": {
+            "false": 0,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 0,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "goal": true,
+          "middle": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 1,
+            "right": 79,
+            "total": 158,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 5,
+            "first": 239,
+            "new": 240,
+            "old": 240,
+            "reject": 10,
+            "right": 229,
+            "total": 464,
+            "wrong": 1
+          },
+          "white": {
+            "false": 4,
+            "first": 79,
+            "new": 80,
+            "old": 80,
+            "reject": 9,
+            "right": 70,
+            "total": 146,
+            "wrong": 1
+          }
+        },
+        "cut": 26.543970408756678,
+        "main": {
+          "agree": {
+            "agree": 112,
+            "delta": 1,
+            "false": 7,
+            "first": 238,
+            "fixed": 3,
+            "new": 240,
+            "old": 240,
+            "reject": 7,
+            "right": 232,
+            "spoiled": 2,
+            "total": 465,
+            "wrong": 1
+          },
+          "both": {
+            "agree": 112,
+            "delta": -1,
+            "false": 5,
+            "first": 238,
+            "fixed": 3,
+            "new": 240,
+            "old": 240,
+            "reject": 12,
+            "right": 228,
+            "spoiled": 4,
+            "total": 463,
+            "wrong": 0
+          },
+          "clean": {
+            "false": 2,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 158,
+            "wrong": 0
+          },
+          "copy": {
+            "agree": 120,
+            "delta": 0,
+            "false": 8,
+            "first": 238,
+            "fixed": 0,
+            "new": 240,
+            "old": 240,
+            "reject": 7,
+            "right": 232,
+            "spoiled": 0,
+            "total": 464,
+            "wrong": 1
+          },
+          "ends": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "goal": true,
+          "middle": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 8,
+            "first": 238,
+            "new": 240,
+            "old": 240,
+            "reject": 7,
+            "right": 232,
+            "total": 464,
+            "wrong": 1
+          },
+          "pool": {
+            "agree": 112,
+            "delta": 3,
+            "false": 9,
+            "first": 239,
+            "fixed": 6,
+            "new": 240,
+            "old": 240,
+            "reject": 3,
+            "right": 236,
+            "spoiled": 3,
+            "total": 467,
+            "wrong": 1
+          },
+          "white": {
+            "false": 6,
+            "first": 78,
+            "new": 80,
+            "old": 80,
+            "reject": 7,
+            "right": 72,
+            "total": 146,
+            "wrong": 1
+          }
+        },
+        "reverse": {
+          "agree": {
+            "agree": 118,
+            "delta": 5,
+            "false": 8,
+            "first": 240,
+            "fixed": 7,
+            "new": 240,
+            "old": 240,
+            "reject": 8,
+            "right": 232,
+            "spoiled": 2,
+            "total": 464,
+            "wrong": 0
+          },
+          "both": {
+            "agree": 118,
+            "delta": -6,
+            "false": 8,
+            "first": 240,
+            "fixed": 1,
+            "new": 240,
+            "old": 240,
+            "reject": 19,
+            "right": 221,
+            "spoiled": 7,
+            "total": 453,
+            "wrong": 0
+          },
+          "clean": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "copy": {
+            "agree": 120,
+            "delta": 0,
+            "false": 9,
+            "first": 240,
+            "fixed": 0,
+            "new": 240,
+            "old": 240,
+            "reject": 12,
+            "right": 228,
+            "spoiled": 0,
+            "total": 459,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 2,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 158,
+            "wrong": 0
+          },
+          "goal": true,
+          "middle": {
+            "false": 0,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 9,
+            "first": 240,
+            "new": 240,
+            "old": 240,
+            "reject": 12,
+            "right": 228,
+            "total": 459,
+            "wrong": 0
+          },
+          "pool": {
+            "agree": 118,
+            "delta": 11,
+            "false": 9,
+            "first": 240,
+            "fixed": 13,
+            "new": 240,
+            "old": 240,
+            "reject": 1,
+            "right": 239,
+            "spoiled": 2,
+            "total": 470,
+            "wrong": 0
+          },
+          "white": {
+            "false": 7,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 12,
+            "right": 68,
+            "total": 141,
+            "wrong": 0
+          }
+        }
+      },
+      "trust": {
+        "cal": {
+          "clean": {
+            "false": 0,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 0,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "goal": true,
+          "middle": {
+            "false": 0,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 8,
+            "first": 239,
+            "new": 240,
+            "old": 240,
+            "reject": 2,
+            "right": 238,
+            "total": 470,
+            "wrong": 0
+          },
+          "white": {
+            "false": 8,
+            "first": 79,
+            "new": 80,
+            "old": 80,
+            "reject": 2,
+            "right": 78,
+            "total": 150,
+            "wrong": 0
+          }
+        },
+        "cut": 0.23688340377993805,
+        "main": {
+          "agree": {
+            "agree": 102,
+            "delta": -3,
+            "false": 13,
+            "first": 238,
+            "fixed": 2,
+            "new": 240,
+            "old": 240,
+            "reject": 0,
+            "right": 238,
+            "spoiled": 5,
+            "total": 465,
+            "wrong": 2
+          },
+          "both": {
+            "agree": 102,
+            "delta": 2,
+            "false": 7,
+            "first": 238,
+            "fixed": 2,
+            "new": 240,
+            "old": 240,
+            "reject": 1,
+            "right": 237,
+            "spoiled": 0,
+            "total": 470,
+            "wrong": 2
+          },
+          "clean": {
+            "false": 2,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 158,
+            "wrong": 0
+          },
+          "copy": {
+            "agree": 120,
+            "delta": 0,
+            "false": 9,
+            "first": 238,
+            "fixed": 0,
+            "new": 240,
+            "old": 240,
+            "reject": 1,
+            "right": 237,
+            "spoiled": 0,
+            "total": 468,
+            "wrong": 2
+          },
+          "ends": {
+            "false": 2,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 158,
+            "wrong": 0
+          },
+          "goal": true,
+          "middle": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 9,
+            "first": 238,
+            "new": 240,
+            "old": 240,
+            "reject": 1,
+            "right": 237,
+            "total": 468,
+            "wrong": 2
+          },
+          "pool": {
+            "agree": 102,
+            "delta": -4,
+            "false": 14,
+            "first": 238,
+            "fixed": 1,
+            "new": 240,
+            "old": 240,
+            "reject": 0,
+            "right": 238,
+            "spoiled": 5,
+            "total": 464,
+            "wrong": 2
+          },
+          "white": {
+            "false": 6,
+            "first": 78,
+            "new": 80,
+            "old": 80,
+            "reject": 1,
+            "right": 77,
+            "total": 151,
+            "wrong": 2
+          }
+        },
+        "reverse": {
+          "agree": {
+            "agree": 111,
+            "delta": 4,
+            "false": 10,
+            "first": 240,
+            "fixed": 6,
+            "new": 240,
+            "old": 240,
+            "reject": 0,
+            "right": 240,
+            "spoiled": 2,
+            "total": 470,
+            "wrong": 0
+          },
+          "both": {
+            "agree": 111,
+            "delta": 1,
+            "false": 8,
+            "first": 240,
+            "fixed": 2,
+            "new": 240,
+            "old": 240,
+            "reject": 5,
+            "right": 235,
+            "spoiled": 1,
+            "total": 467,
+            "wrong": 0
+          },
+          "clean": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "copy": {
+            "agree": 120,
+            "delta": 0,
+            "false": 10,
+            "first": 240,
+            "fixed": 0,
+            "new": 240,
+            "old": 240,
+            "reject": 4,
+            "right": 236,
+            "spoiled": 0,
+            "total": 466,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 2,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 158,
+            "wrong": 0
+          },
+          "goal": true,
+          "middle": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 10,
+            "first": 240,
+            "new": 240,
+            "old": 240,
+            "reject": 4,
+            "right": 236,
+            "total": 466,
+            "wrong": 0
+          },
+          "pool": {
+            "agree": 111,
+            "delta": 3,
+            "false": 11,
+            "first": 240,
+            "fixed": 6,
+            "new": 240,
+            "old": 240,
+            "reject": 0,
+            "right": 240,
+            "spoiled": 3,
+            "total": 469,
+            "wrong": 0
+          },
+          "white": {
+            "false": 7,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 4,
+            "right": 76,
+            "total": 149,
+            "wrong": 0
+          }
+        }
+      }
+    },
+    "7011": {
+      "odds": {
+        "cal": {
+          "clean": {
+            "false": 0,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 0,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "goal": true,
+          "middle": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 1,
+            "right": 79,
+            "total": 158,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 2,
+            "first": 240,
+            "new": 240,
+            "old": 240,
+            "reject": 16,
+            "right": 224,
+            "total": 462,
+            "wrong": 0
+          },
+          "white": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 15,
+            "right": 65,
+            "total": 144,
+            "wrong": 0
+          }
+        },
+        "cut": 28.43264487351761,
+        "main": {
+          "agree": {
+            "agree": 115,
+            "delta": -1,
+            "false": 5,
+            "first": 238,
+            "fixed": 2,
+            "new": 240,
+            "old": 240,
+            "reject": 12,
+            "right": 228,
+            "spoiled": 3,
+            "total": 463,
+            "wrong": 0
+          },
+          "both": {
+            "agree": 115,
+            "delta": -3,
+            "false": 4,
+            "first": 238,
+            "fixed": 2,
+            "new": 240,
+            "old": 240,
+            "reject": 15,
+            "right": 225,
+            "spoiled": 5,
+            "total": 461,
+            "wrong": 0
+          },
+          "clean": {
+            "false": 2,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 158,
+            "wrong": 0
+          },
+          "copy": {
+            "agree": 120,
+            "delta": 0,
+            "false": 6,
+            "first": 238,
+            "fixed": 0,
+            "new": 240,
+            "old": 240,
+            "reject": 9,
+            "right": 230,
+            "spoiled": 0,
+            "total": 464,
+            "wrong": 1
+          },
+          "ends": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "goal": true,
+          "middle": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 6,
+            "first": 238,
+            "new": 240,
+            "old": 240,
+            "reject": 9,
+            "right": 230,
+            "total": 464,
+            "wrong": 1
+          },
+          "pool": {
+            "agree": 115,
+            "delta": 1,
+            "false": 9,
+            "first": 239,
+            "fixed": 5,
+            "new": 240,
+            "old": 240,
+            "reject": 5,
+            "right": 234,
+            "spoiled": 4,
+            "total": 465,
+            "wrong": 1
+          },
+          "white": {
+            "false": 4,
+            "first": 78,
+            "new": 80,
+            "old": 80,
+            "reject": 9,
+            "right": 70,
+            "total": 146,
+            "wrong": 1
+          }
+        },
+        "reverse": {
+          "agree": {
+            "agree": 117,
+            "delta": 2,
+            "false": 7,
+            "first": 240,
+            "fixed": 5,
+            "new": 240,
+            "old": 240,
+            "reject": 13,
+            "right": 227,
+            "spoiled": 3,
+            "total": 460,
+            "wrong": 0
+          },
+          "both": {
+            "agree": 117,
+            "delta": -5,
+            "false": 5,
+            "first": 240,
+            "fixed": 2,
+            "new": 240,
+            "old": 240,
+            "reject": 22,
+            "right": 218,
+            "spoiled": 7,
+            "total": 453,
+            "wrong": 0
+          },
+          "clean": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "copy": {
+            "agree": 120,
+            "delta": 0,
+            "false": 7,
+            "first": 240,
+            "fixed": 0,
+            "new": 240,
+            "old": 240,
+            "reject": 15,
+            "right": 225,
+            "spoiled": 0,
+            "total": 458,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 2,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 158,
+            "wrong": 0
+          },
+          "goal": true,
+          "middle": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 7,
+            "first": 240,
+            "new": 240,
+            "old": 240,
+            "reject": 15,
+            "right": 225,
+            "total": 458,
+            "wrong": 0
+          },
+          "pool": {
+            "agree": 117,
+            "delta": 12,
+            "false": 8,
+            "first": 240,
+            "fixed": 15,
+            "new": 240,
+            "old": 240,
+            "reject": 2,
+            "right": 238,
+            "spoiled": 3,
+            "total": 470,
+            "wrong": 0
+          },
+          "white": {
+            "false": 4,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 15,
+            "right": 65,
+            "total": 141,
+            "wrong": 0
+          }
+        }
+      },
+      "trust": {
+        "cal": {
+          "clean": {
+            "false": 0,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 0,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "goal": true,
+          "middle": {
+            "false": 0,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 4,
+            "first": 240,
+            "new": 240,
+            "old": 240,
+            "reject": 9,
+            "right": 231,
+            "total": 467,
+            "wrong": 0
+          },
+          "white": {
+            "false": 4,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 9,
+            "right": 71,
+            "total": 147,
+            "wrong": 0
+          }
+        },
+        "cut": 0.7317395469107228,
+        "main": {
+          "agree": {
+            "agree": 118,
+            "delta": 2,
+            "false": 3,
+            "first": 238,
+            "fixed": 5,
+            "new": 240,
+            "old": 240,
+            "reject": 7,
+            "right": 233,
+            "spoiled": 3,
+            "total": 470,
+            "wrong": 0
+          },
+          "both": {
+            "agree": 118,
+            "delta": -2,
+            "false": 3,
+            "first": 238,
+            "fixed": 2,
+            "new": 240,
+            "old": 240,
+            "reject": 11,
+            "right": 229,
+            "spoiled": 4,
+            "total": 466,
+            "wrong": 0
+          },
+          "clean": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "copy": {
+            "agree": 120,
+            "delta": 0,
+            "false": 5,
+            "first": 238,
+            "fixed": 0,
+            "new": 240,
+            "old": 240,
+            "reject": 6,
+            "right": 233,
+            "spoiled": 0,
+            "total": 468,
+            "wrong": 1
+          },
+          "ends": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "goal": true,
+          "middle": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 5,
+            "first": 238,
+            "new": 240,
+            "old": 240,
+            "reject": 6,
+            "right": 233,
+            "total": 468,
+            "wrong": 1
+          },
+          "pool": {
+            "agree": 118,
+            "delta": 5,
+            "false": 4,
+            "first": 239,
+            "fixed": 6,
+            "new": 240,
+            "old": 240,
+            "reject": 3,
+            "right": 237,
+            "spoiled": 1,
+            "total": 473,
+            "wrong": 0
+          },
+          "white": {
+            "false": 3,
+            "first": 78,
+            "new": 80,
+            "old": 80,
+            "reject": 6,
+            "right": 73,
+            "total": 150,
+            "wrong": 1
+          }
+        },
+        "reverse": {
+          "agree": {
+            "agree": 119,
+            "delta": 2,
+            "false": 5,
+            "first": 240,
+            "fixed": 4,
+            "new": 240,
+            "old": 240,
+            "reject": 8,
+            "right": 232,
+            "spoiled": 2,
+            "total": 467,
+            "wrong": 0
+          },
+          "both": {
+            "agree": 119,
+            "delta": -2,
+            "false": 4,
+            "first": 240,
+            "fixed": 0,
+            "new": 240,
+            "old": 240,
+            "reject": 13,
+            "right": 227,
+            "spoiled": 2,
+            "total": 463,
+            "wrong": 0
+          },
+          "clean": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "copy": {
+            "agree": 120,
+            "delta": 0,
+            "false": 4,
+            "first": 240,
+            "fixed": 0,
+            "new": 240,
+            "old": 240,
+            "reject": 11,
+            "right": 229,
+            "spoiled": 0,
+            "total": 465,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "goal": true,
+          "middle": {
+            "false": 0,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 4,
+            "first": 240,
+            "new": 240,
+            "old": 240,
+            "reject": 11,
+            "right": 229,
+            "total": 465,
+            "wrong": 0
+          },
+          "pool": {
+            "agree": 119,
+            "delta": 5,
+            "false": 5,
+            "first": 240,
+            "fixed": 6,
+            "new": 240,
+            "old": 240,
+            "reject": 5,
+            "right": 235,
+            "spoiled": 1,
+            "total": 470,
+            "wrong": 0
+          },
+          "white": {
+            "false": 3,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 11,
+            "right": 69,
+            "total": 146,
+            "wrong": 0
+          }
+        }
+      }
+    }
+  },
+  "sha256": "caaab1a3c2ced45d66c02e7d43b5c68811e8c671d3ccb99ae88a7ba667881ea5",
+  "time": {
+    "augmented": {
+      "bytes": 2904,
+      "cal": {
+        "regular": {
+          "clean": {
+            "false": 3,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 157,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 2,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 158,
+            "wrong": 0
+          },
+          "goal": false,
+          "middle": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 10,
+            "right": 70,
+            "total": 149,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 4,
+            "first": 238,
+            "new": 240,
+            "old": 240,
+            "reject": 53,
+            "right": 186,
+            "total": 422,
+            "wrong": 1
+          },
+          "white": {
+            "false": 1,
+            "first": 78,
+            "new": 80,
+            "old": 80,
+            "reject": 43,
+            "right": 36,
+            "total": 115,
+            "wrong": 1
+          }
+        }
+      },
+      "cut": 37.47163704606762,
+      "main": {
+        "gain": {
+          "clean": {
+            "false": 3,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 1,
+            "right": 79,
+            "total": 156,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 2,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 12,
+            "right": 68,
+            "total": 146,
+            "wrong": 0
+          },
+          "goal": false,
+          "middle": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 54,
+            "right": 26,
+            "total": 105,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 5,
+            "first": 235,
+            "new": 240,
+            "old": 240,
+            "reject": 131,
+            "right": 109,
+            "total": 344,
+            "wrong": 0
+          },
+          "white": {
+            "false": 2,
+            "first": 75,
+            "new": 80,
+            "old": 80,
+            "reject": 65,
+            "right": 15,
+            "total": 93,
+            "wrong": 0
+          }
+        },
+        "other": {
+          "clean": {
+            "false": 4,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 156,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 3,
+            "first": 78,
+            "new": 80,
+            "old": 80,
+            "reject": 1,
+            "right": 77,
+            "total": 154,
+            "wrong": 2
+          },
+          "goal": false,
+          "middle": {
+            "false": 1,
+            "first": 79,
+            "new": 80,
+            "old": 80,
+            "reject": 29,
+            "right": 51,
+            "total": 130,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 5,
+            "first": 233,
+            "new": 240,
+            "old": 240,
+            "reject": 86,
+            "right": 151,
+            "total": 386,
+            "wrong": 3
+          },
+          "white": {
+            "false": 1,
+            "first": 76,
+            "new": 80,
+            "old": 80,
+            "reject": 56,
+            "right": 23,
+            "total": 102,
+            "wrong": 1
+          }
+        },
+        "quarter": {
+          "clean": {
+            "false": 5,
+            "first": 79,
+            "new": 80,
+            "old": 80,
+            "reject": 2,
+            "right": 77,
+            "total": 152,
+            "wrong": 1
+          },
+          "ends": {
+            "false": 6,
+            "first": 79,
+            "new": 80,
+            "old": 80,
+            "reject": 12,
+            "right": 67,
+            "total": 141,
+            "wrong": 1
+          },
+          "goal": false,
+          "middle": {
+            "false": 2,
+            "first": 79,
+            "new": 80,
+            "old": 80,
+            "reject": 34,
+            "right": 46,
+            "total": 124,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 10,
+            "first": 227,
+            "new": 240,
+            "old": 240,
+            "reject": 109,
+            "right": 129,
+            "total": 359,
+            "wrong": 2
+          },
+          "white": {
+            "false": 2,
+            "first": 69,
+            "new": 80,
+            "old": 80,
+            "reject": 63,
+            "right": 16,
+            "total": 94,
+            "wrong": 1
+          }
+        },
+        "regular": {
+          "clean": {
+            "false": 4,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 156,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 2,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 158,
+            "wrong": 0
+          },
+          "goal": false,
+          "middle": {
+            "false": 2,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 12,
+            "right": 68,
+            "total": 146,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 5,
+            "first": 239,
+            "new": 240,
+            "old": 240,
+            "reject": 56,
+            "right": 183,
+            "total": 418,
+            "wrong": 1
+          },
+          "white": {
+            "false": 1,
+            "first": 79,
+            "new": 80,
+            "old": 80,
+            "reject": 44,
+            "right": 35,
+            "total": 114,
+            "wrong": 1
+          }
+        }
+      },
+      "reverse": {
+        "gain": {
+          "clean": {
+            "false": 3,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 157,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 4,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 10,
+            "right": 70,
+            "total": 146,
+            "wrong": 0
+          },
+          "goal": false,
+          "middle": {
+            "false": 1,
+            "first": 79,
+            "new": 80,
+            "old": 80,
+            "reject": 57,
+            "right": 23,
+            "total": 102,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 7,
+            "first": 233,
+            "new": 240,
+            "old": 240,
+            "reject": 135,
+            "right": 105,
+            "total": 338,
+            "wrong": 0
+          },
+          "white": {
+            "false": 2,
+            "first": 74,
+            "new": 80,
+            "old": 80,
+            "reject": 68,
+            "right": 12,
+            "total": 90,
+            "wrong": 0
+          }
+        },
+        "other": {
+          "clean": {
+            "false": 7,
+            "first": 79,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 79,
+            "total": 152,
+            "wrong": 1
+          },
+          "ends": {
+            "false": 4,
+            "first": 79,
+            "new": 80,
+            "old": 80,
+            "reject": 1,
+            "right": 78,
+            "total": 154,
+            "wrong": 1
+          },
+          "goal": false,
+          "middle": {
+            "false": 3,
+            "first": 79,
+            "new": 80,
+            "old": 80,
+            "reject": 27,
+            "right": 53,
+            "total": 130,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 9,
+            "first": 233,
+            "new": 240,
+            "old": 240,
+            "reject": 86,
+            "right": 153,
+            "total": 384,
+            "wrong": 1
+          },
+          "white": {
+            "false": 2,
+            "first": 75,
+            "new": 80,
+            "old": 80,
+            "reject": 58,
+            "right": 22,
+            "total": 100,
+            "wrong": 0
+          }
+        },
+        "quarter": {
+          "clean": {
+            "false": 4,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 1,
+            "right": 79,
+            "total": 155,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 3,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 6,
+            "right": 74,
+            "total": 151,
+            "wrong": 0
+          },
+          "goal": false,
+          "middle": {
+            "false": 2,
+            "first": 79,
+            "new": 80,
+            "old": 80,
+            "reject": 32,
+            "right": 48,
+            "total": 126,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 7,
+            "first": 229,
+            "new": 240,
+            "old": 240,
+            "reject": 100,
+            "right": 138,
+            "total": 371,
+            "wrong": 2
+          },
+          "white": {
+            "false": 2,
+            "first": 70,
+            "new": 80,
+            "old": 80,
+            "reject": 62,
+            "right": 16,
+            "total": 94,
+            "wrong": 2
+          }
+        },
+        "regular": {
+          "clean": {
+            "false": 3,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 157,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 4,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 156,
+            "wrong": 0
+          },
+          "goal": true,
+          "middle": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 5,
+            "right": 75,
+            "total": 154,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 7,
+            "first": 239,
+            "new": 240,
+            "old": 240,
+            "reject": 47,
+            "right": 193,
+            "total": 426,
+            "wrong": 0
+          },
+          "white": {
+            "false": 2,
+            "first": 79,
+            "new": 80,
+            "old": 80,
+            "reject": 42,
+            "right": 38,
+            "total": 116,
+            "wrong": 0
+          }
+        }
+      },
+      "weights": "4ba2564458df6304c4fc4c3ff134bb74341175fab3d3b5275c1e3edfe0a8368e"
+    },
+    "repeat": {
+      "bytes": 2904,
+      "cal": {
+        "regular": {
+          "clean": {
+            "false": 0,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 0,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 160,
+            "wrong": 0
+          },
+          "goal": true,
+          "middle": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 12,
+            "first": 240,
+            "new": 240,
+            "old": 240,
+            "reject": 3,
+            "right": 237,
+            "total": 465,
+            "wrong": 0
+          },
+          "white": {
+            "false": 11,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 3,
+            "right": 77,
+            "total": 146,
+            "wrong": 0
+          }
+        }
+      },
+      "cut": 27.49228407258152,
+      "main": {
+        "gain": {
+          "clean": {
+            "false": 0,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 62,
+            "right": 18,
+            "total": 98,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 65,
+            "right": 15,
+            "total": 94,
+            "wrong": 0
+          },
+          "goal": false,
+          "middle": {
+            "false": 0,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 61,
+            "right": 19,
+            "total": 99,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 5,
+            "first": 234,
+            "new": 240,
+            "old": 240,
+            "reject": 165,
+            "right": 73,
+            "total": 308,
+            "wrong": 2
+          },
+          "white": {
+            "false": 4,
+            "first": 74,
+            "new": 80,
+            "old": 80,
+            "reject": 39,
+            "right": 39,
+            "total": 115,
+            "wrong": 2
+          }
+        },
+        "other": {
+          "clean": {
+            "false": 0,
+            "first": 77,
+            "new": 80,
+            "old": 80,
+            "reject": 55,
+            "right": 25,
+            "total": 105,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 0,
+            "first": 74,
+            "new": 80,
+            "old": 80,
+            "reject": 59,
+            "right": 21,
+            "total": 101,
+            "wrong": 0
+          },
+          "goal": false,
+          "middle": {
+            "false": 0,
+            "first": 78,
+            "new": 80,
+            "old": 80,
+            "reject": 48,
+            "right": 32,
+            "total": 112,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 3,
+            "first": 223,
+            "new": 240,
+            "old": 240,
+            "reject": 131,
+            "right": 103,
+            "total": 340,
+            "wrong": 6
+          },
+          "white": {
+            "false": 3,
+            "first": 71,
+            "new": 80,
+            "old": 80,
+            "reject": 24,
+            "right": 50,
+            "total": 127,
+            "wrong": 6
+          }
+        },
+        "quarter": {
+          "clean": {
+            "false": 0,
+            "first": 76,
+            "new": 80,
+            "old": 80,
+            "reject": 72,
+            "right": 8,
+            "total": 88,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 0,
+            "first": 73,
+            "new": 80,
+            "old": 80,
+            "reject": 73,
+            "right": 7,
+            "total": 87,
+            "wrong": 0
+          },
+          "goal": false,
+          "middle": {
+            "false": 1,
+            "first": 77,
+            "new": 80,
+            "old": 80,
+            "reject": 55,
+            "right": 25,
+            "total": 104,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 9,
+            "first": 219,
+            "new": 240,
+            "old": 240,
+            "reject": 149,
+            "right": 81,
+            "total": 312,
+            "wrong": 10
+          },
+          "white": {
+            "false": 8,
+            "first": 69,
+            "new": 80,
+            "old": 80,
+            "reject": 21,
+            "right": 49,
+            "total": 121,
+            "wrong": 10
+          }
+        },
+        "regular": {
+          "clean": {
+            "false": 2,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 158,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "goal": true,
+          "middle": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 11,
+            "first": 240,
+            "new": 240,
+            "old": 240,
+            "reject": 3,
+            "right": 237,
+            "total": 466,
+            "wrong": 0
+          },
+          "white": {
+            "false": 9,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 3,
+            "right": 77,
+            "total": 148,
+            "wrong": 0
+          }
+        }
+      },
+      "reverse": {
+        "gain": {
+          "clean": {
+            "false": 0,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 62,
+            "right": 18,
+            "total": 98,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 0,
+            "first": 79,
+            "new": 80,
+            "old": 80,
+            "reject": 65,
+            "right": 15,
+            "total": 95,
+            "wrong": 0
+          },
+          "goal": false,
+          "middle": {
+            "false": 1,
+            "first": 78,
+            "new": 80,
+            "old": 80,
+            "reject": 64,
+            "right": 16,
+            "total": 95,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 6,
+            "first": 232,
+            "new": 240,
+            "old": 240,
+            "reject": 166,
+            "right": 74,
+            "total": 308,
+            "wrong": 0
+          },
+          "white": {
+            "false": 5,
+            "first": 75,
+            "new": 80,
+            "old": 80,
+            "reject": 37,
+            "right": 43,
+            "total": 118,
+            "wrong": 0
+          }
+        },
+        "other": {
+          "clean": {
+            "false": 1,
+            "first": 79,
+            "new": 80,
+            "old": 80,
+            "reject": 49,
+            "right": 31,
+            "total": 110,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 1,
+            "first": 78,
+            "new": 80,
+            "old": 80,
+            "reject": 52,
+            "right": 28,
+            "total": 107,
+            "wrong": 0
+          },
+          "goal": false,
+          "middle": {
+            "false": 2,
+            "first": 78,
+            "new": 80,
+            "old": 80,
+            "reject": 43,
+            "right": 37,
+            "total": 115,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 20,
+            "first": 230,
+            "new": 240,
+            "old": 240,
+            "reject": 113,
+            "right": 124,
+            "total": 344,
+            "wrong": 3
+          },
+          "white": {
+            "false": 17,
+            "first": 74,
+            "new": 80,
+            "old": 80,
+            "reject": 18,
+            "right": 59,
+            "total": 122,
+            "wrong": 3
+          }
+        },
+        "quarter": {
+          "clean": {
+            "false": 0,
+            "first": 78,
+            "new": 80,
+            "old": 80,
+            "reject": 66,
+            "right": 14,
+            "total": 94,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 0,
+            "first": 72,
+            "new": 80,
+            "old": 80,
+            "reject": 69,
+            "right": 11,
+            "total": 91,
+            "wrong": 0
+          },
+          "goal": false,
+          "middle": {
+            "false": 1,
+            "first": 79,
+            "new": 80,
+            "old": 80,
+            "reject": 47,
+            "right": 33,
+            "total": 112,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 8,
+            "first": 222,
+            "new": 240,
+            "old": 240,
+            "reject": 139,
+            "right": 97,
+            "total": 329,
+            "wrong": 4
+          },
+          "white": {
+            "false": 7,
+            "first": 71,
+            "new": 80,
+            "old": 80,
+            "reject": 23,
+            "right": 53,
+            "total": 126,
+            "wrong": 4
+          }
+        },
+        "regular": {
+          "clean": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "ends": {
+            "false": 2,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 158,
+            "wrong": 0
+          },
+          "goal": true,
+          "middle": {
+            "false": 1,
+            "first": 80,
+            "new": 80,
+            "old": 80,
+            "reject": 0,
+            "right": 80,
+            "total": 159,
+            "wrong": 0
+          },
+          "noise": {
+            "false": 12,
+            "first": 238,
+            "new": 240,
+            "old": 240,
+            "reject": 8,
+            "right": 231,
+            "total": 459,
+            "wrong": 1
+          },
+          "white": {
+            "false": 9,
+            "first": 78,
+            "new": 80,
+            "old": 80,
+            "reject": 8,
+            "right": 71,
+            "total": 142,
+            "wrong": 1
+          }
+        }
+      },
+      "weights": "cc7a2e4a9536a6cbdc151bb44f6ab191f1580335554c27e9b873850bbe52488c"
+    }
+  }
+}

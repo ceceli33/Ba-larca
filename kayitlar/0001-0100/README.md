@@ -10,3 +10,4 @@
 | [BAG-0004](BAG-0004/) | 2026-12-28 | 16 baytta aynı kavramın farklı anılarını ayırmak | Deneysel | [R01](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0004-r01) |
 | [BAG-0005](BAG-0005/) | 2026-12-28 | Hata, eksik duyular ve seçici bellek | Deneysel | [R01](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0005-r01) |
 | [BAG-0006](BAG-0006/) | 2026-12-29 | Gürültüyü gerçek değişimden ayırma | Deneysel | [R01](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0006-r01) |
+| [BAG-0007](BAG-0007/) | 2026-12-29 | Ağ ne zaman yeniden dinledi? | Deneysel | [R01](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0007-r01) |

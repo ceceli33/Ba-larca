@@ -6,7 +6,17 @@ Bir rakamı tanımak ile aynı rakamın daha önce gördüğümüz yazısını b
 
 [Deney kitabı](KITAP.md) · [Deney dizini](kayitlar/) · [Kayıtları tabloda ara](kayitlar/katalog.csv) · [Sürümler](https://github.com/ceceli33/Ba-larca/releases) · [Dosyalama düzeni](ARSIV.md) · [Lisans](LICENSE.md)
 
-**6 deney · 60 oturum** · [Son kayıt](kayitlar/0001-0100/BAG-0006/) · [Tek deneylik ZIP ve SHA-256](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0006-r01)
+**7 deney · 70 oturum** · [Son kayıt](kayitlar/0001-0100/BAG-0007/) · [Tek deneylik ZIP ve SHA-256](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0007-r01)
+
+## BAG-0007 · Ağ ne zaman yeniden dinledi?
+
+[Deney defteri](kayitlar/0001-0100/BAG-0007/) · [Sürüm notları](kayitlar/0001-0100/BAG-0007/SURUM.md) · [R01 paketleri](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0007-r01)
+
+Ek deneyde ağ bir sesi kabul etme, reddetme veya yeniden dinleme seçeneklerine puan verdi. 120 ek ölçümle 480 sorguda doğru karar sayısı 471’den 473’e çıktı. 240 eski sorgunun 236’sı tanındı. 240 yeni sorgunun üçü eski sanıldı.
+
+Ses düzeyi 2 dB yükseldiğinde doğru eski kabulü 236’dan 51’e düştü. Bu nedenle sonuç girdi düzeyine duyarlı.
+
+[Yöntem](kayitlar/0001-0100/BAG-0007/ortak/RAPOR.md) · [Sayımlar](kayitlar/0001-0100/BAG-0007/ortak/dinle.json) · [On oturumun planı](kayitlar/0001-0100/BAG-0007/PLAN.md)
 
 ## BAG-0006 · Gürültüyü gerçek değişimden ayırma
 
@@ -15,8 +25,6 @@ Bir rakamı tanımak ile aynı rakamın daha önce gördüğümüz yazısını b
 Uç frekanslarda parazit varken 180–3.000 Hz aralığını korumak, 80 eski ses içinde doğru ilk aday sayısını 58’den 80’e çıkardı. Ağ bu doğru adayların yalnızca 47’sine yeterince güvendi. İkinci konuşmacı grubunda ilk aday 42’den 80’e, doğru kabul 0’dan 71’e çıktı.
 
 Beyaz gürültüde ve rakip konuşmada aynı filtre yetersiz kaldı. Sınırların dışında kalan yararlı ses ayrıntıları da kaybolabiliyor.
-
-[Yöntem](kayitlar/0001-0100/BAG-0006/frekans/RAPOR.md) · [Sayımlar](kayitlar/0001-0100/BAG-0006/frekans/sonuc.json) · [On oturumun planı](kayitlar/0001-0100/BAG-0006/PLAN.md)
 
 ## BAG-0005 · Hata, eksik duyular ve seçici bellek
 
@@ -63,10 +71,10 @@ Son ölçümde sekiz belleğin her birine 125 olay kaydedildi. Her duyu için 1.
 
 ## Son kaydı çalıştırma
 
-Depo kökünden Linux ve Python 3.12 ile çalıştırın. Sürüm ZIP’inde doğrudan `BAG-0006` klasörüne geçin. İlk çalıştırmada FSDD v1.0.10 arşivi GitHub’dan alınır. Yerel kayıtlarınız varsa **FSDD_RECORDINGS** değişkenini recordings klasörüne ayarlayarak çevrimdışı çalışabilirsiniz. Betik yalnızca sabit revizyondaki dosyaları doğrular. Yeni ölçüm tabloları ve ağlar yerelde üretilir.
+Depo kökünden Linux ve Python 3.12 ile çalıştırın. Sürüm ZIP’inde doğrudan `BAG-0007` klasörüne geçin. İlk çalıştırmada FSDD v1.0.10 arşivi GitHub’dan alınır. Yerel kayıtlarınız varsa **FSDD_RECORDINGS** değişkenini recordings klasörüne ayarlayarak çevrimdışı çalışabilirsiniz. Betik yalnızca sabit revizyondaki dosyaları doğrular. Yeni ölçüm tabloları ve ağlar yerelde üretilir.
 
 ```sh
-cd kayitlar/0001-0100/BAG-0006
+cd kayitlar/0001-0100/BAG-0007
 sha256sum -c SHA256SUMS
 python3 -m pip install -r requirements.txt
 python3 -B tekrarla.py
@@ -76,6 +84,6 @@ python3 -B tekrarla.py
 
 ## Diğer çalışmalarla ilişkisi
 
-Bağlarca bağımsız numaralandırılır. BAG-0001 ile BAG-0006 arasında her kayıtta on araştırma oturumu var. İlk kayıtta [AVUL](https://github.com/ceceli33/Dibekgoz_0.1_-AVUL-) T100 ile bağlantı [iki duyusal üreteç ve önceki pilotun karşılaştırma kodlarıyla](kayitlar/0001-0100/BAG-0001/KAYNAKLAR.md) sınırlıdır. BAG-0004, QHM ve AVUL’un kodlarını da inceler. Tekrar için başka depo, hesap veya hazır model gerekmez.
+Bağlarca bağımsız numaralandırılır. BAG-0001 ile BAG-0007 arasında her kayıtta on araştırma oturumu var. İlk kayıtta [AVUL](https://github.com/ceceli33/Dibekgoz_0.1_-AVUL-) T100 ile bağlantı [iki duyusal üreteç ve önceki pilotun karşılaştırma kodlarıyla](kayitlar/0001-0100/BAG-0001/KAYNAKLAR.md) sınırlıdır. BAG-0004, QHM ve AVUL’un kodlarını da inceler. Tekrar için başka depo, hesap veya hazır model gerekmez.
 
 Bağlarca, AVUL, [Dibekgöz](https://github.com/ceceli33/Dibekgoz) ve [Qwen-H3-Memory](https://github.com/ceceli33/Qwen-H3-Memory-) ile aynı AkbasCore Araştırma Yazılımı Lisansı koşullarını kullanır. Araştırma ve bağımsız tekrar serbesttir. Lisansın tanımladığı konsolide yıllık brüt geliri 50.000.000 ABD dolarına ulaşan veya bu eşiği aşan kuruluşların ticari kullanım için ayrı lisans alması gerekir. [Tam metin](LICENSE.md)

@@ -47,3 +47,11 @@ Uç frekanslarda parazit varken 180–3.000 Hz aralığını korumak, 80 eski se
 Beyaz gürültüde ve rakip konuşmada aynı filtre yetersiz kaldı. Sınırların dışında kalan yararlı ses ayrıntıları da kaybolabiliyor.
 
 [Plan](kayitlar/0001-0100/BAG-0006/PLAN.md) · [Yöntem](kayitlar/0001-0100/BAG-0006/frekans/RAPOR.md) · [Sayımlar](kayitlar/0001-0100/BAG-0006/frekans/sonuc.json) · [Deney paketi](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0006-r01)
+
+### [BAG-0007 · İkinci kez dinlemenin bedeli ne?](kayitlar/0001-0100/BAG-0007/)
+
+Ek deneyde ağ bir sesi kabul etme, reddetme veya yeniden dinleme seçeneklerine puan verdi. 120 ek ölçümle 480 sorguda doğru karar sayısı 471’den 473’e çıktı. 240 eski sorgunun 236’sı tanındı. 240 yeni sorgunun üçü eski sanıldı.
+
+Ses düzeyi 2 dB yükseldiğinde doğru eski kabulü 236’dan 51’e düştü. Bu nedenle sonuç girdi düzeyine duyarlı.
+
+[Plan](kayitlar/0001-0100/BAG-0007/PLAN.md) · [Yöntem](kayitlar/0001-0100/BAG-0007/ortak/RAPOR.md) · [Sayımlar](kayitlar/0001-0100/BAG-0007/ortak/dinle.json) · [Deney paketi](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0007-r01)

@@ -5,3 +5,4 @@ BAG-0003,1,2026-12-28,Ortak dil ve olay belleği,"Ortak kavram, tekil olay ve ge
 BAG-0004,1,2026-12-28,Ortak dil ve olay belleği,16 baytta aynı kavramın farklı anılarını ayırmak,Deneysel,10,BAG-0003,kayitlar/0001-0100/BAG-0004,https://github.com/ceceli33/Ba-larca/releases/tag/bag-0004-r01
 BAG-0005,1,2026-12-28,Çok duyulu bellek,"Hata, eksik duyular ve seçici bellek",Deneysel,10,BAG-0004,kayitlar/0001-0100/BAG-0005,https://github.com/ceceli33/Ba-larca/releases/tag/bag-0005-r01
 BAG-0006,1,2026-12-29,Frekans seçimi ve bellek,Gürültüyü gerçek değişimden ayırma,Deneysel,10,BAG-0005,kayitlar/0001-0100/BAG-0006,https://github.com/ceceli33/Ba-larca/releases/tag/bag-0006-r01
+BAG-0007,1,2026-12-29,Ses ve eylem seçimi,Ağ ne zaman yeniden dinledi?,Deneysel,10,BAG-0006,kayitlar/0001-0100/BAG-0007,https://github.com/ceceli33/Ba-larca/releases/tag/bag-0007-r01

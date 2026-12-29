@@ -1,0 +1,48 @@
+{
+  "id": "BAG-0007",
+  "revizyon": 1,
+  "tarih": "2026-12-29",
+  "baslik": "Ağ ne zaman yeniden dinledi?",
+  "hat": "Ses ve eylem seçimi",
+  "oturumlar": [
+    "DK7-T01",
+    "DK7-T02",
+    "DK7-T03",
+    "DK7-T04",
+    "DK7-T05",
+    "DK7-T06",
+    "DK7-T07",
+    "DK7-T08",
+    "DK7-T09",
+    "DK7-T10"
+  ],
+  "durum": "Deneysel",
+  "onceki": [
+    "BAG-0006"
+  ],
+  "dayanak": [
+    "BAG-0006 deneyleri",
+    "FSDD v1.0.10"
+  ],
+  "etiketler": [
+    "eylem seçimi",
+    "ses düzeyi",
+    "ek kanıt",
+    "geçici bellek",
+    "CPU"
+  ],
+  "tekrar": "python3 -B tekrarla.py",
+  "kanit": [
+    "ortak/dinle.json",
+    "ortak/eylem.json",
+    "ortak/sonuc.json",
+    "ortak/ek.json",
+    "ortak/saglamlik.json",
+    "karar/sonuc.json",
+    "karar/denetim.json",
+    "frekans/sonuc.json",
+    "frekans/ek.json",
+    "degisim/sonuc.json"
+  ],
+  "sinir": "Ses düzeyi 2 dB yükseldiğinde doğru eski kabulü 236’dan 51’e düştü. Bu nedenle sonuç girdi düzeyine duyarlı."
+}

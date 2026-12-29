@@ -1,0 +1,118 @@
+{
+  "cut": 0.47148931,
+  "main": {
+    "before": 322,
+    "gallery_sha": "cde9519b6aaef57d73467fbd787a35a3a9f95331c04c9b430f5fb5e52ef04058",
+    "results": {
+      "learned": {
+        "by_kind": [
+          35,
+          44,
+          41
+        ],
+        "false": 11,
+        "fixed": 1,
+        "net": 0,
+        "reject": 145,
+        "requests": 120,
+        "right": 93,
+        "selected_sha256": "432ce66e382594e092cce83691db2898b7147d887eee189154824ba18d2f202a",
+        "spoiled": 1,
+        "total": 322,
+        "wrong": 2
+      },
+      "small_gap": {
+        "by_kind": [
+          44,
+          34,
+          42
+        ],
+        "false": 11,
+        "fixed": 0,
+        "net": 0,
+        "reject": 145,
+        "requests": 120,
+        "right": 93,
+        "selected_sha256": "3a349b9582c8d9d67a17c8910247a64777e2ed7f040c2ef29f61140f11a0f39e",
+        "spoiled": 0,
+        "total": 322,
+        "wrong": 2
+      },
+      "threshold": {
+        "by_kind": [
+          42,
+          49,
+          29
+        ],
+        "false": 8,
+        "fixed": 9,
+        "net": 2,
+        "reject": 146,
+        "requests": 120,
+        "right": 92,
+        "selected_sha256": "a2e225482d07e3135af06359b4971d59c7931dafc37852a52df21c569ed90b35",
+        "spoiled": 7,
+        "total": 324,
+        "wrong": 2
+      }
+    }
+  },
+  "matches_reference": true,
+  "reverse": {
+    "before": 329,
+    "gallery_sha": "405e75454157efd38780462133befe4e1d871461f46e247db05eb2e39f121d2d",
+    "results": {
+      "learned": {
+        "by_kind": [
+          43,
+          42,
+          35
+        ],
+        "false": 6,
+        "fixed": 6,
+        "net": 5,
+        "reject": 137,
+        "requests": 120,
+        "right": 100,
+        "selected_sha256": "e4641e7441620cecae7f0cc68d93b950c1c154b47df57c6570c1fca9dd18fd22",
+        "spoiled": 1,
+        "total": 334,
+        "wrong": 3
+      },
+      "small_gap": {
+        "by_kind": [
+          46,
+          34,
+          40
+        ],
+        "false": 8,
+        "fixed": 1,
+        "net": 1,
+        "reject": 139,
+        "requests": 120,
+        "right": 98,
+        "selected_sha256": "8e0f229a2605216b50ebfaa0eab453268ae9da868a7e3d39981695447e56830d",
+        "spoiled": 0,
+        "total": 330,
+        "wrong": 3
+      },
+      "threshold": {
+        "by_kind": [
+          45,
+          44,
+          31
+        ],
+        "false": 6,
+        "fixed": 11,
+        "net": 4,
+        "reject": 138,
+        "requests": 120,
+        "right": 99,
+        "selected_sha256": "63db317ffa3cc45749f1d173b61189ea026d863cd0c112e6c757c2de016fe7a5",
+        "spoiled": 7,
+        "total": 333,
+        "wrong": 3
+      }
+    }
+  }
+}
