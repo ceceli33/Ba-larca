@@ -1,10 +1,13 @@
 # Bağlarca 0.001 · Bir şeklin hatırlanması
 
+> **Güncel uygulama · AVUL 0.006 REV1** · [Görüş çağırma ve son cevabı seçme](AVUL_0006_REV1/) · [Şema](AVUL_0006_REV1/karar.svg) · [Sabit deney kodu](https://github.com/ceceli33/Dibekgoz/tree/17cd114f8210935a314a522a0ba5b00f13d2c4ff/avul/0.006) · [Kaynak gösterimi](AVUL_0006_REV1/ATIF.bib)
+
+
 **Geliştirme aşamasında** · Geliştirici **AkbasCore AI** · YZ **Dibekgoz** · Model **AVUL 0.001** · Mimari **Ba-larca (Bağlarca)**
 
 [Üç boyutlu dosya](Baglarca_3B.html) · [Akademik inceleme](AKADEMIK.md) · [Çalıştırılabilir deney](https://github.com/ceceli33/Dibekgoz/tree/main/avul/0.001) · [Sınavı Colab'da aç](https://colab.research.google.com/github/ceceli33/Dibekgoz/blob/main/avul/0.001/AVUL_0001.ipynb)
 
-> **Güncel uygulama · Geliştirme sürüyor** · [AVUL 0.005 REV10’da bağlam nasıl hatırlanıyor ve bağlantılar nasıl seçiliyor?](AVUL_0005_REV10/) · [K07’nin gerçek iki kararı](AVUL_0005_REV10/ikiz.svg) · [Dibekgoz deney kodu](https://github.com/ceceli33/Dibekgoz/tree/f9a9b0bbd4eafc3d5f83f928d055cb6254dc3a8a/avul/0.005) · [Colab](https://colab.research.google.com/github/ceceli33/Dibekgoz/blob/f9a9b0bbd4eafc3d5f83f928d055cb6254dc3a8a/avul/0.005/AVUL_0005_REV10.ipynb) · [Sabit teknik kayıt](https://github.com/ceceli33/Ba-larca/tree/6030983be170d0b73aa721bfb3df197ed0dbeaba/surumler/0.001/AVUL_0005_REV10)
+> **Önceki uygulama · 0.005 REV10** · [AVUL 0.005 REV10’da bağlam nasıl hatırlanıyor ve bağlantılar nasıl seçiliyor?](AVUL_0005_REV10/) · [K07’nin gerçek iki kararı](AVUL_0005_REV10/ikiz.svg) · [Dibekgoz deney kodu](https://github.com/ceceli33/Dibekgoz/tree/f9a9b0bbd4eafc3d5f83f928d055cb6254dc3a8a/avul/0.005) · [Colab](https://colab.research.google.com/github/ceceli33/Dibekgoz/blob/f9a9b0bbd4eafc3d5f83f928d055cb6254dc3a8a/avul/0.005/AVUL_0005_REV10.ipynb) · [Sabit teknik kayıt](https://github.com/ceceli33/Ba-larca/tree/6030983be170d0b73aa721bfb3df197ed0dbeaba/surumler/0.001/AVUL_0005_REV10)
 
 > **Aynı mimarinin sonraki uygulaması** · [AVUL 0.004 REV2’de bir görüntü ve bir ses nasıl ağırlıklandırılıyor?](AVUL_0004_REV2/) Mustafa Akbaş · AkbasCore AI · [Sabit teknik kayıt](https://github.com/ceceli33/Ba-larca/tree/623796350cef7150067b778579783e132adbdb39/surumler/0.001/AVUL_0004_REV2)
 

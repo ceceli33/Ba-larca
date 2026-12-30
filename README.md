@@ -1,3 +1,17 @@
+# Bağlarca 0.001 · İlk cevap ne zaman yeniden düşünülmeli?
+
+**Mustafa Akbaş · AkbasCore AI · Dibekgoz · AVUL 0.006 REV1 · 30 Aralık 2026 · Araştırma sürüyor**
+
+K07 önce 4 yanıtını verdi. İki ek görüş istedi. Görüşlerden biri 4, diğeri 2’ye yakındı. **Neden çoğunluğa uymayıp 2’yi seçti?** İlk sinir ağı ek görüş isteyip istemeyeceğini, ikincisi hangi yanıtı kullanacağını öğrendi. Bu soruda doğruyu buldu. Başka bir soruda aynı mekanizma doğru yanıtını bozdu.
+
+[**İki kararı adım adım incele**](surumler/0.001/AVUL_0006_REV1/) · [Önceki mimari](surumler/0.001/AVUL_0005_REV10/) · [Sabit Dibekgoz kodu](https://github.com/ceceli33/Dibekgoz/tree/17cd114f8210935a314a522a0ba5b00f13d2c4ff/avul/0.006) · [Colab](https://colab.research.google.com/github/ceceli33/Dibekgoz/blob/17cd114f8210935a314a522a0ba5b00f13d2c4ff/avul/0.006/AVUL_0006_REV1.ipynb) · [Atıf](surumler/0.001/AVUL_0006_REV1/ATIF.bib)
+
+![G kapısı ve H seçicisinin 430.080 son karardaki davranışı](surumler/0.001/AVUL_0006_REV1/karar.svg)
+
+**REV10’dan gelenler** · 28 baytlık paketler, dönüştürücü, eski bağlantılar ve 20 alanın barajları korundu. **REV1'in eklediği** · Hangi soruda çalışmayı genişleteceğini ve hangi cevabı kabul edeceğini öğrendi. İki havuzda da 84/84 öğrenci geçti. Aynı sorularda ilk yanıta göre 1.760 doğru kazanıldı. Sabit ikili okuma bu sürümden 3.662 fazla doğru verdi. Açılış ağının doğruluk katkısı bütün kontrollerde ayrıştırılamadı.
+
+---
+
 # Bağlarca 0.001
 
 **Mustafa Akbaş · AkbasCore AI**  
