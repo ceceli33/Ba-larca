@@ -1,5 +1,35 @@
 # Bağlarca 0.001
 
+**Mustafa Akbaş · AkbasCore AI**  
+Dibekgoz · AVUL 0.005 REV10 · 30 Aralık 2026 · **Araştırma ve geliştirme sürüyor**
+
+## Üç girdili ilişkiler, bağlamı hatırlama ve bağlantı seçimi
+
+**Aynı sesli soru, aynı ağırlıklar. K07 neden önce 8, sonra 10 dedi?** Öğrenci iki görsel örnek grubunu da gördü. Son anda gösterilen dört resim, hangi grubun kullanılacağını değiştirdi. İpucu kaldırılınca iki yanıt da 9 oldu.
+
+[**Mimariyi incele**](surumler/0.001/AVUL_0005_REV10/) · [Hesabı adım adım izle](surumler/0.001/AVUL_0005_REV10/HESAP.md) · [Etkileşimli örneği indirip aç](surumler/0.001/AVUL_0005_REV10/K07.html) · [Dibekgoz deney kodu](https://github.com/ceceli33/Dibekgoz/tree/f9a9b0bbd4eafc3d5f83f928d055cb6254dc3a8a/avul/0.005) · [Colab’da çalıştır](https://colab.research.google.com/github/ceceli33/Dibekgoz/blob/f9a9b0bbd4eafc3d5f83f928d055cb6254dc3a8a/avul/0.005/AVUL_0005_REV10.ipynb)
+
+![K07’nin gerçek görsel örnekleri ve sesli sorgusu. İlk ipucuyla birinci, ikinci ipucuyla ikinci geçmiş çağrılıyor.](surumler/0.001/AVUL_0005_REV10/ikiz.svg)
+
+**0.004 REV2’den ne değişti?** Bağlarca’nın 28 baytlık biçimi, görüntü ve sesi aynı eksene taşıyan dönüşüm ve ilk on beceri korundu. Yeni kol üç girdili ilişkileri örneklerden çıkarıyor. Hangi ek bağlantıların kullanılacağı eğitimde belirleniyor. Sınavda gözleme göre hatırlanan bağlam ve etkin blokların oy ağırlıkları değişiyor.
+
+| Şema | Açıklanan mekanizma |
+|---|---|
+| [Duyudan tahmine](surumler/0.001/AVUL_0005_REV10/mimari.svg) | İlk on becerinin korunan kolu ve eklenen üç girdili ilişki ağı |
+| [Bağlantı seçimi](surumler/0.001/AVUL_0005_REV10/secim.svg) | K07’nin 20 aday arasından 5 ve 8 numaralı ekleri seçmesi |
+| [Bir bloğun içi](surumler/0.001/AVUL_0005_REV10/blok.svg) | Öğrenilmiş iki girişli hücrelerden 408 olası yola ve 25 oya geçiş |
+| [Gerçek soru çifti](surumler/0.001/AVUL_0005_REV10/ikiz.svg) | Aynı sesli sorunun iki farklı görsel geçmişle çözülmesi |
+
+**[Deney sonuçları](https://github.com/ceceli33/Dibekgoz/blob/f9a9b0bbd4eafc3d5f83f928d055cb6254dc3a8a/avul/0.005/ANA_SONUCLAR.csv)** · Ana ve ek havuzlarda 84/84 ağ yirmi alanı geçti. Ana doğruluk %93,34. Önceki dört havuzda geriye dönük geçiş 83/84 kaldı. Sabit ikiliye göre etkin dizi yükü %21,85 azaldı ve 4.552 doğru kaybedildi. Aynı bağlantılardan daha iyi yanıt çıkarma çalışması devam ediyor.
+
+**Proje ve mimari fikri** Mustafa Akbaş · **Geliştirici** AkbasCore AI · **Mimari** Ba-larca (Bağlarca) 0.001 · **Model** AVUL 0.005 REV10
+
+[Sabit teknik kayıt](https://github.com/ceceli33/Ba-larca/tree/6030983be170d0b73aa721bfb3df197ed0dbeaba/surumler/0.001/AVUL_0005_REV10) · [Değişiklik kaydı](https://github.com/ceceli33/Ba-larca/commit/6030983be170d0b73aa721bfb3df197ed0dbeaba) · [BibTeX](surumler/0.001/AVUL_0005_REV10/ATIF.bib) · [Dosya özetleri](surumler/0.001/AVUL_0005_REV10/SHA256SUMS) · [Bağımsız sayım](surumler/0.001/AVUL_0005_REV10/say.py) · [K07’yi yeniden hesapla](surumler/0.001/AVUL_0005_REV10/izle.py) · [20 alanın koşulları](https://github.com/ceceli33/Dibekgoz/blob/f9a9b0bbd4eafc3d5f83f928d055cb6254dc3a8a/avul/0.005/PLAN.md) · [Lisans](LICENSE.md)
+
+---
+
+## Önceki uygulama · AVUL 0.004 REV2
+
 **Mustafa Akbaş · AkbasCore AI** — Dibekgoz · AVUL 0.004 REV2 · 30 Aralık 2026 · Geliştirme aşamasında
 
 ## 28 baytlık paketlerden görüntü ve ses arasında ilişki aktarımı

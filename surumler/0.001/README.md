@@ -4,6 +4,8 @@
 
 [Üç boyutlu dosya](Baglarca_3B.html) · [Akademik inceleme](AKADEMIK.md) · [Çalıştırılabilir deney](https://github.com/ceceli33/Dibekgoz/tree/main/avul/0.001) · [Sınavı Colab'da aç](https://colab.research.google.com/github/ceceli33/Dibekgoz/blob/main/avul/0.001/AVUL_0001.ipynb)
 
+> **Güncel uygulama · Geliştirme sürüyor** · [AVUL 0.005 REV10’da bağlam nasıl hatırlanıyor ve bağlantılar nasıl seçiliyor?](AVUL_0005_REV10/) · [K07’nin gerçek iki kararı](AVUL_0005_REV10/ikiz.svg) · [Dibekgoz deney kodu](https://github.com/ceceli33/Dibekgoz/tree/f9a9b0bbd4eafc3d5f83f928d055cb6254dc3a8a/avul/0.005) · [Colab](https://colab.research.google.com/github/ceceli33/Dibekgoz/blob/f9a9b0bbd4eafc3d5f83f928d055cb6254dc3a8a/avul/0.005/AVUL_0005_REV10.ipynb) · [Sabit teknik kayıt](https://github.com/ceceli33/Ba-larca/tree/6030983be170d0b73aa721bfb3df197ed0dbeaba/surumler/0.001/AVUL_0005_REV10)
+
 > **Aynı mimarinin sonraki uygulaması** · [AVUL 0.004 REV2’de bir görüntü ve bir ses nasıl ağırlıklandırılıyor?](AVUL_0004_REV2/) Mustafa Akbaş · AkbasCore AI · [Sabit teknik kayıt](https://github.com/ceceli33/Ba-larca/tree/623796350cef7150067b778579783e132adbdb39/surumler/0.001/AVUL_0004_REV2)
 
 ## Birlikte bir soruyu çözelim
