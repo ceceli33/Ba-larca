@@ -1,5 +1,25 @@
 # Bağlarca 0.001
 
+**Mustafa Akbaş · AkbasCore AI** — Dibekgoz · AVUL 0.004 REV2 · 30 Aralık 2026 · Geliştirme aşamasında
+
+## 28 baytlık paketlerden görüntü ve ses arasında ilişki aktarımı
+
+**Aynı sesli soruya niçin önce dört, sonra altı yanıtını verdi?** Ağ üç görsel örnek gördü. İkinci panoda yalnızca örneklerin sonuçları değişti. Ağırlıklar sabit kaldı. Görsel geçmiş, 16 kanallı geçici bellekte farklı değerler oluşturdu. Ağ aynı sesli sorgu için bu kez başka bir yön tahmin etti.
+
+[**Mimariyi ve ağırlık hesabını adım adım incele**](surumler/0.001/AVUL_0004_REV2/) · [İki kararın görseli](surumler/0.001/AVUL_0004_REV2/akis.svg) · [Deneyi Colab’da çalıştır](https://colab.research.google.com/github/ceceli33/Dibekgoz/blob/21d8cbfa63f157a67206c7a07d70fdfbf30b5321/avul/0.004/AVUL_0004_REV2.ipynb) · [Deney kodu ve sonuçlar](https://github.com/ceceli33/Dibekgoz/tree/21d8cbfa63f157a67206c7a07d70fdfbf30b5321/avul/0.004)
+
+Bir Bağlarca paketi 12 görsel ve 16 işitsel bayt taşır. Bu uygulamada bir görüntü 85, bir ses kaydı 33 pakettir. İki duyunun özelliklerinden ortak bir eksen öğrenilir. Ardından 4.882 parametreli ilişki ağı örneklerden sonraki gözlemi tahmin eder. 10 alanın ikisinde doğrudan duyu eşleştirme, sekizinde ilişki ağı sınanır.
+
+İki sınav havuzunda **58.851 / 61.440 doğru (%95,79)**. Sabit kapılı kontrol %95,90 elde etti. [Teknik kayıt](surumler/0.001/AVUL_0004_REV2/README.md), aynı sorunun gerçek baytlarını, ağırlıklı toplamlarını, bellek adımlarını, karşılaştırmaları ve deneyin sınırlarını içerir.
+
+**Proje ve mimari fikri** Mustafa Akbaş · **Geliştirici** AkbasCore AI · **Mimari** Ba-larca (Bağlarca) 0.001 · **Model** AVUL 0.004 REV2
+
+[Sabit teknik kayıt](https://github.com/ceceli33/Ba-larca/tree/623796350cef7150067b778579783e132adbdb39/surumler/0.001/AVUL_0004_REV2) · [Değişiklik kaydı](https://github.com/ceceli33/Ba-larca/commit/623796350cef7150067b778579783e132adbdb39) · [Atıf için BibTeX](surumler/0.001/AVUL_0004_REV2/ATIF.bib) · [SHA-256 dosya listesi](surumler/0.001/AVUL_0004_REV2/SHA256SUMS) · [Doğrulama programı](surumler/0.001/AVUL_0004_REV2/izle.py) · [Lisans](LICENSE.md)
+
+---
+
+## İlk uygulama · AVUL 0.001
+
 **Geliştirme aşamasında** · 30 Aralık 2026
 
 | Geliştirici | YZ adı | Geliştirilen model | Mimari |

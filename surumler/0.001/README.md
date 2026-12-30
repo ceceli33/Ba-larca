@@ -4,6 +4,8 @@
 
 [Üç boyutlu dosya](Baglarca_3B.html) · [Akademik inceleme](AKADEMIK.md) · [Çalıştırılabilir deney](https://github.com/ceceli33/Dibekgoz/tree/main/avul/0.001) · [Sınavı Colab'da aç](https://colab.research.google.com/github/ceceli33/Dibekgoz/blob/main/avul/0.001/AVUL_0001.ipynb)
 
+> **Aynı mimarinin sonraki uygulaması** · [AVUL 0.004 REV2’de bir görüntü ve bir ses nasıl ağırlıklandırılıyor?](AVUL_0004_REV2/) Mustafa Akbaş · AkbasCore AI · [Sabit teknik kayıt](https://github.com/ceceli33/Ba-larca/tree/623796350cef7150067b778579783e132adbdb39/surumler/0.001/AVUL_0004_REV2)
+
 ## Birlikte bir soruyu çözelim
 
 Önce üst sıraya bak. Sarı zeminli daire hangi ortamda olduğumuzu gösteriyor. Bu ortamda yeşil zeminli bir kare gördük. Ardından kırmızı zeminli bir üçgen geldi. Şimdi şekilleri biraz kaydırıp yeniden çizelim. Aynı ortamda yine kare varsa alttaki dört karttan hangisini beklersin?
