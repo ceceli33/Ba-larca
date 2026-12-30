@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="tr" lang="tr" role="img" aria-labelledby="title" aria-describedby="desc" width="960" height="896" viewBox="0 0 960 896">
+  <title id="title">AVUL · Duyu paketinden son karara</title>
+  <desc id="desc">Aynı 28 baytlık Bağlarca paketinden iki temsil önceden hazırlanır. Özgün temsil ilk tahmini üretir. G kapısı ilk tahmin sırasında oluşan iç sinyalleri değerlendirir. Kapı kapalıysa ilk tahmin korunur. Kapı açılırsa seçici, ikinci temsili ve ilk tahmin aşamasındaki bilgileri kullanarak ek yanıt hesaplanmadan önce iki çıkış grubundan birini seçer. Ortak ilk katmandan sonra yalnız seçilen grup bir aday üretir. Kabul ağı adayı kabul ederse son yanıt bu adaydır. Reddederse ilk tahmin korunur.</desc>
+  <rect width="960" height="896" fill="#f8fafb"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif" fill="#152e45" font-size="18">
+    <text x="32" y="52" font-size="31" font-weight="bold">Duyu paketinden son karara</text>
+    <text x="928" y="50" text-anchor="end" fill="#526679" font-weight="bold">AVUL</text>
+    <g text-anchor="middle">
+      <rect x="32" y="78" width="896" height="82" rx="12" fill="#193953"/>
+      <text x="480" y="112" fill="#fff" font-size="23" font-weight="bold">28 baytlık Bağlarca paketi</text>
+      <text x="480" y="139" fill="#e4eff6">İki temsil de aynı girdiden önceden hazırlanır.</text>
+      <path d="M480 160V179H234Q224 179 224 189V193 M480 179H726Q736 179 736 189V193" stroke="#395d7d" stroke-width="3" fill="none"/>
+      <path d="M217 191L224 203L231 191Z M729 191L736 203L743 191Z" fill="#395d7d"/>
+
+      <rect x="32" y="204" width="384" height="84" rx="12" fill="#fff" stroke="#b4c8d7" stroke-width="1.5"/>
+      <text x="224" y="238" font-size="22" font-weight="bold">Özgün temsil</text>
+      <text x="224" y="266">Birincil duyu kodlayıcıları</text>
+      <rect x="544" y="204" width="384" height="84" rx="12" fill="#fff" stroke="#b4c8d7" stroke-width="1.5"/>
+      <text x="736" y="238" font-size="22" font-weight="bold">İkinci temsil</text>
+      <text x="736" y="266">Doğrusal izdüşümler ve ses ağı</text>
+
+      <path d="M224 288V311 M224 403V427" stroke="#395d7d" stroke-width="3"/>
+      <path d="M217 309L224 321L231 309Z M217 425L224 437L231 425Z" fill="#395d7d"/>
+      <rect x="32" y="322" width="384" height="81" rx="12" fill="#ebf1f7" stroke="#b9cddd" stroke-width="1.5"/>
+      <text x="224" y="355" font-size="22" font-weight="bold">İlk tahmin</text>
+      <text x="224" y="382">Ağ, geçmişi ve soruyu işler.</text>
+      <path d="M736 288V320 M736 405V427" stroke="#007366" stroke-width="3" stroke-dasharray="6 4"/>
+      <text x="736" y="355" fill="#006759">G açılırsa seçici ve uzman</text>
+      <text x="736" y="382" fill="#006759">bu temsili kullanır.</text>
+      <path d="M729 425L736 437L743 425Z" fill="#007366"/>
+
+      <rect x="32" y="438" width="384" height="94" rx="12" fill="#193953"/>
+      <circle cx="78" cy="485" r="25" fill="#e4eff6"/>
+      <text x="78" y="494" font-size="25" font-weight="bold">G</text>
+      <text x="252" y="477" font-size="20" font-weight="bold" fill="#fff">Ek görüş gerekli mi?</text>
+      <text x="252" y="505" fill="#e4eff6">Kapı iç sinyalleri inceler.</text>
+      <path d="M416 485H533" stroke="#007366" stroke-width="3"/>
+      <path d="M531 478L543 485L531 492Z" fill="#007366"/>
+      <text x="480" y="471" font-weight="bold" fill="#006759">EVET</text>
+
+      <path d="M224 532V591 M224 655V803" stroke="#395d7d" stroke-width="3"/>
+      <text x="241" y="570" text-anchor="start" font-weight="bold" fill="#375977">HAYIR</text>
+      <text x="224" y="615" fill="#375977">Seçici, uzman ve kabul ağı</text>
+      <text x="224" y="641" fill="#375977">çalışmaz.</text>
+
+      <rect x="544" y="438" width="384" height="94" rx="12" fill="#006b60"/>
+      <text x="736" y="470" font-weight="bold" font-size="22" fill="#fff">Ön seçici</text>
+      <text x="736" y="496" fill="#fff">İlk tahmini de kullanarak</text>
+      <text x="736" y="519" fill="#fff">iki gruptan birini seçer.</text>
+      <path d="M736 532V555 M736 664V687 M736 780V803" stroke="#007366" stroke-width="3"/>
+      <path d="M729 553L736 565L743 553Z M729 685L736 697L743 685Z M729 801L736 813L743 801Z" fill="#007366"/>
+      <rect x="544" y="566" width="384" height="98" rx="12" fill="#e5f5f1" stroke="#98cfc5" stroke-width="1.5"/>
+      <text x="736" y="599" font-size="21" font-weight="bold">Ortak ilk katman</text>
+      <text x="736" y="626">Ardından yalnız seçilen çıkış</text>
+      <text x="736" y="650">grubu bir aday yanıt üretir.</text>
+      <rect x="544" y="698" width="384" height="82" rx="12" fill="#006b60"/>
+      <text x="736" y="732" font-weight="bold" font-size="22" fill="#fff">Kabul ağı</text>
+      <text x="736" y="759" fill="#fff">Aday yanıt kabul edilsin mi?</text>
+
+      <path d="M544 739H224" fill="none" stroke="#395d7d" stroke-width="3"/>
+      <path d="M217 801L224 813L231 801Z" fill="#395d7d"/>
+      <circle cx="224" cy="739" r="5" fill="#395d7d"/>
+      <text x="384" y="724" font-weight="bold" fill="#375977">HAYIR</text>
+      <text x="753" y="803" text-anchor="start" font-weight="bold" fill="#006759">EVET</text>
+      <rect x="32" y="814" width="384" height="60" rx="12" fill="#ebf1f7" stroke="#395d7d" stroke-width="2"/>
+      <text x="224" y="851" font-size="21" font-weight="bold">İlk tahmin korunur.</text>
+      <rect x="544" y="814" width="384" height="60" rx="12" fill="#e5f5f1" stroke="#007366" stroke-width="2"/>
+      <text x="736" y="851" font-size="21" font-weight="bold" fill="#006759">Aday son yanıt olur.</text>
+    </g>
+  </g>
+</svg>
