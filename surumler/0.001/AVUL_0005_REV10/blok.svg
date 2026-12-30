@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1150" width="960" height="1150" role="img" aria-labelledby="ttl des" font-family="Arial, Liberation Sans, sans-serif"><title id="ttl">Bir blok, üç girdiden nasıl yön üretir?</title><desc id="des">Hücreler iki aşamada aynı ağırlıkları kullanır. Her blok en yüksek uyumlu sekiz yolu tutar. K07 toplam 25 açının oyunu okur.</desc>
+<rect x="0" y="0" width="960" height="1150" rx="0" fill="#f2f6f8" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="960" height="117" rx="0" fill="#122842" stroke="none" stroke-width="1"/>
+<text x="32" y="38" font-size="18" fill="#99e3df" font-weight="700" text-anchor="start">BAĞLARCA   /   AVUL 0.005 REV10</text>
+<text x="928" y="38" font-size="18" fill="#ffffff" font-weight="700" text-anchor="end">ÇIKARIM    /    K07</text>
+<text x="31" y="89" font-size="37" fill="#ffffff" font-weight="700" text-anchor="start">Bir blok, üç girdiden nasıl yön üretir?</text>
+<text x="32" y="156" font-size="22" fill="#4b6479" font-weight="400" text-anchor="start">Örnek, ilk ipucuyla çağrılan görsel panoyu ve aynı üç ses kaydını kullanıyor.</text>
+<rect x="28" y="183" width="904" height="302" rx="12" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="52" y="225" font-size="25" fill="#162e46" font-weight="700" text-anchor="start">Önce bir çift işlenir, ardından üçüncü girdi katılır.</text>
+<text x="155" y="270" font-size="20" fill="#4b6479" font-weight="700" text-anchor="middle">İlk çift</text>
+<text x="386" y="270" font-size="20" fill="#4b6479" font-weight="700" text-anchor="middle">1. hücre</text>
+<text x="625" y="270" font-size="20" fill="#4b6479" font-weight="700" text-anchor="middle">2. hücre</text>
+<text x="837" y="270" font-size="20" fill="#4b6479" font-weight="700" text-anchor="middle">Yol sayısı</text>
+<rect x="76" y="288" width="158" height="49" rx="8" fill="#d8f3ea" stroke="none" stroke-width="1"/>
+<text x="155" y="320" font-size="24" fill="#006b60" font-weight="700" text-anchor="middle">b, c</text>
+<path d="M244 312L291 312" stroke="#4b6479" stroke-width="2.5"/>
+<path d="M288 306l10 6-10 6z" fill="#4b6479"/>
+<rect x="309" y="288" width="154" height="49" rx="8" fill="#eeeaff" stroke="none" stroke-width="1"/>
+<text x="386" y="320" font-size="22" fill="#56449f" font-weight="700" text-anchor="middle">Fᵢ(b, c)</text>
+<path d="M475 312L522 312" stroke="#4b6479" stroke-width="2.5"/>
+<path d="M519 306l10 6-10 6z" fill="#4b6479"/>
+<rect x="540" y="288" width="170" height="49" rx="8" fill="#eeeaff" stroke="none" stroke-width="1"/>
+<text x="625" y="320" font-size="21" fill="#56449f" font-weight="700" text-anchor="middle">Fⱼ(önceki, a)</text>
+<path d="M722 312L762 312" stroke="#4b6479" stroke-width="2.5"/>
+<path d="M759 306l10 6-10 6z" fill="#4b6479"/>
+<text x="837" y="320" font-size="22" fill="#162e46" font-weight="700" text-anchor="middle">h × h</text>
+<rect x="76" y="349" width="158" height="49" rx="8" fill="#d8f3ea" stroke="none" stroke-width="1"/>
+<text x="155" y="381" font-size="24" fill="#006b60" font-weight="700" text-anchor="middle">c, a</text>
+<path d="M244 373L291 373" stroke="#4b6479" stroke-width="2.5"/>
+<path d="M288 367l10 6-10 6z" fill="#4b6479"/>
+<rect x="309" y="349" width="154" height="49" rx="8" fill="#eeeaff" stroke="none" stroke-width="1"/>
+<text x="386" y="381" font-size="22" fill="#56449f" font-weight="700" text-anchor="middle">Fᵢ(c, a)</text>
+<path d="M475 373L522 373" stroke="#4b6479" stroke-width="2.5"/>
+<path d="M519 367l10 6-10 6z" fill="#4b6479"/>
+<rect x="540" y="349" width="170" height="49" rx="8" fill="#eeeaff" stroke="none" stroke-width="1"/>
+<text x="625" y="381" font-size="21" fill="#56449f" font-weight="700" text-anchor="middle">Fⱼ(önceki, b)</text>
+<path d="M722 373L762 373" stroke="#4b6479" stroke-width="2.5"/>
+<path d="M759 367l10 6-10 6z" fill="#4b6479"/>
+<text x="837" y="381" font-size="22" fill="#162e46" font-weight="700" text-anchor="middle">h × h</text>
+<rect x="76" y="410" width="158" height="49" rx="8" fill="#d8f3ea" stroke="none" stroke-width="1"/>
+<text x="155" y="442" font-size="24" fill="#006b60" font-weight="700" text-anchor="middle">a, b</text>
+<path d="M244 434L291 434" stroke="#4b6479" stroke-width="2.5"/>
+<path d="M288 428l10 6-10 6z" fill="#4b6479"/>
+<rect x="309" y="410" width="154" height="49" rx="8" fill="#eeeaff" stroke="none" stroke-width="1"/>
+<text x="386" y="442" font-size="22" fill="#56449f" font-weight="700" text-anchor="middle">Fᵢ(a, b)</text>
+<path d="M475 434L522 434" stroke="#4b6479" stroke-width="2.5"/>
+<path d="M519 428l10 6-10 6z" fill="#4b6479"/>
+<rect x="540" y="410" width="170" height="49" rx="8" fill="#eeeaff" stroke="none" stroke-width="1"/>
+<text x="625" y="442" font-size="21" fill="#56449f" font-weight="700" text-anchor="middle">Fⱼ(önceki, c)</text>
+<path d="M722 434L762 434" stroke="#4b6479" stroke-width="2.5"/>
+<path d="M759 428l10 6-10 6z" fill="#4b6479"/>
+<text x="837" y="442" font-size="22" fill="#162e46" font-weight="700" text-anchor="middle">h × h</text>
+<rect x="28" y="505" width="904" height="246" rx="12" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="52" y="545" font-size="25" fill="#162e46" font-weight="700" text-anchor="start">Üç etkin blok  ·  aynı pano, ayrı öğrenilmiş ağırlıklar</text>
+<rect x="48" y="568" width="275" height="160" rx="9" fill="#e4ecf2" stroke="none" stroke-width="1"/>
+<text x="185" y="603" font-size="23" fill="#122842" font-weight="700" text-anchor="middle">Kök 0</text>
+<text x="185" y="636" font-size="20" fill="#162e46" font-weight="400" text-anchor="middle">8 hücre  ·  192 yol</text>
+<rect x="84" y="654" width="19" height="14" rx="3" fill="#122842" stroke="none" stroke-width="1"/>
+<rect x="110" y="654" width="19" height="14" rx="3" fill="#122842" stroke="none" stroke-width="1"/>
+<rect x="136" y="654" width="19" height="14" rx="3" fill="#122842" stroke="none" stroke-width="1"/>
+<rect x="162" y="654" width="19" height="14" rx="3" fill="#122842" stroke="none" stroke-width="1"/>
+<rect x="188" y="654" width="19" height="14" rx="3" fill="#122842" stroke="none" stroke-width="1"/>
+<rect x="214" y="654" width="19" height="14" rx="3" fill="#122842" stroke="none" stroke-width="1"/>
+<rect x="240" y="654" width="19" height="14" rx="3" fill="#122842" stroke="none" stroke-width="1"/>
+<rect x="266" y="654" width="19" height="14" rx="3" fill="#122842" stroke="none" stroke-width="1"/>
+<text x="185" y="706" font-size="21" fill="#122842" font-weight="700" text-anchor="middle">8 yol   ·   %32,58</text>
+<path d="M185 750L185 777" stroke="#122842" stroke-width="2.8"/>
+<path d="M179 773l6 10 6-10z" fill="#122842"/>
+<rect x="342" y="568" width="275" height="160" rx="9" fill="#eeeaff" stroke="none" stroke-width="1"/>
+<text x="479" y="603" font-size="23" fill="#56449f" font-weight="700" text-anchor="middle">Blok 5</text>
+<text x="479" y="636" font-size="20" fill="#162e46" font-weight="400" text-anchor="middle">6 hücre  ·  108 yol</text>
+<rect x="378" y="654" width="19" height="14" rx="3" fill="#56449f" stroke="none" stroke-width="1"/>
+<rect x="404" y="654" width="19" height="14" rx="3" fill="#56449f" stroke="none" stroke-width="1"/>
+<rect x="430" y="654" width="19" height="14" rx="3" fill="#56449f" stroke="none" stroke-width="1"/>
+<rect x="456" y="654" width="19" height="14" rx="3" fill="#56449f" stroke="none" stroke-width="1"/>
+<rect x="482" y="654" width="19" height="14" rx="3" fill="#56449f" stroke="none" stroke-width="1"/>
+<rect x="508" y="654" width="19" height="14" rx="3" fill="#56449f" stroke="none" stroke-width="1"/>
+<rect x="534" y="654" width="19" height="14" rx="3" fill="#56449f" stroke="none" stroke-width="1"/>
+<rect x="560" y="654" width="19" height="14" rx="3" fill="#56449f" stroke="none" stroke-width="1"/>
+<text x="479" y="706" font-size="21" fill="#56449f" font-weight="700" text-anchor="middle">8 yol   ·   %34,88</text>
+<path d="M479 750L479 777" stroke="#56449f" stroke-width="2.8"/>
+<path d="M473 773l6 10 6-10z" fill="#56449f"/>
+<rect x="636" y="568" width="275" height="160" rx="9" fill="#d8f3ea" stroke="none" stroke-width="1"/>
+<text x="773" y="603" font-size="23" fill="#006b60" font-weight="700" text-anchor="middle">Blok 8</text>
+<text x="773" y="636" font-size="20" fill="#162e46" font-weight="400" text-anchor="middle">6 hücre  ·  108 yol</text>
+<rect x="672" y="654" width="19" height="14" rx="3" fill="#006b60" stroke="none" stroke-width="1"/>
+<rect x="698" y="654" width="19" height="14" rx="3" fill="#006b60" stroke="none" stroke-width="1"/>
+<rect x="724" y="654" width="19" height="14" rx="3" fill="#006b60" stroke="none" stroke-width="1"/>
+<rect x="750" y="654" width="19" height="14" rx="3" fill="#006b60" stroke="none" stroke-width="1"/>
+<rect x="776" y="654" width="19" height="14" rx="3" fill="#006b60" stroke="none" stroke-width="1"/>
+<rect x="802" y="654" width="19" height="14" rx="3" fill="#006b60" stroke="none" stroke-width="1"/>
+<rect x="828" y="654" width="19" height="14" rx="3" fill="#006b60" stroke="none" stroke-width="1"/>
+<rect x="854" y="654" width="19" height="14" rx="3" fill="#006b60" stroke="none" stroke-width="1"/>
+<text x="773" y="706" font-size="21" fill="#006b60" font-weight="700" text-anchor="middle">8 yol   ·   %32,54</text>
+<path d="M773 750L773 777" stroke="#006b60" stroke-width="2.8"/>
+<path d="M767 773l6 10 6-10z" fill="#006b60"/>
+<rect x="28" y="785" width="904" height="119" rx="12" fill="#122842" stroke="none" stroke-width="1"/>
+<text x="480" y="828" font-size="27" fill="#ffffff" font-weight="700" text-anchor="middle">24 yol açısı  +  1 ön tahmin  =  25 ağırlıklı oy</text>
+<text x="480" y="872" font-size="21" fill="#99e3df" font-weight="400" text-anchor="middle">Kök payının dörtte biri ön tahmine, dörtte üçü kendi sekiz yoluna gider.</text>
+<path d="M480 904L480 928" stroke="#4b6479" stroke-width="2.8"/>
+<path d="M474 924l6 10 6-10z" fill="#4b6479"/>
+<rect x="28" y="937" width="904" height="186" rx="12" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="51" y="979" font-size="25" fill="#006b60" font-weight="700" text-anchor="start">Yoğunluğu en yüksek yönü bul</text>
+<text x="51" y="1022" font-size="22" fill="#162e46" font-weight="400" text-anchor="start">En ağır 10 açı merkez adayıdır. Tüm 25 oy yoğunluk hesabına katılır.</text>
+<text x="51" y="1060" font-size="22" fill="#162e46" font-weight="400" text-anchor="start">En yoğun merkez iki kez güncellenir. Çıktı iki bileşenli tek yöndür.</text>
+<text x="51" y="1101" font-size="22" fill="#006b60" font-weight="700" text-anchor="start">İlk ipucu    (0,538371    0,842708)      →      Dış puanlayıcı    8 ses olayı</text>
+</svg>
