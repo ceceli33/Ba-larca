@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="tr" role="img" aria-labelledby="title desc" width="960" height="760" viewBox="0 0 960 760">
+  <title id="title">AVUL 0.006 REV1 · İlk yanıttan son karara</title>
+  <desc id="desc">430.080 ilk yanıtın 290.116’sında G kapısı kapalı kalır. Kalan 139.964 kararda ikili okuma ve damıtılmış ağ birlikte çalışır. H bu kararların 21.472’sinde ilk yanıtı, 30.982’sinde ikili okumayı ve 87.510’unda damıtılmış ağı seçer. Üç aday aynı ağ geçmişini paylaşır.</desc>
+  <rect width="960" height="760" fill="#f8fafb"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif" fill="#152e45">
+    <text x="32" y="57" font-size="32" font-weight="bold">İlk yanıttan son karara</text>
+    <text x="928" y="54" text-anchor="end" fill="#526679" font-size="18" font-weight="bold">AVUL 0.006 REV1</text>
+    <g text-anchor="middle">
+      <rect x="32" y="88" width="308" height="96" rx="12" fill="#ffffff" stroke="#b4c8d7" stroke-width="1.5"/>
+      <text x="186" y="131" font-size="34" font-weight="bold">430.080</text>
+      <text x="186" y="162" font-size="21">ilk yanıt</text>
+      <path d="M340 136H389" stroke="#25435e" stroke-width="3"/>
+      <path d="M388 129L401 136L388 143Z" fill="#25435e"/>
+      <rect x="402" y="88" width="526" height="96" rx="12" fill="#193953"/>
+      <circle cx="452" cy="136" r="27" fill="#e4eff6"/>
+      <text x="452" y="146" font-size="28" font-weight="bold">G</text>
+      <text x="697" y="129" font-size="23" font-weight="bold" fill="#ffffff">Ek görüş gerekiyor mu?</text>
+      <text x="697" y="159" font-size="18" fill="#dbe9f2">Risk puanı sıfırı aşarsa kapı açılır.</text>
+
+      <path d="M520 184V207H195Q183 207 183 219V226" stroke="#395d7d" stroke-width="3" fill="none"/>
+      <path d="M520 207H631Q643 207 643 219V226" stroke="#007366" stroke-width="3" fill="none"/>
+      <path d="M176 225L183 237L190 225Z" fill="#395d7d"/>
+      <path d="M636 225L643 237L650 225Z" fill="#007366"/>
+
+      <rect x="32" y="238" width="302" height="410" rx="14" fill="#ebf1f7" stroke="#b9cddd" stroke-width="1.5"/>
+      <text x="183" y="275" font-size="19" font-weight="bold" fill="#375977">HAYIR</text>
+      <text x="183" y="320" font-size="36" font-weight="bold">290.116</text>
+      <text x="183" y="350" font-size="19" fill="#375977">%67,46</text>
+      <path d="M183 373V420" stroke="#395d7d" stroke-width="3"/>
+      <path d="M176 419L183 431L190 419Z" fill="#395d7d"/>
+      <text x="183" y="466" font-size="19">Ek uzmanlar ve H</text>
+      <text x="183" y="494" font-size="19">çalışmaz.</text>
+      <rect x="48" y="543" width="270" height="89" rx="9" fill="#ffffff"/>
+      <text x="183" y="581" font-size="21" font-weight="bold">İlk yanıt</text>
+      <text x="183" y="608" font-size="19">doğrudan korunur.</text>
+
+      <rect x="358" y="238" width="570" height="410" rx="14" fill="#e5f5f1" stroke="#98cfc5" stroke-width="1.5"/>
+      <text x="643" y="275" font-size="19" font-weight="bold" fill="#006759">EVET</text>
+      <text x="643" y="320" font-size="36" font-weight="bold">139.964</text>
+      <text x="643" y="350" font-size="19" fill="#006759">%32,54</text>
+      <text x="643" y="388" font-size="20" font-weight="bold">İki ek uzman birlikte çalışır.</text>
+      <text x="643" y="416" font-size="19">İkili okuma ve damıtılmış ağ</text>
+      <path d="M643 427V442" stroke="#007366" stroke-width="3"/>
+      <path d="M636 440L643 452L650 440Z" fill="#007366"/>
+      <rect x="389" y="453" width="508" height="54" rx="9" fill="#006b60"/>
+      <circle cx="424" cy="480" r="18" fill="#e5f5f1"/>
+      <text x="424" y="488" font-size="22" font-weight="bold" fill="#006759">H</text>
+      <text x="666" y="487" font-size="20" font-weight="bold" fill="#ffffff">Üç adaydan birini seçer.</text>
+      <path d="M643 507V535M461 535V529Q461 523 467 523H819Q825 523 825 529V535" stroke="#007366" stroke-width="2.5" fill="none"/>
+      <path d="M455 533L461 543L467 533Z M637 533L643 543L649 533Z M819 533L825 543L831 533Z" fill="#007366"/>
+      <g fill="#ffffff">
+        <rect x="374" y="543" width="174" height="89" rx="9"/>
+        <rect x="556" y="543" width="174" height="89" rx="9"/>
+        <rect x="738" y="543" width="174" height="89" rx="9"/>
+      </g>
+      <g font-size="18">
+        <text x="461" y="576">İlk yanıt</text>
+        <text x="643" y="576">İkili okuma</text>
+        <text x="825" y="576">Damıtılmış ağ</text>
+      </g>
+      <g font-size="26" font-weight="bold" fill="#006759">
+        <text x="461" y="612">21.472</text>
+        <text x="643" y="612">30.982</text>
+        <text x="825" y="612">87.510</text>
+      </g>
+    </g>
+    <path d="M33 681V728" stroke="#197568" stroke-width="5"/>
+    <text x="52" y="697" font-size="18">Üç aday aynı ağ geçmişini paylaşır. Görüşleri birbirinden bağımsız sayılmaz.</text>
+    <text x="52" y="726" font-size="18">H’nin seçim sayıları, yanıtın kaç kez değiştiğini veya doğru olduğunu göstermez.</text>
+  </g>
+</svg>
