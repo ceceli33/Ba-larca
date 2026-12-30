@@ -1,3 +1,15 @@
+# Bağlarca 0.001 · Hangi yol uyansın?
+
+**Mustafa Akbaş · AkbasCore AI · Dibekgoz · AVUL 0.007 REV2 · 30 Aralık 2026 · Araştırma sürüyor**
+
+İlk tahmininden sonra duran bir ağ, ihtiyaç duyduğunda iki ek yoldan birini sonuçlarını görmeden seçebilir mi? Aynı 28 baytlık paketleri iki biçimde okuyan ağ, 430.080 soruda 132.241 kez ek görüş istedi. Aynı açılışlarda sürekli daha iyi olan grubu kullanmaya göre **2.246 ek doğru** üretti. İki grubu da kullanan güçlü kontroller daha yüksek puan aldı.
+
+[**Mimariyi ve dört sayılı örneği incele**](surumler/0.001/AVUL_0007_REV2/) · [Önceki mimari](surumler/0.001/AVUL_0006_REV1/) · [Sabit kod ve sonuçlar](https://github.com/ceceli33/Dibekgoz/tree/c6dee28e1dc965d2e883383b5a43017d5cd7d995/avul/0.007) · [Colab](https://colab.research.google.com/github/ceceli33/Dibekgoz/blob/c6dee28e1dc965d2e883383b5a43017d5cd7d995/avul/0.007/AVUL_0007_REV2.ipynb) · [Atıf](surumler/0.001/AVUL_0007_REV2/ATIF.bib)
+
+![Duyu paketleri, öğrenilmiş kapı, seçim ve kabul](surumler/0.001/AVUL_0007_REV2/karar.svg)
+
+---
+
 # Bağlarca 0.001 · İlk cevap ne zaman yeniden düşünülmeli?
 
 **Mustafa Akbaş · AkbasCore AI · Dibekgoz · AVUL 0.006 REV1 · 30 Aralık 2026 · Araştırma sürüyor**
