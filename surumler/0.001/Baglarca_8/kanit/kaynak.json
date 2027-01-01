@@ -1,0 +1,54 @@
+{
+  "seed": 765301,
+  "file_bytes": 975942,
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "startup_to_first_ms": 99.056228,
+  "peak_rss_kib": 38760,
+  "load_ms": 1.437157,
+  "first_recall_ms": 16.559249,
+  "recall": {
+    "n": 1000,
+    "median_us": 291.587,
+    "p95_us": 457.89405,
+    "sum_ms": 317.075179,
+    "accepted": 1000
+  },
+  "nbytes": {
+    "weights": {
+      "w": 824320,
+      "bias": 5888,
+      "g": 94208,
+      "b": 188416
+    },
+    "cache": {
+      "_cache[0]": 1648640,
+      "_cache[1]": 1648640,
+      "_cache[2]": 11776
+    },
+    "module": {
+      "TR[0]": 4224,
+      "TR[1]": 4224,
+      "R": 174720
+    },
+    "weights_total": 1112832,
+    "cache_total": 3309056,
+    "module_total": 183168,
+    "warm_total": 4605056
+  },
+  "learn": {
+    "n": 2000,
+    "median_us": 153.877,
+    "p95_us": 281.88405,
+    "sum_ms": 368.788868
+  },
+  "sleep_ms": 7.672031,
+  "method": [
+    "Süreler perf_counter_ns, yüzdelikler doğrusal. Dosya önbelleği boşaltılmadı.",
+    "startup_to_first_ms yeni süreç başlatılmasından ilk yanıtın bellekte oluşmasına kadar. Python, NumPy, ipuçlarının aktarımı ve yükleme dahil.",
+    "load_ms yalnız Net.load, first_recall_ms yalnız ilk tekli çağrı (olay 1001). Ardından ilk 1000 olay sırayla, kanal başına 200 tekli çağrı.",
+    "Ayrı süreçte boş Net üzerinde 2000 tekli öğrenme ve ardından bir uyku. Girdi hazırlama çağrı sürelerine dahil değil.",
+    "Tepe RSS iki ölçüm sürecinin en yüksek VmHWM değeri (KiB). Python, NumPy ve girdi tamponları dahil. nbytes dizilerin veri baytları."
+  ]
+}

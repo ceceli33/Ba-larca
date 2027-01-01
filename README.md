@@ -1,3 +1,17 @@
+# Bağlarca 8 · Bir ipucundan dört eksik kanala
+
+**Mustafa Akbaş · AkbasCore AI · Bağlarca 0.001 · 1 Ocak 2027**
+
+Bir olayın beş kanalını ağa bir kez gösterdik. Ağ 2.000 olay öğrendikten sonra kapatılıp açıldı. Her olay için önceden seçtiğimiz tek kanalı verdik. Geri kalan **112 baytın tamamını** doğru üretmesini ve yanıtı kabul etmesini istedik. Üç ayrı ağın sonucu **2.000, 1.992 ve 2.000 doğru** oldu. Her ağ 2.000 olayla sınandı.
+
+[**Bağlarca 8 ve çalıştırma adımları**](surumler/0.001/Baglarca_8/) · [Mimari ve denklemler](surumler/0.001/Baglarca_8/MIMARI.md) · [Deneyler ve sınırlar](surumler/0.001/Baglarca_8/KANITLAR.md) · [Ölçümler](surumler/0.001/Baglarca_8/kanit/olcumler.csv) · [Atıf](surumler/0.001/Baglarca_8/ATIF.bib)
+
+![İlk sentetik olayda ses olarak adlandırılan 28 sayının dört kanalı geri getirmesi](surumler/0.001/Baglarca_8/ornek.svg)
+
+Bu deneyde kanal adları sentetik sayı dizilerini temsil ediyor. 975.942 bayt, tek ağın kaydedilmiş durumudur. Çalışma belleği ayrıca ölçüldü. Birbirine çok yakın seslerde yanlış kabul ve 2.000 olayın üzerindeki kapasite kaybı [sonuçlarda](surumler/0.001/Baglarca_8/KANITLAR.md) görülebilir.
+
+---
+
 # Bağlarca 5 · Bir kavramın 28 baytı
 
 **Mustafa Akbaş · AkbasCore AI · Bağlarca 0.001 · AVUL X / M08–M10 · 1 Ocak 2027**

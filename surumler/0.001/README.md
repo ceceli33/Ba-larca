@@ -1,5 +1,7 @@
 # Bağlarca 0.001 · Bir şeklin hatırlanması
 
+> **Güncel çağrışımsal bellek · Bağlarca 8** · [Tek gösterimle öğrenme](Baglarca_8/) · [Mimari](Baglarca_8/MIMARI.md) · [Örnek](Baglarca_8/ornek.svg) · [Bağlarca 6–8 karşılaştırması ve deneyler](Baglarca_8/KANITLAR.md) · [Kod](Baglarca_8/model.py) · [Atıf](Baglarca_8/ATIF.bib)
+
 > **Güncel bütünleşik dil · Bağlarca 5 / AVUL X M08–M10** · [28 baytlık vektör](Baglarca_5/) · [Mimari](Baglarca_5/MIMARI.md) · [Şema](Baglarca_5/mimari.svg) · [Eğitim](Baglarca_5/vektor_egit.py)
 
 > **Önceki uygulama · AVUL 0.007 REV2** · [Tek yol seçimi ve dört sayılı örnek](AVUL_0007_REV2/) · [Şema](AVUL_0007_REV2/karar.svg) · [Sabit deney kodu](https://github.com/ceceli33/Dibekgoz/tree/c6dee28e1dc965d2e883383b5a43017d5cd7d995/avul/0.007) · [Colab](https://colab.research.google.com/github/ceceli33/Dibekgoz/blob/c6dee28e1dc965d2e883383b5a43017d5cd7d995/avul/0.007/AVUL_0007_REV2.ipynb) · [Kaynak gösterimi](AVUL_0007_REV2/ATIF.bib)

@@ -1,0 +1,107 @@
+{
+  "common_648153": {
+    "clean": {
+      "bg6": {
+        "n": 5000,
+        "exact": 5000,
+        "accepted_exact": 5000,
+        "false_accept": 0,
+        "all5_accepted": 1000
+      },
+      "bg7": {
+        "n": 5000,
+        "exact": 4979,
+        "accepted_exact": 4940,
+        "false_accept": 0,
+        "all5_accepted": 988
+      }
+    },
+    "noise2": {
+      "bg6": {
+        "n": 5000,
+        "exact": 4985,
+        "accepted_exact": 4985,
+        "false_accept": 1,
+        "all5_accepted": 985
+      },
+      "bg7": {
+        "n": 5000,
+        "exact": 2526,
+        "accepted_exact": 2177,
+        "false_accept": 0,
+        "all5_accepted": 24
+      }
+    },
+    "noise4": {
+      "bg6": {
+        "n": 5000,
+        "exact": 2137,
+        "accepted_exact": 2137,
+        "false_accept": 49,
+        "all5_accepted": 16
+      },
+      "bg7": {
+        "n": 5000,
+        "exact": 277,
+        "accepted_exact": 199,
+        "false_accept": 0,
+        "all5_accepted": 0
+      }
+    },
+    "mask1": {
+      "bg6": {
+        "n": 5000,
+        "exact": 2940,
+        "accepted_exact": 2940,
+        "false_accept": 13,
+        "all5_accepted": 65
+      },
+      "bg7": {
+        "n": 5000,
+        "exact": 4979,
+        "accepted_exact": 4940,
+        "false_accept": 0,
+        "all5_accepted": 988
+      }
+    },
+    "mask7": {
+      "bg6": {
+        "n": 5000,
+        "exact": 15,
+        "accepted_exact": 15,
+        "false_accept": 1,
+        "all5_accepted": 0
+      },
+      "bg7": {
+        "n": 5000,
+        "exact": 4834,
+        "accepted_exact": 4662,
+        "false_accept": 0,
+        "all5_accepted": 736
+      }
+    }
+  },
+  "capacity_765301": {
+    "1000": {
+      "sha256": "c1be7a4546f8698f219a31af07b98518cb5ca68ba1b11e1c19e8591f961a2400",
+      "raw": 993,
+      "first": 987,
+      "last": 0,
+      "bad": 0
+    },
+    "2000": {
+      "sha256": "101e149b6554227d298d6ef22fcb22e45263bffee195868386a2a3578da1fc7c",
+      "raw": 1018,
+      "first": 351,
+      "last": 315,
+      "bad": 0
+    }
+  },
+  "all5_765301": {
+    "n": 10000,
+    "exact": 5082,
+    "accepted_exact": 3360,
+    "false_accept": 0,
+    "all5_accepted": 488
+  }
+}

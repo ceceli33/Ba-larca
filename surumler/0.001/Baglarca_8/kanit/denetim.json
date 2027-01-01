@@ -1,0 +1,218 @@
+{
+  "log_ok": true,
+  "totals": {
+    "rounds": 800,
+    "learn": 12000
+  },
+  "research_weights": {
+    "seed": 765301,
+    "reference_events": 2000,
+    "arrays": {
+      "w": {
+        "shape": [
+          92,
+          32,
+          140
+        ],
+        "dtype": "<i2",
+        "nonzero": 407813,
+        "array_bytes": 824320
+      },
+      "g": {
+        "shape": [
+          92,
+          32,
+          32
+        ],
+        "dtype": "|i1",
+        "nonzero": 26944,
+        "array_bytes": 94208
+      },
+      "b": {
+        "shape": [
+          92,
+          32,
+          32
+        ],
+        "dtype": "<i2",
+        "nonzero": 92106,
+        "array_bytes": 188416
+      },
+      "bias": {
+        "shape": [
+          92,
+          32
+        ],
+        "dtype": "<i2",
+        "nonzero": 2541,
+        "array_bytes": 5888
+      }
+    },
+    "active_regions": 92,
+    "region_load_histogram": {
+      "21": 24,
+      "22": 68
+    },
+    "active_cells": 2944,
+    "cell_use_histogram": {
+      "2": 832,
+      "3": 2112
+    },
+    "single_use_cells": 0,
+    "full_row_matches": {
+      "raw": 0,
+      "negated": 0,
+      "either": 0
+    },
+    "g_rank_total": 2000,
+    "g_rank_histogram": {
+      "21": 24,
+      "22": 68
+    },
+    "pairs": {
+      "pair_incidences": 12000,
+      "g_active_pairs": 12000,
+      "g_abs_histogram": {
+        "0": 33632,
+        "1": 12000
+      },
+      "cancellation_count": 0,
+      "repeated_pairs": 0,
+      "repeat_incidences": 0,
+      "repeat_incidences_bounds": [
+        0,
+        0
+      ],
+      "b_active_pairs": 44581,
+      "b_pairs_with_g": 11990,
+      "b_pairs_without_g": 32591,
+      "possible_pairs": 45632
+    },
+    "saved_bytes": 975942,
+    "source_bytes": 8800,
+    "package_bytes": 984742,
+    "scope": "Paket, ağ dosyası ile model.py toplamıdır. Dizi boyutları bellekteki açık biçimdir. Çiftler köşegen dışında bir kez sayılır. Tohum yalnız tam W satırı karşılaştırması içindir, dosyanın kökenini kanıtlamaz."
+  },
+  "distribution_bytes": {
+    "state": 975942,
+    "core": 9102,
+    "usage": 2437,
+    "counters": 2944,
+    "total": 990425
+  },
+  "negative": {
+    "seed": 765301,
+    "shuffle_seed": 9982,
+    "n": 2000,
+    "scores": {
+      "clean": {
+        "exact": 2000,
+        "accepted_exact": 2000,
+        "false_accept": 0,
+        "rejected": 0
+      },
+      "cut_w": {
+        "exact": 0,
+        "accepted_exact": 0,
+        "false_accept": 0,
+        "rejected": 2000
+      },
+      "cut_b": {
+        "exact": 0,
+        "accepted_exact": 0,
+        "false_accept": 0,
+        "rejected": 2000
+      },
+      "cut_g": {
+        "exact": 0,
+        "accepted_exact": 0,
+        "false_accept": 0,
+        "rejected": 2000
+      },
+      "shuffle_w": {
+        "exact": 0,
+        "accepted_exact": 0,
+        "false_accept": 0,
+        "rejected": 2000
+      },
+      "restored": {
+        "exact": 2000,
+        "accepted_exact": 2000,
+        "false_accept": 0,
+        "rejected": 0
+      }
+    },
+    "predictions_identical": true,
+    "acceptance_identical": true
+  },
+  "independent_internal": {
+    "seed": "3576927492479982291",
+    "scope": "Bağımsız iç kontrol. Dış kör doğrulama değildir.",
+    "model_sha256": "4feb81582f20d833afe4190dc35f3da2f043de5303dd1f0faaf1ea194559b1f1",
+    "gaussian": {
+      "queries": 2000,
+      "exact_112": 1986,
+      "accepted": 1948,
+      "correct_accepted": 1948,
+      "false_accepted": 0,
+      "rejected": 52,
+      "correct_rejected": 38,
+      "hidden_values_correct": 223860,
+      "hidden_values_total": 224000,
+      "data_sha256": "8b8097916c0871d8353e637abffd3514e508d61c5f05f84650fbd24d883e6919",
+      "wake_sha256": "5833622b89f3636f556d338ab0f98f3e765732301ed26b87b5e511ef59fbdac6",
+      "pruned": 1078,
+      "files_unchanged": true,
+      "state_bytes": 975942,
+      "state_sha256": "2d66ef0f72509c3a0f59266737ae178203087ccdb0538b652bed1e1889a424f4",
+      "request_jsonl_sha256": "82428c488f7a48bac4a092f03bde9fbb2851bdd3bfc0d6bf09407a07ff216e6b",
+      "response_jsonl_sha256": "24e378ba23bf0ced39833b2e050d3590cd63563ac2262bbd39f42b2511cf0880"
+    },
+    "uniform": {
+      "queries": 2000,
+      "exact_112": 1987,
+      "accepted": 1985,
+      "correct_accepted": 1985,
+      "false_accepted": 0,
+      "rejected": 15,
+      "correct_rejected": 2,
+      "hidden_values_correct": 223888,
+      "hidden_values_total": 224000,
+      "data_sha256": "d2fc17ee47a4d77b26a11f5aee5d1f196686f7e224b7c711c48411f488016be4",
+      "wake_sha256": "b1a40c432335b082c4455d48ebef13b91abde9e34310b3987a4c03891da00485",
+      "pruned": 1098,
+      "files_unchanged": true,
+      "state_bytes": 975942,
+      "state_sha256": "0558bfdb36f5f4e13c3562683aa6a7b339c347e29e431fdb07f4d1021f35eea7",
+      "request_jsonl_sha256": "b15a5b99b256eac0531f180b8a8beb09927c7924dc2c0eeec002673a44b4a37e",
+      "response_jsonl_sha256": "30b59d1a13adb82652341cd36ef6bddaa2460c5ad84dc3e4c29fb8daf39e2b5b"
+    }
+  },
+  "distribution_check": {
+    "seed": 765301,
+    "isolated": true,
+    "files": [
+      "model.py",
+      "bag8.bin"
+    ],
+    "clean": {
+      "queries": 2000,
+      "prediction_bytes": 280000,
+      "decision_bytes": 2000,
+      "byte_equal": true
+    },
+    "genis": {
+      "event_index": 126,
+      "kanal": 4,
+      "accepted_exact": true
+    },
+    "coklu": {
+      "sounds": 50,
+      "byte_equal": true
+    },
+    "mekan": {
+      "queries": 1,
+      "byte_equal": true
+    }
+  }
+}
