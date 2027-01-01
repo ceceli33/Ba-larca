@@ -1,0 +1,226 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 865" width="960" height="865" role="img" aria-labelledby="title description">
+<title id="title">Bağlarca 5. Bir kavram satırının oluşumu ve kullanım yolları</title>
+<desc id="description">Üç yapay örnekte her sözcük 28 işaretli baytla gösterilir. Kök seçimi ve duyu eşlemesi bu ortak alana erişir. Cümle eşleme çok sayıda satırı, dış dizin ise ilk satırı kullanır.</desc>
+<rect width="960" height="865" rx="18" fill="#f1f5f8"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="34" y="44" font-size="30" fill="#12314b" font-weight="700" text-anchor="start">Bağlarca 5</text>
+<text x="711" y="40" font-size="17" fill="#006d67" font-weight="700" text-anchor="start">M08  /  M09  /  M10</text>
+<text x="34" y="76" font-size="20" fill="#324c60" font-weight="400" text-anchor="start">Kök başına 28 işaretli bayt · Yapay veriden öğrenilen örnek</text>
+<rect x="30" y="104" width="284" height="111" rx="12" fill="#ffffff"/>
+<text x="172" y="136" font-size="20" fill="#12314b" font-weight="700" text-anchor="middle">Kavram eğitimi</text>
+<text x="172" y="167" font-size="17" fill="#324c60" font-weight="400" text-anchor="middle">Her kök için dört metin</text>
+<text x="172" y="191" font-size="17" fill="#324c60" font-weight="400" text-anchor="middle">100 adım · 28 gizli birim</text>
+<path d="M172 215 V240" fill="none" stroke="#6a8797" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M166 236 h12 l-6 10 Z" fill="#6a8797"/>
+<rect x="338" y="104" width="284" height="111" rx="12" fill="#ffffff"/>
+<text x="480" y="136" font-size="20" fill="#12314b" font-weight="700" text-anchor="middle">Metin</text>
+<text x="480" y="167" font-size="17" fill="#324c60" font-weight="400" text-anchor="middle">Aday kök ve tanıma</text>
+<text x="480" y="191" font-size="17" fill="#324c60" font-weight="400" text-anchor="middle">Kabul edilen kökün satırı</text>
+<path d="M480 215 V240" fill="none" stroke="#6a8797" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M474 236 h12 l-6 10 Z" fill="#6a8797"/>
+<rect x="646" y="104" width="284" height="111" rx="12" fill="#ffffff"/>
+<text x="788" y="136" font-size="20" fill="#12314b" font-weight="700" text-anchor="middle">Görüntü ve ses</text>
+<text x="788" y="167" font-size="17" fill="#324c60" font-weight="400" text-anchor="middle">Etkin kanalların uyumu</text>
+<text x="788" y="191" font-size="17" fill="#324c60" font-weight="400" text-anchor="middle">Benzerlik ağırlıklı karışım</text>
+<path d="M788 215 V240" fill="none" stroke="#6a8797" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M782 236 h12 l-6 10 Z" fill="#6a8797"/>
+<rect x="30" y="246" width="900" height="230" rx="12" fill="#12314b"/>
+<text x="52" y="283" font-size="23" fill="#ffffff" font-weight="700" text-anchor="start">Ortak kavram uzayı</text>
+<text x="561" y="281" font-size="17" fill="#d7e5ef" font-weight="400" text-anchor="start">Her hücre bir int8 koordinatı</text>
+<text x="53" y="330" font-size="18" fill="#ffffff" font-weight="700" text-anchor="start">zıva</text>
+<rect x="117.0" y="308" width="26.7" height="32" rx="3" fill="#eabd8a"/>
+<text x="130.35" y="329" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">-28</text>
+<rect x="145.4" y="308" width="26.7" height="32" rx="3" fill="#eab477"/>
+<text x="158.75" y="329" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">-33</text>
+<rect x="173.8" y="308" width="26.7" height="32" rx="3" fill="#66d3cb"/>
+<text x="187.14999999999998" y="329" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">31</text>
+<rect x="202.2" y="308" width="26.7" height="32" rx="3" fill="#a0e0de"/>
+<text x="215.54999999999998" y="329" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">17</text>
+<rect x="230.6" y="308" width="26.7" height="32" rx="3" fill="#a8e2e1"/>
+<text x="243.95" y="329" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">15</text>
+<rect x="259.0" y="308" width="26.7" height="32" rx="3" fill="#83dad4"/>
+<text x="272.35" y="329" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">24</text>
+<rect x="287.4" y="308" width="26.7" height="32" rx="3" fill="#e6edf1"/>
+<text x="300.75" y="329" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">-1</text>
+<rect x="315.79999999999995" y="308" width="26.7" height="32" rx="3" fill="#c1e7e9"/>
+<text x="329.15" y="329" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">9</text>
+<rect x="344.2" y="308" width="26.7" height="32" rx="3" fill="#30c8b9"/>
+<text x="357.54999999999995" y="329" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">44</text>
+<rect x="372.6" y="308" width="26.7" height="32" rx="3" fill="#e8cfb0"/>
+<text x="385.95" y="329" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">-18</text>
+<rect x="401.0" y="308" width="26.7" height="32" rx="3" fill="#72d6cf"/>
+<text x="414.35" y="329" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">28</text>
+<rect x="429.4" y="308" width="26.7" height="32" rx="3" fill="#38cabc"/>
+<text x="442.75" y="329" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">42</text>
+<rect x="457.79999999999995" y="308" width="26.7" height="32" rx="3" fill="#a4e1df"/>
+<text x="471.15" y="329" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">16</text>
+<rect x="486.2" y="308" width="26.7" height="32" rx="3" fill="#d1ebee"/>
+<text x="499.54999999999995" y="329" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">5</text>
+<rect x="514.5999999999999" y="308" width="26.7" height="32" rx="3" fill="#e8d1b4"/>
+<text x="527.9499999999999" y="329" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">-17</text>
+<rect x="543.0" y="308" width="26.7" height="32" rx="3" fill="#b4e4e5"/>
+<text x="556.35" y="329" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">12</text>
+<rect x="571.4" y="308" width="26.7" height="32" rx="3" fill="#e8cfb0"/>
+<text x="584.75" y="329" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">-18</text>
+<rect x="599.8" y="308" width="26.7" height="32" rx="3" fill="#e9cba9"/>
+<text x="613.15" y="329" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">-20</text>
+<rect x="628.2" y="308" width="26.7" height="32" rx="3" fill="#eabb86"/>
+<text x="641.55" y="329" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">-29</text>
+<rect x="656.6" y="308" width="26.7" height="32" rx="3" fill="#e6eff5"/>
+<text x="669.95" y="329" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">0</text>
+<rect x="685.0" y="308" width="26.7" height="32" rx="3" fill="#e9c192"/>
+<text x="698.35" y="329" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">-26</text>
+<rect x="713.4" y="308" width="26.7" height="32" rx="3" fill="#7bd8d2"/>
+<text x="726.75" y="329" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">26</text>
+<rect x="741.8" y="308" width="26.7" height="32" rx="3" fill="#e6edf1"/>
+<text x="755.15" y="329" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">-1</text>
+<rect x="770.1999999999999" y="308" width="26.7" height="32" rx="3" fill="#a8e2e1"/>
+<text x="783.55" y="329" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">15</text>
+<rect x="798.5999999999999" y="308" width="26.7" height="32" rx="3" fill="#72d6cf"/>
+<text x="811.9499999999999" y="329" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">28</text>
+<rect x="827.0" y="308" width="26.7" height="32" rx="3" fill="#e6eaea"/>
+<text x="840.35" y="329" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">-3</text>
+<rect x="855.4" y="308" width="26.7" height="32" rx="3" fill="#e9c499"/>
+<text x="868.75" y="329" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">-24</text>
+<rect x="883.8" y="308" width="26.7" height="32" rx="3" fill="#8fdcd9"/>
+<text x="897.15" y="329" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">21</text>
+<text x="53" y="371" font-size="18" fill="#ffffff" font-weight="700" text-anchor="start">pülo</text>
+<rect x="117.0" y="349" width="26.7" height="32" rx="3" fill="#e8d3b8"/>
+<text x="130.35" y="370" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">-16</text>
+<rect x="145.4" y="349" width="26.7" height="32" rx="3" fill="#c1e7e9"/>
+<text x="158.75" y="370" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">9</text>
+<rect x="173.8" y="349" width="26.7" height="32" rx="3" fill="#a8e2e1"/>
+<text x="187.14999999999998" y="370" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">15</text>
+<rect x="202.2" y="349" width="26.7" height="32" rx="3" fill="#9cdfdd"/>
+<text x="215.54999999999998" y="370" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">18</text>
+<rect x="230.6" y="349" width="26.7" height="32" rx="3" fill="#ace3e2"/>
+<text x="243.95" y="370" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">14</text>
+<rect x="259.0" y="349" width="26.7" height="32" rx="3" fill="#97dedb"/>
+<text x="272.35" y="370" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">19</text>
+<rect x="287.4" y="349" width="26.7" height="32" rx="3" fill="#55d0c6"/>
+<text x="300.75" y="370" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">35</text>
+<rect x="315.79999999999995" y="349" width="26.7" height="32" rx="3" fill="#e8d1b4"/>
+<text x="329.15" y="370" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">-17</text>
+<rect x="344.2" y="349" width="26.7" height="32" rx="3" fill="#41cbbf"/>
+<text x="357.54999999999995" y="370" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">40</text>
+<rect x="372.6" y="349" width="26.7" height="32" rx="3" fill="#eabd8a"/>
+<text x="385.95" y="370" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">-28</text>
+<rect x="401.0" y="349" width="26.7" height="32" rx="3" fill="#e7e4de"/>
+<text x="414.35" y="370" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">-6</text>
+<rect x="429.4" y="349" width="26.7" height="32" rx="3" fill="#34c9bb"/>
+<text x="442.75" y="370" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">43</text>
+<rect x="457.79999999999995" y="349" width="26.7" height="32" rx="3" fill="#6ed5ce"/>
+<text x="471.15" y="370" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">29</text>
+<rect x="486.2" y="349" width="26.7" height="32" rx="3" fill="#eab87f"/>
+<text x="499.54999999999995" y="370" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">-31</text>
+<rect x="514.5999999999999" y="349" width="26.7" height="32" rx="3" fill="#e2eef4"/>
+<text x="527.9499999999999" y="370" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">1</text>
+<rect x="543.0" y="349" width="26.7" height="32" rx="3" fill="#9cdfdd"/>
+<text x="556.35" y="370" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">18</text>
+<rect x="571.4" y="349" width="26.7" height="32" rx="3" fill="#cdeaed"/>
+<text x="584.75" y="370" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">6</text>
+<rect x="599.8" y="349" width="26.7" height="32" rx="3" fill="#e8d1b4"/>
+<text x="613.15" y="370" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">-17</text>
+<rect x="628.2" y="349" width="26.7" height="32" rx="3" fill="#eabd8a"/>
+<text x="641.55" y="370" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">-28</text>
+<rect x="656.6" y="349" width="26.7" height="32" rx="3" fill="#6ed5ce"/>
+<text x="669.95" y="370" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">29</text>
+<rect x="685.0" y="349" width="26.7" height="32" rx="3" fill="#e8d6bf"/>
+<text x="698.35" y="370" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">-14</text>
+<rect x="713.4" y="349" width="26.7" height="32" rx="3" fill="#51cfc4"/>
+<text x="726.75" y="370" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">36</text>
+<rect x="741.8" y="349" width="26.7" height="32" rx="3" fill="#87dbd6"/>
+<text x="755.15" y="370" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">23</text>
+<rect x="770.1999999999999" y="349" width="26.7" height="32" rx="3" fill="#d5ebf0"/>
+<text x="783.55" y="370" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">4</text>
+<rect x="798.5999999999999" y="349" width="26.7" height="32" rx="3" fill="#d5ebf0"/>
+<text x="811.9499999999999" y="370" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">4</text>
+<rect x="827.0" y="349" width="26.7" height="32" rx="3" fill="#8bdbd7"/>
+<text x="840.35" y="370" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">22</text>
+<rect x="855.4" y="349" width="26.7" height="32" rx="3" fill="#e8d1b4"/>
+<text x="868.75" y="370" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">-17</text>
+<rect x="883.8" y="349" width="26.7" height="32" rx="3" fill="#a8e2e1"/>
+<text x="897.15" y="370" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">15</text>
+<text x="53" y="412" font-size="18" fill="#ffffff" font-weight="700" text-anchor="start">ilüv</text>
+<rect x="117.0" y="390" width="26.7" height="32" rx="3" fill="#eab477"/>
+<text x="130.35" y="411" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">-33</text>
+<rect x="145.4" y="390" width="26.7" height="32" rx="3" fill="#a0e0de"/>
+<text x="158.75" y="411" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">17</text>
+<rect x="173.8" y="390" width="26.7" height="32" rx="3" fill="#e9c192"/>
+<text x="187.14999999999998" y="411" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">-26</text>
+<rect x="202.2" y="390" width="26.7" height="32" rx="3" fill="#72d6cf"/>
+<text x="215.54999999999998" y="411" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">28</text>
+<rect x="230.6" y="390" width="26.7" height="32" rx="3" fill="#b9e5e6"/>
+<text x="243.95" y="411" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">11</text>
+<rect x="259.0" y="390" width="26.7" height="32" rx="3" fill="#e7dbcb"/>
+<text x="272.35" y="411" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">-11</text>
+<rect x="287.4" y="390" width="26.7" height="32" rx="3" fill="#e7dfd3"/>
+<text x="300.75" y="411" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">-9</text>
+<rect x="315.79999999999995" y="390" width="26.7" height="32" rx="3" fill="#8fdcd9"/>
+<text x="329.15" y="411" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">21</text>
+<rect x="344.2" y="390" width="26.7" height="32" rx="3" fill="#e9caa5"/>
+<text x="357.54999999999995" y="411" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">-21</text>
+<rect x="372.6" y="390" width="26.7" height="32" rx="3" fill="#eab477"/>
+<text x="385.95" y="411" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">-33</text>
+<rect x="401.0" y="390" width="26.7" height="32" rx="3" fill="#97dedb"/>
+<text x="414.35" y="411" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">19</text>
+<rect x="429.4" y="390" width="26.7" height="32" rx="3" fill="#a0e0de"/>
+<text x="442.75" y="411" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">17</text>
+<rect x="457.79999999999995" y="390" width="26.7" height="32" rx="3" fill="#e7e4de"/>
+<text x="471.15" y="411" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">-6</text>
+<rect x="486.2" y="390" width="26.7" height="32" rx="3" fill="#b4e4e5"/>
+<text x="499.54999999999995" y="411" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">12</text>
+<rect x="514.5999999999999" y="390" width="26.7" height="32" rx="3" fill="#e8cfb0"/>
+<text x="527.9499999999999" y="411" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">-18</text>
+<rect x="543.0" y="390" width="26.7" height="32" rx="3" fill="#7bd8d2"/>
+<text x="556.35" y="411" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">26</text>
+<rect x="571.4" y="390" width="26.7" height="32" rx="3" fill="#a4e1df"/>
+<text x="584.75" y="411" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">16</text>
+<rect x="599.8" y="390" width="26.7" height="32" rx="3" fill="#62d3ca"/>
+<text x="613.15" y="411" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">32</text>
+<rect x="628.2" y="390" width="26.7" height="32" rx="3" fill="#cdeaed"/>
+<text x="641.55" y="411" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">6</text>
+<rect x="656.6" y="390" width="26.7" height="32" rx="3" fill="#ebb16f"/>
+<text x="669.95" y="411" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">-35</text>
+<rect x="685.0" y="390" width="26.7" height="32" rx="3" fill="#62d3ca"/>
+<text x="698.35" y="411" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">32</text>
+<rect x="713.4" y="390" width="26.7" height="32" rx="3" fill="#8fdcd9"/>
+<text x="726.75" y="411" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">21</text>
+<rect x="741.8" y="390" width="26.7" height="32" rx="3" fill="#a8e2e1"/>
+<text x="755.15" y="411" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">15</text>
+<rect x="770.1999999999999" y="390" width="26.7" height="32" rx="3" fill="#87dbd6"/>
+<text x="783.55" y="411" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">23</text>
+<rect x="798.5999999999999" y="390" width="26.7" height="32" rx="3" fill="#e8d6bf"/>
+<text x="811.9499999999999" y="411" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">-14</text>
+<rect x="827.0" y="390" width="26.7" height="32" rx="3" fill="#b4e4e5"/>
+<text x="840.35" y="411" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">12</text>
+<rect x="855.4" y="390" width="26.7" height="32" rx="3" fill="#59d1c7"/>
+<text x="868.75" y="411" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">34</text>
+<rect x="883.8" y="390" width="26.7" height="32" rx="3" fill="#59d1c7"/>
+<text x="897.15" y="411" font-size="12" fill="#102f43" font-weight="700" text-anchor="middle">34</text>
+<rect x="54" y="447" width="13" height="13" rx="3" fill="#ec9f49"/>
+<text x="76" y="459" font-size="15" fill="#ffffff" font-weight="400" text-anchor="start">Negatif</text>
+<rect x="171" y="447" width="13" height="13" rx="3" fill="#e6eff5"/>
+<text x="193" y="459" font-size="15" fill="#ffffff" font-weight="400" text-anchor="start">Sıfır</text>
+<rect x="250" y="447" width="13" height="13" rx="3" fill="#2cc7b8"/>
+<text x="272" y="459" font-size="15" fill="#ffffff" font-weight="400" text-anchor="start">Pozitif</text>
+<text x="510" y="459" font-size="15" fill="#d7e5ef" font-weight="400" text-anchor="start">Renk koyulaştıkça mutlak değer artar.</text>
+<path d="M480 476 V502" fill="none" stroke="#6a8797" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M474 500 h12 l-6 10 Z" fill="#6a8797"/>
+<rect x="30" y="510" width="900" height="90" rx="12" fill="#d8eeea"/>
+<text x="480" y="545" font-size="22" fill="#006d67" font-weight="700" text-anchor="middle">Bir giriş, bir veya daha çok satır</text>
+<text x="480" y="578" font-size="18" fill="#12314b" font-weight="400" text-anchor="middle">Birim uzunluklu satırlar  +  olumsuzluk puanı  +  son sözcüğün tanınma bilgisi</text>
+<path d="M480 600 V617 H252 V633 M480 617 H708 V633" fill="none" stroke="#6a8797" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M246 630 h12 l-6 10 Z" fill="#6a8797"/>
+<path d="M702 630 h12 l-6 10 Z" fill="#6a8797"/>
+<rect x="30" y="640" width="444" height="120" rx="12" fill="#ffffff"/>
+<text x="252" y="675" font-size="21" fill="#006d67" font-weight="700" text-anchor="middle">Satır eşleme</text>
+<text x="252" y="711" font-size="17" fill="#324c60" font-weight="400" text-anchor="middle">Her sorgu satırının en iyi eşleşmesi</text>
+<text x="252" y="737" font-size="17" fill="#324c60" font-weight="400" text-anchor="middle">6 özellik → 12 gizli birim → 2 sınıf</text>
+<rect x="486" y="640" width="444" height="120" rx="12" fill="#ffffff"/>
+<text x="708" y="675" font-size="21" fill="#006d67" font-weight="700" text-anchor="middle">Dış dizin</text>
+<text x="708" y="711" font-size="17" fill="#324c60" font-weight="400" text-anchor="middle">Yalnız ilk satır 120 ile çarpılır.</text>
+<text x="708" y="737" font-size="17" fill="#324c60" font-weight="400" text-anchor="middle">Yuvarlanmış çıktı 28 bayttır.</text>
+<text x="34" y="805" font-size="18" fill="#12314b" font-weight="700" text-anchor="start">Duyu paketi 28 adet uint8 taşır. Kavram satırı 28 adet int8 taşır.</text>
+<text x="34" y="836" font-size="16" fill="#324c60" font-weight="400" text-anchor="start">Bunlar farklı veri biçimleridir. Örnekteki üç satır yapay eğitim metinlerinden hesaplandı.</text>
+</g></svg>

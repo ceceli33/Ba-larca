@@ -1,3 +1,17 @@
+# Bağlarca 5 · Bir kavramın 28 baytı
+
+**Mustafa Akbaş · AkbasCore AI · Bağlarca 0.001 · AVUL X / M08–M10 · 1 Ocak 2027**
+
+Bir sözcüğün dört kısa açıklaması 28 işaretli sayıya nasıl dönüşür? [Çalıştırılabilir örnek](surumler/0.001/Baglarca_5/) üç yapay kavramı sıfırdan eğitiyor. Aynı kavram uzayına metnin, görüntünün ve sesin nasıl bağlandığını aşağıdaki şema gösteriyor.
+
+[**Son vektör tasarımı ve mimari**](surumler/0.001/Baglarca_5/MIMARI.md) · [Kavram eğitimi](surumler/0.001/Baglarca_5/vektor_egit.py) · [Dil ve duyu çekirdeği](surumler/0.001/Baglarca_5/baglarca5.py) · [Atıf](surumler/0.001/Baglarca_5/ATIF.bib)
+
+![Üç yapay kavramın vektörleri ve Bağlarca 5 mimarisi](surumler/0.001/Baglarca_5/mimari.svg)
+
+Bir kavram satırı 28 bayttır. Uygulamadaki 48 satır toplam 1.344 bayt tutar. Kök adları, duyu prototipleri ve dil ağları ayrıca saklanır. Örnekler, özel eğitim verisine ve hazır ağırlıklara ihtiyaç duymadan çalışır.
+
+---
+
 # Bağlarca 0.001 · Hangi yol uyansın?
 
 **Mustafa Akbaş · AkbasCore AI · Dibekgoz · AVUL 0.007 REV2 · 30 Aralık 2026 · Araştırma sürüyor**

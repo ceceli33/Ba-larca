@@ -1,6 +1,8 @@
 # Bağlarca 0.001 · Bir şeklin hatırlanması
 
-> **Güncel uygulama · AVUL 0.007 REV2** · [Tek yol seçimi ve dört sayılı örnek](AVUL_0007_REV2/) · [Şema](AVUL_0007_REV2/karar.svg) · [Sabit deney kodu](https://github.com/ceceli33/Dibekgoz/tree/c6dee28e1dc965d2e883383b5a43017d5cd7d995/avul/0.007) · [Colab](https://colab.research.google.com/github/ceceli33/Dibekgoz/blob/c6dee28e1dc965d2e883383b5a43017d5cd7d995/avul/0.007/AVUL_0007_REV2.ipynb) · [Kaynak gösterimi](AVUL_0007_REV2/ATIF.bib)
+> **Güncel bütünleşik dil · Bağlarca 5 / AVUL X M08–M10** · [28 baytlık vektör](Baglarca_5/) · [Mimari](Baglarca_5/MIMARI.md) · [Şema](Baglarca_5/mimari.svg) · [Eğitim](Baglarca_5/vektor_egit.py)
+
+> **Önceki uygulama · AVUL 0.007 REV2** · [Tek yol seçimi ve dört sayılı örnek](AVUL_0007_REV2/) · [Şema](AVUL_0007_REV2/karar.svg) · [Sabit deney kodu](https://github.com/ceceli33/Dibekgoz/tree/c6dee28e1dc965d2e883383b5a43017d5cd7d995/avul/0.007) · [Colab](https://colab.research.google.com/github/ceceli33/Dibekgoz/blob/c6dee28e1dc965d2e883383b5a43017d5cd7d995/avul/0.007/AVUL_0007_REV2.ipynb) · [Kaynak gösterimi](AVUL_0007_REV2/ATIF.bib)
 
 > **Önceki uygulama · AVUL 0.006 REV1** · [Görüş çağırma ve son cevabı seçme](AVUL_0006_REV1/) · [Şema](AVUL_0006_REV1/karar.svg) · [Sabit deney kodu](https://github.com/ceceli33/Dibekgoz/tree/17cd114f8210935a314a522a0ba5b00f13d2c4ff/avul/0.006) · [Kaynak gösterimi](AVUL_0006_REV1/ATIF.bib)
 
