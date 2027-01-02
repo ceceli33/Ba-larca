@@ -1,0 +1,36 @@
+{
+  "id": "BAG-0012",
+  "revizyon": 1,
+  "tarih": "2027-01-02",
+  "baslik": "Bağlarca 9 ve AVUL M28-C · İşaretli olay belleğinden seçici koruma kararına",
+  "hat": "Olay belleği ve merkezi karar",
+  "oturumlar": [
+    "BG9-TEKRAR",
+    "BG9-AYRIM",
+    "M28C-TEKRAR-VE-KONTROL"
+  ],
+  "durum": "Deneysel",
+  "onceki": [
+    "BAG-0011"
+  ],
+  "dayanak": [
+    "Bağlarca 8",
+    "Bağlarca 9 korumalı sürüm",
+    "AVUL M28-C · 2c02046912dc1947e7afa694f1b3e39fd7e18510"
+  ],
+  "etiketler": [
+    "vektör",
+    "çağrışımsal bellek",
+    "kısmi yeniden inşa",
+    "sıra",
+    "ölçek",
+    "AVUL"
+  ],
+  "tekrar": "python3 -B tekrarla.py",
+  "kanit": [
+    "kanit/bg9.json",
+    "kanit/ayrim.json",
+    "kanit/avul.json"
+  ],
+  "sinir": "Yapay olaylar ve önceden eşlenmiş 14 nokta kullanıldı. Yarım ölçekte 0/128 tam çizim. Bu kaydın üç çalıştırması önceki 100 eğitim turundan ayrı sayılır."
+}

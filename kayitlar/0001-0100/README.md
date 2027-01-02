@@ -15,3 +15,4 @@
 | [BAG-0009](BAG-0009/) | 2026-12-29 | Seçici ikinci dinleme ve hız değişimi | Deneysel | [R01](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0009-r01) |
 | [BAG-0010](BAG-0010/) | 2026-12-29 | Güven ve anıların doğrulanması | Deneysel | [R01](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0010-r01) |
 | [BAG-0011](BAG-0011/) | 2026-12-29 | Yanlış anıyı yeni deneyimle düzeltmek | Deneysel | [R01](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0011-r01) |
+| [BAG-0012](BAG-0012/) | 2027-01-02 | Bağlarca 9 ve AVUL M28-C · İşaretli olay belleğinden seçici koruma kararına | Deneysel | [R01](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0012-r01) |

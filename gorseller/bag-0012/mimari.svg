@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 675" width="1080" height="675" role="img" aria-labelledby="t d">
+<title id="t">Aynı yazma işlemi, iki farklı okuma</title><desc id="d">Korumalı Bağlarca 9 eksik satırları çağırır. AVUL dalı geçmişin tamamını açıp yeni hareketlerle birleştirir. Alt dallar ayrı uygulamalardır.</desc>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<rect x="0" y="0" width="1080" height="675" rx="16" fill="#f7f9f9"/>
+<text x="38" y="39" font-size="16" fill="#007764" font-weight="700" text-anchor="start">BAĞLARCA     /     BAG-0012     •     02     /     BELLEK VE KARAR</text>
+<text x="38" y="85" font-size="30" fill="#142d41" font-weight="700" text-anchor="start">Aynı yazma işlemi, iki farklı okuma</text>
+<rect x="36" y="112" width="1008" height="84" rx="9" fill="#142d41"/>
+<text x="60" y="148" font-size="23" fill="#ffffff" font-weight="700" text-anchor="start">5 × 28 işaretli bayt    →    dört hücre    →    W, b ve G güncellemesi</text>
+<text x="60" y="177" font-size="17" fill="#c9dbe3" font-weight="400" text-anchor="start">Her uygulama kendi bölgesini, hücrelerini ve işaretlerini ayrı seçer.</text>
+<line x1="281" x2="281" y1="196" y2="221" stroke="#142d41" stroke-width="2" stroke-dasharray="none"/>
+<text x="281" y="226" font-size="14" fill="#142d41" font-weight="700" text-anchor="middle">▼</text>
+<line x1="797" x2="797" y1="196" y2="221" stroke="#142d41" stroke-width="2" stroke-dasharray="none"/>
+<text x="797" y="226" font-size="14" fill="#142d41" font-weight="700" text-anchor="middle">▼</text>
+<rect x="36" y="238" width="492" height="398" rx="9" fill="#ffffff"/>
+<rect x="36" y="238" width="492" height="58" rx="9" fill="#007764"/>
+<text x="56" y="275" font-size="21" fill="#ffffff" font-weight="700" text-anchor="start">Bağlarca 9  /  İpucuyla arama</text>
+<text x="56" y="331" font-size="20" fill="#007764" font-weight="700" text-anchor="start">132 bölge × 32 hücre</text>
+<text x="56" y="360" font-size="18" fill="#4c6575" font-weight="400" text-anchor="start">4.000 sentetik olay ayrı ayrı yazılır.</text>
+<line x1="54" x2="510" y1="385" y2="385" stroke="#cad8de" stroke-width="1" stroke-dasharray="none"/>
+<text x="56" y="413" font-size="20" fill="#007764" font-weight="700" text-anchor="start">Sorgu  ·  bir kanal ve 28 sayı</text>
+<text x="56" y="442" font-size="18" fill="#4c6575" font-weight="400" text-anchor="start">Sıfır olan bileşenler hesaba katılmaz.</text>
+<line x1="54" x2="510" y1="467" y2="467" stroke="#cad8de" stroke-width="1" stroke-dasharray="none"/>
+<text x="56" y="495" font-size="20" fill="#007764" font-weight="700" text-anchor="start">Adayları karşılaştır</text>
+<text x="56" y="524" font-size="18" fill="#4c6575" font-weight="400" text-anchor="start">En küçük hata ve ikinci adayla fark.</text>
+<line x1="54" x2="510" y1="549" y2="549" stroke="#cad8de" stroke-width="1" stroke-dasharray="none"/>
+<text x="56" y="577" font-size="20" fill="#007764" font-weight="700" text-anchor="start">Çıktı  ·  kabul veya ret</text>
+<text x="56" y="606" font-size="18" fill="#4c6575" font-weight="400" text-anchor="start">Kabulde dört gizli satır geri çağrılır.</text>
+<rect x="552" y="238" width="492" height="398" rx="9" fill="#ffffff"/>
+<rect x="552" y="238" width="492" height="58" rx="9" fill="#2855ac"/>
+<text x="572" y="275" font-size="21" fill="#ffffff" font-weight="700" text-anchor="start">AVUL M28-C  /  Karar</text>
+<text x="572" y="331" font-size="20" fill="#2855ac" font-weight="700" text-anchor="start">8 bölge × 32 hücre</text>
+<text x="572" y="360" font-size="18" fill="#4c6575" font-weight="400" text-anchor="start">Bir dünya için sekiz olay yazılır.</text>
+<line x1="570" x2="1026" y1="385" y2="385" stroke="#cad8de" stroke-width="1" stroke-dasharray="none"/>
+<text x="572" y="413" font-size="20" fill="#2855ac" font-weight="700" text-anchor="start">Geçmiş  ·  8 × 5 × 28 sayı</text>
+<text x="572" y="442" font-size="18" fill="#4c6575" font-weight="400" text-anchor="start">Sırayla açılır, dokuz değere özetlenir.</text>
+<line x1="570" x2="1026" y1="467" y2="467" stroke="#cad8de" stroke-width="1" stroke-dasharray="none"/>
+<text x="572" y="495" font-size="20" fill="#2855ac" font-weight="700" text-anchor="start">Ortak ağ  ·  506 parametre</text>
+<text x="572" y="524" font-size="18" fill="#4c6575" font-weight="400" text-anchor="start">Bugünkü hareket ve ipuçları işlenir.</text>
+<line x1="570" x2="1026" y1="549" y2="549" stroke="#cad8de" stroke-width="1" stroke-dasharray="none"/>
+<text x="572" y="577" font-size="20" fill="#2855ac" font-weight="700" text-anchor="start">Çıktı  ·  14 eylem ve 14 konum</text>
+<text x="572" y="606" font-size="18" fill="#4c6575" font-weight="400" text-anchor="start">Ek kanıt gelirse aynı ağ yeniden okur.</text>
+<text x="38" y="661" font-size="17" fill="#4c6575" font-weight="400" text-anchor="start">İki ayrı kayıt biçimi kullanılır. Soldaki arama sağdaki motorun bir ön aşaması değildir.</text>
+</g></svg>

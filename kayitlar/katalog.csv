@@ -10,3 +10,4 @@ BAG-0008,1,2026-12-29,Ses ve olay belleği,Değişen ses düzeyinde doğru anıy
 BAG-0009,1,2026-12-29,Ses ve olay belleği,Seçici ikinci dinleme ve hız değişimi,Deneysel,10,BAG-0008,kayitlar/0001-0100/BAG-0009,https://github.com/ceceli33/Ba-larca/releases/tag/bag-0009-r01
 BAG-0010,1,2026-12-29,Güven ve kalıcı bellek,Güven ve anıların doğrulanması,Deneysel,10,BAG-0009,kayitlar/0001-0100/BAG-0010,https://github.com/ceceli33/Ba-larca/releases/tag/bag-0010-r01
 BAG-0011,1,2026-12-29,Güven ve kalıcı bellek,Yanlış anıyı yeni deneyimle düzeltmek,Deneysel,10,BAG-0010,kayitlar/0001-0100/BAG-0011,https://github.com/ceceli33/Ba-larca/releases/tag/bag-0011-r01
+BAG-0012,1,2027-01-02,Olay belleği ve merkezi karar,Bağlarca 9 ve AVUL M28-C · İşaretli olay belleğinden seçici koruma kararına,Deneysel,3,BAG-0011,kayitlar/0001-0100/BAG-0012,https://github.com/ceceli33/Ba-larca/releases/tag/bag-0012-r01

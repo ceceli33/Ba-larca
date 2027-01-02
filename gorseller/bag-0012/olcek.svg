@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 580" width="1080" height="580" role="img" aria-labelledby="t d">
+<title id="t">Hareket ve ipuçları birlikte küçülünce</title><desc id="d">Tam çizim sayıları. Yarım ölçekte üç eğitim de sıfır. Ortamın kuralını kullanan karşılaştırma her ölçekte 128.</desc>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<rect x="0" y="0" width="1080" height="580" rx="16" fill="#f7f9f9"/>
+<text x="38" y="39" font-size="16" fill="#007764" font-weight="700" text-anchor="start">BAĞLARCA     /     BAG-0012     •     04     /     ÖLÇEK SINAVI</text>
+<text x="38" y="85" font-size="30" fill="#142d41" font-weight="700" text-anchor="start">Hareket ve ipuçları birlikte küçülünce</text>
+<text x="38" y="122" font-size="18" fill="#4c6575" font-weight="400" text-anchor="start">Aynı 128 dünya  ·  B kümesi  ·  her kutuda 14 eylemi ve konumu birlikte doğru çizim sayısı</text>
+<text x="329" y="175" font-size="19" fill="#2855ac" font-weight="700" text-anchor="middle">C111</text>
+<text x="532" y="175" font-size="19" fill="#2855ac" font-weight="700" text-anchor="middle">C222</text>
+<text x="735" y="175" font-size="19" fill="#2855ac" font-weight="700" text-anchor="middle">C333</text>
+<text x="938" y="175" font-size="19" fill="#007764" font-weight="700" text-anchor="middle">Kural</text>
+<text x="40" y="175" font-size="19" fill="#4c6575" font-weight="700" text-anchor="start">Ölçek</text>
+<text x="40" y="229" font-size="22" fill="#142d41" font-weight="700" text-anchor="start">0,5 ×</text>
+<rect x="240" y="197" width="178" height="48" rx="5" fill="#e1e9ed"/>
+<text x="329" y="229" font-size="22" fill="#ac4d1e" font-weight="700" text-anchor="middle">0</text>
+<rect x="443" y="197" width="178" height="48" rx="5" fill="#e1e9ed"/>
+<text x="532" y="229" font-size="22" fill="#ac4d1e" font-weight="700" text-anchor="middle">0</text>
+<rect x="646" y="197" width="178" height="48" rx="5" fill="#e1e9ed"/>
+<text x="735" y="229" font-size="22" fill="#ac4d1e" font-weight="700" text-anchor="middle">0</text>
+<rect x="849" y="197" width="178" height="48" rx="5" fill="#e1e9ed"/>
+<rect x="849" y="197" width="178.0" height="48" rx="5" fill="#9fd9cc"/>
+<text x="938" y="229" font-size="22" fill="#142d41" font-weight="700" text-anchor="middle">128</text>
+<text x="40" y="301" font-size="22" fill="#142d41" font-weight="700" text-anchor="start">1 ×</text>
+<rect x="240" y="269" width="178" height="48" rx="5" fill="#e1e9ed"/>
+<rect x="240" y="269" width="178.0" height="48" rx="5" fill="#afc9f4"/>
+<text x="329" y="301" font-size="22" fill="#142d41" font-weight="700" text-anchor="middle">128</text>
+<rect x="443" y="269" width="178" height="48" rx="5" fill="#e1e9ed"/>
+<rect x="443" y="269" width="178.0" height="48" rx="5" fill="#afc9f4"/>
+<text x="532" y="301" font-size="22" fill="#142d41" font-weight="700" text-anchor="middle">128</text>
+<rect x="646" y="269" width="178" height="48" rx="5" fill="#e1e9ed"/>
+<rect x="646" y="269" width="178.0" height="48" rx="5" fill="#afc9f4"/>
+<text x="735" y="301" font-size="22" fill="#142d41" font-weight="700" text-anchor="middle">128</text>
+<rect x="849" y="269" width="178" height="48" rx="5" fill="#e1e9ed"/>
+<rect x="849" y="269" width="178.0" height="48" rx="5" fill="#9fd9cc"/>
+<text x="938" y="301" font-size="22" fill="#142d41" font-weight="700" text-anchor="middle">128</text>
+<text x="40" y="373" font-size="22" fill="#142d41" font-weight="700" text-anchor="start">1,5 ×</text>
+<rect x="240" y="341" width="178" height="48" rx="5" fill="#e1e9ed"/>
+<rect x="240" y="341" width="102.90625" height="48" rx="5" fill="#afc9f4"/>
+<text x="329" y="373" font-size="22" fill="#142d41" font-weight="700" text-anchor="middle">74</text>
+<rect x="443" y="341" width="178" height="48" rx="5" fill="#e1e9ed"/>
+<rect x="443" y="341" width="90.390625" height="48" rx="5" fill="#afc9f4"/>
+<text x="532" y="373" font-size="22" fill="#142d41" font-weight="700" text-anchor="middle">65</text>
+<rect x="646" y="341" width="178" height="48" rx="5" fill="#e1e9ed"/>
+<rect x="646" y="341" width="79.265625" height="48" rx="5" fill="#afc9f4"/>
+<text x="735" y="373" font-size="22" fill="#142d41" font-weight="700" text-anchor="middle">57</text>
+<rect x="849" y="341" width="178" height="48" rx="5" fill="#e1e9ed"/>
+<rect x="849" y="341" width="178.0" height="48" rx="5" fill="#9fd9cc"/>
+<text x="938" y="373" font-size="22" fill="#142d41" font-weight="700" text-anchor="middle">128</text>
+<text x="40" y="445" font-size="22" fill="#142d41" font-weight="700" text-anchor="start">2 ×</text>
+<rect x="240" y="413" width="178" height="48" rx="5" fill="#e1e9ed"/>
+<rect x="240" y="413" width="109.859375" height="48" rx="5" fill="#afc9f4"/>
+<text x="329" y="445" font-size="22" fill="#142d41" font-weight="700" text-anchor="middle">79</text>
+<rect x="443" y="413" width="178" height="48" rx="5" fill="#e1e9ed"/>
+<rect x="443" y="413" width="77.875" height="48" rx="5" fill="#afc9f4"/>
+<text x="532" y="445" font-size="22" fill="#142d41" font-weight="700" text-anchor="middle">56</text>
+<rect x="646" y="413" width="178" height="48" rx="5" fill="#e1e9ed"/>
+<rect x="646" y="413" width="76.484375" height="48" rx="5" fill="#afc9f4"/>
+<text x="735" y="445" font-size="22" fill="#142d41" font-weight="700" text-anchor="middle">55</text>
+<rect x="849" y="413" width="178" height="48" rx="5" fill="#e1e9ed"/>
+<rect x="849" y="413" width="178.0" height="48" rx="5" fill="#9fd9cc"/>
+<text x="938" y="445" font-size="22" fill="#142d41" font-weight="700" text-anchor="middle">128</text>
+<line x1="37" x2="1043" y1="490" y2="490" stroke="#cad8de" stroke-width="2" stroke-dasharray="none"/>
+<text x="38" y="525" font-size="18" fill="#4c6575" font-weight="400" text-anchor="start">Kural sütunu, üretici mantığını bilen ayrı bir kontroldür. Ağ bu sonucu görmez.</text>
+<text x="38" y="554" font-size="18" fill="#4c6575" font-weight="400" text-anchor="start">Bir noktanın hedefe uzaklığı 1 birimi aşarsa çizimin tamamı başarısız sayılır.</text>
+</g></svg>

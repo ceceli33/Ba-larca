@@ -90,11 +90,19 @@ Ana grupta 55 yanlış eylem beklentisi ve üç hatalı içerik düzeldi. Sistem
 
 [Plan](kayitlar/0001-0100/BAG-0011/PLAN.md) · [Yöntem](kayitlar/0001-0100/BAG-0011/hata.md) · [Sayımlar](kayitlar/0001-0100/BAG-0011/out/ek.json) · [Deney paketi](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0011-r01)
 
+### [BAG-0012 · Bağlarca 9 ve AVUL M28-C](kayitlar/0001-0100/BAG-0012/)
+
+Bir satır 28 sayı taşıyor. Bir olay, beş satırdan oluşuyor. Bağlarca 9’un bir ipucuyla olayı bulması ve AVUL’un sekiz eski olaya göre yeni karar vermesi iki ayrı okumadır. Kaydın ilk bölümü ortak yazmayı, ikincisi 506 parametreli ağın hesabını, son bölümü bilgi eksikliği ile karar hatasını ayıran sınamaları anlatıyor.
+
+![Ortak yazımın ardından ipucuyla arama veya sekiz olayı açarak tek ağla karar verme](gorseller/bag-0012/mimari.svg)
+
+[Vektör](kayitlar/0001-0100/BAG-0012/BELLEK.md) · [Motor](kayitlar/0001-0100/BAG-0012/MOTOR.md) · [Ek kontroller](kayitlar/0001-0100/BAG-0012/DENEY.md) · [Deney paketi](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0012-r01) · [AVUL’un özgün kaydı](https://github.com/ceceli33/Dibekgoz_0.1_-AVUL-/tree/2c02046912dc1947e7afa694f1b3e39fd7e18510/deneyler/M28_C/)
+
 <a name="avul"></a>
 
 ## Ortak çalışma · Bağlarca ve AVUL
 
-BAG-0011’de ağın yanlış bir anıyı yeni deneyimle düzeltmesini araştırdık. Burada aynı soruyu bir adım ileri taşıyoruz. **Ağın seçtiği deneme de hatalı gözlemi onaylıyorsa sağlam anıya ne olur?** Bu bölümdeki yedi serinin kayıt numaraları AVUL’a aittir. Bağlarca’nın 11 deneylik sırası korunuyor.
+BAG-0011’de ağın yanlış bir anıyı yeni deneyimle düzeltmesini araştırdık. Burada aynı soruyu bir adım ileri taşıyoruz. **Ağın seçtiği deneme de hatalı gözlemi onaylıyorsa sağlam anıya ne olur?** Bu bölümdeki yedi serinin kayıt numaraları AVUL’a aittir. Bağlarca ve AVUL ayrı numaralandırılır.
 
 | AVUL kaydı | Soru ve bulgu |
 |---|---|
@@ -124,3 +132,5 @@ T170 son turda bütün sabit adresleri doğru okudu. Önceki turlarda 119 adresi
 ## Açık soru
 
 T140 sonrasındaki [bekleme denemesinde](https://github.com/ceceli33/Dibekgoz_0.1_-AVUL-/blob/main/deneyler/seriler/T131-T140/kod/sure.py) dokuz ziyarete yayılan destek beklemek sekiz tur süren yanıltmada 64 hasarı sıfıra indirdi. Yanıltma 12 tur sürünce 80 kaydın 77’si bozuldu. T170’te de bütün kaynaklar aynı hatayı taşıdığında koruma zayıfladı. **Ağ yeni öğrendiği doğru bilgiyi de ilk anısı kadar iyi koruyabilir mi?**
+
+**Araştırma devam ediyor.**

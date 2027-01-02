@@ -1,3 +1,26 @@
+# Bağlarca 9 ve AVUL M28-C
+
+**BAG-0012 · Mustafa Akbaş · AkbasCore AI · 2 Ocak 2027**
+
+**Aynı çizimde, aynı ağırlıklarla, altı karar nasıl değişti?** On dört noktalı bir taslakta altı hareket önerdik. Geçmişte hangi hareketin korunduğunu değiştirdiğimizde ağ başka parçaları korumaya değer buldu. Bugünkü çizime, ipuçlarına ve motorun ağırlıklarına dokunmadık.
+
+[**Araştırmayı oku**](kayitlar/0001-0100/BAG-0012/) · [28 baytlık vektör](kayitlar/0001-0100/BAG-0012/BELLEK.md) · [Tek motorun denklemleri](kayitlar/0001-0100/BAG-0012/MOTOR.md) · [Deneyler ve sınırlar](kayitlar/0001-0100/BAG-0012/DENEY.md) · [ZIP ve SHA-256](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0012-r01) · [Atıf](kayitlar/0001-0100/BAG-0012/ATIF.md) · [AVUL M28-C](https://github.com/ceceli33/Dibekgoz_0.1_-AVUL-/tree/2c02046912dc1947e7afa694f1b3e39fd7e18510/deneyler/M28_C/)
+
+![İlk geçmişle 1 ve 13 korunuyor. Aynı çizim farklı geçmişle 2, 6, 8 ve 9'u koruyor.](gorseller/bag-0012/gecmis.svg)
+
+Bağlarca 9’da bir satır 28 işaretli bayt, beş satır bir olaydır. Bağımsız bellek tek ipucuyla 4.000 sentetik olay arasında arama yapar. AVUL için uyarlanan bellek sekiz geçmiş olayı açar. Tek bir sinir ağı bu geçmişteki ilişkilerle bugünkü hareketleri birleştirip 14 eylem ve 14 konum üretir.
+
+| Sınama | Sonuç |
+|---|---|
+| Bir kanal görünürken diğer 112 baytı tam geri çağırma | Üç belleğin her birinde 20.000/20.000 temiz sorgu |
+| Aynı ilk ipucuna yanlış ek bağlam verme | Üç belleğin her birinde 200/200 kez diğer olay çağrıldı |
+| Dört hareketi yeniden kurup ikisini koruma | Üç eğitimde ayrı ayrı 512/512 tam çizim |
+| Hareket ve ipuçlarını birlikte yarıya indirme | Her eğitimde 0/128 tam çizim, kurala erişen ayrı kontrolde 128/128 |
+
+Tek motorun kaynakları, bir ağırlık dosyası ve sekiz olaylık bellek kaydı 74.630 bayt tutar. Çalışma belleği bu hesaba girmez. [Tekrarlanabilir paket](kayitlar/0001-0100/BAG-0012/) her iki uygulamayı sıfırdan kurar. Gerçek bir resmin estetik değerine karar verme bu deneyin kapsamı dışındadır.
+
+---
+
 # Bağlarca 8 · Bir ipucundan dört eksik kanala
 
 **Mustafa Akbaş · AkbasCore AI · Bağlarca 0.001 · 1 Ocak 2027**
@@ -18,7 +41,7 @@ Bu deneyde kanal adları sentetik sayı dizilerini temsil ediyor. 975.942 bayt, 
 
 Bir sözcüğün dört kısa açıklaması 28 işaretli sayıya nasıl dönüşür? [Çalıştırılabilir örnek](surumler/0.001/Baglarca_5/) üç yapay kavramı sıfırdan eğitiyor. Aynı kavram uzayına metnin, görüntünün ve sesin nasıl bağlandığını aşağıdaki şema gösteriyor.
 
-[**Son vektör tasarımı ve mimari**](surumler/0.001/Baglarca_5/MIMARI.md) · [Kavram eğitimi](surumler/0.001/Baglarca_5/vektor_egit.py) · [Dil ve duyu çekirdeği](surumler/0.001/Baglarca_5/baglarca5.py) · [Atıf](surumler/0.001/Baglarca_5/ATIF.bib)
+[**Bağlarca 5 vektör tasarımı ve mimarisi**](surumler/0.001/Baglarca_5/MIMARI.md) · [Kavram eğitimi](surumler/0.001/Baglarca_5/vektor_egit.py) · [Dil ve duyu çekirdeği](surumler/0.001/Baglarca_5/baglarca5.py) · [Atıf](surumler/0.001/Baglarca_5/ATIF.bib)
 
 ![Üç yapay kavramın vektörleri ve Bağlarca 5 mimarisi](surumler/0.001/Baglarca_5/mimari.svg)
 
@@ -134,9 +157,15 @@ Bir rakamı tanımak ile aynı rakamın daha önce gördüğümüz yazısını b
 
 [Deney kitabı](KITAP.md) · [Deney dizini](kayitlar/) · [Kayıtları tabloda ara](kayitlar/katalog.csv) · [Sürümler](https://github.com/ceceli33/Ba-larca/releases) · [Dosyalama düzeni](ARSIV.md) · [Lisans](LICENSE.md)
 
-**11 deney · 110 oturum** · [Son kayıt](kayitlar/0001-0100/BAG-0011/) · [Tek deneylik ZIP ve SHA-256](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0011-r01)
+**12 kayıt** · [Son kayıt · BAG-0012](kayitlar/0001-0100/BAG-0012/) · [ZIP ve SHA-256](https://github.com/ceceli33/Ba-larca/releases/tag/bag-0012-r01)
 
-**AVUL ile ortak çalışma** · [T101–T170 kitap bölümü](KITAP.md#avul) · [Son sınama ve tekrar komutları](https://github.com/ceceli33/Dibekgoz_0.1_-AVUL-/blob/main/deneyler/seriler/T161-T170/SONUC.md)
+**AVUL ile ortak çalışma** · [T101–T170 kitap bölümü](KITAP.md#avul) · [T170 sınaması ve tekrar komutları](https://github.com/ceceli33/Dibekgoz_0.1_-AVUL-/blob/main/deneyler/seriler/T161-T170/SONUC.md)
+
+## BAG-0012 · Vektörden karara
+
+[Deney defteri](kayitlar/0001-0100/BAG-0012/) · [Sürüm notları](kayitlar/0001-0100/BAG-0012/SURUM.md) · [Ölçümler](kayitlar/0001-0100/BAG-0012/DENEY.md) · [AVUL M28-C](https://github.com/ceceli33/Dibekgoz_0.1_-AVUL-/tree/2c02046912dc1947e7afa694f1b3e39fd7e18510/deneyler/M28_C/)
+
+Ağ girişinde sekiz olayın sırası ters çevrildiğinde aynı kararlar çıktı. Eski sonuçların hareketlerle eşleşmesi ters çevrildiğinde 512 dünyanın her birinde altı hareketin kararı değişti.
 
 ## BAG-0011 · Yanlış anıyı yeni deneyimle düzeltmek
 
@@ -235,11 +264,12 @@ Son ölçümde sekiz belleğin her birine 125 olay kaydedildi. Her duyu için 1.
 
 ## Son kaydı çalıştırma
 
-Depo kökünden Linux ve Python 3.12 ile çalıştırın. Sürüm ZIP’inde doğrudan `BAG-0011` klasörüne geçin. Yapay ortam ve gerekli önceki bellek kodu paketin içinde. NumPy kurulduktan sonra çevrimdışı çalışır. Veriler ve ağlar geçici dizinde üretilir.
+Depo kökünden Linux ve Python 3.12 ile çalıştırın. Sürüm ZIP’inde doğrudan `BAG-0012` klasörüne geçin. NumPy kurulduktan sonra denetimler çevrimdışı çalışır. Şekil komutu yeni bir `sekiller` dizini oluşturur.
 
 ```sh
-cd kayitlar/0001-0100/BAG-0011
+cd kayitlar/0001-0100/BAG-0012
 sha256sum -c SHA256SUMS
+python3 -B sekiller.py
 python3 -m pip install -r requirements.txt
 python3 -B tekrarla.py
 ```
@@ -248,6 +278,8 @@ python3 -B tekrarla.py
 
 ## Diğer çalışmalarla ilişkisi
 
-Bağlarca bağımsız numaralandırılır. BAG-0001 ile BAG-0011 arasında her kayıtta on araştırma oturumu var. İlk kayıtta [AVUL](https://github.com/ceceli33/Dibekgoz_0.1_-AVUL-) T100 ile bağlantı [iki duyusal üreteç ve önceki pilotun karşılaştırma kodlarıyla](kayitlar/0001-0100/BAG-0001/KAYNAKLAR.md) sınırlıdır. BAG-0004, QHM ve AVUL’un kodlarını da inceler. Tekrar için başka depo, hesap veya hazır model gerekmez.
+Bağlarca bağımsız numaralandırılır. BAG-0001 ile BAG-0011 arasında her kayıtta on araştırma oturumu var. BAG-0012, iki uygulamayı üç ayrı çalıştırmada inceleyen bir yöntem kaydıdır. İlk kayıtta [AVUL](https://github.com/ceceli33/Dibekgoz_0.1_-AVUL-) T100 ile bağlantı [iki duyusal üreteç ve önceki pilotun karşılaştırma kodlarıyla](kayitlar/0001-0100/BAG-0001/KAYNAKLAR.md) sınırlıdır. BAG-0004, QHM ve AVUL’un kodlarını da inceler. Tekrar için başka depo, hesap veya hazır model gerekmez.
 
 Bağlarca, AVUL, [Dibekgöz](https://github.com/ceceli33/Dibekgoz) ve [Qwen-H3-Memory](https://github.com/ceceli33/Qwen-H3-Memory-) ile aynı AkbasCore Araştırma Yazılımı Lisansı koşullarını kullanır. Araştırma ve bağımsız tekrar serbesttir. Lisansın tanımladığı konsolide yıllık brüt geliri 50.000.000 ABD dolarına ulaşan veya bu eşiği aşan kuruluşların ticari kullanım için ayrı lisans alması gerekir. [Tam metin](LICENSE.md)
+
+**Araştırma devam ediyor.**
